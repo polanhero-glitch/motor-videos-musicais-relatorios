@@ -1,0 +1,2 @@
+# Princípio — A cidade que se atravessa (M102)
+Evidência: M102, 1,8–8 s; a câmera fura prédios recortados até o táxi que anuncia a era nova — o lugar é o argumento, sem mostrar o artista. Por que funciona: atravessar camadas dá corpo ao slogan e dispensa imagem liberada do cantor. Uso: MPB urbana, rap, funk, canção de rua. Aplicação original: travessia por camadas de uma rua brasileira desenhada/fotografada pelo motor, palavras da letra como outdoor. Subversão: a cidade fecha a passagem e a palavra fica presa.

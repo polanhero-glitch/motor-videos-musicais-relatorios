@@ -1,0 +1,123 @@
+{
+ "id": "M103",
+ "arquivo": "M103.mp4",
+ "sha256": "7b69912eb1ab7ec62a018eab4d54923d78cb42279fa171f80380978945c437ad",
+ "duracao_s": 16.7,
+ "fps": 20.0,
+ "resolucao": "1080x1080",
+ "codec_video": "h264",
+ "tamanho_bytes": 5440979,
+ "frames_decodificados": 334,
+ "diff_mediano": 11.39,
+ "diff_p90": 82.18,
+ "diff_max": 252.08,
+ "frames_quase_parados": 18,
+ "frames_diff_gt_2": 278,
+ "limiar_corte": 249.45,
+ "n_cortes": 2,
+ "cortes": [
+  {
+   "frame": 47,
+   "t": 2.35,
+   "diff": 250.29
+  },
+  {
+   "frame": 238,
+   "t": 11.9,
+   "diff": 252.08
+  }
+ ],
+ "grupos_diff_ge_10": 40,
+ "grupos_diff_ge_18": 26,
+ "tempos_grupos_ge_10": [
+  0.75,
+  1.05,
+  1.4,
+  1.75,
+  2.35,
+  2.75,
+  3.2,
+  3.6,
+  3.95,
+  4.25,
+  4.5,
+  4.75,
+  5.0,
+  5.25,
+  5.65,
+  6.25,
+  6.75,
+  7.2,
+  7.65,
+  7.9,
+  8.5,
+  9.05,
+  9.4,
+  9.7,
+  10.05,
+  10.65,
+  11.05,
+  11.5,
+  11.9,
+  12.4,
+  12.8,
+  13.05,
+  13.3,
+  13.55,
+  13.95,
+  14.55,
+  15.1,
+  15.45,
+  16.05,
+  16.55
+ ],
+ "luma_medio": 82.2,
+ "sat_media_pct": 26.1,
+ "rgb_medio": [
+  100.7,
+  80.7,
+  65.3
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 16.48,
+   "luma_medio": 122.2,
+   "sat_media_pct": 28.1,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 10.35,
+   "luma_medio": 54.3,
+   "sat_media_pct": 20.2,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 13.32,
+   "luma_medio": 87.5,
+   "sat_media_pct": 38.8,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 16.7,
+   "diff_mediano": 0.77,
+   "luma_medio": 31.5,
+   "sat_media_pct": 0.2,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.3525,
+  "rms_p95": 0.441,
+  "rms_max": 0.4562,
+  "silencio_pct": 0.6,
+  "n_onsets": 22
+ },
+ "metodo": "ffmpeg decode integral scale 90x90 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

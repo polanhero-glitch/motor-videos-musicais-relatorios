@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M030 aprovadas com ressalvas; M031–M050 aprovadas com ressalvas; M051–M070 completas e aguardando auditoria.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M090 aprovadas com ressalvas; M091–M110 completas e aguardando auditoria.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -94,26 +94,26 @@ Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2
 | M088 | daniwell feat. Hatsune Miku — "Nyanyanyanyanyanyanya!" (2010) | D loop + tipografia generativa / palavra que orbita | ANALISADA_COMPLETA | [lote-06/M088/ANALISE-M088.md](lote-06/M088/ANALISE-M088.md) |
 | M089 | Coldplay — "Music Of The Spheres" (capa animada) | D capa animada / loop orbital que fecha na capa | ANALISADA_COMPLETA | [lote-06/M089/ANALISE-M089.md](lote-06/M089/ANALISE-M089.md) |
 | M090 | Mary Ellen Bute — "Tarantella" (1940) | D animação abstrata musical / capítulos de cor e linha | ANALISADA_COMPLETA | [lote-06/M090/ANALISE-M090.md](lote-06/M090/ANALISE-M090.md) |
-| M091 | — | — | PENDENTE | — |
-| M092 | — | — | PENDENTE | — |
-| M093 | — | — | PENDENTE | — |
-| M094 | — | — | PENDENTE | — |
-| M095 | — | — | PENDENTE | — |
-| M096 | — | — | PENDENTE | — |
-| M097 | — | — | PENDENTE | — |
-| M098 | — | — | PENDENTE | — |
-| M099 | — | — | PENDENTE | — |
-| M100 | — | — | PENDENTE | — |
-| M101 | — | — | PENDENTE | — |
-| M102 | — | — | PENDENTE | — |
-| M103 | — | — | PENDENTE | — |
-| M104 | — | — | PENDENTE | — |
-| M105 | — | — | PENDENTE | — |
-| M106 | — | — | PENDENTE | — |
-| M107 | — | — | PENDENTE | — |
-| M108 | — | — | PENDENTE | — |
-| M109 | — | — | PENDENTE | — |
-| M110 | — | — | PENDENTE | — |
+| M091 | Raul Seixas — "Tente Outra Vez" (Fantástico, 1975; desenhos de Juarez Machado) | A performance/objeto-cenário / relógio gigante com "?" | ANALISADA_COMPLETA | [lote-07/M091/ANALISE-M091.md](lote-07/M091/ANALISE-M091.md) |
+| M092 | a-ha — "Take On Me" (1985) | A narrativa / rotoscopia, travessia foto↔desenho | ANALISADA_COMPLETA | [lote-07/M092/ANALISE-M092.md](lote-07/M092/ANALISE-M092.md) |
+| M093 | Roberto Carlos — "Esse Cara Sou Eu" (lyric oficial, 2012) | B lyric oficial BR / sistema geométrico, "eu" concêntrico | ANALISADA_COMPLETA | [lote-07/M093/ANALISE-M093.md](lote-07/M093/ANALISE-M093.md) |
+| M094 | Katy Perry — "Roar" (lyric video) | B lyric / conversa de chat decifrada em emoji | ANALISADA_COMPLETA | [lote-07/M094/ANALISE-M094.md](lote-07/M094/ANALISE-M094.md) |
+| M095 | Of Monsters and Men — "Mountain Sound" (lyric oficial) | B lyric / mundo contínuo em parallax, letra ancorada | ANALISADA_COMPLETA | [lote-07/M095/ANALISE-M095.md](lote-07/M095/ANALISE-M095.md) |
+| M096 | Avicii — "Waiting For Love" (lyric, Blackmeal/Jelly London, 2015) | B lyric / jornada a tinta, letra ocluída pelo desenho | ANALISADA_COMPLETA | [lote-07/M096/ANALISE-M096.md](lote-07/M096/ANALISE-M096.md) |
+| M097 | Alex Gopher — "The Child" (videoclipe oficial) | B adjacente / cidade feita de palavras, tipografia-arquitetura | ANALISADA_COMPLETA | [lote-07/M097/ANALISE-M097.md](lote-07/M097/ANALISE-M097.md) |
+| M098 | Zhao Lusi — "有你在" (lyric oficial, 2023) | B lyric hanzi / scrapbook lilás, letra-adesivo sobre foto | ANALISADA_COMPLETA | [lote-07/M098/ANALISE-M098.md](lote-07/M098/ANALISE-M098.md) |
+| M099 | GMM SAUCE — "หมูเด้ง หมูเด้ง" (lyric oficial tailandês, 2024) | B lyric tailandês mínimo / onda circular, letra miúda | ANALISADA_COMPLETA | [lote-07/M099/ANALISE-M099.md](lote-07/M099/ANALISE-M099.md) |
+| M100 | Edit funk de novela (Joana Fomm) — @666lyssah, arquivado por ANNYCA | C edit de novela assinado / canvas vertical letterboxed, sticker e tag | ANALISADA_COMPLETA | [lote-07/M100/ANALISE-M100.md](lote-07/M100/ANALISE-M100.md) |
+| M101 | "newjeans aesthetic edit" — 00roth | C mograph mixed-media / cartão pastel, recorte com contorno (3:2) | ANALISADA_COMPLETA | [lote-07/M101/ANALISE-M101.md](lote-07/M101/ANALISE-M101.md) |
+| M102 | "404 kiiikiii new era edit" — nevchris/nevchrs | C mograph urbano P&B em camadas / tipografia-outdoor (quadrado) | ANALISADA_COMPLETA | [lote-07/M102/ANALISE-M102.md](lote-07/M102/ANALISE-M102.md) |
+| M103 | "I Cant Fix You" lyric edit — keiism | C lyric edit autoral / tipografia cinética + UI, assinatura-palavra (quadrado) | ANALISADA_COMPLETA | [lote-07/M103/ANALISE-M103.md](lote-07/M103/ANALISE-M103.md) |
+| M104 | Nostromo — "Running Man" (AMV multi-anime, 2008) | C AMV / tira de filme como transição, silhueta, outdoor | ANALISADA_COMPLETA | [lote-07/M104/ANALISE-M104.md](lote-07/M104/ANALISE-M104.md) |
+| M105 | E-Ko — "Tainted Donuts" (AMV crossover, 2001) | C AMV crossover / máscaras, cartaz diegético | ANALISADA_COMPLETA | [lote-07/M105/ANALISE-M105.md](lote-07/M105/ANALISE-M105.md) |
+| M106 | Michael F. O'Brien — "The Chain" (kinetic typography) | C adjacente tipografia autoral / palavra-objeto, acúmulo hierárquico | ANALISADA_COMPLETA | [lote-07/M106/ANALISE-M106.md](lote-07/M106/ANALISE-M106.md) |
+| M107 | John Whitney — Permutations (1968) | D generativo / taxas harmônicas, ordem↔desordem | ANALISADA_COMPLETA | [lote-07/M107/ANALISE-M107.md](lote-07/M107/ANALISE-M107.md) |
+| M108 | James Whitney — Lapis (1963–1966) | D generativo / interferência de texturas de pontos | ANALISADA_COMPLETA | [lote-07/M108/ANALISE-M108.md](lote-07/M108/ANALISE-M108.md) |
+| M109 | Marcel Duchamp — Anémic Cinéma (1926) | D motion tipográfico puro / frase em espiral | ANALISADA_COMPLETA | [lote-07/M109/ANALISE-M109.md](lote-07/M109/ANALISE-M109.md) |
+| M110 | Léger/Murphy — Ballet Mécanique (1924), versão Gestalt OrchestrA | D loop de objeto e número / palavra que dança | ANALISADA_COMPLETA | [lote-07/M110/ANALISE-M110.md](lote-07/M110/ANALISE-M110.md) |
 | M111 | — | — | PENDENTE | — |
 | M112 | — | — | PENDENTE | — |
 | M113 | — | — | PENDENTE | — |

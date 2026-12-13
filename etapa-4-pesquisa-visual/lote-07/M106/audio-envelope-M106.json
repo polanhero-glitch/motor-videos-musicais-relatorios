@@ -1,0 +1,26 @@
+{
+ "id": "M106",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.0393,
+  "rms_p95": 0.1173,
+  "rms_max": 0.1595,
+  "silencio_pct": 4.9,
+  "n_onsets": 13
+ },
+ "onsets_s": [
+  29.3,
+  30.9,
+  31.7,
+  36.4,
+  37.2,
+  38.8,
+  39.6,
+  40.4,
+  43.5,
+  44.3,
+  45.1,
+  45.9,
+  46.7
+ ]
+}

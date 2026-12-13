@@ -1,0 +1,24 @@
+{
+ "id": "REEL-DA8cy2JSQ2R",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1503,
+  "rms_p95": 0.237,
+  "rms_max": 0.2603,
+  "silencio_pct": 5.4,
+  "n_onsets": 11
+ },
+ "onsets_s": [
+  0.6,
+  1.5,
+  4.0,
+  4.9,
+  5.8,
+  6.6,
+  7.5,
+  9.2,
+  9.8,
+  10.7,
+  10.9
+ ]
+}

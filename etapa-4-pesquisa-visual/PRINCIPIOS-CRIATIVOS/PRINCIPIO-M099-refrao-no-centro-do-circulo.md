@@ -1,0 +1,2 @@
+# Princípio — O refrão no centro do círculo (M099)
+Evidência: M099, 1–39 s; a frase tailandesa fica miúda e parada no centro do anel de onda enquanto foto e anel alternam a cada ~1 s. Por que funciona (e onde falha): o centro geométrico promete importância, mas o tamanho pequeno entrega o protagonismo ao animal — o refrão vira senha de quem já conhece. Uso: refrão curto, meme, personagem. Aplicação original: no motor, manter o anel como moldura rítmica e dar à frase o tamanho que o centro promete. Subversão: a frase cresce até estourar o anel no refrão final.

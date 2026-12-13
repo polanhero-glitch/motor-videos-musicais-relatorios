@@ -1,0 +1,2 @@
+# Princípio — A assinatura como última palavra (M103)
+Evidência: M103, 14–16,7 s; 'WE / KNOW / WE / DO. / KEIISM' — o nome do editor fecha a frase como se fosse letra. Por que funciona: assina sem cartela e sem quebrar o ritmo; quem leu até o fim guarda o nome. Uso: lyric edits, edits de canal, @ do MPB. Aplicação original: o @ do canal entrando como última palavra do refrão, na mesma fonte e escala. Subversão: a assinatura é cantada de volta pelo personagem.

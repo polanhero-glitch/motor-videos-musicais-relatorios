@@ -1,0 +1,130 @@
+{
+ "id": "M101",
+ "arquivo": "M101.mp4",
+ "sha256": "78d7915806cfd960816240b0a23e76ac950e656dc5a2f7bcd4c634fe2e88fcbb",
+ "duracao_s": 22.5,
+ "fps": 24.0,
+ "resolucao": "1080x720",
+ "codec_video": "hevc",
+ "tamanho_bytes": 1295394,
+ "frames_decodificados": 540,
+ "diff_mediano": 9.09,
+ "diff_p90": 24.84,
+ "diff_max": 51.03,
+ "frames_quase_parados": 39,
+ "frames_diff_gt_2": 449,
+ "limiar_corte": 40.4,
+ "n_cortes": 2,
+ "cortes": [
+  {
+   "frame": 159,
+   "t": 6.625,
+   "diff": 50.14
+  },
+  {
+   "frame": 331,
+   "t": 13.792,
+   "diff": 51.03
+  }
+ ],
+ "grupos_diff_ge_10": 39,
+ "grupos_diff_ge_18": 29,
+ "tempos_grupos_ge_10": [
+  4.667,
+  5.083,
+  5.75,
+  6.042,
+  6.292,
+  6.625,
+  6.875,
+  7.125,
+  7.375,
+  7.625,
+  8.0,
+  9.25,
+  9.542,
+  9.875,
+  10.5,
+  10.792,
+  11.042,
+  11.375,
+  11.833,
+  12.292,
+  12.667,
+  12.917,
+  13.208,
+  13.458,
+  13.792,
+  14.042,
+  14.292,
+  14.542,
+  14.792,
+  15.167,
+  16.417,
+  16.708,
+  16.958,
+  17.333,
+  17.625,
+  17.875,
+  18.167,
+  18.458,
+  18.792
+ ],
+ "luma_medio": 211.6,
+ "sat_media_pct": 5.2,
+ "rgb_medio": [
+  211.4,
+  211.3,
+  212.1
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 2.38,
+   "luma_medio": 246.8,
+   "sat_media_pct": 0.4,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 20.09,
+   "luma_medio": 183.3,
+   "sat_media_pct": 7.4,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 14.41,
+   "luma_medio": 188.4,
+   "sat_media_pct": 9.1,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 13.02,
+   "luma_medio": 208.7,
+   "sat_media_pct": 6.5,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 22.5,
+   "diff_mediano": 2.05,
+   "luma_medio": 250.2,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.2518,
+  "rms_p95": 0.3485,
+  "rms_max": 0.3836,
+  "silencio_pct": 0.0,
+  "n_onsets": 22
+ },
+ "metodo": "ffmpeg decode integral scale 160x106 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

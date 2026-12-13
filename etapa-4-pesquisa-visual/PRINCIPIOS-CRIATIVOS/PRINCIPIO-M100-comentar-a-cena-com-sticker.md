@@ -1,0 +1,2 @@
+# Princípio — Comentar a cena com sticker (M100)
+Evidência: M100, 7–9,5 s; um emoji apaixonado colado sobre o personagem diz o que a cena não diz, e a tag rosa nomeia a personagem como quem legenda foto de família. Por que funciona: o fã entra no quadro como comentarista, sem precisar recortar nem redesenhar a cena. Uso: edits de arquivo, novela, MPB de cena. Aplicação original: no motor, um único elemento gráfico desenhado que reage a cada refrão sobre ouvintes. Subversão: o sticker discorda da cena e vira o narrador.

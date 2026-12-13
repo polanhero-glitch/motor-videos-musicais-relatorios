@@ -1,0 +1,2 @@
+# Princípio — O objeto fica, a palavra sai (M106)
+Evidência: M106, 7–14 s; SUNRISE se apoia no sol, a palavra sai e o sol continua subindo, mudando de cor e virando o fundo do capítulo seguinte. Por que funciona: a transição deixa de ser corte e vira permanência — o olho segue o objeto e a cor muda sem susto. Uso: lyric curto, capítulos de cor, abertura de edit. Aplicação original: no motor, objeto desenhado que sustenta a palavra-chave e permanece fazendo a ponte entre frases/cores. Subversão: o objeto sai e a palavra fica sozinha no vazio.

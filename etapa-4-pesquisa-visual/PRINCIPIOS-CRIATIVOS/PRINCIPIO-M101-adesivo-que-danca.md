@@ -1,0 +1,2 @@
+# Princípio — O adesivo que dança (M101)
+Evidência: M101, 5–18,8 s; o grupo vira adesivo de caderno e a duplicação invertida transforma dança em padrão. Por que funciona: recorte com contorno tira a pessoa do vídeo e a põe no papel do fã — intimidade de coleção. Uso: pop, MPB afetiva, lyric com artista recortado. Aplicação original: artista brasileiro em adesivo sobre cartão desenhado pelo motor, comentários manuscritos a cada frase. Subversão: o adesivo descola e cai do cartão no refrão.
