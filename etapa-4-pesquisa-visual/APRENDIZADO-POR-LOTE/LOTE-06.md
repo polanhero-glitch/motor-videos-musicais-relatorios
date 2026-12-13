@@ -1,0 +1,27 @@
+# Lote 6 — M071–M090: síntese e três briefings
+
+Entrega de 20 referências na composição exata 2A/7B/7C/4D, parada para auditoria. Protocolo integral por referência; passagens muted sem alegar escuta nem sincronismo fino; adjacentes declarados (M076, M079) sem contá-los como lyric direto.
+
+## O que o lote ensina
+
+**A — A canção diante de testemunhas e de volta ao lugar.** M071 (Chico e Milton, "Cálice", arquivo de TV com camadas de fã declaradas) abre e fecha numa parede de rostos repetidos: o coro mora na parede, e os closes longos alternados só ganham peso porque há quem olhe. M072 (Luiz Gonzaga, "Asa Branca", peça de marca declarada) projeta o Gonzagão gigante na fachada da igreja da terra natal e põe uma multidão de sanfoneiros tocando junto: devolver a canção ao lugar é uma direção de arte inteira.
+
+**B — Lyric brasileiro fora do gospel existe, mas é outro mapa.** A busca registrada em `lote-06/trocas-M073-M076.md` não localizou lyric oficial verificável de MPB/pop/rock/samba/sertanejo consagrado fora do gospel na rota de download oferecido. O que há, e foi analisado sem disfarce: lyric de fã de rap em páginas de serifa (M073, Racionais), lyric oficial de trap com linha única sobre halo dourado (M074), lyric oficial em português sobre capa estática como contraexemplo (M075, capa não é cenário) e autoral brasileiro adjacente com legenda dispersa numa paisagem só (M076). Fora do Brasil, o lote estreia dois alfabetos: árabe que condensa de uma onda sonora (M077) e cirílico em vigília, com a palavra-título carimbada em vermelho sobre arquivo (M078); M079, adjacente declarado, monta o flow do rap sílaba a sílaba em serifada sobre branco.
+
+**C — O edit de MPB mora na novela, não no nome do artista.** A busca prioritária fez 146 consultas registradas em `lote-06/trocas-M080-M083.md`: artista MPB + edit/velocity/fan edit deu zero ou falso positivo para Jorge Ben, Caetano, Gil, Chico, Djavan, Rita Lee, Tim Maia, Elis, Milton, Marisa, Novos Baianos, Legião e Cazuza. O achado direto é M080: Gal Costa cantando "Folhetim" em cena de *Dancin' Days*, recortado por fã em 9:16 nativo com legenda miúda de diálogo que vira letra sobre o rosto de quem ouve — autoria só declarada no item, confiança média-baixa registrada, sem forçar. Ao redor, o circuito brasileiro real: edit assinado de expressões de novela em quadrado (M081), sertanejo de novela em letterbox dentro de canvas vertical, explicitamente não 9:16 nativo (M082) e dança por BPM com funk brasileiro como cola em plano contínuo espelhado (M083). Proporções sem inflar: 1 vertical nativo, 1 canvas letterboxed, 2 quadrados. M084–M086 dão o contrapeso autoral: mashup de dois mundos com dança-refrão, AMV que recorta a memória com máscara geométrica e o filme que vira instrumento em motivos que retornam em espelho.
+
+**D — Sistema simples sustentado.** Um segmento com regras de agente por 389 s (M087), uma palavra orbitando figura imóvel por 227 s (M088), capa animada que sai da capa e volta exatamente a ela (M089) e capítulos de cor e linha com letras que dançam antes da forma (M090): quatro regimes de custo baixo em que a regra, não o efeito, carrega a duração.
+
+## Prioridades e lacunas
+
+Atendidas: busca real e documentada por edit de MPB (achado único M080, lacuna maior registrada sem forçar nem classificar oficial como fan edit); lyric brasileiro fora do gospel (3 diretos + 1 adjacente, nenhum gospel); verticais com proporção distinguida; variedade de artistas, gêneros, plataformas, alfabetos e linguagens; popularidade só com números públicos observados e data, ou "não verificável". Lacunas que seguem: edit autoral contemporâneo de MPB com autoria forte e lyric oficial de MPB consagrada — matéria do bloco M201–M250, não antecipado. Corpus após o lote: 28A/23B/22C/17D de 90; B+C+D = 69%.
+
+## Três briefings originais
+
+1. **"Quem ouve é a tela"** (M080+M071+M078): edit vertical de MPB em cena de arquivo/novela em que a letra miúda pousa sobre o rosto de quem ouve, não de quem canta; atrás, uma parede de rostos-testemunha abre e fecha a peça, e uma única palavra do refrão é carimbada grande, uma vez só, como julgamento. Gancho: o rosto que recebe a canção antes de qualquer crédito.
+2. **"A frase nasce da onda"** (M077+M079+M074): lyric em que cada frase condensa de uma linha sonora horizontal no centro, sílaba a sílaba na velocidade do flow, sobre fundo escuro de um matiz só; a linha de apoio nunca atravessa o brilho — o centro que apaga vira respiro desenhado, não defeito. Hierarquia por peso e tempo, não por tamanho uniforme.
+3. **"Sair da capa, voltar à capa"** (M089+M088+M072): loop de abertura de edit que parte da capa/foto parada, orbita revelando o lugar da canção (fachada, rua, sala) com uma palavra-refrão orbitando a figura, e retorna ao quadro exato inicial no fim do refrão — loop perfeito para feed, com a projeção no lugar como clímax.
+
+## Limitações
+
+Áudio muted em todas as passagens; cópias derivativas/repostagens, não masters; licenças em geral não declaradas (download não é licença; licença alegada por uploader não cobre materiais incorporados); autoria de M080 só declarada, M089 sem confirmação oficial, nacionalidade de M075 não verificada; passagens paralelas com parede acima da duração por contenção de CPU, declarado por referência; inventários integrais no workspace, resumidos publicados. Trocas, buscas e descartes nos registros `lote-06/trocas-*.md`.

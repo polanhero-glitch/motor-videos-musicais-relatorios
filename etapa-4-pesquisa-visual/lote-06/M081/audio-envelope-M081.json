@@ -1,0 +1,22 @@
+{
+ "id": "M081",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1246,
+  "rms_p95": 0.1863,
+  "rms_max": 0.2149,
+  "silencio_pct": 0.6,
+  "n_onsets": 9
+ },
+ "onsets_s": [
+  0.2,
+  2.9,
+  4.7,
+  5.8,
+  8.0,
+  9.1,
+  9.3,
+  14.2,
+  15.3
+ ]
+}

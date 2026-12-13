@@ -1,0 +1,79 @@
+{
+ "id": "M083",
+ "arquivo": "M083.mp4",
+ "sha256": "78e37133ee929e104d879897d7220712c410c14b1ddce1baef4cf3814931481c",
+ "duracao_s": 22.589,
+ "fps": 29.97,
+ "resolucao": "1080x1080",
+ "codec_video": "hevc",
+ "tamanho_bytes": 1659214,
+ "frames_decodificados": 677,
+ "diff_mediano": 1.24,
+ "diff_p90": 2.48,
+ "diff_max": 4.62,
+ "frames_quase_parados": 124,
+ "frames_diff_gt_2": 125,
+ "limiar_corte": 18.0,
+ "n_cortes": 0,
+ "cortes": [],
+ "grupos_diff_ge_10": 0,
+ "grupos_diff_ge_18": 0,
+ "tempos_grupos_ge_10": [],
+ "luma_medio": 147.7,
+ "sat_media_pct": 8.9,
+ "rgb_medio": [
+  142.6,
+  146.9,
+  153.5
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 1.21,
+   "luma_medio": 145.0,
+   "sat_media_pct": 9.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 0.91,
+   "luma_medio": 146.8,
+   "sat_media_pct": 8.8,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 1.51,
+   "luma_medio": 145.8,
+   "sat_media_pct": 8.9,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 1.07,
+   "luma_medio": 152.6,
+   "sat_media_pct": 9.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 22.6,
+   "diff_mediano": 1.68,
+   "luma_medio": 148.5,
+   "sat_media_pct": 9.2,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.147,
+  "rms_p95": 0.3348,
+  "rms_max": 0.3451,
+  "silencio_pct": 2.7,
+  "n_onsets": 43
+ },
+ "metodo": "ffmpeg decode integral scale 90x90 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

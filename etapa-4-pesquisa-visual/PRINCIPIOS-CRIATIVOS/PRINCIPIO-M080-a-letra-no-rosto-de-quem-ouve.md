@@ -1,0 +1,2 @@
+# Princípio — A letra no rosto de quem ouve (M080)
+Evidência: M080, 17–44 s; enquanto Gal canta "Folhetim", as legendas da letra aparecem sobre os closes das ouvintes em reação, não só sobre a cantora. Por que funciona: a canção ganha plateia dentro do quadro — quem assiste no feed entra pela escuta dos outros. Uso: MPB íntima, bossa, canção narrativa. Aplicação original: no motor, fragmentos da letra sobre ouvintes desenhados/fotografados, com a cantora em contracampo. Subversão: a ouvinte canta junto no fim e rouba a legenda.

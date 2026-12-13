@@ -74,26 +74,26 @@ Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2
 | M068 | Norman McLaren — Dots (1940) | D motion mínimo / um elemento que deforma | ANALISADA_COMPLETA | [lote-05/M068/ANALISE-M068.md](lote-05/M068/ANALISE-M068.md) |
 | M069 | Future Crew — Second Reality (1993) | D demoscene generativa / capítulos de efeito | ANALISADA_COMPLETA | [lote-05/M069/ANALISE-M069.md](lote-05/M069/ANALISE-M069.md) |
 | M070 | Bad Apple!! PV de sombras (2009) | D motion binário / silhueta e inversão | ANALISADA_COMPLETA | [lote-05/M070/ANALISE-M070.md](lote-05/M070/ANALISE-M070.md) |
-| M071 | — | — | PENDENTE | — |
-| M072 | — | — | PENDENTE | — |
-| M073 | — | — | PENDENTE | — |
-| M074 | — | — | PENDENTE | — |
-| M075 | — | — | PENDENTE | — |
-| M076 | — | — | PENDENTE | — |
-| M077 | — | — | PENDENTE | — |
-| M078 | — | — | PENDENTE | — |
-| M079 | — | — | PENDENTE | — |
-| M080 | — | — | PENDENTE | — |
-| M081 | — | — | PENDENTE | — |
-| M082 | — | — | PENDENTE | — |
-| M083 | — | — | PENDENTE | — |
-| M084 | — | — | PENDENTE | — |
-| M085 | — | — | PENDENTE | — |
-| M086 | — | — | PENDENTE | — |
-| M087 | — | — | PENDENTE | — |
-| M088 | — | — | PENDENTE | — |
-| M089 | — | — | PENDENTE | — |
-| M090 | — | — | PENDENTE | — |
+| M071 | Chico Buarque e Milton Nascimento — "Cálice" (TV, item declara 1978; remaster/legenda de fã) | A performance de arquivo / parede de rostos | ANALISADA_COMPLETA | [lote-06/M071/ANALISE-M071.md](lote-06/M071/ANALISE-M071.md) |
+| M072 | Luiz Gonzaga — "Asa Branca" (clipe oficial #EternoGonzagão, 2017) | A narrativa/marca / projeção na igreja, retorno ao lugar | ANALISADA_COMPLETA | [lote-06/M072/ANALISE-M072.md](lote-06/M072/ANALISE-M072.md) |
+| M073 | Racionais MC's — "Negro Drama (letra)" (lyric de fã) | B lyric convencional de fã BR rap / páginas de serifa | ANALISADA_COMPLETA | [lote-06/M073/ANALISE-M073.md](lote-06/M073/ANALISE-M073.md) |
+| M074 | BIG CROC — "Você Viu Esse Anjo (Lyric Vídeo Oficial)" | B lyric oficial BR trap / linha sobre halo | ANALISADA_COMPLETA | [lote-06/M074/ANALISE-M074.md](lote-06/M074/ANALISE-M074.md) |
+| M075 | Di Santos — "Te Vejo Em Um Sorriso (Official Lyric Video)" | B lyric oficial em português / capa estática (contraexemplo) | ANALISADA_COMPLETA | [lote-06/M075/ANALISE-M075.md](lote-06/M075/ANALISE-M075.md) |
+| M076 | Eduardo Arantes — "Baby [Lyric Video]" | B adjacente autoral BR / legenda dispersa em paisagem | ANALISADA_COMPLETA | [lote-06/M076/ANALISE-M076.md](lote-06/M076/ANALISE-M076.md) |
+| M077 | Fouad Abdulwahed — "Emdhi" (lyrics video, 2023) | B lyric árabe / frase nasce da onda sonora | ANALISADA_COMPLETA | [lote-06/M077/ANALISE-M077.md](lote-06/M077/ANALISE-M077.md) |
+| M078 | Marici — "Убийца" (lyric video, 2024) | B lyric cirílico / vela, arquivo, palavra-carimbo | ANALISADA_COMPLETA | [lote-06/M078/ANALISE-M078.md](lote-06/M078/ANALISE-M078.md) |
+| M079 | "Eminem Says 101 Words In 16 Seconds [Typography Animation]" (2013) | B adjacente tipografia rap / acumulação sílaba a sílaba | ANALISADA_COMPLETA | [lote-06/M079/ANALISE-M079.md](lote-06/M079/ANALISE-M079.md) |
+| M080 | Gal Costa — "Folhetim" em Dancin' Days (edit de fã vertical, item ANNYCA) | C edit de fã MPB em cena de novela / 9:16 nativo, legenda miúda | ANALISADA_COMPLETA | [lote-06/M080/ANALISE-M080.md](lote-06/M080/ANALISE-M080.md) |
+| M081 | "VENENOSA" Perpétua — suagatinhamor | C edit assinado de novela / microcorte de expressão, 1:1 | ANALISADA_COMPLETA | [lote-06/M081/ANALISE-M081.md](lote-06/M081/ANALISE-M081.md) |
+| M082 | Edit sertanejo de novela — @666lyssah (arquivado por ANNYCA) | C edit de novela sertanejo / letterbox em canvas vertical | ANALISADA_COMPLETA | [lote-06/M082/ANALISE-M082.md](lote-06/M082/ANALISE-M082.md) |
+| M083 | "Tunnel Vision × DATA FUNK" — minnnie.e | C edit de dança por BPM / funk BR como cola, 1:1, plano contínuo | ANALISADA_COMPLETA | [lote-06/M083/ANALISE-M083.md](lote-06/M083/ANALISE-M083.md) |
+| M084 | Michmash — "The Sopranos" (mashup; vídeo BorisB) | C mashup / dois mundos, dança-refrão | ANALISADA_COMPLETA | [lote-06/M084/ANALISE-M084.md](lote-06/M084/ANALISE-M084.md) |
+| M085 | Koopiskeva — "Euphoria" (AMV, 2003) | C AMV / máscara geométrica sobre memória | ANALISADA_COMPLETA | [lote-06/M085/ANALISE-M085.md](lote-06/M085/ANALISE-M085.md) |
+| M086 | Pogo — "Alice" (2007) | C remix de arquivo / filme como instrumento | ANALISADA_COMPLETA | [lote-06/M086/ANALISE-M086.md](lote-06/M086/ANALISE-M086.md) |
+| M087 | Larry Cuba — "Calculated Movements" (1985) | D visualizer generativo / campo de agentes | ANALISADA_COMPLETA | [lote-06/M087/ANALISE-M087.md](lote-06/M087/ANALISE-M087.md) |
+| M088 | daniwell feat. Hatsune Miku — "Nyanyanyanyanyanyanya!" (2010) | D loop + tipografia generativa / palavra que orbita | ANALISADA_COMPLETA | [lote-06/M088/ANALISE-M088.md](lote-06/M088/ANALISE-M088.md) |
+| M089 | Coldplay — "Music Of The Spheres" (capa animada) | D capa animada / loop orbital que fecha na capa | ANALISADA_COMPLETA | [lote-06/M089/ANALISE-M089.md](lote-06/M089/ANALISE-M089.md) |
+| M090 | Mary Ellen Bute — "Tarantella" (1940) | D animação abstrata musical / capítulos de cor e linha | ANALISADA_COMPLETA | [lote-06/M090/ANALISE-M090.md](lote-06/M090/ANALISE-M090.md) |
 | M091 | — | — | PENDENTE | — |
 | M092 | — | — | PENDENTE | — |
 | M093 | — | — | PENDENTE | — |

@@ -1,0 +1,2 @@
+# Princípio — O olhar que dura (M082)
+Evidência: M082, 8–23 s; closes melancólicos sustentados por muitos segundos enquanto a letra passa miúda. Por que funciona: na sofrência, cortar é mentir — a emoção precisa de duração para doer. Uso: sertanejo, MPB melancólica, balada. Aplicação original: plano longo de rosto desenhado/fotografado com letra miúda e moldura preta assumida. Subversão: o olhar quebra no último segundo e o corte finalmente vem.

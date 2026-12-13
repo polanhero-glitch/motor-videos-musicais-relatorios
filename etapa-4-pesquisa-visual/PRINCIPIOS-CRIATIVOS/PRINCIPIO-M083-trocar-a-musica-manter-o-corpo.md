@@ -1,0 +1,2 @@
+# Princípio — Trocar a música, manter o corpo (M083)
+Evidência: M083 inteiro; a coreografia não muda, quem muda é a faixa — funk brasileiro de mesmo BPM sobre dança coreana. Por que funciona: o corpo treinado vira visualizer de qualquer beat compatível; o conceito cabe numa linha de texto. Uso: funk/montagem, dance edit, série de BPM. Aplicação original: dança do motor em plano contínuo com troca de faixa MPB↔funk no meio e linha de conceito fixa. Subversão: trocar o corpo e manter a música no refrão.

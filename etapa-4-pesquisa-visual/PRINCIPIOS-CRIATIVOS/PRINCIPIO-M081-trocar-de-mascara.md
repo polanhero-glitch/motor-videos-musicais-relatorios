@@ -1,0 +1,2 @@
+# Princípio — Trocar de máscara (M081)
+Evidência: M081 inteiro; cada plano dura o tempo de uma expressão extrema da personagem, e a troca de máscara é o ritmo. Por que funciona: o rosto teatral já vem editado pela atuação — o editor só colhe picos. Uso: edit de personagem, refrão de atitude, vilã/herói. Aplicação original: personagem do motor com biblioteca de expressões em microcortes, assinatura cursiva e cartela final. Subversão: uma única máscara sustentada até virar desconforto.
