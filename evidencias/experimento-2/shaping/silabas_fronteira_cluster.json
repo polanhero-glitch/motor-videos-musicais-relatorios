@@ -1,0 +1,215 @@
+{
+ "editorial_crossings": "nenhuma no corpus/fonte principal (fronteiras alinhadas; ligadura fica dentro da silaba: fi-lho, a-fli-cao)",
+ "hypothetical_detection_cases": [
+  {
+   "text": "fi",
+   "hypothetical_boundary_byte": 1,
+   "cluster_starts": [
+    0
+   ],
+   "crosses_indivisible_cluster": true,
+   "glyphs": [
+    [
+     "fi",
+     "fi",
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "text": "fl",
+   "hypothetical_boundary_byte": 1,
+   "cluster_starts": [
+    0
+   ],
+   "crosses_indivisible_cluster": true,
+   "glyphs": [
+    [
+     "fl",
+     "fl",
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "text": "ffi",
+   "hypothetical_boundary_byte": 1,
+   "cluster_starts": [
+    0
+   ],
+   "crosses_indivisible_cluster": true,
+   "glyphs": [
+    [
+     "f_f_i",
+     "ffi",
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "text": "ffi",
+   "hypothetical_boundary_byte": 2,
+   "cluster_starts": [
+    0
+   ],
+   "crosses_indivisible_cluster": true,
+   "glyphs": [
+    [
+     "f_f_i",
+     "ffi",
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "text": "filho",
+   "hypothetical_boundary_byte": 1,
+   "cluster_starts": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "crosses_indivisible_cluster": true,
+   "glyphs": [
+    [
+     "fi",
+     "fi",
+     0,
+     2
+    ],
+    [
+     "l",
+     "l",
+     2,
+     3
+    ],
+    [
+     "h",
+     "h",
+     3,
+     4
+    ],
+    [
+     "o",
+     "o",
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "text": "aflição",
+   "hypothetical_boundary_byte": 2,
+   "cluster_starts": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "crosses_indivisible_cluster": true,
+   "glyphs": [
+    [
+     "a",
+     "a",
+     0,
+     1
+    ],
+    [
+     "fl",
+     "fl",
+     1,
+     3
+    ],
+    [
+     "i",
+     "i",
+     3,
+     4
+    ],
+    [
+     "ccedilla",
+     "ç",
+     4,
+     6
+    ],
+    [
+     "atilde",
+     "ã",
+     6,
+     8
+    ],
+    [
+     "o",
+     "o",
+     8,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "coração",
+   "hypothetical_boundary_byte": 5,
+   "cluster_starts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "crosses_indivisible_cluster": true,
+   "glyphs": [
+    [
+     "c",
+     "c",
+     0,
+     1
+    ],
+    [
+     "o",
+     "o",
+     1,
+     2
+    ],
+    [
+     "r",
+     "r",
+     2,
+     3
+    ],
+    [
+     "a",
+     "a",
+     3,
+     4
+    ],
+    [
+     "ccedilla",
+     "ç",
+     4,
+     6
+    ],
+    [
+     "atilde",
+     "ã",
+     6,
+     8
+    ],
+    [
+     "o",
+     "o",
+     8,
+     9
+    ]
+   ]
+  }
+ ]
+}
