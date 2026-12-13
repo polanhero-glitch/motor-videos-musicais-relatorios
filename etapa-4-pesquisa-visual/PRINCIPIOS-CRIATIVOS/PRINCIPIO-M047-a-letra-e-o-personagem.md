@@ -1,0 +1,2 @@
+# Princípio — A letra é o personagem (M047)
+Evidência: M047, 0–282,6 s; quando o personagem aparece em close, a palavra pousa sobre o rosto ("Me", "Don't be sad for me") e a frase quebra em glitch ao sair. Por que funciona: quem canta é desenho, e a letra prova isso — o texto tem corpo, defeito e presença. Uso: lyric video, canção de identidade, artista-personagem. Aplicação original: lyric brasileiro com fonte de cartaz sobre foto recortada, palavra-chave sobre a boca e saída rasgada como papel. Subversão: no refrão final a letra some e só o rosto fica — a palavra cala.

@@ -1,0 +1,5 @@
+# Nota de inventário — M038
+
+Inventário integral medido frame a frame (1.779 frames decodificados): `inventario-M038-todos-frames.csv` mantido no workspace de validação (`~/workspace/motor-validacao/etapa-4-lote4/M038/`), não publicado integralmente por tamanho. Publicado aqui: `inventario-M038-resumido.csv` (1 linha/segundo + linhas de corte detectado), `metricas-resumo-M038.json` e `audio-envelope-M038.json` (medição de envelope/onsets, sem escuta). Reprodução: baixar a obra da fonte declarada em `ANALISE-M038.md` e rodar o pipeline adaptado do Lote 1 (ffmpeg + PIL/NumPy, sem OpenCV; decode integral em 160×90 RGB, aspecto 16:9 preservado; scripts em `../../lote-03/scripts/`). Evidências visuais (contato 1 fps, densas e capturas da passagem) em `~/workspace/motor-validacao/etapa-4-lote4/evidencias/M038/`. Inventário computacional de todos os frames não é inspeção humana de todos os frames.
+
+Substituição (2026-12-13): este inventário é da nova obra de M038 (Sebas&Clim, "Make It Better"); o inventário anterior, da obra duplicada com M033, foi removido integralmente.

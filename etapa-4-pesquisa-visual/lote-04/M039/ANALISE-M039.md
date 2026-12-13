@@ -1,0 +1,45 @@
+# M039 — YOASOBI, "たぶん" (Tabun, 2020) — a coluna vertical no quarto
+
+**Status: ANALISADA_COMPLETA**.
+
+## Identificação e acesso
+- Obra: videoclipe oficial de "たぶん" (Tabun, "provavelmente"), do duo japonês YOASOBI (Ayase e ikura), lançado em 20/07/2020, com animação de Saho Nanjō, a partir do conto homônimo de Shinano. É o caso deste recorte de **outro alfabeto em registro mínimo/contemplativo**: a letra japonesa entra como uma única coluna vertical estreita (tategaki) sobre faixa branca translúcida, que muda de lugar no quarto sem nunca virar cartaz — o resto é um quarto desenhado, luz de janela e silhuetas brancas.
+- Fonte direta: https://archive.org/details/yoasobi-official-music-video_202211 — arquivo "YOASOBI「たぶん」Official Music Video.mp4" baixado do download oferecido pelo archive.org em 2026-12-13 (15.924.448 bytes, confere com os metadados do item, que reúne vários clipes do duo).
+- **Status de acesso: LOCAL_COMPLETO** (obra integral, 263,175 s). Data de consulta: 2026-12-13.
+- Licença/origem: nenhuma licença livre declarada no item; obra protegida repostada por terceiro. Download oferecido não é licença de reutilização — análise interna apenas, não redistribuída; evidências só contato sheets reduzidas.
+- Arquivo: 1280×720, 12 fps, H.264+AAC, 3.158 frames decodificados no inventário, SHA-256 `2dbc9ed29ade35200144263a278dcd7e0eeb571988184e016bb1ad1f5982b32b`. Os 12 fps são da cópia repostada (re-encode), não necessariamente da obra original — limitação declarada para qualquer leitura de fluidez.
+
+## Método
+Mesmo pipeline dos Lotes 1–3 (adaptação do piloto M001; scripts em `../../lote-03/scripts/`): todos os **3.158 frames** decodificados e medidos (decode integral 160×90, aspecto 16:9 preservado) — inventário computacional, não inspeção humana de cada frame —, contato 1 fps + 2 densas inspecionadas (4–12 s a 2 fps, entrada da coluna de letra; 188–196 s a 2 fps, quarto em olho-de-peixe com a coluna no centro), envelope/onsets de áudio medidos sem escuta, passagem integral em velocidade normal no Chrome/Xvfb com áudio `muted` e log, segunda passagem de inspeção pausada sobre as folhas e eventos. Observação separada de hipótese; sincronismo fino não é alegado (sem escuta) e o conteúdo da letra em japonês não é traduzido aqui — a leitura é da forma tipográfica.
+
+## Inventário temporal (observado/medido)
+- Diff mediano **3,00**/255, p90 7,83, diff máximo 67,37; só 229 frames quase parados (≤0,6) e 2.138 com diff > 2 — apesar do clima contemplativo, a câmera quase nunca para: há deriva, zoom e deformação do quarto o tempo todo. Apenas 14 cortes candidatos: a obra prefere transformar o mesmo espaço a cortar.
+- Luma médio 166,9 (quadro claro, lavado de luz) e saturação média de apenas 16,8% — a menor deste recorte; os blocos finais clareiam até o branco (250–263 s: luma 202,9 e depois 252,8 no cartão final).
+- Áudio medido: RMS mediano 0,284, p95 0,449, máximo 0,531, silêncio 2,9%, 233 onsets pelo critério de salto; envelope não prova correspondência musical.
+
+### Blocos (observado nas folhas 1 fps e densas, com timestamps)
+1. **0–24 s — o quarto antes da palavra.** Quarto japonês desenhado em tons pastel, figura branca deitada na cama, luz estourando da janela; a coluna vertical de letra só aparece por volta de 7 s, estreita, sobre a cadeira (densa 4–12 s), e fica. Gancho por permanência: nada acontece, e é isso que prende.
+2. **24–72 s — a coluna muda de lugar, o quarto respira.** A faixa de tategaki reaparece junto à janela de cortina rosa (28–40 s), à estante (44 s) e sobre a cena colorida de dois personagens em rosa/azul saturado (48–60 s, o momento mais colorido da obra); o quarto começa a entortar em grande-angular (64–72 s).
+3. **72–120 s — silhuetas brancas.** Cortes candidatos concentrados (72,9; 75,6; 78,9; 89,5; 100,2 s): figuras brancas sem rosto ocupam o quarto em poses paradas, a coluna de letra ao lado delas como uma segunda presença; luz verde de luminária (96–116 s) e a cena colorida retorna breve (120–132 s).
+4. **132–184 s — memória emoldurada.** Ela sentada na cama contra a janela (132–144 s), imagens do quarto dentro de moldura clara como foto/papel (148–164 s), quarto em preto e branco com a coluna (164–176 s), parede vazia e camisa pendurada com desenho de rosto (168–180 s). A saturação cai para 5,8–9,5% (blocos 150–180 s): o quarto desbota.
+5. **184–220 s — olho-de-peixe.** O quarto vira esfera: cena colorida deformada em fisheye com a coluna vertical exatamente no eixo central, imóvel enquanto tudo entorta ao redor (188–196 s, densa); depois camisa e rosto desenhado outra vez (208–212 s) e a figura branca ajoelhada/sentada na cama (216–220 s), com cortes candidatos a 206,7–219,8 s.
+6. **220–263 s — clarear até o título.** Quarto claro, figura branca sentada na cama em poses mínimas (220–252 s, diff mediano caindo para 0,83–1,74), o quadro encolhe dentro de margem branca (252–260 s) e resta só "た ぶ ん" espaçado no branco (260–263 s). A coluna que acompanhou a canção inteira se dissolve em três kana.
+
+## Técnica/visual
+- **Composição**: um só quarto como palco; câmera em deriva lenta, grande-angular e olho-de-peixe deformam o espaço sem trocar de cenário. As figuras são silhuetas brancas ou desenho pastel — a presença mais estável do quadro é a faixa de texto.
+- **Tipografia**: tategaki de coluna única, caracteres pequenos sobre faixa branca estreita, reposicionada a cada frase/bloco (observado nas folhas), nunca maior que a cadeira ou a janela. A verticalidade combina com portas, cortinas e batentes do quarto: a letra vira elemento de arquitetura doméstica. Não afirmo sincronismo palavra a palavra (sem escuta e sem tradução).
+- **Cor/textura**: pastel lavado, luz estourada, saturação média medida de 16,8%; os estouros de cor (48–60 s, 188–196 s) funcionam como memória dentro do quarto desbotado.
+- **Relação com a música (hipótese sem escuta)**: a entrada da coluna (~7 s) e os clareamentos provavelmente marcam entrada de voz e refrões; afirmo os eventos visuais medidos, não a correspondência.
+- **Interpretação**: "provavelmente" é uma canção de quase-despedida, e a forma é um quase-nada: uma coluna de texto que não grita, num quarto que não sai do lugar. A contemplação não é imagem parada (o diff mediano prova movimento constante) — é movimento sem evento.
+
+## Leitura humanizada
+Sensação: acordar tarde num quarto de alguém que já foi embora. Gancho nos primeiros 1–3 s: nenhum cartaz — só luz e cama; o gancho é a intimidade, e a coluna de letra aos ~7 s confirma que aquilo é uma canção sendo lida. Momento memorável: 188–196 s, o quarto inteiro entortado em olho-de-peixe e a coluna de tategaki reta no centro, como um fio de prumo. O que a música ganha: a letra ganha um lugar físico e pequeno, do tamanho de uma lembrança. Espontâneo/artesanal/autoral: animação autoral de uma só animadora, traço e luz muito pessoais. Por que merece espaço entre 300: é o polo mínimo do lyric video em outro sistema de escrita — contraponto ao M014 (letra que multiplica) e ao M027 (capa parada), e prova de que tipografia pequena e vertical sustenta 4 minutos.
+
+## Transferência (sem copiar)
+Princípio: ver `../../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M039-coluna-pequena-quarto-inteiro.md`. Style: `../../BIBLIOTECA-DE-ESTILOS/STYLE-M039-quarto-pastel-tategaki.md`. Técnica: `../../BIBLIOTECA-DE-TECNICAS/TECH-M039-coluna-vertical-movel.md`. Ideia original derivada: edit de MPB intimista num único cômodo fotografado (quarto, varanda), letra em coluna vertical estreita em português, pequena, mudando de batente a cada verso enquanto a luz muda; sem personagens, quarto ou kana da obra analisada.
+
+## Veredito
+**ANALISADA_COMPLETA**: obra integral baixada da fonte que oferece download, inventário completo medido, contato 1 fps + 2 densas inspecionadas com timestamps, observação/interpretação separadas, cards e princípio produzidos. Limitações: sem escuta (muted), sincronismo fino é hipótese; cópia repostada a 12 fps (fluidez original não avaliável); letra em japonês não traduzida — leitura formal, não semântica; uso interno, sem licença de reutilização.
+
+## Registro da passagem integral (2026-12-13)
+Reprodução visual real em janela do Chrome sobre display virtual Xvfb, velocidade nominal (`playbackRate=1`), áudio `muted` (sem escuta alegada), sem seek: início 2026-12-13T17:48:04.668Z, fim 2026-12-13T17:55:10.050Z, duração reportada 263,17 s, posição final 263,17 s, `ended=true`, 425 amostras de posição (salto máximo 0,959 s, nenhuma pausada), eventos apenas play/playing no início e pause/ended no fim. A duração de parede (425 s) excedeu a do vídeo por contenção de CPU da VM com passagens paralelas do lote (rate nominal 1, sem seek/pausa), declarado como limitação da passagem; os tempos de captura são de parede, não do vídeo. Log bruto: `log-reproducao-integral-M039.json`; player: `player-passagem-integral-M039.html`; capturas da janela durante a reprodução: `evidencias/M039/capturas-passagem-integral-M039.jpg`. Segunda passagem de inspeção pausada sobre contato 1 fps e densas 4–12 s e 188–196 s.

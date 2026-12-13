@@ -1,0 +1,2 @@
+# Princípio — O corpo é a tela (M048)
+Evidência: M048, 0–240,7 s; o cenário não fica atrás do rosto, fica sobre ele — montanha, cidade e um segundo rosto atravessam a pele. Por que funciona: a projeção ganha relevo e intimidade; a paisagem vira estado interno. Uso: canção de sonho, risco, amor e vertigem. Aplicação original: edit brasileiro com foto de olhos fechados recebendo mar, mata e cidade em camadas, letra como constelação. Subversão: a projeção apaga o rosto inteiro por um instante — a paisagem vence o corpo.

@@ -1,0 +1,2 @@
+# Princípio — A palavra tem peso (M050)
+Evidência: M050, 0–134,2 s; cada palavra da letra é um cartão de papel que se levanta, se mostra e se joga fora — no fim, o beco fica vazio e a pilha é o resto da canção. Por que funciona: dar corpo à palavra transforma letra rápida em gesto; o descarte marca o tempo sem corte. Uso: letra densa, manifesto, humor verbal. Aplicação original: edit brasileiro com cartões de papelão mostrados e jogados num cenário recortado em camadas, acumulando no chão do quadro. Subversão: um cartão não é descartado — a palavra que fica é a que importa.

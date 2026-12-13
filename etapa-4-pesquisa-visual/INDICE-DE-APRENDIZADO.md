@@ -37,6 +37,27 @@ Lotes 1 (M001–M010) e 2 (M011–M020) aprovados com ressalvas; Lote 3 (M021–
 | M029 | Hania Rani — "Home" ao vivo (2022) | ANALISADA_COMPLETA | piano íntimo, plano fixo, luz de um matiz, gesto como evento | STYLE-M029, TECH-M029, PRINCIPIO-M029 |
 | M030 | Etran de L'Aïr ao vivo (2023) | ANALISADA_COMPLETA | tuaregue, câmera da plateia, cor repetida, azul índigo, roda | STYLE-M030, TECH-M030, PRINCIPIO-M030 |
 
+| M031 | Melim — "Meu Abrigo" (videoclipe, 2017) | ANALISADA_COMPLETA | MPB contemporânea íntima / moldura polaroid | STYLE-M031, TECH-M031, PRINCIPIO-M031 |
+| M032 | Djavan — "Se" (videoclipe, 1992) | ANALISADA_COMPLETA | MPB íntima / quarto azul, fruta aberta | STYLE-M032, TECH-M032, PRINCIPIO-M032 |
+| M033 | Prince — "Sign O' The Times" (1987) | ANALISADA_COMPLETA | lyric / palavra-escala cortada pelo quadro | STYLE-M033, TECH-M033, PRINCIPIO-M033 |
+| M034 | Jonathan Coulton — "Shop Vac" (2010) | ANALISADA_COMPLETA | lyric autoral / letra como placa e rótulo | STYLE-M034, TECH-M034, PRINCIPIO-M034 |
+| M035 | Maluma, Becky G e Anitta — "Mala Mía (Remix)" lyric (2018) | ANALISADA_COMPLETA | lyric / caneta sobre papel amassado | STYLE-M035, TECH-M035, PRINCIPIO-M035 |
+| M036 | Roupa Nova — "A Paz" lyric (2015) | ANALISADA_COMPLETA | lyric mínimo / caligrafia sobre céu | STYLE-M036, TECH-M036, PRINCIPIO-M036 |
+| M037 | Röyksopp/H5 — "Remind Me" (2002) | ANALISADA_COMPLETA | tipografia diegética / mundo etiquetado | STYLE-M037, TECH-M037, PRINCIPIO-M037 |
+| M038 | Sebas&Clim — "Make It Better" (2011) | ANALISADA_COMPLETA | tipografia musical / frase que se refaz | STYLE-M038, TECH-M038, PRINCIPIO-M038 |
+| M039 | YOASOBI — "たぶん" (Tabun, 2020) | ANALISADA_COMPLETA | lyric contemplativo / coluna vertical | STYLE-M039, TECH-M039, PRINCIPIO-M039 |
+| M040 | Clucking Belles — "Hot Hot Hot" (2005) | ANALISADA_COMPLETA | edit autoral / catálogo de tropos | STYLE-M040, TECH-M040, PRINCIPIO-M040 |
+| M041 | Luminosity & Sisabet — "Women's Work" (2007) | ANALISADA_COMPLETA | edit autoral / acúmulo que acusa | STYLE-M041, TECH-M041, PRINCIPIO-M041 |
+| M042 | Ripley — AMV Samurai Champloo "Black Betty" | ANALISADA_COMPLETA | edit autoral / capítulos de cor | STYLE-M042, TECH-M042, PRINCIPIO-M042 |
+| M043 | Cyriak — Bonobo "Cirrus" (2013) | ANALISADA_COMPLETA | edit de arquivo / espelho-catedral | STYLE-M043, TECH-M043, PRINCIPIO-M043 |
+| M044 | Metropolis × Apparat (2011) | ANALISADA_COMPLETA | edit cinematográfico / planos longos | STYLE-M044, TECH-M044, PRINCIPIO-M044 |
+| M045 | "MAPS" Kissing Collage (c. 2004) | ANALISADA_COMPLETA | edit autoral / gesto como refrão | STYLE-M045, TECH-M045, PRINCIPIO-M045 |
+| M046 | "Speed makes Brazilian Funk" (2024) | ANALISADA_COMPLETA | edit vertical / legenda de bastidor | STYLE-M046, TECH-M046, PRINCIPIO-M046 |
+| M047 | Gorillaz — "Skinny Ape" lyric (2023) | ANALISADA_COMPLETA | motion/tipografia / gótica magenta | STYLE-M047, TECH-M047, PRINCIPIO-M047 |
+| M048 | Björk — "Hyperballad" (1996) | ANALISADA_COMPLETA | motion / rosto como tela de projeção | STYLE-M048, TECH-M048, PRINCIPIO-M048 |
+| M049 | Peter Gabriel — "Sledgehammer" (1986) | ANALISADA_COMPLETA | motion / stop-motion de objetos vivos | STYLE-M049, TECH-M049, PRINCIPIO-M049 |
+| M050 | Bob Dylan — "Subterranean Homesick Blues" (1965) | ANALISADA_COMPLETA | tipografia física / cartão-objeto | STYLE-M050, TECH-M050, PRINCIPIO-M050 |
+
 Evidências piloto M001: contato_1fps.jpg SHA-256 fe88d006502dca3954e238d2ca8681690132f3eeff319baa462b9de7a8712b0d; contato_transicao_mao.jpg 5829e1bcd6635b423ef86deab517d903a0297e846166709e08e8e1e254a97f5f (pacote próprio anterior; obra integral não redistribuída).
 
 Evidências Lote 1 (M002–M010): pacote `etapa4_lote01_evidencias.zip` (14256697 bytes, SHA-256 `12af51d9c9692a0fb32cfcb200b1d1b4ced54bac85811a7d44d893320ddff40b`), 47 imagens de evidência (contato sheets/capturas) + README + SHA256SUMS; rota Release `etapa4-lote-01` → workflow → artifact `etapa4-lote-01-evidencias` (ver `lote-01/EVIDENCIAS-LOTE-01.md`). Obras integrais não redistribuídas.
@@ -44,3 +65,5 @@ Evidências Lote 1 (M002–M010): pacote `etapa4_lote01_evidencias.zip` (1425669
 Evidências Lote 2 (M011–M020): pacote `etapa4_lote02_evidencias.zip`, 43 imagens de evidência + README + SHA256SUMS; rota Release `etapa4-lote-02` → workflow → artifact `etapa4-lote-02-evidencias` (ver `lote-02/EVIDENCIAS-LOTE-02.md`). Obras integrais não redistribuídas.
 
 Evidências Lote 3 (M021–M030): pacote `etapa4_lote03_evidencias.zip` (16972133 bytes, SHA-256 `716c9db9370ebb1587dd9d31b0138cba3edddac5dc3467b2ca8e92e827ae8448`), 40 imagens de evidência + README + SHA256SUMS; rota Release `etapa4-lote-03` → workflow → artifact `etapa4-lote-03-evidencias` (ver `lote-03/EVIDENCIAS-LOTE-03.md`). Obras integrais não redistribuídas.
+
+Evidências entrega M031–M050: pacote `etapa4_lote04_evidencias.zip` (31215899 bytes, SHA-256 `28b8b545d51714c6cb0323b86811a708201cad7ed319ae1c5d9f95453b3b130b`), 80 imagens de evidência + README + SHA256SUMS; rota Release `etapa4-lote-04` → workflow → artifact `etapa4-lote-04-evidencias` (ver `lote-04/EVIDENCIAS-LOTE-04.md`). Obras integrais não redistribuídas.

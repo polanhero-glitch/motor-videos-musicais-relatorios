@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M030 aprovadas com ressalvas; próximo lote M031–M050.** Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M030 aprovadas com ressalvas; M031–M050 completo aguardando auditoria.** Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -34,26 +34,26 @@ Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2
 | M028 | Calle 13 — "Latinoamérica" (2011) | latino-americana documental | ANALISADA_COMPLETA | [lote-03/M028/ANALISE-M028.md](lote-03/M028/ANALISE-M028.md) |
 | M029 | Hania Rani — "Home" ao vivo (2022) | íntima/minimalista, plano fixo | ANALISADA_COMPLETA | [lote-03/M029/ANALISE-M029.md](lote-03/M029/ANALISE-M029.md) |
 | M030 | Etran de L'Aïr ao vivo (2023) | Níger, câmera da plateia | ANALISADA_COMPLETA | [lote-03/M030/ANALISE-M030.md](lote-03/M030/ANALISE-M030.md) |
-| M031 | — | — | PENDENTE | — |
-| M032 | — | — | PENDENTE | — |
-| M033 | — | — | PENDENTE | — |
-| M034 | — | — | PENDENTE | — |
-| M035 | — | — | PENDENTE | — |
-| M036 | — | — | PENDENTE | — |
-| M037 | — | — | PENDENTE | — |
-| M038 | — | — | PENDENTE | — |
-| M039 | — | — | PENDENTE | — |
-| M040 | — | — | PENDENTE | — |
-| M041 | — | — | PENDENTE | — |
-| M042 | — | — | PENDENTE | — |
-| M043 | — | — | PENDENTE | — |
-| M044 | — | — | PENDENTE | — |
-| M045 | — | — | PENDENTE | — |
-| M046 | — | — | PENDENTE | — |
-| M047 | — | — | PENDENTE | — |
-| M048 | — | — | PENDENTE | — |
-| M049 | — | — | PENDENTE | — |
-| M050 | — | — | PENDENTE | — |
+| M031 | Melim — "Meu Abrigo" (videoclipe, 2017) | MPB contemporânea íntima / moldura polaroid | ANALISADA_COMPLETA | [lote-04/M031/ANALISE-M031.md](lote-04/M031/ANALISE-M031.md) |
+| M032 | Djavan — "Se" (videoclipe, 1992) | MPB íntima / quarto azul, fruta aberta | ANALISADA_COMPLETA | [lote-04/M032/ANALISE-M032.md](lote-04/M032/ANALISE-M032.md) |
+| M033 | Prince — "Sign O' The Times" (1987) | lyric / palavra-escala cortada pelo quadro | ANALISADA_COMPLETA | [lote-04/M033/ANALISE-M033.md](lote-04/M033/ANALISE-M033.md) |
+| M034 | Jonathan Coulton — "Shop Vac" (2010) | lyric autoral / letra como placa e rótulo | ANALISADA_COMPLETA | [lote-04/M034/ANALISE-M034.md](lote-04/M034/ANALISE-M034.md) |
+| M035 | Maluma, Becky G e Anitta — "Mala Mía (Remix)" lyric (2018) | lyric / caneta sobre papel amassado | ANALISADA_COMPLETA | [lote-04/M035/ANALISE-M035.md](lote-04/M035/ANALISE-M035.md) |
+| M036 | Roupa Nova — "A Paz" lyric (2015) | lyric mínimo / caligrafia sobre céu | ANALISADA_COMPLETA | [lote-04/M036/ANALISE-M036.md](lote-04/M036/ANALISE-M036.md) |
+| M037 | Röyksopp/H5 — "Remind Me" (2002) | tipografia diegética / mundo etiquetado | ANALISADA_COMPLETA | [lote-04/M037/ANALISE-M037.md](lote-04/M037/ANALISE-M037.md) |
+| M038 | Sebas&Clim — "Make It Better" (2011) | tipografia musical / frase que se refaz | ANALISADA_COMPLETA | [lote-04/M038/ANALISE-M038.md](lote-04/M038/ANALISE-M038.md) |
+| M039 | YOASOBI — "たぶん" (Tabun, 2020) | lyric contemplativo / coluna vertical | ANALISADA_COMPLETA | [lote-04/M039/ANALISE-M039.md](lote-04/M039/ANALISE-M039.md) |
+| M040 | Clucking Belles — "Hot Hot Hot" (2005) | edit autoral / catálogo de tropos | ANALISADA_COMPLETA | [lote-04/M040/ANALISE-M040.md](lote-04/M040/ANALISE-M040.md) |
+| M041 | Luminosity & Sisabet — "Women's Work" (2007) | edit autoral / acúmulo que acusa | ANALISADA_COMPLETA | [lote-04/M041/ANALISE-M041.md](lote-04/M041/ANALISE-M041.md) |
+| M042 | Ripley — AMV Samurai Champloo "Black Betty" | edit autoral / capítulos de cor | ANALISADA_COMPLETA | [lote-04/M042/ANALISE-M042.md](lote-04/M042/ANALISE-M042.md) |
+| M043 | Cyriak — Bonobo "Cirrus" (2013) | edit de arquivo / espelho-catedral | ANALISADA_COMPLETA | [lote-04/M043/ANALISE-M043.md](lote-04/M043/ANALISE-M043.md) |
+| M044 | Metropolis × Apparat (2011) | edit cinematográfico / planos longos | ANALISADA_COMPLETA | [lote-04/M044/ANALISE-M044.md](lote-04/M044/ANALISE-M044.md) |
+| M045 | "MAPS" Kissing Collage (c. 2004) | edit autoral / gesto como refrão | ANALISADA_COMPLETA | [lote-04/M045/ANALISE-M045.md](lote-04/M045/ANALISE-M045.md) |
+| M046 | "Speed makes Brazilian Funk" (2024) | edit vertical / legenda de bastidor | ANALISADA_COMPLETA | [lote-04/M046/ANALISE-M046.md](lote-04/M046/ANALISE-M046.md) |
+| M047 | Gorillaz — "Skinny Ape" lyric (2023) | motion/tipografia / gótica magenta | ANALISADA_COMPLETA | [lote-04/M047/ANALISE-M047.md](lote-04/M047/ANALISE-M047.md) |
+| M048 | Björk — "Hyperballad" (1996) | motion / rosto como tela de projeção | ANALISADA_COMPLETA | [lote-04/M048/ANALISE-M048.md](lote-04/M048/ANALISE-M048.md) |
+| M049 | Peter Gabriel — "Sledgehammer" (1986) | motion / stop-motion de objetos vivos | ANALISADA_COMPLETA | [lote-04/M049/ANALISE-M049.md](lote-04/M049/ANALISE-M049.md) |
+| M050 | Bob Dylan — "Subterranean Homesick Blues" (1965) | tipografia física / cartão-objeto | ANALISADA_COMPLETA | [lote-04/M050/ANALISE-M050.md](lote-04/M050/ANALISE-M050.md) |
 | M051 | — | — | PENDENTE | — |
 | M052 | — | — | PENDENTE | — |
 | M053 | — | — | PENDENTE | — |

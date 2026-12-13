@@ -1,0 +1,2 @@
+# Princípio — O objeto dança, o cantor assiste (M049)
+Evidência: M049, 0–300,7 s; o cantor fica quase parado no centro enquanto trem, frutas, galinhas e móveis fazem o espetáculo. Por que funciona: o contraste entre rosto imóvel e matéria viva é cômico e memorável; cada bloco renova o truque sem trocar de palco. Uso: canção bem-humorada, desejo, festa. Aplicação original: edit de forró/samba com objetos de feira animados em stop-motion digital em volta do rosto recortado. Subversão: no fim o cantor finalmente se move — e os objetos param para assistir.

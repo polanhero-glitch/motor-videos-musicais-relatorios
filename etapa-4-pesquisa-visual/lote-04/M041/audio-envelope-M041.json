@@ -1,0 +1,11 @@
+{
+ "rms_mediano": 0.1033,
+ "rms_p95": 0.1465,
+ "rms_max": 0.1844,
+ "silencio_pct": 9.2,
+ "n_onsets": 1,
+ "onsets_s": [
+  141.8
+ ],
+ "nota": "medição de envelope/onsets sem escuta; não prova correspondência musical"
+}
