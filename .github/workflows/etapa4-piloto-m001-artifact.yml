@@ -1,0 +1,45 @@
+name: Evidencias do piloto M001 da Etapa 4 como Artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa4-piloto-m001/etapa4_piloto_m001_evidencias.zip"
+  TAMANHO_ZIP_ESPERADO: "180517"
+  SHA256_ZIP_ESPERADO: "6df054d6f3f45017548516b5b684830d92c09a050244fb131f83fa9ce7fa2935"
+
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o ZIP e conferir tamanho e SHA-256 exatos
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o etapa4_piloto_m001_evidencias.zip "$URL_ZIP"
+          tamanho="$(stat -c %s etapa4_piloto_m001_evidencias.zip)"
+          if [ "$tamanho" != "$TAMANHO_ZIP_ESPERADO" ]; then
+            echo "::error::Tamanho divergente: $tamanho"
+            exit 1
+          fi
+          echo "$SHA256_ZIP_ESPERADO  etapa4_piloto_m001_evidencias.zip" | sha256sum -c -
+      - name: Extrair e conferir cada evidencia
+        run: |
+          set -euo pipefail
+          unzip -q etapa4_piloto_m001_evidencias.zip
+          cd pacote-evidencias-m001
+          for f in contato_1fps.jpg contato_transicao_mao.jpg README.md SHA256SUMS.txt; do
+            test -f "$f" || { echo "::error::Ausente: $f"; exit 1; }
+            echo "$(stat -c %s "$f") bytes  $f"
+          done
+          sha256sum -c SHA256SUMS.txt
+      - name: Publicar evidencias como Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa4-piloto-m001-evidencias
+          path: pacote-evidencias-m001/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
