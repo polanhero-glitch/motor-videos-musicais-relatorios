@@ -1,0 +1,2 @@
+# Princípio — Dar um lugar para a canção morar (M010)
+Evidência: duas canções populares ganham casa, rio, janela e gaiola; a pauta desenhada sobre a paisagem (33 s) mostra a música como desenho do lugar. Por que funciona: memória afetiva é espacial; quem vê a casa da canção lembra da canção como quem lembra de um endereço. Uso: MPB de saudade, samba de quintal, edits contemplativos. Aplicação original: casa brasileira em colagem real, cada verso abre uma janela, artista pequeno na varanda. Subversão: a casa se desmonta verso a verso até restar só a pauta no céu.

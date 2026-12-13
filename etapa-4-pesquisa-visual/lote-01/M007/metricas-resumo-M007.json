@@ -1,0 +1,77 @@
+{
+ "id": "M007",
+ "arquivo": "M007.webm",
+ "fps": 12.0,
+ "frames": 4766,
+ "duracao_s": 397.17,
+ "diff_mediana": 1.19,
+ "diff_p90": 20.33,
+ "diff_max": 94.16,
+ "frames_quase_parados_diff_le_0_6": 2205,
+ "frames_diff_gt_2": 2254,
+ "limiar_corte": 62.25,
+ "cortes_candidatos": [
+  {
+   "frame": 473,
+   "t": 39.417,
+   "diff": 68.61,
+   "changed_pct": 49.25
+  },
+  {
+   "frame": 595,
+   "t": 49.583,
+   "diff": 63.62,
+   "changed_pct": 46.23
+  },
+  {
+   "frame": 612,
+   "t": 51.0,
+   "diff": 66.3,
+   "changed_pct": 48.94
+  },
+  {
+   "frame": 634,
+   "t": 52.833,
+   "diff": 94.16,
+   "changed_pct": 73.49
+  },
+  {
+   "frame": 1947,
+   "t": 162.25,
+   "diff": 77.65,
+   "changed_pct": 48.74
+  },
+  {
+   "frame": 2753,
+   "t": 229.417,
+   "diff": 66.84,
+   "changed_pct": 46.28
+  },
+  {
+   "frame": 2824,
+   "t": 235.333,
+   "diff": 75.53,
+   "changed_pct": 40.98
+  },
+  {
+   "frame": 3576,
+   "t": 298.0,
+   "diff": 72.06,
+   "changed_pct": 45.52
+  },
+  {
+   "frame": 3836,
+   "t": 319.667,
+   "diff": 74.89,
+   "changed_pct": 43.14
+  },
+  {
+   "frame": 3905,
+   "t": 325.417,
+   "diff": 63.6,
+   "changed_pct": 28.97
+  }
+ ],
+ "luma_media": 217.2,
+ "saturacao_media_pct": 7.4
+}

@@ -1,0 +1,2 @@
+# Princípio — A frase importante vira cartaz em movimento (M007)
+Evidência: "SO WHAT?" (198 s), "HOW?" (281 s), frase-trem (85–89 s) e fecho dentro do símbolo (361–366 s). Por que funciona: escala + movimento marcam hierarquia melhor que cor ou negrito; o olho guarda o que atravessou a tela. Uso: verso-chave/refrão, gancho dos primeiros 3 s, assinatura. Aplicação original: título do edit como cartaz que atravessa e fica preso num selo circular (@tchelo.mp4) antes de resolver. Subversão: cartaz que se recusa a sair e vai sendo empurrado pelos versos seguintes.

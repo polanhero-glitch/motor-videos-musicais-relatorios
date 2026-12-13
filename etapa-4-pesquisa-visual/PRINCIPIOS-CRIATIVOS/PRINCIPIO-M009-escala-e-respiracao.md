@@ -1,0 +1,2 @@
+# Princípio — Escala é respiração (M009)
+Evidência: quadrado que cresce até virar o fundo (61,5 s) e volta a ser objeto (63,4 s); campo claro sustentado 150–176 s como expiração longa. Por que funciona: o olho lê tamanho como proximidade e importância; crescer = aproximar-se do espectador sem câmera. Uso: refrões, sílabas tônicas, transições por forma que engole a tela. Aplicação original: forma de papel da letra cresce até virar cenário do verso seguinte. Subversão: a forma encolhe até sumir no ataque, e o silêncio visual vira o gancho.

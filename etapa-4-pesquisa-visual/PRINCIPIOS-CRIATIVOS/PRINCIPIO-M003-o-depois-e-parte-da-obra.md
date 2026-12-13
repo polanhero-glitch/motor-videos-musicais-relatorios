@@ -1,0 +1,2 @@
+# Princípio — O depois é parte da obra (M003)
+Evidência: M003, 142–173,2 s; quase 1/5 do item é abraço, conversa e ajeitar o cabelo, depois que a música acabou. Por que funciona: o epílogo prova que aquilo era real e transforma performance em encontro; o espectador sai com a relação, não só com a canção. Uso: fecho de edit, assinatura afetiva, respiro antes do @. Aplicação original: 3–4 s finais sem texto, recortes se aproximando/sorrindo, só então a assinatura. Subversão: começar pelo depois (abraço primeiro) e revelar a música como flashback.

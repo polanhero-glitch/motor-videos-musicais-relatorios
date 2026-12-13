@@ -1,0 +1,275 @@
+{
+ "id": "M006",
+ "arquivo": "M006.mp4",
+ "fps": 29.97,
+ "frames": 13981,
+ "duracao_s": 466.5,
+ "diff_mediana": 3.33,
+ "diff_p90": 10.05,
+ "diff_max": 74.68,
+ "frames_quase_parados_diff_le_0_6": 885,
+ "frames_diff_gt_2": 10026,
+ "limiar_corte": 24.63,
+ "cortes_candidatos": [
+  {
+   "frame": 2377,
+   "t": 79.313,
+   "diff": 30.84,
+   "changed_pct": 58.94
+  },
+  {
+   "frame": 2672,
+   "t": 89.156,
+   "diff": 27.91,
+   "changed_pct": 58.29
+  },
+  {
+   "frame": 3016,
+   "t": 100.634,
+   "diff": 44.71,
+   "changed_pct": 75.73
+  },
+  {
+   "frame": 3219,
+   "t": 107.407,
+   "diff": 60.05,
+   "changed_pct": 78.27
+  },
+  {
+   "frame": 3836,
+   "t": 127.995,
+   "diff": 27.63,
+   "changed_pct": 57.5
+  },
+  {
+   "frame": 4261,
+   "t": 142.176,
+   "diff": 42.03,
+   "changed_pct": 79.98
+  },
+  {
+   "frame": 4730,
+   "t": 157.824,
+   "diff": 65.46,
+   "changed_pct": 78.97
+  },
+  {
+   "frame": 4897,
+   "t": 163.397,
+   "diff": 28.04,
+   "changed_pct": 60.49
+  },
+  {
+   "frame": 5240,
+   "t": 174.842,
+   "diff": 37.03,
+   "changed_pct": 66.24
+  },
+  {
+   "frame": 5415,
+   "t": 180.681,
+   "diff": 59.42,
+   "changed_pct": 77.66
+  },
+  {
+   "frame": 5729,
+   "t": 191.158,
+   "diff": 65.43,
+   "changed_pct": 83.48
+  },
+  {
+   "frame": 5999,
+   "t": 200.167,
+   "diff": 57.22,
+   "changed_pct": 79.01
+  },
+  {
+   "frame": 6150,
+   "t": 205.205,
+   "diff": 74.68,
+   "changed_pct": 96.46
+  },
+  {
+   "frame": 6456,
+   "t": 215.415,
+   "diff": 27.63,
+   "changed_pct": 61.56
+  },
+  {
+   "frame": 6672,
+   "t": 222.623,
+   "diff": 25.8,
+   "changed_pct": 57.32
+  },
+  {
+   "frame": 7299,
+   "t": 243.544,
+   "diff": 61.02,
+   "changed_pct": 76.48
+  },
+  {
+   "frame": 7659,
+   "t": 255.556,
+   "diff": 34.93,
+   "changed_pct": 58.13
+  },
+  {
+   "frame": 7802,
+   "t": 260.327,
+   "diff": 24.76,
+   "changed_pct": 51.23
+  },
+  {
+   "frame": 7949,
+   "t": 265.232,
+   "diff": 49.43,
+   "changed_pct": 63.62
+  },
+  {
+   "frame": 8419,
+   "t": 280.914,
+   "diff": 39.37,
+   "changed_pct": 57.98
+  },
+  {
+   "frame": 8498,
+   "t": 283.55,
+   "diff": 32.48,
+   "changed_pct": 56.34
+  },
+  {
+   "frame": 8899,
+   "t": 296.93,
+   "diff": 66.58,
+   "changed_pct": 72.68
+  },
+  {
+   "frame": 8979,
+   "t": 299.6,
+   "diff": 45.01,
+   "changed_pct": 62.6
+  },
+  {
+   "frame": 9079,
+   "t": 302.936,
+   "diff": 61.79,
+   "changed_pct": 75.45
+  },
+  {
+   "frame": 10025,
+   "t": 334.501,
+   "diff": 39.24,
+   "changed_pct": 69.91
+  },
+  {
+   "frame": 10184,
+   "t": 339.806,
+   "diff": 66.66,
+   "changed_pct": 72.26
+  },
+  {
+   "frame": 10264,
+   "t": 342.476,
+   "diff": 63.01,
+   "changed_pct": 63.45
+  },
+  {
+   "frame": 11138,
+   "t": 371.638,
+   "diff": 26.67,
+   "changed_pct": 51.15
+  },
+  {
+   "frame": 11767,
+   "t": 392.626,
+   "diff": 30.57,
+   "changed_pct": 60.25
+  },
+  {
+   "frame": 12227,
+   "t": 407.975,
+   "diff": 24.78,
+   "changed_pct": 39.8
+  },
+  {
+   "frame": 12385,
+   "t": 413.247,
+   "diff": 48.33,
+   "changed_pct": 60.82
+  },
+  {
+   "frame": 12454,
+   "t": 415.549,
+   "diff": 26.66,
+   "changed_pct": 30.19
+  },
+  {
+   "frame": 12703,
+   "t": 423.857,
+   "diff": 40.62,
+   "changed_pct": 67.96
+  },
+  {
+   "frame": 12784,
+   "t": 426.56,
+   "diff": 38.24,
+   "changed_pct": 34.57
+  },
+  {
+   "frame": 12980,
+   "t": 433.1,
+   "diff": 26.11,
+   "changed_pct": 29.86
+  },
+  {
+   "frame": 13127,
+   "t": 438.005,
+   "diff": 33.39,
+   "changed_pct": 67.82
+  },
+  {
+   "frame": 13229,
+   "t": 441.408,
+   "diff": 31.29,
+   "changed_pct": 37.57
+  },
+  {
+   "frame": 13297,
+   "t": 443.677,
+   "diff": 34.9,
+   "changed_pct": 62.16
+  },
+  {
+   "frame": 13432,
+   "t": 448.182,
+   "diff": 37.59,
+   "changed_pct": 66.99
+  },
+  {
+   "frame": 13539,
+   "t": 451.752,
+   "diff": 70.08,
+   "changed_pct": 83.96
+  },
+  {
+   "frame": 13605,
+   "t": 453.954,
+   "diff": 64.66,
+   "changed_pct": 82.1
+  },
+  {
+   "frame": 13659,
+   "t": 455.756,
+   "diff": 48.13,
+   "changed_pct": 80.29
+  },
+  {
+   "frame": 13694,
+   "t": 456.924,
+   "diff": 28.46,
+   "changed_pct": 58.43
+  }
+ ],
+ "luma_media": 98.8,
+ "saturacao_media_pct": 10.7
+}

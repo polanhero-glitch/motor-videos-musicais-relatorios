@@ -1,0 +1,158 @@
+# Corpus de 150 referências — Muse (Etapa 4)
+
+Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lote 1 (M001–M010) completo, aguardando auditoria; Lote 2 não iniciado.**
+
+| ID | Referência | Território | Status | Análise |
+|---|---|---|---|---|
+| M001 | Edit Tyler "EDITED BY SYDZ" (piloto) | pôster/papel/câmera viva | ANALISADA_COMPLETA (piloto) | [piloto-M001/ANALISE-M001.md](piloto-M001/ANALISE-M001.md) |
+| M002 | Jorge Ben — "Fio Maravilha", MPB Especial TV Cultura 1972 (trecho 0:00–4:33) | arquivo TV brasileira / crédito vivo | ANALISADA_COMPLETA | [lote-01/M002/ANALISE-M002.md](lote-01/M002/ANALISE-M002.md) |
+| M003 | Elis Regina & Hermeto Pascoal — "Asa Branca", Montreux 1979 | performance íntima / dois rostos | ANALISADA_COMPLETA | [lote-01/M003/ANALISE-M003.md](lote-01/M003/ANALISE-M003.md) |
+| M004 | Gilberto Gil & Os Mutantes — "Domingo no Parque", Festival TV Record 1967 (trecho 718–1016 s) | cerimônia de festival | ANALISADA_COMPLETA | [lote-01/M004/ANALISE-M004.md](lote-01/M004/ANALISE-M004.md) |
+| M005 | Len Lye — A Colour Box, 1935 | animação pintada / texto molhado | ANALISADA_COMPLETA | [lote-01/M005/ANALISE-M005.md](lote-01/M005/ANALISE-M005.md) |
+| M006 | Fleischer/Cab Calloway — Minnie the Moocher, 1932 | animação / gesto transplantado | ANALISADA_COMPLETA | [lote-01/M006/ANALISE-M006.md](lote-01/M006/ANALISE-M006.md) |
+| M007 | Creative Commons — Get Creative!, 2002 | tipografia cinética / pictograma | ANALISADA_COMPLETA | [lote-01/M007/ANALISE-M007.md](lote-01/M007/ANALISE-M007.md) |
+| M008 | Billy Burt — A Jazz Etude (soundie), 1941 | corpo/dança filmada | ANALISADA_COMPLETA | [lote-01/M008/ANALISE-M008.md](lote-01/M008/ANALISE-M008.md) |
+| M009 | Hans Richter — Rhythmus 21, 1921 | cinema absoluto / matéria | ANALISADA_COMPLETA | [lote-01/M009/ANALISE-M009.md](lote-01/M009/ANALISE-M009.md) |
+| M010 | Humberto Mauro/INCE — Brasilianas, 1945 | cinema brasileiro / canção com casa | ANALISADA_COMPLETA | [lote-01/M010/ANALISE-M010.md](lote-01/M010/ANALISE-M010.md) |
+| M011 | — | — | PENDENTE | — |
+| M012 | — | — | PENDENTE | — |
+| M013 | — | — | PENDENTE | — |
+| M014 | — | — | PENDENTE | — |
+| M015 | — | — | PENDENTE | — |
+| M016 | — | — | PENDENTE | — |
+| M017 | — | — | PENDENTE | — |
+| M018 | — | — | PENDENTE | — |
+| M019 | — | — | PENDENTE | — |
+| M020 | — | — | PENDENTE | — |
+| M021 | — | — | PENDENTE | — |
+| M022 | — | — | PENDENTE | — |
+| M023 | — | — | PENDENTE | — |
+| M024 | — | — | PENDENTE | — |
+| M025 | — | — | PENDENTE | — |
+| M026 | — | — | PENDENTE | — |
+| M027 | — | — | PENDENTE | — |
+| M028 | — | — | PENDENTE | — |
+| M029 | — | — | PENDENTE | — |
+| M030 | — | — | PENDENTE | — |
+| M031 | — | — | PENDENTE | — |
+| M032 | — | — | PENDENTE | — |
+| M033 | — | — | PENDENTE | — |
+| M034 | — | — | PENDENTE | — |
+| M035 | — | — | PENDENTE | — |
+| M036 | — | — | PENDENTE | — |
+| M037 | — | — | PENDENTE | — |
+| M038 | — | — | PENDENTE | — |
+| M039 | — | — | PENDENTE | — |
+| M040 | — | — | PENDENTE | — |
+| M041 | — | — | PENDENTE | — |
+| M042 | — | — | PENDENTE | — |
+| M043 | — | — | PENDENTE | — |
+| M044 | — | — | PENDENTE | — |
+| M045 | — | — | PENDENTE | — |
+| M046 | — | — | PENDENTE | — |
+| M047 | — | — | PENDENTE | — |
+| M048 | — | — | PENDENTE | — |
+| M049 | — | — | PENDENTE | — |
+| M050 | — | — | PENDENTE | — |
+| M051 | — | — | PENDENTE | — |
+| M052 | — | — | PENDENTE | — |
+| M053 | — | — | PENDENTE | — |
+| M054 | — | — | PENDENTE | — |
+| M055 | — | — | PENDENTE | — |
+| M056 | — | — | PENDENTE | — |
+| M057 | — | — | PENDENTE | — |
+| M058 | — | — | PENDENTE | — |
+| M059 | — | — | PENDENTE | — |
+| M060 | — | — | PENDENTE | — |
+| M061 | — | — | PENDENTE | — |
+| M062 | — | — | PENDENTE | — |
+| M063 | — | — | PENDENTE | — |
+| M064 | — | — | PENDENTE | — |
+| M065 | — | — | PENDENTE | — |
+| M066 | — | — | PENDENTE | — |
+| M067 | — | — | PENDENTE | — |
+| M068 | — | — | PENDENTE | — |
+| M069 | — | — | PENDENTE | — |
+| M070 | — | — | PENDENTE | — |
+| M071 | — | — | PENDENTE | — |
+| M072 | — | — | PENDENTE | — |
+| M073 | — | — | PENDENTE | — |
+| M074 | — | — | PENDENTE | — |
+| M075 | — | — | PENDENTE | — |
+| M076 | — | — | PENDENTE | — |
+| M077 | — | — | PENDENTE | — |
+| M078 | — | — | PENDENTE | — |
+| M079 | — | — | PENDENTE | — |
+| M080 | — | — | PENDENTE | — |
+| M081 | — | — | PENDENTE | — |
+| M082 | — | — | PENDENTE | — |
+| M083 | — | — | PENDENTE | — |
+| M084 | — | — | PENDENTE | — |
+| M085 | — | — | PENDENTE | — |
+| M086 | — | — | PENDENTE | — |
+| M087 | — | — | PENDENTE | — |
+| M088 | — | — | PENDENTE | — |
+| M089 | — | — | PENDENTE | — |
+| M090 | — | — | PENDENTE | — |
+| M091 | — | — | PENDENTE | — |
+| M092 | — | — | PENDENTE | — |
+| M093 | — | — | PENDENTE | — |
+| M094 | — | — | PENDENTE | — |
+| M095 | — | — | PENDENTE | — |
+| M096 | — | — | PENDENTE | — |
+| M097 | — | — | PENDENTE | — |
+| M098 | — | — | PENDENTE | — |
+| M099 | — | — | PENDENTE | — |
+| M100 | — | — | PENDENTE | — |
+| M101 | — | — | PENDENTE | — |
+| M102 | — | — | PENDENTE | — |
+| M103 | — | — | PENDENTE | — |
+| M104 | — | — | PENDENTE | — |
+| M105 | — | — | PENDENTE | — |
+| M106 | — | — | PENDENTE | — |
+| M107 | — | — | PENDENTE | — |
+| M108 | — | — | PENDENTE | — |
+| M109 | — | — | PENDENTE | — |
+| M110 | — | — | PENDENTE | — |
+| M111 | — | — | PENDENTE | — |
+| M112 | — | — | PENDENTE | — |
+| M113 | — | — | PENDENTE | — |
+| M114 | — | — | PENDENTE | — |
+| M115 | — | — | PENDENTE | — |
+| M116 | — | — | PENDENTE | — |
+| M117 | — | — | PENDENTE | — |
+| M118 | — | — | PENDENTE | — |
+| M119 | — | — | PENDENTE | — |
+| M120 | — | — | PENDENTE | — |
+| M121 | — | — | PENDENTE | — |
+| M122 | — | — | PENDENTE | — |
+| M123 | — | — | PENDENTE | — |
+| M124 | — | — | PENDENTE | — |
+| M125 | — | — | PENDENTE | — |
+| M126 | — | — | PENDENTE | — |
+| M127 | — | — | PENDENTE | — |
+| M128 | — | — | PENDENTE | — |
+| M129 | — | — | PENDENTE | — |
+| M130 | — | — | PENDENTE | — |
+| M131 | — | — | PENDENTE | — |
+| M132 | — | — | PENDENTE | — |
+| M133 | — | — | PENDENTE | — |
+| M134 | — | — | PENDENTE | — |
+| M135 | — | — | PENDENTE | — |
+| M136 | — | — | PENDENTE | — |
+| M137 | — | — | PENDENTE | — |
+| M138 | — | — | PENDENTE | — |
+| M139 | — | — | PENDENTE | — |
+| M140 | — | — | PENDENTE | — |
+| M141 | — | — | PENDENTE | — |
+| M142 | — | — | PENDENTE | — |
+| M143 | — | — | PENDENTE | — |
+| M144 | — | — | PENDENTE | — |
+| M145 | — | — | PENDENTE | — |
+| M146 | — | — | PENDENTE | — |
+| M147 | — | — | PENDENTE | — |
+| M148 | — | — | PENDENTE | — |
+| M149 | — | — | PENDENTE | — |
+| M150 | — | — | PENDENTE | — |
+
+M001 é o piloto aprovado reaproveitado sem refazer (relatórios originais em `piloto-M001/` inalterados). M002–M010 analisadas em 2026-12-13 pelo protocolo frame a frame (passagem integral muted em display virtual, inventário medido de todos os frames, contato 1 fps + densas, Style/Technique/Princípio por referência).

@@ -1,0 +1,152 @@
+{
+ "frames": 4785,
+ "fps": 29.97,
+ "duracao_s": 159.66,
+ "diff_mediano": 2.41,
+ "diff_p90": 8.167,
+ "diff_max": 149.316,
+ "frames_parados_diff_menor_0_5": 948,
+ "brilho_medio": 40.94,
+ "saturacao_media": 1.3,
+ "cortes_candidatos": [
+  {
+   "t": 21.255,
+   "frame": 637,
+   "diff": 125.333,
+   "changed_pct": 69.1
+  },
+  {
+   "t": 52.152,
+   "frame": 1563,
+   "diff": 135.809,
+   "changed_pct": 75.49
+  },
+  {
+   "t": 55.455,
+   "frame": 1662,
+   "diff": 101.575,
+   "changed_pct": 68.01
+  },
+  {
+   "t": 62.162,
+   "frame": 1863,
+   "diff": 121.301,
+   "changed_pct": 68.64
+  },
+  {
+   "t": 65.332,
+   "frame": 1958,
+   "diff": 103.667,
+   "changed_pct": 67.06
+  },
+  {
+   "t": 68.802,
+   "frame": 2062,
+   "diff": 118.767,
+   "changed_pct": 71.3
+  },
+  {
+   "t": 71.438,
+   "frame": 2141,
+   "diff": 80.11,
+   "changed_pct": 59.11
+  },
+  {
+   "t": 81.982,
+   "frame": 2457,
+   "diff": 70.727,
+   "changed_pct": 56.01
+  },
+  {
+   "t": 85.953,
+   "frame": 2576,
+   "diff": 56.846,
+   "changed_pct": 38.9
+  },
+  {
+   "t": 92.726,
+   "frame": 2779,
+   "diff": 51.844,
+   "changed_pct": 37.24
+  },
+  {
+   "t": 99.166,
+   "frame": 2972,
+   "diff": 78.435,
+   "changed_pct": 49.53
+  },
+  {
+   "t": 102.469,
+   "frame": 3071,
+   "diff": 54.287,
+   "changed_pct": 38.04
+  },
+  {
+   "t": 121.321,
+   "frame": 3636,
+   "diff": 149.316,
+   "changed_pct": 84.1
+  },
+  {
+   "t": 123.39,
+   "frame": 3698,
+   "diff": 108.484,
+   "changed_pct": 74.73
+  },
+  {
+   "t": 130.531,
+   "frame": 3912,
+   "diff": 73.746,
+   "changed_pct": 50.15
+  },
+  {
+   "t": 134.768,
+   "frame": 4039,
+   "diff": 52.374,
+   "changed_pct": 37.08
+  },
+  {
+   "t": 137.905,
+   "frame": 4133,
+   "diff": 84.864,
+   "changed_pct": 56.73
+  },
+  {
+   "t": 142.743,
+   "frame": 4278,
+   "diff": 48.658,
+   "changed_pct": 37.22
+  },
+  {
+   "t": 145.045,
+   "frame": 4347,
+   "diff": 58.442,
+   "changed_pct": 39.91
+  },
+  {
+   "t": 146.547,
+   "frame": 4392,
+   "diff": 139.254,
+   "changed_pct": 83.33
+  },
+  {
+   "t": 148.382,
+   "frame": 4447,
+   "diff": 122.013,
+   "changed_pct": 81.25
+  },
+  {
+   "t": 153.22,
+   "frame": 4592,
+   "diff": 135.204,
+   "changed_pct": 80.94
+  },
+  {
+   "t": 155.055,
+   "frame": 4647,
+   "diff": 104.105,
+   "changed_pct": 68.39
+  }
+ ],
+ "metodo": "ffmpeg decode integral 160x120 rgb24; metricas numpy; corte candidato: diff>18 e changed>35%, agrupado 0.5s"
+}
