@@ -2,7 +2,7 @@
 
 **Escopo:** ampliar a pesquisa visual da Etapa 4 com uma coleção dedicada a edits musicais feitos por fãs, publicados em plataformas sociais. Esta pesquisa complementa — não substitui — os lotes M001–M200 já definidos.
 
-**Momento de execução:** não interromper o lote corretivo M031–M050 nem os lotes M051–M200. Depois de concluir e aprovar M001–M200, executar este bloco adicional **M201–M240**. Nenhuma implementação ou experimento técnico será iniciado por causa deste aditivo.
+**Momento de execução:** não interromper o lote corretivo M031–M050 nem os lotes M051–M200. Depois de concluir e aprovar M001–M200, executar este bloco adicional **M201–M250**. Nenhuma implementação ou experimento técnico será iniciado por causa deste aditivo.
 
 ## 1. Objetivo
 
@@ -20,9 +20,9 @@ Não basta encontrar vídeos com muitas visualizações nem vídeos com muitos e
 
 | Faixa | Categoria | Quantidade |
 |---|---|---:|
-| M201–M220 | Fan edits de MPB e música brasileira | 20 |
-| M221–M240 | Fan edits de artistas/músicas internacionais | 20 |
-| **Total adicional** | | **40** |
+| M201–M225 | Fan edits de MPB e música brasileira | 25 |
+| M226–M250 | Fan edits de artistas/músicas internacionais | 25 |
+| **Total adicional** | | **50** |
 
 ### MPB e música brasileira — M201–M220
 
@@ -96,11 +96,11 @@ A pesquisa é para análise e aprendizado, não para republicação ou reutiliza
 ## 7. Critério de conclusão
 
 O bloco só estará concluído quando:
-- houver 40 referências únicas, com 20 brasileiras/MPB e 20 internacionais;
+- houver 50 referências únicas, com 25 brasileiras/MPB e 25 internacionais;
 - autoria/status fan edit e URL original estiverem documentados ou explicitamente marcados como incertos;
 - popularidade e qualidade estiverem avaliadas separadamente;
 - todas as análises seguirem o protocolo e tiverem timestamps/evidências;
-- as 120 cards (Style, Technique e Creative Principle) existirem e todos os links forem verificados;
+- as 150 cards (Style, Technique e Creative Principle) existirem e todos os links forem verificados;
 - sínteses, índice e briefings estiverem atualizados;
 - limitações de acesso, áudio, resolução, direitos e evidência estiverem declaradas;
 - Muse parar para auditoria independente do ChatGPT.
