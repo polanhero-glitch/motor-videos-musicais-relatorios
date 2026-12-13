@@ -1,0 +1,7684 @@
+{
+ "kerning_liga": [
+  {
+   "text": "AV",
+   "font": "noto_sans",
+   "default_px": 119.90625,
+   "glyphs_default": 2,
+   "kern=0_px": 123.90625,
+   "kern=0_delta_px": 4.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 119.90625,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 123.90625,
+   "kern=0,liga=0_delta_px": 4.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 119.90625,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "AV",
+   "font": "noto_serif",
+   "default_px": 130.0,
+   "glyphs_default": 2,
+   "kern=0_px": 138.0,
+   "kern=0_delta_px": 8.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 130.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 138.0,
+   "kern=0,liga=0_delta_px": 8.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 130.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "AV",
+   "font": "dejavu_sans",
+   "default_px": 130.421875,
+   "glyphs_default": 2,
+   "kern=0_px": 136.8125,
+   "kern=0_delta_px": 6.3906,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 130.421875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 136.8125,
+   "kern=0,liga=0_delta_px": 6.3906,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 130.421875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "AV",
+   "font": "liberation_sans",
+   "default_px": 125.984375,
+   "glyphs_default": 2,
+   "kern=0_px": 133.40625,
+   "kern=0_delta_px": 7.4219,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 125.984375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 133.40625,
+   "kern=0,liga=0_delta_px": 7.4219,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 125.984375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "To",
+   "font": "noto_sans",
+   "default_px": 109.09375,
+   "glyphs_default": 2,
+   "kern=0_px": 116.09375,
+   "kern=0_delta_px": 7.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 109.09375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 116.09375,
+   "kern=0,liga=0_delta_px": 7.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 109.09375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "To",
+   "font": "noto_serif",
+   "default_px": 114.0,
+   "glyphs_default": 2,
+   "kern=0_px": 119.0,
+   "kern=0_delta_px": 5.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 114.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 119.0,
+   "kern=0,liga=0_delta_px": 5.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 114.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "To",
+   "font": "dejavu_sans",
+   "default_px": 105.28125,
+   "glyphs_default": 2,
+   "kern=0_px": 122.265625,
+   "kern=0_delta_px": 16.9844,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 105.28125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 122.265625,
+   "kern=0,liga=0_delta_px": 16.9844,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 105.28125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "To",
+   "font": "liberation_sans",
+   "default_px": 105.609375,
+   "glyphs_default": 2,
+   "kern=0_px": 116.6875,
+   "kern=0_delta_px": 11.0781,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 105.609375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 116.6875,
+   "kern=0,liga=0_delta_px": 11.0781,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 105.609375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Va",
+   "font": "noto_sans",
+   "default_px": 114.09375,
+   "glyphs_default": 2,
+   "kern=0_px": 116.09375,
+   "kern=0_delta_px": 2.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 114.09375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 116.09375,
+   "kern=0,liga=0_delta_px": 2.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 114.09375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Va",
+   "font": "noto_serif",
+   "default_px": 117.796875,
+   "glyphs_default": 2,
+   "kern=0_px": 123.796875,
+   "kern=0_delta_px": 6.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 117.796875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 123.796875,
+   "kern=0,liga=0_delta_px": 6.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 117.796875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Va",
+   "font": "dejavu_sans",
+   "default_px": 121.921875,
+   "glyphs_default": 2,
+   "kern=0_px": 129.6875,
+   "kern=0_delta_px": 7.7656,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 121.921875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 129.6875,
+   "kern=0,liga=0_delta_px": 7.7656,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 121.921875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Va",
+   "font": "liberation_sans",
+   "default_px": 114.890625,
+   "glyphs_default": 2,
+   "kern=0_px": 122.3125,
+   "kern=0_delta_px": 7.4219,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 114.890625,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 122.3125,
+   "kern=0,liga=0_delta_px": 7.4219,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 114.890625,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Yo",
+   "font": "noto_sans",
+   "default_px": 112.09375,
+   "glyphs_default": 2,
+   "kern=0_px": 117.09375,
+   "kern=0_delta_px": 5.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 112.09375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 117.09375,
+   "kern=0,liga=0_delta_px": 5.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 112.09375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Yo",
+   "font": "noto_serif",
+   "default_px": 113.203125,
+   "glyphs_default": 2,
+   "kern=0_px": 120.203125,
+   "kern=0_delta_px": 7.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 113.203125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 120.203125,
+   "kern=0,liga=0_delta_px": 7.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 113.203125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Yo",
+   "font": "dejavu_sans",
+   "default_px": 108.984375,
+   "glyphs_default": 2,
+   "kern=0_px": 122.265625,
+   "kern=0_delta_px": 13.2812,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 108.984375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 122.265625,
+   "kern=0,liga=0_delta_px": 13.2812,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 108.984375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Yo",
+   "font": "liberation_sans",
+   "default_px": 113.140625,
+   "glyphs_default": 2,
+   "kern=0_px": 122.3125,
+   "kern=0_delta_px": 9.1719,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 113.140625,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 122.3125,
+   "kern=0,liga=0_delta_px": 9.1719,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 113.140625,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "r.",
+   "font": "noto_sans",
+   "default_px": 52.09375,
+   "glyphs_default": 2,
+   "kern=0_px": 68.09375,
+   "kern=0_delta_px": 16.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 52.09375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 68.09375,
+   "kern=0,liga=0_delta_px": 16.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 52.09375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "r.",
+   "font": "noto_serif",
+   "default_px": 59.09375,
+   "glyphs_default": 2,
+   "kern=0_px": 72.09375,
+   "kern=0_delta_px": 13.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 59.09375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 72.09375,
+   "kern=0,liga=0_delta_px": 13.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 59.09375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "r.",
+   "font": "dejavu_sans",
+   "default_px": 63.71875,
+   "glyphs_default": 2,
+   "kern=0_px": 72.890625,
+   "kern=0_delta_px": 9.1719,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 63.71875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 72.890625,
+   "kern=0,liga=0_delta_px": 9.1719,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 63.71875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "r.",
+   "font": "liberation_sans",
+   "default_px": 55.5625,
+   "glyphs_default": 2,
+   "kern=0_px": 61.078125,
+   "kern=0_delta_px": 5.5156,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 55.5625,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 61.078125,
+   "kern=0,liga=0_delta_px": 5.5156,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 55.5625,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Tô",
+   "font": "noto_sans",
+   "default_px": 109.09375,
+   "glyphs_default": 2,
+   "kern=0_px": 116.09375,
+   "kern=0_delta_px": 7.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 109.09375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 116.09375,
+   "kern=0,liga=0_delta_px": 7.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 109.09375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Tô",
+   "font": "noto_serif",
+   "default_px": 114.0,
+   "glyphs_default": 2,
+   "kern=0_px": 119.0,
+   "kern=0_delta_px": 5.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 114.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 119.0,
+   "kern=0,liga=0_delta_px": 5.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 114.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Tô",
+   "font": "dejavu_sans",
+   "default_px": 109.1875,
+   "glyphs_default": 2,
+   "kern=0_px": 122.265625,
+   "kern=0_delta_px": 13.0781,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 109.1875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 122.265625,
+   "kern=0,liga=0_delta_px": 13.0781,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 109.1875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "Tô",
+   "font": "liberation_sans",
+   "default_px": 116.6875,
+   "glyphs_default": 2,
+   "kern=0_px": 116.6875,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 116.6875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 116.6875,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 116.6875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "AVENIDA",
+   "font": "noto_sans",
+   "default_px": 420.3125,
+   "glyphs_default": 7,
+   "kern=0_px": 426.3125,
+   "kern=0_delta_px": 6.0,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 420.3125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 426.3125,
+   "kern=0,liga=0_delta_px": 6.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 420.3125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "AVENIDA",
+   "font": "noto_serif",
+   "default_px": 446.5,
+   "glyphs_default": 7,
+   "kern=0_px": 456.5,
+   "kern=0_delta_px": 10.0,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 446.5,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 456.5,
+   "kern=0,liga=0_delta_px": 10.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 446.5,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "AVENIDA",
+   "font": "dejavu_sans",
+   "default_px": 441.578125,
+   "glyphs_default": 7,
+   "kern=0_px": 449.71875,
+   "kern=0_delta_px": 8.1406,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 441.578125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 449.71875,
+   "kern=0,liga=0_delta_px": 8.1406,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 441.578125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "AVENIDA",
+   "font": "liberation_sans",
+   "default_px": 431.609375,
+   "glyphs_default": 7,
+   "kern=0_px": 439.03125,
+   "kern=0_delta_px": 7.4219,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 431.609375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 439.03125,
+   "kern=0,liga=0_delta_px": 7.4219,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 431.609375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "fi",
+   "font": "noto_sans",
+   "default_px": 60.203125,
+   "glyphs_default": 1,
+   "kern=0_px": 60.203125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 60.203125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 60.203125,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 60.203125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "fi",
+   "font": "noto_serif",
+   "default_px": 66.296875,
+   "glyphs_default": 1,
+   "kern=0_px": 66.296875,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 68.90625,
+   "liga=0_delta_px": 2.6094,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 68.90625,
+   "kern=0,liga=0_delta_px": 2.6094,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 66.296875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "fi",
+   "font": "dejavu_sans",
+   "default_px": 62.984375,
+   "glyphs_default": 1,
+   "kern=0_px": 62.984375,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 62.984375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 62.984375,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 62.984375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "fi",
+   "font": "liberation_sans",
+   "default_px": 50.0,
+   "glyphs_default": 2,
+   "kern=0_px": 50.0,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 50.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 50.0,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 50.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "fl",
+   "font": "noto_sans",
+   "default_px": 60.203125,
+   "glyphs_default": 1,
+   "kern=0_px": 60.203125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 60.203125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 60.203125,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 60.203125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "fl",
+   "font": "noto_serif",
+   "default_px": 66.203125,
+   "glyphs_default": 1,
+   "kern=0_px": 66.203125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 67.90625,
+   "liga=0_delta_px": 1.7031,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 67.90625,
+   "kern=0,liga=0_delta_px": 1.7031,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 66.203125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "fl",
+   "font": "dejavu_sans",
+   "default_px": 62.984375,
+   "glyphs_default": 1,
+   "kern=0_px": 62.984375,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 62.984375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 62.984375,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 62.984375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "fl",
+   "font": "liberation_sans",
+   "default_px": 50.0,
+   "glyphs_default": 2,
+   "kern=0_px": 50.0,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 2,
+   "liga=0_px": 50.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 2,
+   "kern=0,liga=0_px": 50.0,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 2,
+   "mark=0_px": 50.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 2
+  },
+  {
+   "text": "ffi",
+   "font": "noto_sans",
+   "default_px": 94.59375,
+   "glyphs_default": 1,
+   "kern=0_px": 94.59375,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 94.609375,
+   "liga=0_delta_px": 0.0156,
+   "liga=0_glyphs": 3,
+   "kern=0,liga=0_px": 94.609375,
+   "kern=0,liga=0_delta_px": 0.0156,
+   "kern=0,liga=0_glyphs": 3,
+   "mark=0_px": 94.59375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "ffi",
+   "font": "noto_serif",
+   "default_px": 100.203125,
+   "glyphs_default": 1,
+   "kern=0_px": 100.203125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 105.8125,
+   "liga=0_delta_px": 5.6094,
+   "liga=0_glyphs": 3,
+   "kern=0,liga=0_px": 105.8125,
+   "kern=0,liga=0_delta_px": 5.6094,
+   "kern=0,liga=0_glyphs": 3,
+   "mark=0_px": 100.203125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "ffi",
+   "font": "dejavu_sans",
+   "default_px": 96.6875,
+   "glyphs_default": 1,
+   "kern=0_px": 96.6875,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 1,
+   "liga=0_px": 98.1875,
+   "liga=0_delta_px": 1.5,
+   "liga=0_glyphs": 3,
+   "kern=0,liga=0_px": 98.1875,
+   "kern=0,liga=0_delta_px": 1.5,
+   "kern=0,liga=0_glyphs": 3,
+   "mark=0_px": 96.6875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 1
+  },
+  {
+   "text": "ffi",
+   "font": "liberation_sans",
+   "default_px": 75.96875,
+   "glyphs_default": 3,
+   "kern=0_px": 77.78125,
+   "kern=0_delta_px": 1.8125,
+   "kern=0_glyphs": 3,
+   "liga=0_px": 75.96875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 3,
+   "kern=0,liga=0_px": 77.78125,
+   "kern=0,liga=0_delta_px": 1.8125,
+   "kern=0,liga=0_glyphs": 3,
+   "mark=0_px": 75.96875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 3
+  },
+  {
+   "text": "filho",
+   "font": "noto_sans",
+   "default_px": 208.296875,
+   "glyphs_default": 4,
+   "kern=0_px": 208.296875,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 4,
+   "liga=0_px": 208.296875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 5,
+   "kern=0,liga=0_px": 208.296875,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 5,
+   "mark=0_px": 208.296875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 4
+  },
+  {
+   "text": "filho",
+   "font": "noto_serif",
+   "default_px": 218.5,
+   "glyphs_default": 4,
+   "kern=0_px": 218.5,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 4,
+   "liga=0_px": 221.109375,
+   "liga=0_delta_px": 2.6094,
+   "liga=0_glyphs": 5,
+   "kern=0,liga=0_px": 221.109375,
+   "kern=0,liga=0_delta_px": 2.6094,
+   "kern=0,liga=0_glyphs": 5,
+   "mark=0_px": 218.5,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 4
+  },
+  {
+   "text": "filho",
+   "font": "dejavu_sans",
+   "default_px": 215.328125,
+   "glyphs_default": 4,
+   "kern=0_px": 215.328125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 4,
+   "liga=0_px": 215.328125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 5,
+   "kern=0,liga=0_px": 215.328125,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 5,
+   "mark=0_px": 215.328125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 4
+  },
+  {
+   "text": "filho",
+   "font": "liberation_sans",
+   "default_px": 183.4375,
+   "glyphs_default": 5,
+   "kern=0_px": 183.4375,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 5,
+   "liga=0_px": 183.4375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 5,
+   "kern=0,liga=0_px": 183.4375,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 5,
+   "mark=0_px": 183.4375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 5
+  },
+  {
+   "text": "flor",
+   "font": "noto_sans",
+   "default_px": 162.0,
+   "glyphs_default": 3,
+   "kern=0_px": 162.0,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 3,
+   "liga=0_px": 162.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 4,
+   "kern=0,liga=0_px": 162.0,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 4,
+   "mark=0_px": 162.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 3
+  },
+  {
+   "text": "flor",
+   "font": "noto_serif",
+   "default_px": 171.0,
+   "glyphs_default": 3,
+   "kern=0_px": 171.0,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 3,
+   "liga=0_px": 172.703125,
+   "liga=0_delta_px": 1.7031,
+   "liga=0_glyphs": 4,
+   "kern=0,liga=0_px": 172.703125,
+   "kern=0,liga=0_delta_px": 1.7031,
+   "kern=0,liga=0_glyphs": 4,
+   "mark=0_px": 171.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 3
+  },
+  {
+   "text": "flor",
+   "font": "dejavu_sans",
+   "default_px": 165.28125,
+   "glyphs_default": 3,
+   "kern=0_px": 165.28125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 3,
+   "liga=0_px": 165.28125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 4,
+   "kern=0,liga=0_px": 165.28125,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 4,
+   "mark=0_px": 165.28125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 3
+  },
+  {
+   "text": "flor",
+   "font": "liberation_sans",
+   "default_px": 138.90625,
+   "glyphs_default": 4,
+   "kern=0_px": 138.90625,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 4,
+   "liga=0_px": 138.90625,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 4,
+   "kern=0,liga=0_px": 138.90625,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 4,
+   "mark=0_px": 138.90625,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 4
+  },
+  {
+   "text": "ofício",
+   "font": "noto_sans",
+   "default_px": 255.0,
+   "glyphs_default": 6,
+   "kern=0_px": 255.0,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 6,
+   "liga=0_px": 255.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 6,
+   "kern=0,liga=0_px": 255.0,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 6,
+   "mark=0_px": 255.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 6
+  },
+  {
+   "text": "ofício",
+   "font": "noto_serif",
+   "default_px": 265.515625,
+   "glyphs_default": 6,
+   "kern=0_px": 265.515625,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 6,
+   "liga=0_px": 265.515625,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 6,
+   "kern=0,liga=0_px": 265.515625,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 6,
+   "mark=0_px": 265.515625,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 6
+  },
+  {
+   "text": "ofício",
+   "font": "dejavu_sans",
+   "default_px": 268.125,
+   "glyphs_default": 6,
+   "kern=0_px": 268.125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 6,
+   "liga=0_px": 268.125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 6,
+   "kern=0,liga=0_px": 268.125,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 6,
+   "mark=0_px": 268.125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 6
+  },
+  {
+   "text": "ofício",
+   "font": "liberation_sans",
+   "default_px": 239.0,
+   "glyphs_default": 6,
+   "kern=0_px": 239.0,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 6,
+   "liga=0_px": 239.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 6,
+   "kern=0,liga=0_px": 239.0,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 6,
+   "mark=0_px": 239.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 6
+  },
+  {
+   "text": "aflição",
+   "font": "noto_sans",
+   "default_px": 306.6875,
+   "glyphs_default": 6,
+   "kern=0_px": 306.6875,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 6,
+   "liga=0_px": 306.6875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 306.6875,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 306.6875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 6
+  },
+  {
+   "text": "aflição",
+   "font": "noto_serif",
+   "default_px": 317.703125,
+   "glyphs_default": 6,
+   "kern=0_px": 317.703125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 6,
+   "liga=0_px": 319.40625,
+   "liga=0_delta_px": 1.7031,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 319.40625,
+   "kern=0,liga=0_delta_px": 1.7031,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 317.703125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 6
+  },
+  {
+   "text": "aflição",
+   "font": "dejavu_sans",
+   "default_px": 329.5,
+   "glyphs_default": 6,
+   "kern=0_px": 329.5,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 6,
+   "liga=0_px": 329.5,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 329.5,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 329.5,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 6
+  },
+  {
+   "text": "aflição",
+   "font": "liberation_sans",
+   "default_px": 289.046875,
+   "glyphs_default": 7,
+   "kern=0_px": 289.046875,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 289.046875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 289.046875,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 289.046875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "coração",
+   "font": "noto_sans",
+   "default_px": 368.484375,
+   "glyphs_default": 7,
+   "kern=0_px": 370.484375,
+   "kern=0_delta_px": 2.0,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 368.484375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 370.484375,
+   "kern=0,liga=0_delta_px": 2.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 368.484375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "coração",
+   "font": "noto_serif",
+   "default_px": 371.5,
+   "glyphs_default": 7,
+   "kern=0_px": 373.5,
+   "kern=0_delta_px": 2.0,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 371.5,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 373.5,
+   "kern=0,liga=0_delta_px": 2.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 371.5,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "coração",
+   "font": "dejavu_sans",
+   "default_px": 396.015625,
+   "glyphs_default": 7,
+   "kern=0_px": 396.015625,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 396.015625,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 396.015625,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 396.015625,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "coração",
+   "font": "liberation_sans",
+   "default_px": 355.734375,
+   "glyphs_default": 7,
+   "kern=0_px": 355.734375,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 7,
+   "liga=0_px": 355.734375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 7,
+   "kern=0,liga=0_px": 355.734375,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 7,
+   "mark=0_px": 355.734375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 7
+  },
+  {
+   "text": "açaí",
+   "font": "noto_sans",
+   "default_px": 185.984375,
+   "glyphs_default": 4,
+   "kern=0_px": 185.984375,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 4,
+   "liga=0_px": 185.984375,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 4,
+   "kern=0,liga=0_px": 185.984375,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 4,
+   "mark=0_px": 185.984375,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 4
+  },
+  {
+   "text": "açaí",
+   "font": "noto_serif",
+   "default_px": 193.796875,
+   "glyphs_default": 4,
+   "kern=0_px": 193.796875,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 4,
+   "liga=0_px": 193.796875,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 4,
+   "kern=0,liga=0_px": 193.796875,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 4,
+   "mark=0_px": 193.796875,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 4
+  },
+  {
+   "text": "açaí",
+   "font": "dejavu_sans",
+   "default_px": 205.328125,
+   "glyphs_default": 4,
+   "kern=0_px": 205.328125,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 4,
+   "liga=0_px": 205.328125,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 4,
+   "kern=0,liga=0_px": 205.328125,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 4,
+   "mark=0_px": 205.328125,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 4
+  },
+  {
+   "text": "açaí",
+   "font": "liberation_sans",
+   "default_px": 189.0,
+   "glyphs_default": 4,
+   "kern=0_px": 189.0,
+   "kern=0_delta_px": 0.0,
+   "kern=0_glyphs": 4,
+   "liga=0_px": 189.0,
+   "liga=0_delta_px": 0.0,
+   "liga=0_glyphs": 4,
+   "kern=0,liga=0_px": 189.0,
+   "kern=0,liga=0_delta_px": 0.0,
+   "kern=0,liga=0_glyphs": 4,
+   "mark=0_px": 189.0,
+   "mark=0_delta_px": 0.0,
+   "mark=0_glyphs": 4
+  }
+ ],
+ "many_to_many": [
+  {
+   "item": "c28",
+   "text": "fi",
+   "glyph": "fi",
+   "glyph_id": 1967,
+   "cluster_text": "fi",
+   "codepoints": [
+    "U+0066",
+    "U+0069"
+   ],
+   "relation": "ligature_1glyph_Ncp",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.203125
+  },
+  {
+   "item": "c29",
+   "text": "fl",
+   "glyph": "fl",
+   "glyph_id": 1968,
+   "cluster_text": "fl",
+   "codepoints": [
+    "U+0066",
+    "U+006C"
+   ],
+   "relation": "ligature_1glyph_Ncp",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.203125
+  },
+  {
+   "item": "c30",
+   "text": "ffi",
+   "glyph": "f_f_i",
+   "glyph_id": 1969,
+   "cluster_text": "ffi",
+   "codepoints": [
+    "U+0066",
+    "U+0066",
+    "U+0069"
+   ],
+   "relation": "ligature_1glyph_Ncp",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 94.59375
+  },
+  {
+   "item": "c31",
+   "text": "filho",
+   "glyph": "fi",
+   "glyph_id": 1967,
+   "cluster_text": "fi",
+   "codepoints": [
+    "U+0066",
+    "U+0069"
+   ],
+   "relation": "ligature_1glyph_Ncp",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.203125
+  },
+  {
+   "item": "c32",
+   "text": "flor",
+   "glyph": "fl",
+   "glyph_id": 1968,
+   "cluster_text": "fl",
+   "codepoints": [
+    "U+0066",
+    "U+006C"
+   ],
+   "relation": "ligature_1glyph_Ncp",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.203125
+  },
+  {
+   "item": "c34",
+   "text": "aflição",
+   "glyph": "fl",
+   "glyph_id": 1968,
+   "cluster_text": "fl",
+   "codepoints": [
+    "U+0066",
+    "U+006C"
+   ],
+   "relation": "ligature_1glyph_Ncp",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.203125
+  },
+  {
+   "item": "c45",
+   "text": "Ã",
+   "glyph": "Atilde",
+   "glyph_id": 133,
+   "cluster_text": "Ã",
+   "codepoints": [
+    "U+0041",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 63.90625
+  },
+  {
+   "item": "c46",
+   "text": "á̃",
+   "glyph": "aacute",
+   "glyph_id": 163,
+   "cluster_text": "á̃",
+   "codepoints": [
+    "U+0061",
+    "U+0301",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c46",
+   "text": "á̃",
+   "glyph": "tildecomb",
+   "glyph_id": 3001,
+   "cluster_text": "á̃",
+   "codepoints": [
+    "U+0061",
+    "U+0301",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 180,
+   "y_offset_64": 1472,
+   "x_advance_px": 0.0
+  },
+  {
+   "item": "c47",
+   "text": "fí",
+   "glyph": "iacute",
+   "glyph_id": 175,
+   "cluster_text": "í",
+   "codepoints": [
+    "U+0069",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 25.796875
+  },
+  {
+   "item": "c00_nfd",
+   "text": "coração",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c00_nfd",
+   "text": "coração",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c01_nfd",
+   "text": "manhã",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c02_nfd",
+   "text": "açaí",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c02_nfd",
+   "text": "açaí",
+   "glyph": "iacute",
+   "glyph_id": 175,
+   "cluster_text": "í",
+   "codepoints": [
+    "U+0069",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 25.796875
+  },
+  {
+   "item": "c03_nfd",
+   "text": "açúcar",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c03_nfd",
+   "text": "açúcar",
+   "glyph": "uacute",
+   "glyph_id": 188,
+   "cluster_text": "ú",
+   "codepoints": [
+    "U+0075",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 61.796875
+  },
+  {
+   "item": "c04_nfd",
+   "text": "ônibus",
+   "glyph": "ocircumflex",
+   "glyph_id": 182,
+   "cluster_text": "ô",
+   "codepoints": [
+    "U+006F",
+    "U+0302"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.5
+  },
+  {
+   "item": "c05_nfd",
+   "text": "avô",
+   "glyph": "ocircumflex",
+   "glyph_id": 182,
+   "cluster_text": "ô",
+   "codepoints": [
+    "U+006F",
+    "U+0302"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.5
+  },
+  {
+   "item": "c06_nfd",
+   "text": "avó",
+   "glyph": "oacute",
+   "glyph_id": 181,
+   "cluster_text": "ó",
+   "codepoints": [
+    "U+006F",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.5
+  },
+  {
+   "item": "c07_nfd",
+   "text": "pãozinho",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c08_nfd",
+   "text": "história",
+   "glyph": "oacute",
+   "glyph_id": 181,
+   "cluster_text": "ó",
+   "codepoints": [
+    "U+006F",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.5
+  },
+  {
+   "item": "c10_nfd",
+   "text": "você",
+   "glyph": "ecircumflex",
+   "glyph_id": 172,
+   "cluster_text": "ê",
+   "codepoints": [
+    "U+0065",
+    "U+0302"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.40625
+  },
+  {
+   "item": "c11_nfd",
+   "text": "também",
+   "glyph": "eacute",
+   "glyph_id": 171,
+   "cluster_text": "é",
+   "codepoints": [
+    "U+0065",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.40625
+  },
+  {
+   "item": "c12_nfd",
+   "text": "órfão",
+   "glyph": "oacute",
+   "glyph_id": 181,
+   "cluster_text": "ó",
+   "codepoints": [
+    "U+006F",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.5
+  },
+  {
+   "item": "c12_nfd",
+   "text": "órfão",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c13_nfd",
+   "text": "índice",
+   "glyph": "iacute",
+   "glyph_id": 175,
+   "cluster_text": "í",
+   "codepoints": [
+    "U+0069",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 25.796875
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Aacute",
+   "glyph_id": 131,
+   "cluster_text": "Á",
+   "codepoints": [
+    "U+0041",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 63.90625
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Eacute",
+   "glyph_id": 139,
+   "cluster_text": "É",
+   "codepoints": [
+    "U+0045",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 55.59375
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Icircumflex",
+   "glyph_id": 144,
+   "cluster_text": "Î",
+   "codepoints": [
+    "U+0049",
+    "U+0302"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 33.90625
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Otilde",
+   "glyph_id": 151,
+   "cluster_text": "Õ",
+   "codepoints": [
+    "U+004F",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 78.09375
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Udieresis",
+   "glyph_id": 158,
+   "cluster_text": "Ü",
+   "codepoints": [
+    "U+0055",
+    "U+0308"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 73.09375
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Ccedilla",
+   "glyph_id": 137,
+   "cluster_text": "Ç",
+   "codepoints": [
+    "U+0043",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 63.203125
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Atilde",
+   "glyph_id": 133,
+   "cluster_text": "Ã",
+   "codepoints": [
+    "U+0041",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 61.90625
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Otilde",
+   "glyph_id": 151,
+   "cluster_text": "Õ",
+   "codepoints": [
+    "U+004F",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 78.09375
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Agrave",
+   "glyph_id": 130,
+   "cluster_text": "À",
+   "codepoints": [
+    "U+0041",
+    "U+0300"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 63.90625
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Egrave",
+   "glyph_id": 138,
+   "cluster_text": "È",
+   "codepoints": [
+    "U+0045",
+    "U+0300"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 55.59375
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Igrave",
+   "glyph_id": 142,
+   "cluster_text": "Ì",
+   "codepoints": [
+    "U+0049",
+    "U+0300"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 33.90625
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Ograve",
+   "glyph_id": 148,
+   "cluster_text": "Ò",
+   "codepoints": [
+    "U+004F",
+    "U+0300"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 78.09375
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "glyph": "Ugrave",
+   "glyph_id": 155,
+   "cluster_text": "Ù",
+   "codepoints": [
+    "U+0055",
+    "U+0300"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 73.09375
+  },
+  {
+   "item": "c15_nfd",
+   "text": "meu coração não aguenta",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c15_nfd",
+   "text": "meu coração não aguenta",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c15_nfd",
+   "text": "meu coração não aguenta",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c16_nfd",
+   "text": "a manhã de açúcar e café",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c16_nfd",
+   "text": "a manhã de açúcar e café",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c16_nfd",
+   "text": "a manhã de açúcar e café",
+   "glyph": "uacute",
+   "glyph_id": 188,
+   "cluster_text": "ú",
+   "codepoints": [
+    "U+0075",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 61.796875
+  },
+  {
+   "item": "c16_nfd",
+   "text": "a manhã de açúcar e café",
+   "glyph": "eacute",
+   "glyph_id": 171,
+   "cluster_text": "é",
+   "codepoints": [
+    "U+0065",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.40625
+  },
+  {
+   "item": "c17_nfd",
+   "text": "você também vai voltar",
+   "glyph": "ecircumflex",
+   "glyph_id": 172,
+   "cluster_text": "ê",
+   "codepoints": [
+    "U+0065",
+    "U+0302"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.40625
+  },
+  {
+   "item": "c17_nfd",
+   "text": "você também vai voltar",
+   "glyph": "eacute",
+   "glyph_id": 171,
+   "cluster_text": "é",
+   "codepoints": [
+    "U+0065",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.40625
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "uacute",
+   "glyph_id": 188,
+   "cluster_text": "ú",
+   "codepoints": [
+    "U+0075",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 61.796875
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "eacute",
+   "glyph_id": 171,
+   "cluster_text": "é",
+   "codepoints": [
+    "U+0065",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.40625
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "ecircumflex",
+   "glyph_id": 172,
+   "cluster_text": "ê",
+   "codepoints": [
+    "U+0065",
+    "U+0302"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.40625
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "glyph": "eacute",
+   "glyph_id": 171,
+   "cluster_text": "é",
+   "codepoints": [
+    "U+0065",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.40625
+  },
+  {
+   "item": "c24_nfd",
+   "text": "Tô",
+   "glyph": "ocircumflex",
+   "glyph_id": 182,
+   "cluster_text": "ô",
+   "codepoints": [
+    "U+006F",
+    "U+0302"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.5
+  },
+  {
+   "item": "c33_nfd",
+   "text": "ofício",
+   "glyph": "iacute",
+   "glyph_id": 175,
+   "cluster_text": "í",
+   "codepoints": [
+    "U+0069",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 25.796875
+  },
+  {
+   "item": "c34_nfd",
+   "text": "aflição",
+   "glyph": "fl",
+   "glyph_id": 1968,
+   "cluster_text": "fl",
+   "codepoints": [
+    "U+0066",
+    "U+006C"
+   ],
+   "relation": "ligature_1glyph_Ncp",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 60.203125
+  },
+  {
+   "item": "c34_nfd",
+   "text": "aflição",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c34_nfd",
+   "text": "aflição",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c38_nfd",
+   "text": "água",
+   "glyph": "aacute",
+   "glyph_id": 163,
+   "cluster_text": "á",
+   "codepoints": [
+    "U+0061",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c39_nfd",
+   "text": "a e s o ç ã",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c39_nfd",
+   "text": "a e s o ç ã",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c40_nfd",
+   "text": "d'água",
+   "glyph": "aacute",
+   "glyph_id": 163,
+   "cluster_text": "á",
+   "codepoints": [
+    "U+0061",
+    "U+0301"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c41_nfd",
+   "text": "— coração!",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c41_nfd",
+   "text": "— coração!",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c42_nfd",
+   "text": "coração…",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c42_nfd",
+   "text": "coração…",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c43_nfd",
+   "text": "“coração” (saudade) coração-saudade",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c43_nfd",
+   "text": "“coração” (saudade) coração-saudade",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c43_nfd",
+   "text": "“coração” (saudade) coração-saudade",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  },
+  {
+   "item": "c43_nfd",
+   "text": "“coração” (saudade) coração-saudade",
+   "glyph": "atilde",
+   "glyph_id": 165,
+   "cluster_text": "ã",
+   "codepoints": [
+    "U+0061",
+    "U+0303"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 56.09375
+  },
+  {
+   "item": "c44_nfd",
+   "text": "lingüiça",
+   "glyph": "udieresis",
+   "glyph_id": 190,
+   "cluster_text": "ü",
+   "codepoints": [
+    "U+0075",
+    "U+0308"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 61.796875
+  },
+  {
+   "item": "c44_nfd",
+   "text": "lingüiça",
+   "glyph": "ccedilla",
+   "glyph_id": 169,
+   "cluster_text": "ç",
+   "codepoints": [
+    "U+0063",
+    "U+0327"
+   ],
+   "relation": "base+marks",
+   "x_offset_64": 0,
+   "y_offset_64": 0,
+   "x_advance_px": 48.0
+  }
+ ],
+ "nfc_vs_nfd": [
+  {
+   "item": "c00",
+   "nfc_text": "coração",
+   "nfc_glyphs": [
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfc_width_px": 368.484375,
+   "nfd_glyphs": [
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfd_width_px": 368.484375,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c01",
+   "nfc_text": "manhã",
+   "nfc_glyphs": [
+    [
+     "m",
+     "m"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "h",
+     "h"
+    ],
+    [
+     "atilde",
+     "ã"
+    ]
+   ],
+   "nfc_width_px": 329.28125,
+   "nfd_glyphs": [
+    [
+     "m",
+     "m"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "h",
+     "h"
+    ],
+    [
+     "atilde",
+     "ã"
+    ]
+   ],
+   "nfd_width_px": 329.28125,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c02",
+   "nfc_text": "açaí",
+   "nfc_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "iacute",
+     "í"
+    ]
+   ],
+   "nfc_width_px": 185.984375,
+   "nfd_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "iacute",
+     "í"
+    ]
+   ],
+   "nfd_width_px": 185.984375,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c03",
+   "nfc_text": "açúcar",
+   "nfc_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "uacute",
+     "ú"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ]
+   ],
+   "nfc_width_px": 311.28125,
+   "nfd_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "uacute",
+     "ú"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ]
+   ],
+   "nfd_width_px": 311.28125,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c04",
+   "nfc_text": "ônibus",
+   "nfc_glyphs": [
+    [
+     "ocircumflex",
+     "ô"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "s",
+     "s"
+    ]
+   ],
+   "nfc_width_px": 319.296875,
+   "nfd_glyphs": [
+    [
+     "ocircumflex",
+     "ô"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "s",
+     "s"
+    ]
+   ],
+   "nfd_width_px": 319.296875,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c05",
+   "nfc_text": "avô",
+   "nfc_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "ocircumflex",
+     "ô"
+    ]
+   ],
+   "nfc_width_px": 167.390625,
+   "nfd_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "ocircumflex",
+     "ô"
+    ]
+   ],
+   "nfd_width_px": 167.390625,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c06",
+   "nfc_text": "avó",
+   "nfc_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "oacute",
+     "ó"
+    ]
+   ],
+   "nfc_width_px": 167.390625,
+   "nfd_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "oacute",
+     "ó"
+    ]
+   ],
+   "nfd_width_px": 167.390625,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c07",
+   "nfc_text": "pãozinho",
+   "nfc_glyphs": [
+    [
+     "p",
+     "p"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "z",
+     "z"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "h",
+     "h"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfc_width_px": 433.984375,
+   "nfd_glyphs": [
+    [
+     "p",
+     "p"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "z",
+     "z"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "h",
+     "h"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfd_width_px": 433.984375,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c08",
+   "nfc_text": "história",
+   "nfc_glyphs": [
+    [
+     "h",
+     "h"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "s",
+     "s"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "oacute",
+     "ó"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfc_width_px": 355.28125,
+   "nfd_glyphs": [
+    [
+     "h",
+     "h"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "s",
+     "s"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "oacute",
+     "ó"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfd_width_px": 355.28125,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c10",
+   "nfc_text": "você",
+   "nfc_glyphs": [
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "ecircumflex",
+     "ê"
+    ]
+   ],
+   "nfc_width_px": 215.703125,
+   "nfd_glyphs": [
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "ecircumflex",
+     "ê"
+    ]
+   ],
+   "nfd_width_px": 215.703125,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c11",
+   "nfc_text": "também",
+   "nfc_glyphs": [
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     "eacute",
+     "é"
+    ],
+    [
+     "m",
+     "m"
+    ]
+   ],
+   "nfc_width_px": 397.09375,
+   "nfd_glyphs": [
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     "eacute",
+     "é"
+    ],
+    [
+     "m",
+     "m"
+    ]
+   ],
+   "nfd_width_px": 397.09375,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c12",
+   "nfc_text": "órfão",
+   "nfc_glyphs": [
+    [
+     "oacute",
+     "ó"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfc_width_px": 252.796875,
+   "nfd_glyphs": [
+    [
+     "oacute",
+     "ó"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfd_width_px": 252.796875,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c13",
+   "nfc_text": "índice",
+   "nfc_glyphs": [
+    [
+     "iacute",
+     "í"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "e",
+     "e"
+    ]
+   ],
+   "nfc_width_px": 279.296875,
+   "nfd_glyphs": [
+    [
+     "iacute",
+     "í"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "e",
+     "e"
+    ]
+   ],
+   "nfd_width_px": 279.296875,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c14",
+   "nfc_text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "nfc_glyphs": [
+    [
+     "Aacute",
+     "Á"
+    ],
+    [
+     "Eacute",
+     "É"
+    ],
+    [
+     "Icircumflex",
+     "Î"
+    ],
+    [
+     "Otilde",
+     "Õ"
+    ],
+    [
+     "Udieresis",
+     "Ü"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "Ccedilla",
+     "Ç"
+    ],
+    [
+     "Atilde",
+     "Ã"
+    ],
+    [
+     "Otilde",
+     "Õ"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "Agrave",
+     "À"
+    ],
+    [
+     "Egrave",
+     "È"
+    ],
+    [
+     "Igrave",
+     "Ì"
+    ],
+    [
+     "Ograve",
+     "Ò"
+    ],
+    [
+     "Ugrave",
+     "Ù"
+    ]
+   ],
+   "nfc_width_px": 864.390625,
+   "nfd_glyphs": [
+    [
+     "Aacute",
+     "Á"
+    ],
+    [
+     "Eacute",
+     "É"
+    ],
+    [
+     "Icircumflex",
+     "Î"
+    ],
+    [
+     "Otilde",
+     "Õ"
+    ],
+    [
+     "Udieresis",
+     "Ü"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "Ccedilla",
+     "Ç"
+    ],
+    [
+     "Atilde",
+     "Ã"
+    ],
+    [
+     "Otilde",
+     "Õ"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "Agrave",
+     "À"
+    ],
+    [
+     "Egrave",
+     "È"
+    ],
+    [
+     "Igrave",
+     "Ì"
+    ],
+    [
+     "Ograve",
+     "Ò"
+    ],
+    [
+     "Ugrave",
+     "Ù"
+    ]
+   ],
+   "nfd_width_px": 864.390625,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c15",
+   "nfc_text": "meu coração não aguenta",
+   "nfc_glyphs": [
+    [
+     "m",
+     "m"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfc_width_px": 1226.359375,
+   "nfd_glyphs": [
+    [
+     "m",
+     "m"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfd_width_px": 1226.359375,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c16",
+   "nfc_text": "a manhã de açúcar e café",
+   "nfc_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "h",
+     "h"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "uacute",
+     "ú"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "eacute",
+     "é"
+    ]
+   ],
+   "nfc_width_px": 1195.875,
+   "nfd_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "h",
+     "h"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "uacute",
+     "ú"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "eacute",
+     "é"
+    ]
+   ],
+   "nfd_width_px": 1195.875,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c17",
+   "nfc_text": "você também vai voltar",
+   "nfc_glyphs": [
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "ecircumflex",
+     "ê"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     "eacute",
+     "é"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "l",
+     "l"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ]
+   ],
+   "nfc_width_px": 1094.0625,
+   "nfd_glyphs": [
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "ecircumflex",
+     "ê"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     "eacute",
+     "é"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "l",
+     "l"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ]
+   ],
+   "nfd_width_px": 1094.0625,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c18",
+   "nfc_text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "nfc_glyphs": [
+    [
+     "m",
+     "m"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "h",
+     "h"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "uacute",
+     "ú"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "eacute",
+     "é"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "ecircumflex",
+     "ê"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     "eacute",
+     "é"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "l",
+     "l"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ]
+   ],
+   "nfc_width_px": 3568.296875,
+   "nfd_glyphs": [
+    [
+     "m",
+     "m"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "h",
+     "h"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "uacute",
+     "ú"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "eacute",
+     "é"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "ecircumflex",
+     "ê"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     "eacute",
+     "é"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "l",
+     "l"
+    ],
+    [
+     "t",
+     "t"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "r",
+     "r"
+    ]
+   ],
+   "nfd_width_px": 3568.296875,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c24",
+   "nfc_text": "Tô",
+   "nfc_glyphs": [
+    [
+     "T",
+     "T"
+    ],
+    [
+     "ocircumflex",
+     "ô"
+    ]
+   ],
+   "nfc_width_px": 109.09375,
+   "nfd_glyphs": [
+    [
+     "T",
+     "T"
+    ],
+    [
+     "ocircumflex",
+     "ô"
+    ]
+   ],
+   "nfd_width_px": 109.09375,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c33",
+   "nfc_text": "ofício",
+   "nfc_glyphs": [
+    [
+     "o",
+     "o"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "iacute",
+     "í"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfc_width_px": 255.0,
+   "nfd_glyphs": [
+    [
+     "o",
+     "o"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "iacute",
+     "í"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfd_width_px": 255.0,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c34",
+   "nfc_text": "aflição",
+   "nfc_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "fl",
+     "fl"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfc_width_px": 306.6875,
+   "nfd_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "fl",
+     "fl"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ]
+   ],
+   "nfd_width_px": 306.6875,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c38",
+   "nfc_text": "água",
+   "nfc_glyphs": [
+    [
+     "aacute",
+     "á"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfc_width_px": 235.484375,
+   "nfd_glyphs": [
+    [
+     "aacute",
+     "á"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfd_width_px": 235.484375,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c39",
+   "nfc_text": "a e s o ç ã",
+   "nfc_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "s",
+     "s"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "atilde",
+     "ã"
+    ]
+   ],
+   "nfc_width_px": 455.0,
+   "nfd_glyphs": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "s",
+     "s"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "atilde",
+     "ã"
+    ]
+   ],
+   "nfd_width_px": 455.0,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c40",
+   "nfc_text": "d'água",
+   "nfc_glyphs": [
+    [
+     "d",
+     "d"
+    ],
+    [
+     "quotesingle",
+     "'"
+    ],
+    [
+     "aacute",
+     "á"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfc_width_px": 315.484375,
+   "nfd_glyphs": [
+    [
+     "d",
+     "d"
+    ],
+    [
+     "quotesingle",
+     "'"
+    ],
+    [
+     "aacute",
+     "á"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfd_width_px": 315.484375,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c41",
+   "nfc_text": "— coração!",
+   "nfc_glyphs": [
+    [
+     "emdash",
+     "—"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "exclam",
+     "!"
+    ]
+   ],
+   "nfc_width_px": 521.390625,
+   "nfd_glyphs": [
+    [
+     "emdash",
+     "—"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "exclam",
+     "!"
+    ]
+   ],
+   "nfd_width_px": 521.390625,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c42",
+   "nfc_text": "coração…",
+   "nfc_glyphs": [
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "ellipsis",
+     "…"
+    ]
+   ],
+   "nfc_width_px": 447.578125,
+   "nfd_glyphs": [
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "ellipsis",
+     "…"
+    ]
+   ],
+   "nfd_width_px": 447.578125,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c43",
+   "nfc_text": "“coração” (saudade) coração-saudade",
+   "nfc_glyphs": [
+    [
+     "quotedblleft",
+     "“"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "quotedblright",
+     "”"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "parenleft",
+     "("
+    ],
+    [
+     "s",
+     "s"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "parenright",
+     ")"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "hyphen",
+     "-"
+    ],
+    [
+     "s",
+     "s"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "e",
+     "e"
+    ]
+   ],
+   "nfc_width_px": 1748.578125,
+   "nfd_glyphs": [
+    [
+     "quotedblleft",
+     "“"
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "quotedblright",
+     "”"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "parenleft",
+     "("
+    ],
+    [
+     "s",
+     "s"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "parenright",
+     ")"
+    ],
+    [
+     "space",
+     " "
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "atilde",
+     "ã"
+    ],
+    [
+     "o",
+     "o"
+    ],
+    [
+     "hyphen",
+     "-"
+    ],
+    [
+     "s",
+     "s"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "u",
+     "u"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "d",
+     "d"
+    ],
+    [
+     "e",
+     "e"
+    ]
+   ],
+   "nfd_width_px": 1748.578125,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  },
+  {
+   "item": "c44",
+   "nfc_text": "lingüiça",
+   "nfc_glyphs": [
+    [
+     "l",
+     "l"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "udieresis",
+     "ü"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfc_width_px": 366.578125,
+   "nfd_glyphs": [
+    [
+     "l",
+     "l"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     "g",
+     "g"
+    ],
+    [
+     "udieresis",
+     "ü"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     "ccedilla",
+     "ç"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "nfd_width_px": 366.578125,
+   "width_delta_px": 0.0,
+   "same_glyph_ids": true
+  }
+ ],
+ "negative_control": [
+  {
+   "item": "c00",
+   "text": "coração",
+   "unit": "codepoint",
+   "shaped_width_px": 368.484375,
+   "naive_width_px": 370.484375,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.543,
+   "shaped_glyphs": 7,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c00",
+   "text": "coração",
+   "unit": "grapheme",
+   "shaped_width_px": 368.484375,
+   "naive_width_px": 370.484375,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.543,
+   "shaped_glyphs": 7,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c01",
+   "text": "manhã",
+   "unit": "codepoint",
+   "shaped_width_px": 329.28125,
+   "naive_width_px": 329.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": false
+  },
+  {
+   "item": "c01",
+   "text": "manhã",
+   "unit": "grapheme",
+   "shaped_width_px": 329.28125,
+   "naive_width_px": 329.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": false
+  },
+  {
+   "item": "c02",
+   "text": "açaí",
+   "unit": "codepoint",
+   "shaped_width_px": 185.984375,
+   "naive_width_px": 185.984375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c02",
+   "text": "açaí",
+   "unit": "grapheme",
+   "shaped_width_px": 185.984375,
+   "naive_width_px": 185.984375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c03",
+   "text": "açúcar",
+   "unit": "codepoint",
+   "shaped_width_px": 311.28125,
+   "naive_width_px": 311.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c03",
+   "text": "açúcar",
+   "unit": "grapheme",
+   "shaped_width_px": 311.28125,
+   "naive_width_px": 311.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c04",
+   "text": "ônibus",
+   "unit": "codepoint",
+   "shaped_width_px": 319.296875,
+   "naive_width_px": 319.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c04",
+   "text": "ônibus",
+   "unit": "grapheme",
+   "shaped_width_px": 319.296875,
+   "naive_width_px": 319.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c05",
+   "text": "avô",
+   "unit": "codepoint",
+   "shaped_width_px": 167.390625,
+   "naive_width_px": 167.390625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": false
+  },
+  {
+   "item": "c05",
+   "text": "avô",
+   "unit": "grapheme",
+   "shaped_width_px": 167.390625,
+   "naive_width_px": 167.390625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": false
+  },
+  {
+   "item": "c06",
+   "text": "avó",
+   "unit": "codepoint",
+   "shaped_width_px": 167.390625,
+   "naive_width_px": 167.390625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": false
+  },
+  {
+   "item": "c06",
+   "text": "avó",
+   "unit": "grapheme",
+   "shaped_width_px": 167.390625,
+   "naive_width_px": 167.390625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": false
+  },
+  {
+   "item": "c07",
+   "text": "pãozinho",
+   "unit": "codepoint",
+   "shaped_width_px": 433.984375,
+   "naive_width_px": 434.984375,
+   "width_error_px": 1.0,
+   "width_error_pct": 0.23,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": true
+  },
+  {
+   "item": "c07",
+   "text": "pãozinho",
+   "unit": "grapheme",
+   "shaped_width_px": 433.984375,
+   "naive_width_px": 434.984375,
+   "width_error_px": 1.0,
+   "width_error_pct": 0.23,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": true
+  },
+  {
+   "item": "c08",
+   "text": "história",
+   "unit": "codepoint",
+   "shaped_width_px": 355.28125,
+   "naive_width_px": 355.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": false
+  },
+  {
+   "item": "c08",
+   "text": "história",
+   "unit": "grapheme",
+   "shaped_width_px": 355.28125,
+   "naive_width_px": 355.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": false
+  },
+  {
+   "item": "c09",
+   "text": "saudade",
+   "unit": "codepoint",
+   "shaped_width_px": 401.296875,
+   "naive_width_px": 401.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 7,
+   "naive_glyphs": 7,
+   "detected": false
+  },
+  {
+   "item": "c09",
+   "text": "saudade",
+   "unit": "grapheme",
+   "shaped_width_px": 401.296875,
+   "naive_width_px": 401.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 7,
+   "naive_glyphs": 7,
+   "detected": false
+  },
+  {
+   "item": "c10",
+   "text": "você",
+   "unit": "codepoint",
+   "shaped_width_px": 215.703125,
+   "naive_width_px": 215.703125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c10",
+   "text": "você",
+   "unit": "grapheme",
+   "shaped_width_px": 215.703125,
+   "naive_width_px": 215.703125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c11",
+   "text": "também",
+   "unit": "codepoint",
+   "shaped_width_px": 397.09375,
+   "naive_width_px": 397.09375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c11",
+   "text": "também",
+   "unit": "grapheme",
+   "shaped_width_px": 397.09375,
+   "naive_width_px": 397.09375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c12",
+   "text": "órfão",
+   "unit": "codepoint",
+   "shaped_width_px": 252.796875,
+   "naive_width_px": 252.796875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": false
+  },
+  {
+   "item": "c12",
+   "text": "órfão",
+   "unit": "grapheme",
+   "shaped_width_px": 252.796875,
+   "naive_width_px": 252.796875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": false
+  },
+  {
+   "item": "c13",
+   "text": "índice",
+   "unit": "codepoint",
+   "shaped_width_px": 279.296875,
+   "naive_width_px": 279.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c13",
+   "text": "índice",
+   "unit": "grapheme",
+   "shaped_width_px": 279.296875,
+   "naive_width_px": 279.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c14",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "unit": "codepoint",
+   "shaped_width_px": 864.390625,
+   "naive_width_px": 866.390625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.231,
+   "shaped_glyphs": 15,
+   "naive_glyphs": 15,
+   "detected": true
+  },
+  {
+   "item": "c14",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "unit": "grapheme",
+   "shaped_width_px": 864.390625,
+   "naive_width_px": 866.390625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.231,
+   "shaped_glyphs": 15,
+   "naive_glyphs": 15,
+   "detected": true
+  },
+  {
+   "item": "c15",
+   "text": "meu coração não aguenta",
+   "unit": "codepoint",
+   "shaped_width_px": 1226.359375,
+   "naive_width_px": 1228.359375,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.163,
+   "shaped_glyphs": 23,
+   "naive_glyphs": 23,
+   "detected": true
+  },
+  {
+   "item": "c15",
+   "text": "meu coração não aguenta",
+   "unit": "grapheme",
+   "shaped_width_px": 1226.359375,
+   "naive_width_px": 1228.359375,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.163,
+   "shaped_glyphs": 23,
+   "naive_glyphs": 23,
+   "detected": true
+  },
+  {
+   "item": "c16",
+   "text": "a manhã de açúcar e café",
+   "unit": "codepoint",
+   "shaped_width_px": 1195.875,
+   "naive_width_px": 1195.875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 24,
+   "naive_glyphs": 24,
+   "detected": false
+  },
+  {
+   "item": "c16",
+   "text": "a manhã de açúcar e café",
+   "unit": "grapheme",
+   "shaped_width_px": 1195.875,
+   "naive_width_px": 1195.875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 24,
+   "naive_glyphs": 24,
+   "detected": false
+  },
+  {
+   "item": "c17",
+   "text": "você também vai voltar",
+   "unit": "codepoint",
+   "shaped_width_px": 1094.0625,
+   "naive_width_px": 1094.0625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 22,
+   "naive_glyphs": 22,
+   "detected": false
+  },
+  {
+   "item": "c17",
+   "text": "você também vai voltar",
+   "unit": "grapheme",
+   "shaped_width_px": 1094.0625,
+   "naive_width_px": 1094.0625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 22,
+   "naive_glyphs": 22,
+   "detected": false
+  },
+  {
+   "item": "c18",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "unit": "codepoint",
+   "shaped_width_px": 3568.296875,
+   "naive_width_px": 3570.296875,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.056,
+   "shaped_glyphs": 71,
+   "naive_glyphs": 71,
+   "detected": true
+  },
+  {
+   "item": "c18",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "unit": "grapheme",
+   "shaped_width_px": 3568.296875,
+   "naive_width_px": 3570.296875,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.056,
+   "shaped_glyphs": 71,
+   "naive_glyphs": 71,
+   "detected": true
+  },
+  {
+   "item": "c19",
+   "text": "AV",
+   "unit": "codepoint",
+   "shaped_width_px": 119.90625,
+   "naive_width_px": 123.90625,
+   "width_error_px": 4.0,
+   "width_error_pct": 3.336,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c19",
+   "text": "AV",
+   "unit": "grapheme",
+   "shaped_width_px": 119.90625,
+   "naive_width_px": 123.90625,
+   "width_error_px": 4.0,
+   "width_error_pct": 3.336,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c20",
+   "text": "To",
+   "unit": "codepoint",
+   "shaped_width_px": 109.09375,
+   "naive_width_px": 116.09375,
+   "width_error_px": 7.0,
+   "width_error_pct": 6.416,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c20",
+   "text": "To",
+   "unit": "grapheme",
+   "shaped_width_px": 109.09375,
+   "naive_width_px": 116.09375,
+   "width_error_px": 7.0,
+   "width_error_pct": 6.416,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c21",
+   "text": "Va",
+   "unit": "codepoint",
+   "shaped_width_px": 114.09375,
+   "naive_width_px": 116.09375,
+   "width_error_px": 2.0,
+   "width_error_pct": 1.753,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c21",
+   "text": "Va",
+   "unit": "grapheme",
+   "shaped_width_px": 114.09375,
+   "naive_width_px": 116.09375,
+   "width_error_px": 2.0,
+   "width_error_pct": 1.753,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c22",
+   "text": "Yo",
+   "unit": "codepoint",
+   "shaped_width_px": 112.09375,
+   "naive_width_px": 117.09375,
+   "width_error_px": 5.0,
+   "width_error_pct": 4.461,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c22",
+   "text": "Yo",
+   "unit": "grapheme",
+   "shaped_width_px": 112.09375,
+   "naive_width_px": 117.09375,
+   "width_error_px": 5.0,
+   "width_error_pct": 4.461,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c23",
+   "text": "r.",
+   "unit": "codepoint",
+   "shaped_width_px": 52.09375,
+   "naive_width_px": 68.09375,
+   "width_error_px": 16.0,
+   "width_error_pct": 30.714,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c23",
+   "text": "r.",
+   "unit": "grapheme",
+   "shaped_width_px": 52.09375,
+   "naive_width_px": 68.09375,
+   "width_error_px": 16.0,
+   "width_error_pct": 30.714,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c24",
+   "text": "Tô",
+   "unit": "codepoint",
+   "shaped_width_px": 109.09375,
+   "naive_width_px": 116.09375,
+   "width_error_px": 7.0,
+   "width_error_pct": 6.416,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c24",
+   "text": "Tô",
+   "unit": "grapheme",
+   "shaped_width_px": 109.09375,
+   "naive_width_px": 116.09375,
+   "width_error_px": 7.0,
+   "width_error_pct": 6.416,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c25",
+   "text": "AVENIDA",
+   "unit": "codepoint",
+   "shaped_width_px": 420.3125,
+   "naive_width_px": 426.3125,
+   "width_error_px": 6.0,
+   "width_error_pct": 1.428,
+   "shaped_glyphs": 7,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c25",
+   "text": "AVENIDA",
+   "unit": "grapheme",
+   "shaped_width_px": 420.3125,
+   "naive_width_px": 426.3125,
+   "width_error_px": 6.0,
+   "width_error_pct": 1.428,
+   "shaped_glyphs": 7,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c26",
+   "text": "Tom",
+   "unit": "codepoint",
+   "shaped_width_px": 202.59375,
+   "naive_width_px": 209.59375,
+   "width_error_px": 7.0,
+   "width_error_pct": 3.455,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": true
+  },
+  {
+   "item": "c26",
+   "text": "Tom",
+   "unit": "grapheme",
+   "shaped_width_px": 202.59375,
+   "naive_width_px": 209.59375,
+   "width_error_px": 7.0,
+   "width_error_pct": 3.455,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": true
+  },
+  {
+   "item": "c27",
+   "text": "Valsa",
+   "unit": "codepoint",
+   "shaped_width_px": 243.890625,
+   "naive_width_px": 245.890625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.82,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": true
+  },
+  {
+   "item": "c27",
+   "text": "Valsa",
+   "unit": "grapheme",
+   "shaped_width_px": 243.890625,
+   "naive_width_px": 245.890625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.82,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": true
+  },
+  {
+   "item": "c28",
+   "text": "fi",
+   "unit": "codepoint",
+   "shaped_width_px": 60.203125,
+   "naive_width_px": 60.203125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 1,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c28",
+   "text": "fi",
+   "unit": "grapheme",
+   "shaped_width_px": 60.203125,
+   "naive_width_px": 60.203125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 1,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c29",
+   "text": "fl",
+   "unit": "codepoint",
+   "shaped_width_px": 60.203125,
+   "naive_width_px": 60.203125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 1,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c29",
+   "text": "fl",
+   "unit": "grapheme",
+   "shaped_width_px": 60.203125,
+   "naive_width_px": 60.203125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 1,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c30",
+   "text": "ffi",
+   "unit": "codepoint",
+   "shaped_width_px": 94.59375,
+   "naive_width_px": 94.609375,
+   "width_error_px": 0.0156,
+   "width_error_pct": 0.017,
+   "shaped_glyphs": 1,
+   "naive_glyphs": 3,
+   "detected": true
+  },
+  {
+   "item": "c30",
+   "text": "ffi",
+   "unit": "grapheme",
+   "shaped_width_px": 94.59375,
+   "naive_width_px": 94.609375,
+   "width_error_px": 0.0156,
+   "width_error_pct": 0.017,
+   "shaped_glyphs": 1,
+   "naive_glyphs": 3,
+   "detected": true
+  },
+  {
+   "item": "c31",
+   "text": "filho",
+   "unit": "codepoint",
+   "shaped_width_px": 208.296875,
+   "naive_width_px": 208.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 5,
+   "detected": true
+  },
+  {
+   "item": "c31",
+   "text": "filho",
+   "unit": "grapheme",
+   "shaped_width_px": 208.296875,
+   "naive_width_px": 208.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 5,
+   "detected": true
+  },
+  {
+   "item": "c32",
+   "text": "flor",
+   "unit": "codepoint",
+   "shaped_width_px": 162.0,
+   "naive_width_px": 162.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 4,
+   "detected": true
+  },
+  {
+   "item": "c32",
+   "text": "flor",
+   "unit": "grapheme",
+   "shaped_width_px": 162.0,
+   "naive_width_px": 162.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 4,
+   "detected": true
+  },
+  {
+   "item": "c33",
+   "text": "ofício",
+   "unit": "codepoint",
+   "shaped_width_px": 255.0,
+   "naive_width_px": 255.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c33",
+   "text": "ofício",
+   "unit": "grapheme",
+   "shaped_width_px": 255.0,
+   "naive_width_px": 255.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c34",
+   "text": "aflição",
+   "unit": "codepoint",
+   "shaped_width_px": 306.6875,
+   "naive_width_px": 306.6875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c34",
+   "text": "aflição",
+   "unit": "grapheme",
+   "shaped_width_px": 306.6875,
+   "naive_width_px": 306.6875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c35",
+   "text": "rua",
+   "unit": "codepoint",
+   "shaped_width_px": 159.1875,
+   "naive_width_px": 159.1875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": false
+  },
+  {
+   "item": "c35",
+   "text": "rua",
+   "unit": "grapheme",
+   "shaped_width_px": 159.1875,
+   "naive_width_px": 159.1875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": false
+  },
+  {
+   "item": "c36",
+   "text": "chuva",
+   "unit": "codepoint",
+   "shaped_width_px": 278.484375,
+   "naive_width_px": 278.484375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": false
+  },
+  {
+   "item": "c36",
+   "text": "chuva",
+   "unit": "grapheme",
+   "shaped_width_px": 278.484375,
+   "naive_width_px": 278.484375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": false
+  },
+  {
+   "item": "c37",
+   "text": "quero",
+   "unit": "codepoint",
+   "shaped_width_px": 279.5,
+   "naive_width_px": 281.5,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.716,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": true
+  },
+  {
+   "item": "c37",
+   "text": "quero",
+   "unit": "grapheme",
+   "shaped_width_px": 279.5,
+   "naive_width_px": 281.5,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.716,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": true
+  },
+  {
+   "item": "c38",
+   "text": "água",
+   "unit": "codepoint",
+   "shaped_width_px": 235.484375,
+   "naive_width_px": 235.484375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c38",
+   "text": "água",
+   "unit": "grapheme",
+   "shaped_width_px": 235.484375,
+   "naive_width_px": 235.484375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c39",
+   "text": "a e s o ç ã",
+   "unit": "codepoint",
+   "shaped_width_px": 455.0,
+   "naive_width_px": 455.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 11,
+   "naive_glyphs": 11,
+   "detected": false
+  },
+  {
+   "item": "c39",
+   "text": "a e s o ç ã",
+   "unit": "grapheme",
+   "shaped_width_px": 455.0,
+   "naive_width_px": 455.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 11,
+   "naive_glyphs": 11,
+   "detected": false
+  },
+  {
+   "item": "c40",
+   "text": "d'água",
+   "unit": "codepoint",
+   "shaped_width_px": 315.484375,
+   "naive_width_px": 319.484375,
+   "width_error_px": 4.0,
+   "width_error_pct": 1.268,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": true
+  },
+  {
+   "item": "c40",
+   "text": "d'água",
+   "unit": "grapheme",
+   "shaped_width_px": 315.484375,
+   "naive_width_px": 319.484375,
+   "width_error_px": 4.0,
+   "width_error_pct": 1.268,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": true
+  },
+  {
+   "item": "c41",
+   "text": "— coração!",
+   "unit": "codepoint",
+   "shaped_width_px": 521.390625,
+   "naive_width_px": 523.390625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.384,
+   "shaped_glyphs": 10,
+   "naive_glyphs": 10,
+   "detected": true
+  },
+  {
+   "item": "c41",
+   "text": "— coração!",
+   "unit": "grapheme",
+   "shaped_width_px": 521.390625,
+   "naive_width_px": 523.390625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.384,
+   "shaped_glyphs": 10,
+   "naive_glyphs": 10,
+   "detected": true
+  },
+  {
+   "item": "c42",
+   "text": "coração…",
+   "unit": "codepoint",
+   "shaped_width_px": 447.578125,
+   "naive_width_px": 449.578125,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.447,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": true
+  },
+  {
+   "item": "c42",
+   "text": "coração…",
+   "unit": "grapheme",
+   "shaped_width_px": 447.578125,
+   "naive_width_px": 449.578125,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.447,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": true
+  },
+  {
+   "item": "c43",
+   "text": "“coração” (saudade) coração-saudade",
+   "unit": "codepoint",
+   "shaped_width_px": 1748.578125,
+   "naive_width_px": 1759.578125,
+   "width_error_px": 11.0,
+   "width_error_pct": 0.629,
+   "shaped_glyphs": 35,
+   "naive_glyphs": 35,
+   "detected": true
+  },
+  {
+   "item": "c43",
+   "text": "“coração” (saudade) coração-saudade",
+   "unit": "grapheme",
+   "shaped_width_px": 1748.578125,
+   "naive_width_px": 1759.578125,
+   "width_error_px": 11.0,
+   "width_error_pct": 0.629,
+   "shaped_glyphs": 35,
+   "naive_glyphs": 35,
+   "detected": true
+  },
+  {
+   "item": "c44",
+   "text": "lingüiça",
+   "unit": "codepoint",
+   "shaped_width_px": 366.578125,
+   "naive_width_px": 366.578125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": false
+  },
+  {
+   "item": "c44",
+   "text": "lingüiça",
+   "unit": "grapheme",
+   "shaped_width_px": 366.578125,
+   "naive_width_px": 366.578125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": false
+  },
+  {
+   "item": "c45",
+   "text": "Ã",
+   "unit": "codepoint",
+   "shaped_width_px": 63.90625,
+   "naive_width_px": 63.90625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 1,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c45",
+   "text": "Ã",
+   "unit": "grapheme",
+   "shaped_width_px": 63.90625,
+   "naive_width_px": 63.90625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 1,
+   "naive_glyphs": 1,
+   "detected": false
+  },
+  {
+   "item": "c46",
+   "text": "á̃",
+   "unit": "codepoint",
+   "shaped_width_px": 56.09375,
+   "naive_width_px": 56.09375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 3,
+   "detected": true
+  },
+  {
+   "item": "c46",
+   "text": "á̃",
+   "unit": "grapheme",
+   "shaped_width_px": 56.09375,
+   "naive_width_px": 56.09375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": false
+  },
+  {
+   "item": "c47",
+   "text": "fí",
+   "unit": "codepoint",
+   "shaped_width_px": 60.203125,
+   "naive_width_px": 60.203125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 3,
+   "detected": true
+  },
+  {
+   "item": "c47",
+   "text": "fí",
+   "unit": "grapheme",
+   "shaped_width_px": 60.203125,
+   "naive_width_px": 60.203125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": false
+  },
+  {
+   "item": "c00_nfd",
+   "text": "coração",
+   "unit": "codepoint",
+   "shaped_width_px": 368.484375,
+   "naive_width_px": 370.484375,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.543,
+   "shaped_glyphs": 7,
+   "naive_glyphs": 9,
+   "detected": true
+  },
+  {
+   "item": "c00_nfd",
+   "text": "coração",
+   "unit": "grapheme",
+   "shaped_width_px": 368.484375,
+   "naive_width_px": 370.484375,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.543,
+   "shaped_glyphs": 7,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c01_nfd",
+   "text": "manhã",
+   "unit": "codepoint",
+   "shaped_width_px": 329.28125,
+   "naive_width_px": 329.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 6,
+   "detected": true
+  },
+  {
+   "item": "c01_nfd",
+   "text": "manhã",
+   "unit": "grapheme",
+   "shaped_width_px": 329.28125,
+   "naive_width_px": 329.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": false
+  },
+  {
+   "item": "c02_nfd",
+   "text": "açaí",
+   "unit": "codepoint",
+   "shaped_width_px": 185.984375,
+   "naive_width_px": 185.984375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 6,
+   "detected": true
+  },
+  {
+   "item": "c02_nfd",
+   "text": "açaí",
+   "unit": "grapheme",
+   "shaped_width_px": 185.984375,
+   "naive_width_px": 185.984375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c03_nfd",
+   "text": "açúcar",
+   "unit": "codepoint",
+   "shaped_width_px": 311.28125,
+   "naive_width_px": 311.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 8,
+   "detected": true
+  },
+  {
+   "item": "c03_nfd",
+   "text": "açúcar",
+   "unit": "grapheme",
+   "shaped_width_px": 311.28125,
+   "naive_width_px": 311.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c04_nfd",
+   "text": "ônibus",
+   "unit": "codepoint",
+   "shaped_width_px": 319.296875,
+   "naive_width_px": 319.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c04_nfd",
+   "text": "ônibus",
+   "unit": "grapheme",
+   "shaped_width_px": 319.296875,
+   "naive_width_px": 319.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c05_nfd",
+   "text": "avô",
+   "unit": "codepoint",
+   "shaped_width_px": 167.390625,
+   "naive_width_px": 167.390625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 4,
+   "detected": true
+  },
+  {
+   "item": "c05_nfd",
+   "text": "avô",
+   "unit": "grapheme",
+   "shaped_width_px": 167.390625,
+   "naive_width_px": 167.390625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": false
+  },
+  {
+   "item": "c06_nfd",
+   "text": "avó",
+   "unit": "codepoint",
+   "shaped_width_px": 167.390625,
+   "naive_width_px": 167.390625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 4,
+   "detected": true
+  },
+  {
+   "item": "c06_nfd",
+   "text": "avó",
+   "unit": "grapheme",
+   "shaped_width_px": 167.390625,
+   "naive_width_px": 167.390625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 3,
+   "naive_glyphs": 3,
+   "detected": false
+  },
+  {
+   "item": "c07_nfd",
+   "text": "pãozinho",
+   "unit": "codepoint",
+   "shaped_width_px": 433.984375,
+   "naive_width_px": 434.984375,
+   "width_error_px": 1.0,
+   "width_error_pct": 0.23,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 9,
+   "detected": true
+  },
+  {
+   "item": "c07_nfd",
+   "text": "pãozinho",
+   "unit": "grapheme",
+   "shaped_width_px": 433.984375,
+   "naive_width_px": 434.984375,
+   "width_error_px": 1.0,
+   "width_error_pct": 0.23,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": true
+  },
+  {
+   "item": "c08_nfd",
+   "text": "história",
+   "unit": "codepoint",
+   "shaped_width_px": 355.28125,
+   "naive_width_px": 355.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 9,
+   "detected": true
+  },
+  {
+   "item": "c08_nfd",
+   "text": "história",
+   "unit": "grapheme",
+   "shaped_width_px": 355.28125,
+   "naive_width_px": 355.28125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": false
+  },
+  {
+   "item": "c10_nfd",
+   "text": "você",
+   "unit": "codepoint",
+   "shaped_width_px": 215.703125,
+   "naive_width_px": 215.703125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 5,
+   "detected": true
+  },
+  {
+   "item": "c10_nfd",
+   "text": "você",
+   "unit": "grapheme",
+   "shaped_width_px": 215.703125,
+   "naive_width_px": 215.703125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c11_nfd",
+   "text": "também",
+   "unit": "codepoint",
+   "shaped_width_px": 397.09375,
+   "naive_width_px": 397.09375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c11_nfd",
+   "text": "também",
+   "unit": "grapheme",
+   "shaped_width_px": 397.09375,
+   "naive_width_px": 397.09375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c12_nfd",
+   "text": "órfão",
+   "unit": "codepoint",
+   "shaped_width_px": 252.796875,
+   "naive_width_px": 252.796875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c12_nfd",
+   "text": "órfão",
+   "unit": "grapheme",
+   "shaped_width_px": 252.796875,
+   "naive_width_px": 252.796875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 5,
+   "naive_glyphs": 5,
+   "detected": false
+  },
+  {
+   "item": "c13_nfd",
+   "text": "índice",
+   "unit": "codepoint",
+   "shaped_width_px": 279.296875,
+   "naive_width_px": 279.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c13_nfd",
+   "text": "índice",
+   "unit": "grapheme",
+   "shaped_width_px": 279.296875,
+   "naive_width_px": 279.296875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "unit": "codepoint",
+   "shaped_width_px": 864.390625,
+   "naive_width_px": 866.390625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.231,
+   "shaped_glyphs": 15,
+   "naive_glyphs": 28,
+   "detected": true
+  },
+  {
+   "item": "c14_nfd",
+   "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "unit": "grapheme",
+   "shaped_width_px": 864.390625,
+   "naive_width_px": 866.390625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.231,
+   "shaped_glyphs": 15,
+   "naive_glyphs": 15,
+   "detected": true
+  },
+  {
+   "item": "c15_nfd",
+   "text": "meu coração não aguenta",
+   "unit": "codepoint",
+   "shaped_width_px": 1226.359375,
+   "naive_width_px": 1228.359375,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.163,
+   "shaped_glyphs": 23,
+   "naive_glyphs": 26,
+   "detected": true
+  },
+  {
+   "item": "c15_nfd",
+   "text": "meu coração não aguenta",
+   "unit": "grapheme",
+   "shaped_width_px": 1226.359375,
+   "naive_width_px": 1228.359375,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.163,
+   "shaped_glyphs": 23,
+   "naive_glyphs": 23,
+   "detected": true
+  },
+  {
+   "item": "c16_nfd",
+   "text": "a manhã de açúcar e café",
+   "unit": "codepoint",
+   "shaped_width_px": 1195.875,
+   "naive_width_px": 1195.875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 24,
+   "naive_glyphs": 28,
+   "detected": true
+  },
+  {
+   "item": "c16_nfd",
+   "text": "a manhã de açúcar e café",
+   "unit": "grapheme",
+   "shaped_width_px": 1195.875,
+   "naive_width_px": 1195.875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 24,
+   "naive_glyphs": 24,
+   "detected": false
+  },
+  {
+   "item": "c17_nfd",
+   "text": "você também vai voltar",
+   "unit": "codepoint",
+   "shaped_width_px": 1094.0625,
+   "naive_width_px": 1094.0625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 22,
+   "naive_glyphs": 24,
+   "detected": true
+  },
+  {
+   "item": "c17_nfd",
+   "text": "você também vai voltar",
+   "unit": "grapheme",
+   "shaped_width_px": 1094.0625,
+   "naive_width_px": 1094.0625,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 22,
+   "naive_glyphs": 22,
+   "detected": false
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "unit": "codepoint",
+   "shaped_width_px": 3568.296875,
+   "naive_width_px": 3570.296875,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.056,
+   "shaped_glyphs": 71,
+   "naive_glyphs": 80,
+   "detected": true
+  },
+  {
+   "item": "c18_nfd",
+   "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "unit": "grapheme",
+   "shaped_width_px": 3568.296875,
+   "naive_width_px": 3570.296875,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.056,
+   "shaped_glyphs": 71,
+   "naive_glyphs": 71,
+   "detected": true
+  },
+  {
+   "item": "c24_nfd",
+   "text": "Tô",
+   "unit": "codepoint",
+   "shaped_width_px": 109.09375,
+   "naive_width_px": 116.09375,
+   "width_error_px": 7.0,
+   "width_error_pct": 6.416,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 3,
+   "detected": true
+  },
+  {
+   "item": "c24_nfd",
+   "text": "Tô",
+   "unit": "grapheme",
+   "shaped_width_px": 109.09375,
+   "naive_width_px": 116.09375,
+   "width_error_px": 7.0,
+   "width_error_pct": 6.416,
+   "shaped_glyphs": 2,
+   "naive_glyphs": 2,
+   "detected": true
+  },
+  {
+   "item": "c33_nfd",
+   "text": "ofício",
+   "unit": "codepoint",
+   "shaped_width_px": 255.0,
+   "naive_width_px": 255.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c33_nfd",
+   "text": "ofício",
+   "unit": "grapheme",
+   "shaped_width_px": 255.0,
+   "naive_width_px": 255.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": false
+  },
+  {
+   "item": "c34_nfd",
+   "text": "aflição",
+   "unit": "codepoint",
+   "shaped_width_px": 306.6875,
+   "naive_width_px": 306.6875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 9,
+   "detected": true
+  },
+  {
+   "item": "c34_nfd",
+   "text": "aflição",
+   "unit": "grapheme",
+   "shaped_width_px": 306.6875,
+   "naive_width_px": 306.6875,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c38_nfd",
+   "text": "água",
+   "unit": "codepoint",
+   "shaped_width_px": 235.484375,
+   "naive_width_px": 235.484375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 5,
+   "detected": true
+  },
+  {
+   "item": "c38_nfd",
+   "text": "água",
+   "unit": "grapheme",
+   "shaped_width_px": 235.484375,
+   "naive_width_px": 235.484375,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 4,
+   "naive_glyphs": 4,
+   "detected": false
+  },
+  {
+   "item": "c39_nfd",
+   "text": "a e s o ç ã",
+   "unit": "codepoint",
+   "shaped_width_px": 455.0,
+   "naive_width_px": 455.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 11,
+   "naive_glyphs": 13,
+   "detected": true
+  },
+  {
+   "item": "c39_nfd",
+   "text": "a e s o ç ã",
+   "unit": "grapheme",
+   "shaped_width_px": 455.0,
+   "naive_width_px": 455.0,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 11,
+   "naive_glyphs": 11,
+   "detected": false
+  },
+  {
+   "item": "c40_nfd",
+   "text": "d'água",
+   "unit": "codepoint",
+   "shaped_width_px": 315.484375,
+   "naive_width_px": 319.484375,
+   "width_error_px": 4.0,
+   "width_error_pct": 1.268,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 7,
+   "detected": true
+  },
+  {
+   "item": "c40_nfd",
+   "text": "d'água",
+   "unit": "grapheme",
+   "shaped_width_px": 315.484375,
+   "naive_width_px": 319.484375,
+   "width_error_px": 4.0,
+   "width_error_pct": 1.268,
+   "shaped_glyphs": 6,
+   "naive_glyphs": 6,
+   "detected": true
+  },
+  {
+   "item": "c41_nfd",
+   "text": "— coração!",
+   "unit": "codepoint",
+   "shaped_width_px": 521.390625,
+   "naive_width_px": 523.390625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.384,
+   "shaped_glyphs": 10,
+   "naive_glyphs": 12,
+   "detected": true
+  },
+  {
+   "item": "c41_nfd",
+   "text": "— coração!",
+   "unit": "grapheme",
+   "shaped_width_px": 521.390625,
+   "naive_width_px": 523.390625,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.384,
+   "shaped_glyphs": 10,
+   "naive_glyphs": 10,
+   "detected": true
+  },
+  {
+   "item": "c42_nfd",
+   "text": "coração…",
+   "unit": "codepoint",
+   "shaped_width_px": 447.578125,
+   "naive_width_px": 449.578125,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.447,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 10,
+   "detected": true
+  },
+  {
+   "item": "c42_nfd",
+   "text": "coração…",
+   "unit": "grapheme",
+   "shaped_width_px": 447.578125,
+   "naive_width_px": 449.578125,
+   "width_error_px": 2.0,
+   "width_error_pct": 0.447,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": true
+  },
+  {
+   "item": "c43_nfd",
+   "text": "“coração” (saudade) coração-saudade",
+   "unit": "codepoint",
+   "shaped_width_px": 1748.578125,
+   "naive_width_px": 1759.578125,
+   "width_error_px": 11.0,
+   "width_error_pct": 0.629,
+   "shaped_glyphs": 35,
+   "naive_glyphs": 39,
+   "detected": true
+  },
+  {
+   "item": "c43_nfd",
+   "text": "“coração” (saudade) coração-saudade",
+   "unit": "grapheme",
+   "shaped_width_px": 1748.578125,
+   "naive_width_px": 1759.578125,
+   "width_error_px": 11.0,
+   "width_error_pct": 0.629,
+   "shaped_glyphs": 35,
+   "naive_glyphs": 35,
+   "detected": true
+  },
+  {
+   "item": "c44_nfd",
+   "text": "lingüiça",
+   "unit": "codepoint",
+   "shaped_width_px": 366.578125,
+   "naive_width_px": 366.578125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 10,
+   "detected": true
+  },
+  {
+   "item": "c44_nfd",
+   "text": "lingüiça",
+   "unit": "grapheme",
+   "shaped_width_px": 366.578125,
+   "naive_width_px": 366.578125,
+   "width_error_px": 0.0,
+   "width_error_pct": 0.0,
+   "shaped_glyphs": 8,
+   "naive_glyphs": 8,
+   "detected": false
+  }
+ ],
+ "syllables": [
+  {
+   "item": "c00",
+   "text": "coração",
+   "syllables": [
+    {
+     "syllable": "co",
+     "byte_start": 0,
+     "byte_end": 2,
+     "glyphs": [
+      "c",
+      "o"
+     ],
+     "abs_x_px": [
+      0.0,
+      48.0
+     ]
+    },
+    {
+     "syllable": "ra",
+     "byte_start": 2,
+     "byte_end": 4,
+     "glyphs": [
+      "r",
+      "a"
+     ],
+     "abs_x_px": [
+      108.5,
+      147.796875
+     ]
+    },
+    {
+     "syllable": "ção",
+     "byte_start": 4,
+     "byte_end": 9,
+     "glyphs": [
+      "ccedilla",
+      "atilde",
+      "o"
+     ],
+     "abs_x_px": [
+      203.890625,
+      251.890625,
+      307.984375
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c01",
+   "text": "manhã",
+   "syllables": [
+    {
+     "syllable": "ma",
+     "byte_start": 0,
+     "byte_end": 2,
+     "glyphs": [
+      "m",
+      "a"
+     ],
+     "abs_x_px": [
+      0.0,
+      93.5
+     ]
+    },
+    {
+     "syllable": "nhã",
+     "byte_start": 2,
+     "byte_end": 6,
+     "glyphs": [
+      "n",
+      "h",
+      "atilde"
+     ],
+     "abs_x_px": [
+      149.59375,
+      211.390625,
+      273.1875
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c02",
+   "text": "açaí",
+   "syllables": [
+    {
+     "syllable": "a",
+     "byte_start": 0,
+     "byte_end": 1,
+     "glyphs": [
+      "a"
+     ],
+     "abs_x_px": [
+      0.0
+     ]
+    },
+    {
+     "syllable": "ça",
+     "byte_start": 1,
+     "byte_end": 4,
+     "glyphs": [
+      "ccedilla",
+      "a"
+     ],
+     "abs_x_px": [
+      56.09375,
+      104.09375
+     ]
+    },
+    {
+     "syllable": "í",
+     "byte_start": 4,
+     "byte_end": 6,
+     "glyphs": [
+      "iacute"
+     ],
+     "abs_x_px": [
+      160.1875
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c07",
+   "text": "pãozinho",
+   "syllables": [
+    {
+     "syllable": "pão",
+     "byte_start": 0,
+     "byte_end": 4,
+     "glyphs": [
+      "p",
+      "atilde",
+      "o"
+     ],
+     "abs_x_px": [
+      0.0,
+      61.5,
+      117.59375
+     ]
+    },
+    {
+     "syllable": "zi",
+     "byte_start": 4,
+     "byte_end": 6,
+     "glyphs": [
+      "z",
+      "i"
+     ],
+     "abs_x_px": [
+      177.09375,
+      224.09375
+     ]
+    },
+    {
+     "syllable": "nho",
+     "byte_start": 6,
+     "byte_end": 9,
+     "glyphs": [
+      "n",
+      "h",
+      "o"
+     ],
+     "abs_x_px": [
+      249.890625,
+      311.6875,
+      373.484375
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c08",
+   "text": "história",
+   "syllables": [
+    {
+     "syllable": "his",
+     "byte_start": 0,
+     "byte_end": 3,
+     "glyphs": [
+      "h",
+      "i",
+      "s"
+     ],
+     "abs_x_px": [
+      0.0,
+      61.796875,
+      87.59375
+     ]
+    },
+    {
+     "syllable": "tó",
+     "byte_start": 3,
+     "byte_end": 6,
+     "glyphs": [
+      "t",
+      "oacute"
+     ],
+     "abs_x_px": [
+      135.5,
+      171.59375
+     ]
+    },
+    {
+     "syllable": "ria",
+     "byte_start": 6,
+     "byte_end": 9,
+     "glyphs": [
+      "r",
+      "i",
+      "a"
+     ],
+     "abs_x_px": [
+      232.09375,
+      273.390625,
+      299.1875
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c09",
+   "text": "saudade",
+   "syllables": [
+    {
+     "syllable": "sau",
+     "byte_start": 0,
+     "byte_end": 3,
+     "glyphs": [
+      "s",
+      "a",
+      "u"
+     ],
+     "abs_x_px": [
+      0.0,
+      47.90625,
+      104.0
+     ]
+    },
+    {
+     "syllable": "da",
+     "byte_start": 3,
+     "byte_end": 5,
+     "glyphs": [
+      "d",
+      "a"
+     ],
+     "abs_x_px": [
+      165.796875,
+      227.296875
+     ]
+    },
+    {
+     "syllable": "de",
+     "byte_start": 5,
+     "byte_end": 7,
+     "glyphs": [
+      "d",
+      "e"
+     ],
+     "abs_x_px": [
+      283.390625,
+      344.890625
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c25",
+   "text": "AVENIDA",
+   "syllables": [
+    {
+     "syllable": "A",
+     "byte_start": 0,
+     "byte_end": 1,
+     "glyphs": [
+      "A"
+     ],
+     "abs_x_px": [
+      0.0
+     ]
+    },
+    {
+     "syllable": "VE",
+     "byte_start": 1,
+     "byte_end": 3,
+     "glyphs": [
+      "V",
+      "E"
+     ],
+     "abs_x_px": [
+      59.90625,
+      119.90625
+     ]
+    },
+    {
+     "syllable": "NI",
+     "byte_start": 3,
+     "byte_end": 5,
+     "glyphs": [
+      "N",
+      "I"
+     ],
+     "abs_x_px": [
+      175.5,
+      251.5
+     ]
+    },
+    {
+     "syllable": "DA",
+     "byte_start": 5,
+     "byte_end": 7,
+     "glyphs": [
+      "D",
+      "A"
+     ],
+     "abs_x_px": [
+      285.40625,
+      356.40625
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c31",
+   "text": "filho",
+   "syllables": [
+    {
+     "syllable": "fi",
+     "byte_start": 0,
+     "byte_end": 2,
+     "glyphs": [
+      "fi"
+     ],
+     "abs_x_px": [
+      0.0
+     ]
+    },
+    {
+     "syllable": "lho",
+     "byte_start": 2,
+     "byte_end": 5,
+     "glyphs": [
+      "l",
+      "h",
+      "o"
+     ],
+     "abs_x_px": [
+      60.203125,
+      86.0,
+      147.796875
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c32",
+   "text": "flor",
+   "syllables": [
+    {
+     "syllable": "flor",
+     "byte_start": 0,
+     "byte_end": 4,
+     "glyphs": [
+      "fl",
+      "o",
+      "r"
+     ],
+     "abs_x_px": [
+      0.0,
+      60.203125,
+      120.703125
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c33",
+   "text": "ofício",
+   "syllables": [
+    {
+     "syllable": "o",
+     "byte_start": 0,
+     "byte_end": 1,
+     "glyphs": [
+      "o"
+     ],
+     "abs_x_px": [
+      0.0
+     ]
+    },
+    {
+     "syllable": "fí",
+     "byte_start": 1,
+     "byte_end": 4,
+     "glyphs": [
+      "f",
+      "iacute"
+     ],
+     "abs_x_px": [
+      60.5,
+      94.90625
+     ]
+    },
+    {
+     "syllable": "cio",
+     "byte_start": 4,
+     "byte_end": 7,
+     "glyphs": [
+      "c",
+      "i",
+      "o"
+     ],
+     "abs_x_px": [
+      120.703125,
+      168.703125,
+      194.5
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c34",
+   "text": "aflição",
+   "syllables": [
+    {
+     "syllable": "a",
+     "byte_start": 0,
+     "byte_end": 1,
+     "glyphs": [
+      "a"
+     ],
+     "abs_x_px": [
+      0.0
+     ]
+    },
+    {
+     "syllable": "fli",
+     "byte_start": 1,
+     "byte_end": 4,
+     "glyphs": [
+      "fl",
+      "i"
+     ],
+     "abs_x_px": [
+      56.09375,
+      116.296875
+     ]
+    },
+    {
+     "syllable": "ção",
+     "byte_start": 4,
+     "byte_end": 9,
+     "glyphs": [
+      "ccedilla",
+      "atilde",
+      "o"
+     ],
+     "abs_x_px": [
+      142.09375,
+      190.09375,
+      246.1875
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c35",
+   "text": "rua",
+   "syllables": [
+    {
+     "syllable": "ru",
+     "byte_start": 0,
+     "byte_end": 2,
+     "glyphs": [
+      "r",
+      "u"
+     ],
+     "abs_x_px": [
+      0.0,
+      41.296875
+     ]
+    },
+    {
+     "syllable": "a",
+     "byte_start": 2,
+     "byte_end": 3,
+     "glyphs": [
+      "a"
+     ],
+     "abs_x_px": [
+      103.09375
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c36",
+   "text": "chuva",
+   "syllables": [
+    {
+     "syllable": "chu",
+     "byte_start": 0,
+     "byte_end": 3,
+     "glyphs": [
+      "c",
+      "h",
+      "u"
+     ],
+     "abs_x_px": [
+      0.0,
+      48.0,
+      109.796875
+     ]
+    },
+    {
+     "syllable": "va",
+     "byte_start": 3,
+     "byte_end": 5,
+     "glyphs": [
+      "v",
+      "a"
+     ],
+     "abs_x_px": [
+      171.59375,
+      222.390625
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c37",
+   "text": "quero",
+   "syllables": [
+    {
+     "syllable": "que",
+     "byte_start": 0,
+     "byte_end": 3,
+     "glyphs": [
+      "q",
+      "u",
+      "e"
+     ],
+     "abs_x_px": [
+      0.0,
+      61.5,
+      123.296875
+     ]
+    },
+    {
+     "syllable": "ro",
+     "byte_start": 3,
+     "byte_end": 5,
+     "glyphs": [
+      "r",
+      "o"
+     ],
+     "abs_x_px": [
+      179.703125,
+      219.0
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  },
+  {
+   "item": "c38",
+   "text": "água",
+   "syllables": [
+    {
+     "syllable": "á",
+     "byte_start": 0,
+     "byte_end": 2,
+     "glyphs": [
+      "aacute"
+     ],
+     "abs_x_px": [
+      0.0
+     ]
+    },
+    {
+     "syllable": "gua",
+     "byte_start": 2,
+     "byte_end": 5,
+     "glyphs": [
+      "g",
+      "u",
+      "a"
+     ],
+     "abs_x_px": [
+      56.09375,
+      117.59375,
+      179.390625
+     ]
+    }
+   ],
+   "boundary_crosses_indivisible_cluster_bytes": [],
+   "note": "fronteiras alinhadas a clusters"
+  }
+ ]
+}
