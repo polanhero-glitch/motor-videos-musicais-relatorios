@@ -43,3 +43,17 @@ A auditoria será agrupada sobre as vinte referências e a entrega consolidada. 
 - Pesquisa independente C001–C150 somente depois da conclusão e auditoria de M001–M150 de Muse.
 
 **Regra central: 20 por lote, qualidade integral por referência.**
+
+---
+
+## Correção obrigatória de composição do lote — prevalece sobre a distribuição genérica acima
+
+Aplicar o [Redirecionamento Estratégico da Etapa 4](REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md). A composição-alvo M031–M050 é:
+- 2 videoclipes/performance/narrativa musical;
+- 7 lyric videos/tipografia musical;
+- 7 edits musicais autorais;
+- 4 motion design/visualizers/experimentação gráfica musical.
+
+Não aceitar 20 videoclipes tradicionais. O foco deste lote é aprender diretamente a linguagem do produto final. As metas são orientativas, mas qualquer substituição deve ser justificada por qualidade, verificabilidade e lacuna real. As análises devem estudar palavra×voz×música quando houver áudio acessível, montagem vertical, gancho, arco de 10–60 segundos, tipografia integrada à imagem, colagem e princípios técnicos observáveis. Reclassificar M001–M030 por território primário e tags secundárias, sem alterar as análises originais.
+
+A meta global agora é M001–M200, não M001–M150. Depois deste lote, seguir M051–M070, M071–M090, M091–M110, M111–M130, M131–M150, M151–M170, M171–M190 e M191–M200. A pesquisa independente C001–C150 do ChatGPT permanece posterior à auditoria integral de M001–M200.
