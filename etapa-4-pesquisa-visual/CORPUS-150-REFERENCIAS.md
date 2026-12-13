@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M030 aprovadas com ressalvas; M031–M050 completo aguardando auditoria.** Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M030 aprovadas com ressalvas; M031–M050 com aprovação condicionada, correções publicadas e aguardando conferência final.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|

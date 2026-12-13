@@ -2,6 +2,9 @@
 
 Primeira síntese cumulativa da Etapa 4, após a entrega M031–M050. Base: 50 referências ANALISADA_COMPLETA, 150 fichas (Style/Technique/Princípio), sínteses dos Lotes 1–4 e o [mapa de reclassificação M001–M030](../MAPA-RECLASSIFICACAO-M001-M030.md).
 
+> **Nota de correção (auditoria do Lote 4):** M037 e M038 são referências tipográficas adjacentes, não lyric videos convencionais — M037 é tipografia infográfica/diegética sem transcrição da letra cantada e M038 é tipografia musical de frase única. Contam para linguagem tipográfica no território B, sem serem exemplos puros de lyric video.
+
+
 ## Distribuição por território primário
 
 | Território | M001–M030 | M031–M050 | Total M001–M050 | Meta mínima M200 | Falta |
