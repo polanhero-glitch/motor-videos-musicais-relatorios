@@ -1,0 +1,49 @@
+name: Evidencias do Lote 3 da Etapa 4 como Artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa4-lote-03/etapa4_lote03_evidencias.zip"
+  TAMANHO_ZIP_ESPERADO: "16972133"
+  SHA256_ZIP_ESPERADO: "716c9db9370ebb1587dd9d31b0138cba3edddac5dc3467b2ca8e92e827ae8448"
+
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o ZIP e conferir tamanho e SHA-256 exatos
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o etapa4_lote03_evidencias.zip "$URL_ZIP"
+          tamanho="$(stat -c %s etapa4_lote03_evidencias.zip)"
+          if [ "$tamanho" != "$TAMANHO_ZIP_ESPERADO" ]; then
+            echo "::error::Tamanho divergente: $tamanho"
+            exit 1
+          fi
+          echo "$SHA256_ZIP_ESPERADO  etapa4_lote03_evidencias.zip" | sha256sum -c -
+      - name: Extrair e conferir cada evidencia
+        run: |
+          set -euo pipefail
+          unzip -q etapa4_lote03_evidencias.zip
+          cd pacote-evidencias-lote-03
+          test -f README.md && test -f SHA256SUMS.txt
+          for r in M021 M022 M023 M024 M025 M026 M027 M028 M029 M030; do
+            test -d "$r" || { echo "::error::Ausente: $r"; exit 1; }
+            ls "$r"/*.jpg > /dev/null
+          done
+          n="$(find . -name '*.jpg' | wc -l)"
+          echo "$n imagens de evidencia"
+          test "$n" = "40"
+          sha256sum -c SHA256SUMS.txt
+      - name: Publicar evidencias como Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa4-lote-03-evidencias
+          path: pacote-evidencias-lote-03/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
