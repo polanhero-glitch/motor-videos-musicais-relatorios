@@ -1,0 +1,3841 @@
+{
+  "phase": "f2check",
+  "flagset": "F2",
+  "flags": [
+    "--headless",
+    "--no-sandbox",
+    "--disable-setuid-sandbox",
+    "--disable-dev-shm-usage",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--disable-extensions",
+    "--disable-background-networking",
+    "--disable-component-update",
+    "--disable-sync",
+    "--mute-audio",
+    "--hide-scrollbars",
+    "--force-device-scale-factor=1",
+    "--window-size=1080,1920",
+    "--remote-debugging-port=0",
+    "--use-gl=angle",
+    "--use-angle=swiftshader-webgl",
+    "--enable-unsafe-swiftshader",
+    "--user-data-dir=/tmp/exp1-profile-F2-8429-1797143398854"
+  ],
+  "initMs": {
+    "spawnToDevtools": 655.6,
+    "spawnToPageReady": 1182.2
+  },
+  "l0": {
+    "dom": {
+      "draw": {
+        "mode": "dom",
+        "drawMs": 3.2000000001862645
+      },
+      "surface": {
+        "ms": 145.1,
+        "pngBytes": 38071,
+        "pngSha256": "2cf2a4894898154eba7153724492fcafa208dc0b20f82be559930201b60ea4df",
+        "pixelSha256": "aa514e66dfe71af604c82d45cd417188a4107328f01fa44b02fcc3bc58b65b8d",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              127,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              252,
+              252,
+              252
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 1,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1184,
+            "maxY": 1246
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "nosurface": {
+        "ms": 84.6,
+        "pngBytes": 38071,
+        "pngSha256": "2cf2a4894898154eba7153724492fcafa208dc0b20f82be559930201b60ea4df",
+        "pixelSha256": "aa514e66dfe71af604c82d45cd417188a4107328f01fa44b02fcc3bc58b65b8d",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              127,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              252,
+              252,
+              252
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 1,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1184,
+            "maxY": 1246
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "diffSurfaceVsNosurface": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 0,
+        "diffPct": 0,
+        "maxChannelDelta": 0,
+        "meanMaxDelta": 0
+      }
+    },
+    "svg": {
+      "draw": {
+        "mode": "svg",
+        "drawMs": 2.3000000002793968
+      },
+      "surface": {
+        "ms": 74.9,
+        "pngBytes": 38065,
+        "pngSha256": "711807068db104d8e73a2ed271c5786aa87c4e0da29551aec19acb29273e8060",
+        "pixelSha256": "578ba12c1c26e05f0b9c1fc4fa4b6e9db22efa53900f7a576c401de00fb31417",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              127,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              252,
+              252,
+              252
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 1,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1189,
+            "maxY": 1251
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "nosurface": {
+        "ms": 156.2,
+        "pngBytes": 38065,
+        "pngSha256": "711807068db104d8e73a2ed271c5786aa87c4e0da29551aec19acb29273e8060",
+        "pixelSha256": "578ba12c1c26e05f0b9c1fc4fa4b6e9db22efa53900f7a576c401de00fb31417",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              127,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              252,
+              252,
+              252
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 1,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1189,
+            "maxY": 1251
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "diffSurfaceVsNosurface": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 0,
+        "diffPct": 0,
+        "maxChannelDelta": 0,
+        "meanMaxDelta": 0
+      }
+    },
+    "canvas": {
+      "draw": {
+        "mode": "canvas",
+        "drawMs": 28.699999999720603
+      },
+      "surface": {
+        "ms": 81.2,
+        "pngBytes": 33963,
+        "pngSha256": "86e43281c40a8fb153a65f73f4d69efd95523df77f5e56fb4cb6cb652e84a4b5",
+        "pixelSha256": "766c1e790941da4aafe5dc6efb495e3325931d53cd045aa6e087ed96e1bf9aff",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              127,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              252,
+              252,
+              252
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 1,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1189,
+            "maxY": 1251
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "nosurface": {
+        "ms": 73.5,
+        "pngBytes": 33963,
+        "pngSha256": "86e43281c40a8fb153a65f73f4d69efd95523df77f5e56fb4cb6cb652e84a4b5",
+        "pixelSha256": "766c1e790941da4aafe5dc6efb495e3325931d53cd045aa6e087ed96e1bf9aff",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              127,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              252,
+              252,
+              252
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 1,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1189,
+            "maxY": 1251
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "direct": {
+        "captureMs": 20.1,
+        "pngBytes": 121733,
+        "pngSha256": "d2c81161711ed185e9becae91027b76640dfc2a5fc9e27cf366b3c313d5a1c33",
+        "pixelSha256": "766c1e790941da4aafe5dc6efb495e3325931d53cd045aa6e087ed96e1bf9aff",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              127,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              252,
+              252,
+              252
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              127,
+              127
+            ],
+            "maxDelta": 1,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 1,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1189,
+            "maxY": 1251
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "readPixelsSample": [
+        {
+          "x": 90,
+          "y": 100,
+          "rgba": [
+            255,
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "x": 450,
+          "y": 100,
+          "rgba": [
+            0,
+            0,
+            255,
+            255
+          ]
+        },
+        {
+          "x": 90,
+          "y": 1850,
+          "rgba": [
+            255,
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "x": 150,
+          "y": 1850,
+          "rgba": [
+            0,
+            0,
+            0,
+            255
+          ]
+        }
+      ],
+      "diffScreenshotVsDirect": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 0,
+        "diffPct": 0,
+        "maxChannelDelta": 0,
+        "meanMaxDelta": 0
+      },
+      "diffSurfaceVsNosurface": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 0,
+        "diffPct": 0,
+        "maxChannelDelta": 0,
+        "meanMaxDelta": 0
+      }
+    },
+    "webgl": {
+      "draw": {
+        "mode": "webgl",
+        "fboStatus": 36053,
+        "drawMs": 67.09999999962747
+      },
+      "surface": {
+        "ms": 279.9,
+        "pngBytes": 24316,
+        "pngSha256": "c199565450a217db202d7acec1d63add098608a3f8a7348478aaf6ab1ee6314f",
+        "pixelSha256": "97c3050d25b694cf2e491b853c58f4c697ba73219946ee0c51ae9952c058aa25",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              253,
+              253,
+              253
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 0,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1189,
+            "maxY": 1251
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "nosurface": {
+        "ms": 99.2,
+        "pngBytes": 24316,
+        "pngSha256": "c199565450a217db202d7acec1d63add098608a3f8a7348478aaf6ab1ee6314f",
+        "pixelSha256": "97c3050d25b694cf2e491b853c58f4c697ba73219946ee0c51ae9952c058aa25",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              253,
+              253,
+              253
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 0,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1189,
+            "maxY": 1251
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "direct": {
+        "captureMs": 54.7,
+        "pngBytes": 69945,
+        "pngSha256": "192fe143c904dd7c977fc3eb83eb4e5ef15fc78473a828c6ae01d9c05a3072c4",
+        "pixelSha256": "97c3050d25b694cf2e491b853c58f4c697ba73219946ee0c51ae9952c058aa25",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": [
+          {
+            "name": "rect-vermelho",
+            "x": 90,
+            "y": 100,
+            "expected": [
+              255,
+              0,
+              0
+            ],
+            "got": [
+              255,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-verde",
+            "x": 270,
+            "y": 100,
+            "expected": [
+              0,
+              255,
+              0
+            ],
+            "got": [
+              0,
+              255,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-azul",
+            "x": 450,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              255
+            ],
+            "got": [
+              0,
+              0,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-cinza",
+            "x": 630,
+            "y": 100,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-preto",
+            "x": 810,
+            "y": 100,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "rect-branco",
+            "x": 990,
+            "y": 100,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x10",
+            "x": 10,
+            "y": 300,
+            "expected": [
+              2,
+              2,
+              2
+            ],
+            "got": [
+              2,
+              2,
+              2
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x270",
+            "x": 270,
+            "y": 300,
+            "expected": [
+              64,
+              64,
+              64
+            ],
+            "got": [
+              64,
+              64,
+              64
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x540",
+            "x": 540,
+            "y": 300,
+            "expected": [
+              128,
+              128,
+              128
+            ],
+            "got": [
+              128,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x810",
+            "x": 810,
+            "y": 300,
+            "expected": [
+              191,
+              191,
+              191
+            ],
+            "got": [
+              191,
+              191,
+              191
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "gradiente-x1070",
+            "x": 1070,
+            "y": 300,
+            "expected": [
+              253,
+              253,
+              253
+            ],
+            "got": [
+              253,
+              253,
+              253
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "circulo-centro",
+            "x": 270,
+            "y": 600,
+            "expected": [
+              255,
+              128,
+              0
+            ],
+            "got": [
+              255,
+              128,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "fundo",
+            "x": 800,
+            "y": 600,
+            "expected": [
+              221,
+              221,
+              221
+            ],
+            "got": [
+              221,
+              221,
+              221
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-h-1px",
+            "x": 200,
+            "y": 800,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "linha-v-1px",
+            "x": 540,
+            "y": 600,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-branco",
+            "x": 25,
+            "y": 925,
+            "expected": [
+              255,
+              128,
+              128
+            ],
+            "got": [
+              255,
+              128,
+              128
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-branco",
+            "x": 75,
+            "y": 925,
+            "expected": [
+              255,
+              255,
+              255
+            ],
+            "got": [
+              255,
+              255,
+              255
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-alpha-sobre-preto",
+            "x": 625,
+            "y": 925,
+            "expected": [
+              128,
+              0,
+              0
+            ],
+            "got": [
+              128,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          },
+          {
+            "name": "xadrez-vazio-sobre-preto",
+            "x": 675,
+            "y": 925,
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              0,
+              0
+            ],
+            "maxDelta": 0,
+            "within2": true
+          }
+        ],
+        "samplesWithin2": 19,
+        "samplesTotal": 19,
+        "worstDelta": 0,
+        "text": {
+          "darkPixels": 10179,
+          "bbox": {
+            "minX": 64,
+            "maxX": 941,
+            "minY": 1189,
+            "maxY": 1251
+          }
+        },
+        "marker": {
+          "bits": "1001010101101010",
+          "value": 42,
+          "syncOk": true,
+          "parityOk": true,
+          "tailOk": true,
+          "ok": true
+        }
+      },
+      "readPixelsSample": [
+        {
+          "x": 90,
+          "y": 100,
+          "rgba": [
+            255,
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "x": 450,
+          "y": 100,
+          "rgba": [
+            0,
+            0,
+            255,
+            255
+          ]
+        },
+        {
+          "x": 90,
+          "y": 1850,
+          "rgba": [
+            255,
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "x": 150,
+          "y": 1850,
+          "rgba": [
+            0,
+            0,
+            0,
+            255
+          ]
+        }
+      ],
+      "diffScreenshotVsDirect": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 0,
+        "diffPct": 0,
+        "maxChannelDelta": 0,
+        "meanMaxDelta": 0
+      },
+      "diffSurfaceVsNosurface": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 0,
+        "diffPct": 0,
+        "maxChannelDelta": 0,
+        "meanMaxDelta": 0
+      }
+    },
+    "_diffsVsCanvasScreenshot": {
+      "dom": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 32425,
+        "diffPct": 1.56,
+        "maxChannelDelta": 221,
+        "meanMaxDelta": 1.127
+      },
+      "svg": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 18744,
+        "diffPct": 0.9,
+        "maxChannelDelta": 110,
+        "meanMaxDelta": 0.01
+      },
+      "webgl": {
+        "sameSize": true,
+        "pixels": 2073600,
+        "diffPixels": 110039,
+        "diffPct": 5.31,
+        "maxChannelDelta": 167,
+        "meanMaxDelta": 0.08
+      }
+    }
+  },
+  "l0HashVsF0": {
+    "canvas": {
+      "screenshotPixelIdentical": true,
+      "directPixelIdentical": true
+    },
+    "webgl": {
+      "screenshotPixelIdentical": true,
+      "directPixelIdentical": true
+    },
+    "dom": {
+      "screenshotPixelIdentical": true
+    },
+    "svg": {
+      "screenshotPixelIdentical": true
+    }
+  },
+  "seqCanvasL1": {
+    "subset": [
+      {
+        "frame": 0,
+        "pixelHashIdenticalVsF0": true
+      },
+      {
+        "frame": 1,
+        "pixelHashIdenticalVsF0": true
+      },
+      {
+        "frame": 44,
+        "pixelHashIdenticalVsF0": true
+      },
+      {
+        "frame": 45,
+        "pixelHashIdenticalVsF0": true
+      },
+      {
+        "frame": 89,
+        "pixelHashIdenticalVsF0": true
+      }
+    ]
+  },
+  "seqWebglL1": {
+    "subset": [
+      {
+        "frame": 0,
+        "pixelHashIdenticalVsF0": true
+      },
+      {
+        "frame": 1,
+        "pixelHashIdenticalVsF0": true
+      },
+      {
+        "frame": 44,
+        "pixelHashIdenticalVsF0": true
+      },
+      {
+        "frame": 45,
+        "pixelHashIdenticalVsF0": true
+      },
+      {
+        "frame": 89,
+        "pixelHashIdenticalVsF0": true
+      }
+    ]
+  },
+  "monitor": {
+    "label": "F2",
+    "peakChromeTreeRssMiB": 1372.8,
+    "peakChromeTreePssMiB": 500.9,
+    "peakProcs": 12,
+    "minMemAvailableMiB": 395.9,
+    "swapUsedStartMiB": 498.6,
+    "swapUsedPeakMiB": 512,
+    "swapUsedEndMiB": 508.6,
+    "memAvailableEndMiB": 457.4,
+    "samples": 79,
+    "abortReason": null
+  }
+}

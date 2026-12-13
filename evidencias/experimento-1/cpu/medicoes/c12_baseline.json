@@ -1,0 +1,2 @@
+{"baseline_gradients_30f_s":0.929,"baseline_color_30f_s":0.092,
+ "nota":"tempo de parede incl. startup; fonte gradients sozinha ~31ms/frame, color ~3ms/frame. Tempos C12 incluem geracao da fonte."}

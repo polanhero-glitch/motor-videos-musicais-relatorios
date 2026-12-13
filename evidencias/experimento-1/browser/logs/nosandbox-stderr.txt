@@ -1,0 +1,1 @@
+[4260:4260:1213/061125.242037:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:117] Running as root without --no-sandbox is not supported. See https://crbug.com/638180.

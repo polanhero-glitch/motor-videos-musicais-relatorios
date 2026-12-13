@@ -1,0 +1,620 @@
+{
+  "pillow": {
+    "desenho_s": 0.01289457100006075,
+    "png_save_s": 0.13122484899986375,
+    "arquivo": "/home/hatch/workspace/motor-validacao/experimento-1/cpu/pngs/l0_pillow.png",
+    "sha256_png": "80ec24774e22b70801d372804a41ddb454de2c02fd251d8a7f8b4d8169ea3ac2",
+    "sha256_rgb": "1d20fb7a55e5259950df03f2082d5ea89d0954efdf816c4328f7ece22d7deb8a",
+    "amostras": {
+      "vermelho": {
+        "esperado": [
+          255,
+          0,
+          0
+        ],
+        "mediana": [
+          255.0,
+          0.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "verde": {
+        "esperado": [
+          0,
+          255,
+          0
+        ],
+        "mediana": [
+          0.0,
+          255.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "azul": {
+        "esperado": [
+          0,
+          0,
+          255
+        ],
+        "mediana": [
+          0.0,
+          0.0,
+          255.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "cinza128": {
+        "esperado": [
+          128,
+          128,
+          128
+        ],
+        "mediana": [
+          128.0,
+          128.0,
+          128.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "preto": {
+        "esperado": [
+          0,
+          0,
+          0
+        ],
+        "mediana": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "branco": {
+        "esperado": [
+          255,
+          255,
+          255
+        ],
+        "mediana": [
+          255.0,
+          255.0,
+          255.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.0": {
+        "x": 60,
+        "esperado": 0,
+        "mediana": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "erro_max_canal": 1.0
+      },
+      "gradiente_0.25": {
+        "x": 299,
+        "esperado": 64,
+        "mediana": [
+          64.0,
+          64.0,
+          64.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.5": {
+        "x": 539,
+        "esperado": 127,
+        "mediana": [
+          127.0,
+          127.0,
+          127.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.75": {
+        "x": 779,
+        "esperado": 191,
+        "mediana": [
+          191.0,
+          191.0,
+          191.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_1.0": {
+        "x": 1019,
+        "esperado": 255,
+        "mediana": [
+          254.0,
+          254.0,
+          254.0
+        ],
+        "erro_max_canal": 1.0
+      },
+      "circulo_centro": {
+        "esperado": [
+          255,
+          128,
+          0
+        ],
+        "mediana": [
+          255.0,
+          128.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "xadrez_branco_a128": {
+        "esperado_aprox": [
+          255,
+          128,
+          255
+        ],
+        "mediana": [
+          255.0,
+          128.0,
+          255.0
+        ],
+        "erro_max_canal_vs_aprox": 0.0
+      },
+      "xadrez_preto_a128": {
+        "esperado_aprox": [
+          127,
+          0,
+          127
+        ],
+        "mediana": [
+          127.0,
+          0.0,
+          127.0
+        ],
+        "erro_max_canal_vs_aprox": 0.0
+      },
+      "linha_1px_y950_pixels_brancos": 954,
+      "texto_bbox_pixels_claros": 14528,
+      "marcador": {
+        "esperado": 42435,
+        "lido": 42435,
+        "ok": true,
+        "luminancias": [
+          255.0,
+          0.0,
+          255.0,
+          0.0,
+          0.0,
+          255.0,
+          0.0,
+          255.0,
+          255.0,
+          255.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          255.0,
+          255.0
+        ]
+      },
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB"
+    },
+    "rss_pico_mb": 81.62109375
+  },
+  "opencv": {
+    "desenho_s": 0.034198351000213734,
+    "png_save_s": 0.0554737299999033,
+    "arquivo": "/home/hatch/workspace/motor-validacao/experimento-1/cpu/pngs/l0_opencv.png",
+    "sha256_png": "9fdc05fb53c6d2d50a720060ddd6c3315b2c803ebe4590a182fadfba45243d8d",
+    "sha256_rgb": "d71e72e78b50b7e75d88e6442a22b128ab4ffc9c492e2c92dcf8b6c0982db432",
+    "amostras": {
+      "vermelho": {
+        "esperado": [
+          255,
+          0,
+          0
+        ],
+        "mediana": [
+          255.0,
+          0.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "verde": {
+        "esperado": [
+          0,
+          255,
+          0
+        ],
+        "mediana": [
+          0.0,
+          255.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "azul": {
+        "esperado": [
+          0,
+          0,
+          255
+        ],
+        "mediana": [
+          0.0,
+          0.0,
+          255.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "cinza128": {
+        "esperado": [
+          128,
+          128,
+          128
+        ],
+        "mediana": [
+          128.0,
+          128.0,
+          128.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "preto": {
+        "esperado": [
+          0,
+          0,
+          0
+        ],
+        "mediana": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "branco": {
+        "esperado": [
+          255,
+          255,
+          255
+        ],
+        "mediana": [
+          255.0,
+          255.0,
+          255.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.0": {
+        "x": 60,
+        "esperado": 0,
+        "mediana": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "erro_max_canal": 1.0
+      },
+      "gradiente_0.25": {
+        "x": 299,
+        "esperado": 64,
+        "mediana": [
+          64.0,
+          64.0,
+          64.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.5": {
+        "x": 539,
+        "esperado": 127,
+        "mediana": [
+          127.0,
+          127.0,
+          127.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.75": {
+        "x": 779,
+        "esperado": 191,
+        "mediana": [
+          191.0,
+          191.0,
+          191.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_1.0": {
+        "x": 1019,
+        "esperado": 255,
+        "mediana": [
+          254.0,
+          254.0,
+          254.0
+        ],
+        "erro_max_canal": 1.0
+      },
+      "circulo_centro": {
+        "esperado": [
+          255,
+          128,
+          0
+        ],
+        "mediana": [
+          255.0,
+          128.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "xadrez_branco_a128": {
+        "esperado_aprox": [
+          255,
+          128,
+          255
+        ],
+        "mediana": [
+          255.0,
+          128.0,
+          255.0
+        ],
+        "erro_max_canal_vs_aprox": 0.0
+      },
+      "xadrez_preto_a128": {
+        "esperado_aprox": [
+          127,
+          0,
+          127
+        ],
+        "mediana": [
+          127.0,
+          0.0,
+          127.0
+        ],
+        "erro_max_canal_vs_aprox": 0.0
+      },
+      "linha_1px_y950_pixels_brancos": 954,
+      "texto_bbox_pixels_claros": 5101,
+      "marcador": {
+        "esperado": 42435,
+        "lido": 42435,
+        "ok": true,
+        "luminancias": [
+          255.0,
+          0.0,
+          255.0,
+          0.0,
+          0.0,
+          255.0,
+          0.0,
+          255.0,
+          255.0,
+          255.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          255.0,
+          255.0
+        ]
+      },
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB"
+    },
+    "rss_pico_mb": 84.51953125
+  },
+  "ffmpeg": {
+    "arquivo": "/home/hatch/workspace/motor-validacao/experimento-1/cpu/pngs/l0_ffmpeg.png",
+    "sha256_png": "b54efb32df411051033a4d307146fedf06a63bc3c9ffd0883e51c4b3f38f59cb",
+    "sha256_rgb": "92932d8c0f21c76e88307d2e731dd04fa3b37d3c0ec2062dce11fb9d9ab02ad8",
+    "amostras": {
+      "vermelho": {
+        "esperado": [
+          255,
+          0,
+          0
+        ],
+        "mediana": [
+          255.0,
+          0.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "verde": {
+        "esperado": [
+          0,
+          255,
+          0
+        ],
+        "mediana": [
+          0.0,
+          255.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "azul": {
+        "esperado": [
+          0,
+          0,
+          255
+        ],
+        "mediana": [
+          0.0,
+          0.0,
+          255.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "cinza128": {
+        "esperado": [
+          128,
+          128,
+          128
+        ],
+        "mediana": [
+          128.0,
+          128.0,
+          128.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "preto": {
+        "esperado": [
+          0,
+          0,
+          0
+        ],
+        "mediana": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "branco": {
+        "esperado": [
+          255,
+          255,
+          255
+        ],
+        "mediana": [
+          255.0,
+          255.0,
+          255.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.0": {
+        "x": 60,
+        "esperado": 0,
+        "mediana": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "erro_max_canal": 1.0
+      },
+      "gradiente_0.25": {
+        "x": 299,
+        "esperado": 64,
+        "mediana": [
+          64.0,
+          64.0,
+          64.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.5": {
+        "x": 539,
+        "esperado": 127,
+        "mediana": [
+          127.0,
+          127.0,
+          127.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_0.75": {
+        "x": 779,
+        "esperado": 191,
+        "mediana": [
+          191.0,
+          191.0,
+          191.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "gradiente_1.0": {
+        "x": 1019,
+        "esperado": 255,
+        "mediana": [
+          254.0,
+          254.0,
+          254.0
+        ],
+        "erro_max_canal": 1.0
+      },
+      "circulo_centro": {
+        "esperado": [
+          255,
+          128,
+          0
+        ],
+        "mediana": [
+          255.0,
+          128.0,
+          0.0
+        ],
+        "erro_max_canal": 0.0
+      },
+      "xadrez_branco_a128": {
+        "esperado_aprox": [
+          255,
+          128,
+          255
+        ],
+        "mediana": [
+          255.0,
+          128.0,
+          255.0
+        ],
+        "erro_max_canal_vs_aprox": 0.0
+      },
+      "xadrez_preto_a128": {
+        "esperado_aprox": [
+          127,
+          0,
+          127
+        ],
+        "mediana": [
+          127.0,
+          0.0,
+          127.0
+        ],
+        "erro_max_canal_vs_aprox": 0.0
+      },
+      "linha_1px_y950_pixels_brancos": 960,
+      "texto_bbox_pixels_claros": 14560,
+      "marcador": {
+        "esperado": 42435,
+        "lido": 42435,
+        "ok": true,
+        "luminancias": [
+          255.0,
+          0.0,
+          255.0,
+          0.0,
+          0.0,
+          255.0,
+          0.0,
+          255.0,
+          255.0,
+          255.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          255.0,
+          255.0
+        ]
+      },
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB"
+    }
+  }
+}

@@ -1,0 +1,2455 @@
+{
+  "phase": "webgltex",
+  "flagset": "F0",
+  "flags": [
+    "--headless",
+    "--no-sandbox",
+    "--disable-setuid-sandbox",
+    "--disable-dev-shm-usage",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--disable-extensions",
+    "--disable-background-networking",
+    "--disable-component-update",
+    "--disable-sync",
+    "--mute-audio",
+    "--hide-scrollbars",
+    "--force-device-scale-factor=1",
+    "--window-size=1080,1920",
+    "--remote-debugging-port=0",
+    "--user-data-dir=/tmp/exp1-profile-F0-7776-1797143132670"
+  ],
+  "initMs": {
+    "spawnToDevtools": 365.8,
+    "spawnToPageReady": 1059.5
+  },
+  "seqWebglTexL1": {
+    "summary": {
+      "mode": "webgltex",
+      "level": 1,
+      "framesRequested": 90,
+      "framesDone": 90,
+      "warmupMs": 637.4,
+      "markerOkCount": 90,
+      "blackFrames": 0,
+      "distinctPixelHashes": 90,
+      "drawMs": {
+        "n": 89,
+        "min": 0.1,
+        "median": 0.2,
+        "p95": 0.8,
+        "max": 2.8,
+        "mean": 0.33,
+        "sum": 29.1
+      },
+      "captureMs": {
+        "n": 89,
+        "min": 108.1,
+        "median": 157.5,
+        "p95": 209.7,
+        "max": 230,
+        "mean": 160.61,
+        "sum": 14294.4
+      },
+      "transferMs": {
+        "n": 89,
+        "min": 37.32,
+        "median": 55.06,
+        "p95": 76.3,
+        "max": 131.81,
+        "mean": 54.94,
+        "sum": 4889.38
+      },
+      "evalTotalMs": {
+        "n": 89,
+        "min": 171.51,
+        "median": 215.89,
+        "p95": 269.99,
+        "max": 299.61,
+        "mean": 215.88,
+        "sum": 19212.88
+      },
+      "decodeMs": {
+        "n": 89,
+        "min": 47.56,
+        "median": 58.06,
+        "p95": 90.65,
+        "max": 104.71,
+        "mean": 62.69,
+        "sum": 5579.29
+      },
+      "pngBytes": {
+        "n": 90,
+        "min": 425668,
+        "median": 433642,
+        "p95": 441258,
+        "max": 443265,
+        "mean": 433793,
+        "sum": 39041403
+      }
+    },
+    "rows": [
+      {
+        "frame": 0,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 188.1,
+        "transferMs": 61.41,
+        "evalTotalMs": 249.71,
+        "decodeMs": 86.46,
+        "pngBytes": 435524,
+        "pngSha256": "9c25cc6ca00f89dd48ae248817d2f984255528ff2d09362c382fc0cd60677a33",
+        "pixelSha256": "ff4be47270ff13a597d218200ec6ce6364392d5e9be2bc35945fc634673b05dc",
+        "markerValue": 0,
+        "markerOk": true,
+        "meanLuminance": 86.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 1,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 143.4,
+        "transferMs": 90.13,
+        "evalTotalMs": 233.73,
+        "decodeMs": 95.84,
+        "pngBytes": 436032,
+        "pngSha256": "53bb0c9d6d96be259a15cfae7b2bfcb553ebcd2163a25555370e5493197c5d6a",
+        "pixelSha256": "41a7f25a64be62ff03584ab799f9175620f4e775b90329748cc7467a46a235bb",
+        "markerValue": 1,
+        "markerOk": true,
+        "meanLuminance": 87.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 2,
+        "word": "CHOVE",
+        "drawMs": 0.4,
+        "captureMs": 212.7,
+        "transferMs": 64.38,
+        "evalTotalMs": 277.48,
+        "decodeMs": 73.22,
+        "pngBytes": 435780,
+        "pngSha256": "80e74738ac586f768a7269f8d84af8d8682b6f5b4864faef77e7ee401b67174d",
+        "pixelSha256": "7a647ad045132bfaa6ac6bae1c33f1bd8eef2bc3abd8942252f1ce003d794540",
+        "markerValue": 2,
+        "markerOk": true,
+        "meanLuminance": 87.9,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 3,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 185.9,
+        "transferMs": 39.66,
+        "evalTotalMs": 225.86,
+        "decodeMs": 58.78,
+        "pngBytes": 435268,
+        "pngSha256": "12c97ddbb8f6b955b7dd95e598069ce4d667f4f15612ef1b533ce0e14e269ae9",
+        "pixelSha256": "512211dc9caa2ece6a4059eff6269c0c54ee7def1ba67f6545a91a179a6d5fdb",
+        "markerValue": 3,
+        "markerOk": true,
+        "meanLuminance": 87.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 4,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 144,
+        "transferMs": 56.57,
+        "evalTotalMs": 200.87,
+        "decodeMs": 57.84,
+        "pngBytes": 435485,
+        "pngSha256": "28e7f8142d10ac863cfff692b21fab2777f16fbe6455137fc687b114f29e40e6",
+        "pixelSha256": "b26c128a6b5ef83e9bcf1569e139b9ec0449386b119fc7c7a6f7eb835ec93fe6",
+        "markerValue": 4,
+        "markerOk": true,
+        "meanLuminance": 87.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 5,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 153.5,
+        "transferMs": 38.3,
+        "evalTotalMs": 192.1,
+        "decodeMs": 52.66,
+        "pngBytes": 434591,
+        "pngSha256": "f9c479b5fc3129c5496436c057f51d37e66ceec4ed12a50d1cb9325adb696848",
+        "pixelSha256": "72aa38e220b8c7d2e9441d42539dbf1d041acef5f4483b2934319771fe1fc233",
+        "markerValue": 5,
+        "markerOk": true,
+        "meanLuminance": 87.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 6,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 150.2,
+        "transferMs": 70.64,
+        "evalTotalMs": 221.04,
+        "decodeMs": 81.2,
+        "pngBytes": 433962,
+        "pngSha256": "6bea61c46656e7ce5364b2940600e0aa53dcef9b6bc9ca570b5a0aeed10b3ed0",
+        "pixelSha256": "7bfe5a26cdf30d83a3bd39d60884570f34fd7bbfb06ce6de83e90b2a706d79fc",
+        "markerValue": 6,
+        "markerOk": true,
+        "meanLuminance": 87.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 7,
+        "word": "CHOVE",
+        "drawMs": 0.4,
+        "captureMs": 184.6,
+        "transferMs": 54.29,
+        "evalTotalMs": 239.29,
+        "decodeMs": 58.76,
+        "pngBytes": 433713,
+        "pngSha256": "b760bd20033e4f06a47a917e43f1ceb24eb82dac9c72b6101f429dc080afda31",
+        "pixelSha256": "c08c885fc488dc8278a165e7bf69949af6781dc6677320f64781329ffde3527c",
+        "markerValue": 7,
+        "markerOk": true,
+        "meanLuminance": 88.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 8,
+        "word": "CHOVE",
+        "drawMs": 0.5,
+        "captureMs": 174.8,
+        "transferMs": 58.06,
+        "evalTotalMs": 233.36,
+        "decodeMs": 57,
+        "pngBytes": 433642,
+        "pngSha256": "c1b1c5934c2386bcb76e7e47a5b361c5d33720ecf245f7869e147cf5392baf69",
+        "pixelSha256": "54e847f0563a8e2e7212574f08717d4d785081e86213f3bf8062d52843f154f9",
+        "markerValue": 8,
+        "markerOk": true,
+        "meanLuminance": 88,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 9,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 150.4,
+        "transferMs": 38.59,
+        "evalTotalMs": 189.29,
+        "decodeMs": 52.16,
+        "pngBytes": 433226,
+        "pngSha256": "5da2ac7645216842174186f397d89dc2d335b2bcbb32321413a97a3cbddee739",
+        "pixelSha256": "6d709c03ec78a683bd78363db7a39a2bccf522b8dea3a72726c16ae1fd9762b8",
+        "markerValue": 9,
+        "markerOk": true,
+        "meanLuminance": 88.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 10,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 133.1,
+        "transferMs": 62.77,
+        "evalTotalMs": 196.07,
+        "decodeMs": 59.57,
+        "pngBytes": 433922,
+        "pngSha256": "e1610d34dfc5c04f3003ffd04fdf9a5e39d62996aa3f68dc11ab63931f34151d",
+        "pixelSha256": "973a1e5e72cc121a538f78ffd0832e7348b6fe5a73d41dd839557f1cdd8211ac",
+        "markerValue": 10,
+        "markerOk": true,
+        "meanLuminance": 88.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 11,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 148.9,
+        "transferMs": 40.9,
+        "evalTotalMs": 190,
+        "decodeMs": 75,
+        "pngBytes": 433044,
+        "pngSha256": "397531d8986803b7a9bf9357085272c9292ffac7682c0a57d78216729493edb7",
+        "pixelSha256": "1054359d3279ae5ae944a8ef52b5cdffc6e78226e4c5df8c0aa14a6211ac5274",
+        "markerValue": 11,
+        "markerOk": true,
+        "meanLuminance": 89.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 12,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 144.3,
+        "transferMs": 38.88,
+        "evalTotalMs": 183.48,
+        "decodeMs": 48.78,
+        "pngBytes": 432112,
+        "pngSha256": "4f1b98a8f7c8c063ebd1e0e76c0be687fcb5443e828feb8e6dd95210b203768c",
+        "pixelSha256": "1a4790f39e55c6f77501594b9c0f4468a594786a2ad15d360ffa5964ebc038b9",
+        "markerValue": 12,
+        "markerOk": true,
+        "meanLuminance": 87.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 13,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 149.4,
+        "transferMs": 41.47,
+        "evalTotalMs": 191.07,
+        "decodeMs": 49.61,
+        "pngBytes": 432739,
+        "pngSha256": "922bd65f154dacbd10aab6172b6c4cf50a8b4e75c480bd34182f2ca7caef164f",
+        "pixelSha256": "83a01109ff1c440cd2e50e79992fa8e4534b8923c5475190cbca22aa6b40378a",
+        "markerValue": 13,
+        "markerOk": true,
+        "meanLuminance": 88.9,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 14,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 167.5,
+        "transferMs": 58.01,
+        "evalTotalMs": 225.81,
+        "decodeMs": 63.16,
+        "pngBytes": 431059,
+        "pngSha256": "611d033a4d2c17652e2bd94c69f8009e06786d308bfea21bc94acf3f04f05554",
+        "pixelSha256": "2ed095737c8e87a5b409082ae1e78665e62d78f661a957ea7089c01be8e4e17e",
+        "markerValue": 14,
+        "markerOk": true,
+        "meanLuminance": 89,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 15,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 108.9,
+        "transferMs": 71.69,
+        "evalTotalMs": 180.79,
+        "decodeMs": 52.71,
+        "pngBytes": 430958,
+        "pngSha256": "5ff98ce6293f774533d7e59ef4695a673a1820975fb5c6d39944c656bdf16c0e",
+        "pixelSha256": "475d6ea5fbf029961019a3d8da1bbcd146e8146af35c81f2605a53d54efa38f4",
+        "markerValue": 15,
+        "markerOk": true,
+        "meanLuminance": 89,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 16,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 147.2,
+        "transferMs": 37.79,
+        "evalTotalMs": 185.19,
+        "decodeMs": 82.04,
+        "pngBytes": 431136,
+        "pngSha256": "cc3b32c2aafcf9d7661765b8e0907cf9e2a85946216ef8eb828cb20426510749",
+        "pixelSha256": "88e8fd8f45326d39d8af2d180c1436e6fd647236878c61b41fa778b6a2033bfb",
+        "markerValue": 16,
+        "markerOk": true,
+        "meanLuminance": 88.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 17,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 160.4,
+        "transferMs": 37.82,
+        "evalTotalMs": 198.52,
+        "decodeMs": 47.59,
+        "pngBytes": 432159,
+        "pngSha256": "d38657370d54cce41b8af20bbdd726e0bb585b39ec66bc2792b51ce6a0bb1d37",
+        "pixelSha256": "9ff771ad6a5a03ed4693dbc0501312f02dfa51fafc1a83c6980158bf0d7aaa17",
+        "markerValue": 17,
+        "markerOk": true,
+        "meanLuminance": 88.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 18,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 138.1,
+        "transferMs": 55.06,
+        "evalTotalMs": 193.46,
+        "decodeMs": 47.56,
+        "pngBytes": 430929,
+        "pngSha256": "774e23fe631f68ac9240d6230989a4996f212bdd3fe03cdfb310979dc9dd5afd",
+        "pixelSha256": "192d98ace1149d597825210d19dd4c3d5fb57510e482fbe5d57da93c67d78548",
+        "markerValue": 18,
+        "markerOk": true,
+        "meanLuminance": 88,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 19,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 165.6,
+        "transferMs": 61.37,
+        "evalTotalMs": 227.17,
+        "decodeMs": 72.65,
+        "pngBytes": 430921,
+        "pngSha256": "cb67200d1d9c0520a245085335ea74565eb77b6f3ad3dd0b0fbf0a52c1fc426b",
+        "pixelSha256": "371a90240cd1a98e8551de8af14afd0912516eb8ca6f5385d9275a79ffe1b507",
+        "markerValue": 19,
+        "markerOk": true,
+        "meanLuminance": 89.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 20,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 178.8,
+        "transferMs": 60.68,
+        "evalTotalMs": 239.68,
+        "decodeMs": 51.09,
+        "pngBytes": 430268,
+        "pngSha256": "d999bb05ff99a67724473c1f11c73cd539ae4f3057f63d98cb8abd2472d70d48",
+        "pixelSha256": "ad7944bcfad4028362f35768fa9c889c7816ddc9cfc9d0fdcfea02d2a3d30afd",
+        "markerValue": 20,
+        "markerOk": true,
+        "meanLuminance": 88,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 21,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 167.8,
+        "transferMs": 65.93,
+        "evalTotalMs": 234.03,
+        "decodeMs": 99.85,
+        "pngBytes": 430637,
+        "pngSha256": "530580e81913007dee8189ee7e0ef5ea62ffa7a17a3169a4e0eda121d3f31a7d",
+        "pixelSha256": "dc0795670bf2e356dbafe4fbfd53755c5e1de70470ee30634c3f69abae2587b1",
+        "markerValue": 21,
+        "markerOk": true,
+        "meanLuminance": 89.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 22,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 126,
+        "transferMs": 53.39,
+        "evalTotalMs": 179.59,
+        "decodeMs": 104.71,
+        "pngBytes": 431392,
+        "pngSha256": "192ca6c22fd55e5cdb259dc3b83149654ded02f2b6b211bc0610745e34774303",
+        "pixelSha256": "600f1e2b7e7756aa9605deddecdac5db810f56a7e3a4b769b7d9477e061db554",
+        "markerValue": 22,
+        "markerOk": true,
+        "meanLuminance": 89.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 23,
+        "word": "CHUVA",
+        "drawMs": 2.4,
+        "captureMs": 131.1,
+        "transferMs": 57.67,
+        "evalTotalMs": 191.17,
+        "decodeMs": 56.9,
+        "pngBytes": 430264,
+        "pngSha256": "f50f67e02601464ef629d426d7f32f41ee21677e5afb3d4545dceeaa0f6c1349",
+        "pixelSha256": "79ce6eaee6870f73846e1b0e7887149e590215e333e3fadfa2114019d17ed7c2",
+        "markerValue": 23,
+        "markerOk": true,
+        "meanLuminance": 88.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 24,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 155,
+        "transferMs": 37.9,
+        "evalTotalMs": 193.1,
+        "decodeMs": 56.82,
+        "pngBytes": 428253,
+        "pngSha256": "5a4d08720aec42cab8e935635af8c531c1fee439bbb5684381258bbd78fed40f",
+        "pixelSha256": "725080cbcf68f995e2591e0950b56b79ae9654a08e907888035af492d9883ab7",
+        "markerValue": 24,
+        "markerOk": true,
+        "meanLuminance": 88,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 25,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 118.3,
+        "transferMs": 60.82,
+        "evalTotalMs": 179.32,
+        "decodeMs": 67.72,
+        "pngBytes": 428553,
+        "pngSha256": "682276fa6eaf706f6b005c326316e5c0fbab1a6118b1701a2003c7ceca6a6068",
+        "pixelSha256": "86af59eecf4ee135324610e657c422d7fb943f2a74ea56b86ea2fc3e6b2d83d5",
+        "markerValue": 25,
+        "markerOk": true,
+        "meanLuminance": 89.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 26,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 149.8,
+        "transferMs": 38.77,
+        "evalTotalMs": 188.77,
+        "decodeMs": 60.02,
+        "pngBytes": 429007,
+        "pngSha256": "58b7c8b7164e730ac72b8f8b82f573c1afc40baa2dfa91a8cc31300241d2db93",
+        "pixelSha256": "bb74491e5b680197b9ae94c6fad9b484c17b117fec0cb7f24d92ce36d70c2506",
+        "markerValue": 26,
+        "markerOk": true,
+        "meanLuminance": 89.4,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 27,
+        "word": "CHUVA",
+        "drawMs": 0.1,
+        "captureMs": 174.7,
+        "transferMs": 49.59,
+        "evalTotalMs": 224.39,
+        "decodeMs": 57.27,
+        "pngBytes": 429546,
+        "pngSha256": "f2e8fe6382059ade3ccc290193c37b3aa9c9a4a54b25193861689a193e71a657",
+        "pixelSha256": "30cd0287b2cca69afcdd76822d455002b3c5ce0020e760da15d23f81e3097144",
+        "markerValue": 27,
+        "markerOk": true,
+        "meanLuminance": 89.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 28,
+        "word": "CHUVA",
+        "drawMs": 0.3,
+        "captureMs": 151.9,
+        "transferMs": 41.47,
+        "evalTotalMs": 193.67,
+        "decodeMs": 67.65,
+        "pngBytes": 428910,
+        "pngSha256": "b8f391f173f99d223359a951fbb20f2736cbd3f915357b6a810130084b0913ee",
+        "pixelSha256": "3b4cbcf1dc62c8d0882645f8138013c83d77a4c9963fa17ed3708639ebda1dcb",
+        "markerValue": 28,
+        "markerOk": true,
+        "meanLuminance": 88.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 29,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 135.7,
+        "transferMs": 72.29,
+        "evalTotalMs": 208.19,
+        "decodeMs": 56.6,
+        "pngBytes": 428922,
+        "pngSha256": "3e951fd1e291b7c24551673cffe35e97ddaa83c4236cc0e6c0f7bfd24e046b43",
+        "pixelSha256": "aa458e1f4aed9570e3bca17d5e43a4ea3e98ff7e2a77a89ec41c97a81a9d307e",
+        "markerValue": 29,
+        "markerOk": true,
+        "meanLuminance": 89,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 30,
+        "word": "CHUVA",
+        "drawMs": 0.3,
+        "captureMs": 165.5,
+        "transferMs": 61.68,
+        "evalTotalMs": 227.48,
+        "decodeMs": 57.05,
+        "pngBytes": 429381,
+        "pngSha256": "9b0a25d9157315fe3d3a7eefb78f6f8ff7f18eac9356cb6a05f4c2716f6516d9",
+        "pixelSha256": "931cdec9c709edcf2a4ccaa6e1964cc651e117ee5e1bd225c2d5af275bd8dd3e",
+        "markerValue": 30,
+        "markerOk": true,
+        "meanLuminance": 89,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 31,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 161.9,
+        "transferMs": 59.81,
+        "evalTotalMs": 221.91,
+        "decodeMs": 90.65,
+        "pngBytes": 429082,
+        "pngSha256": "8d72069b9158f187a10dab53c12749751ed070683cc003ed4728a085485b57f3",
+        "pixelSha256": "678257e5e10baffc94523ddfbc00a0551a15f91442dc6498e1bc609dea8164db",
+        "markerValue": 31,
+        "markerOk": true,
+        "meanLuminance": 90.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 32,
+        "word": "CHUVA",
+        "drawMs": 0.3,
+        "captureMs": 144.7,
+        "transferMs": 76.3,
+        "evalTotalMs": 221.3,
+        "decodeMs": 56.84,
+        "pngBytes": 429572,
+        "pngSha256": "5b489df3521e60420ff1a9f93d001d854c9a9f1e9ef0e7b157ab265573c2b084",
+        "pixelSha256": "f2643aa23e21507b32f9192c2a51c04b167567365f68a45f4c4eac6f5e0eaa33",
+        "markerValue": 32,
+        "markerOk": true,
+        "meanLuminance": 87.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 33,
+        "word": "CHUVA",
+        "drawMs": 0.1,
+        "captureMs": 146.3,
+        "transferMs": 40.85,
+        "evalTotalMs": 187.25,
+        "decodeMs": 63.93,
+        "pngBytes": 429566,
+        "pngSha256": "c138ee63826b968f5e88495e17663e13bf0c30367e3c6aa8a1bba37d00ba9d3c",
+        "pixelSha256": "731c88b31ce3377dde08d8b0ac6dac99f9676b08580d20351655946b24bc5f36",
+        "markerValue": 33,
+        "markerOk": true,
+        "meanLuminance": 88,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 34,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 137.8,
+        "transferMs": 39.26,
+        "evalTotalMs": 177.26,
+        "decodeMs": 66.63,
+        "pngBytes": 429863,
+        "pngSha256": "41e2c3c30becb4838999b43b9f3b1c5a937fcf9247ec8d88f8095ba839732b5c",
+        "pixelSha256": "5bb42d1cbc87fd3170306a3e78ec907b7e6e8a6a1c4f018344f5aaf32f3375fe",
+        "markerValue": 34,
+        "markerOk": true,
+        "meanLuminance": 87.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 35,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 134.2,
+        "transferMs": 49.06,
+        "evalTotalMs": 183.46,
+        "decodeMs": 56.95,
+        "pngBytes": 428971,
+        "pngSha256": "ce7806ec5f1394e527d9a59865749aa76faf0ee87e3fa89d5f34747c64bbdc65",
+        "pixelSha256": "bda5447ab2ad23b57d3e4518d69994171cbd799f333cd7ed1e8917a933f471f7",
+        "markerValue": 35,
+        "markerOk": true,
+        "meanLuminance": 89,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 36,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 134,
+        "transferMs": 39.13,
+        "evalTotalMs": 173.33,
+        "decodeMs": 56.77,
+        "pngBytes": 429244,
+        "pngSha256": "293b38fc3c1397681da9bc62e2998b60930616c124e31bed6226fbb5a0952a31",
+        "pixelSha256": "e58bd7a55e9d0cda63222c148014e4cd50bea7a9460430804c88548297c66354",
+        "markerValue": 36,
+        "markerOk": true,
+        "meanLuminance": 86.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 37,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 144.6,
+        "transferMs": 38.73,
+        "evalTotalMs": 183.53,
+        "decodeMs": 65.54,
+        "pngBytes": 429089,
+        "pngSha256": "bd29383b050cf2154c2246248aa4c44039daaaa21ba35c8ccf9902b9560caf5b",
+        "pixelSha256": "197ce68e1066a168bbc0f232e85a57ee84ff174deb4b692900dfc98cb9a4a082",
+        "markerValue": 37,
+        "markerOk": true,
+        "meanLuminance": 87.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 38,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 175,
+        "transferMs": 48.3,
+        "evalTotalMs": 223.5,
+        "decodeMs": 57.38,
+        "pngBytes": 428880,
+        "pngSha256": "534f6b97093bc017fc8e32a29eceaac5d4edf1975d86ea8cc37f09bf8215d96c",
+        "pixelSha256": "7146b285555fbcb82ac7f2e88313ef838b6c279e23c5d5deb42f35d99de63a15",
+        "markerValue": 38,
+        "markerOk": true,
+        "meanLuminance": 88.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 39,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 108.1,
+        "transferMs": 70.42,
+        "evalTotalMs": 178.72,
+        "decodeMs": 56.99,
+        "pngBytes": 426806,
+        "pngSha256": "39c627da79d1b274f659866753758ee14d0a7e7bf29d17a4248d2f13bdbdd0b4",
+        "pixelSha256": "51f0f406ffd4aa28f5305d3a4f068a69e7dcd64c804660b1a901bcb2edc48fce",
+        "markerValue": 39,
+        "markerOk": true,
+        "meanLuminance": 88.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 40,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 167.7,
+        "transferMs": 65.22,
+        "evalTotalMs": 233.12,
+        "decodeMs": 59.31,
+        "pngBytes": 427415,
+        "pngSha256": "6c381080d465da6aa5a57e5c6981c3c26104bafe8eadb9f2dc4e642dbc12d42b",
+        "pixelSha256": "6a2adcdb59d331c99f989e746813b5234245529a1d443be9b2e3c65d318eca6e",
+        "markerValue": 40,
+        "markerOk": true,
+        "meanLuminance": 88,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 41,
+        "word": "CHUVA",
+        "drawMs": 0.1,
+        "captureMs": 145.4,
+        "transferMs": 37.8,
+        "evalTotalMs": 183.3,
+        "decodeMs": 61.64,
+        "pngBytes": 427185,
+        "pngSha256": "d7cfeaaf6b1691a22f093f28eb61f5168b5ea31ff861bdc6dd7d8bd77f94a43e",
+        "pixelSha256": "0513a6ae6980ac4d2e29eb333d9666c7b411b4ccf19019254ee7a67438effbc8",
+        "markerValue": 41,
+        "markerOk": true,
+        "meanLuminance": 89.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 42,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 147.7,
+        "transferMs": 37.32,
+        "evalTotalMs": 185.22,
+        "decodeMs": 57.15,
+        "pngBytes": 425668,
+        "pngSha256": "feb7497a0b17f07b5df32e54eadbe9687b1375f2714ae6c810a51048f2462e74",
+        "pixelSha256": "b00b4144f9043210a7aa9139fab47ce370a6591cb07669de7008c34486183b18",
+        "markerValue": 42,
+        "markerOk": true,
+        "meanLuminance": 89.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 43,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 153.8,
+        "transferMs": 71.42,
+        "evalTotalMs": 225.42,
+        "decodeMs": 62.69,
+        "pngBytes": 426263,
+        "pngSha256": "eeadd37c1e8c64e8f2cad78a593c9800266b3d7ed2b43611438e6f1f871c9afc",
+        "pixelSha256": "0d10c179888be097873d7cc196fd255884d40cb56a8f00ad06fe129f693f2603",
+        "markerValue": 43,
+        "markerOk": true,
+        "meanLuminance": 89.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 44,
+        "word": "CHUVA",
+        "drawMs": 0.3,
+        "captureMs": 230,
+        "transferMs": 39.69,
+        "evalTotalMs": 269.99,
+        "decodeMs": 57.73,
+        "pngBytes": 426797,
+        "pngSha256": "f86d0a909b75a2978c068a846f4d29403c69d6c4cd281197f507db2bb3763b1b",
+        "pixelSha256": "aa4675c3e745a6acf045595b7dfc48495b4f279da8873a0d0eb1da64c2a59c1b",
+        "markerValue": 44,
+        "markerOk": true,
+        "meanLuminance": 88.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 45,
+        "word": "CORAÇÃO",
+        "drawMs": 2.8,
+        "captureMs": 209.7,
+        "transferMs": 70.46,
+        "evalTotalMs": 282.96,
+        "decodeMs": 57.49,
+        "pngBytes": 435563,
+        "pngSha256": "0822d62789f7d3790c37aba0e9830be7c4b3ad302ef68a677a369b41e015766e",
+        "pixelSha256": "091b83f0ef4df95270f7958026e6e4dcf762493c3c3039dd7db1cd0466f87000",
+        "markerValue": 45,
+        "markerOk": true,
+        "meanLuminance": 88.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 46,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 163,
+        "transferMs": 69.9,
+        "evalTotalMs": 233.1,
+        "decodeMs": 66.31,
+        "pngBytes": 434993,
+        "pngSha256": "5f12464354c80f11b2d32ea03e8ba8dc706751c9cf8e195eb995222f4e4192cf",
+        "pixelSha256": "b2121095e2e6c85c340b671f6f9d0ca93f19c77ef4820397c81a6a41ea3b2bb9",
+        "markerValue": 46,
+        "markerOk": true,
+        "meanLuminance": 88.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 47,
+        "word": "CORAÇÃO",
+        "drawMs": 0.3,
+        "captureMs": 199.2,
+        "transferMs": 44.43,
+        "evalTotalMs": 243.93,
+        "decodeMs": 57.07,
+        "pngBytes": 435918,
+        "pngSha256": "80d7b2a055f7927671fe600334d9a0582d1942b54c6613b44a0686998941dca4",
+        "pixelSha256": "4d07e4c72c910a8597fa03cd11f53bbf3b78046af5093610f74b68fddff31249",
+        "markerValue": 47,
+        "markerOk": true,
+        "meanLuminance": 90.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 48,
+        "word": "CORAÇÃO",
+        "drawMs": 0.3,
+        "captureMs": 219,
+        "transferMs": 41.13,
+        "evalTotalMs": 260.43,
+        "decodeMs": 57.23,
+        "pngBytes": 436109,
+        "pngSha256": "e4ab8275312e6936520e7dbe4fb36e9e49d438c81ac198f377427f2d31b97810",
+        "pixelSha256": "4467e007f2f3b314579fef4d5d013b03d9e03e1f85255fb1314388b25c719053",
+        "markerValue": 48,
+        "markerOk": true,
+        "meanLuminance": 88.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 49,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 205.6,
+        "transferMs": 64.67,
+        "evalTotalMs": 270.47,
+        "decodeMs": 69.98,
+        "pngBytes": 435652,
+        "pngSha256": "18cc3f3f7cec871d0e1f418c975571cd0da831b5084850baba5f6b7da702bd0f",
+        "pixelSha256": "22fccbf2200bd61708e71d4ef46adfcd07da427ad492a3598a448ee14d474b1a",
+        "markerValue": 49,
+        "markerOk": true,
+        "meanLuminance": 89.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 50,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 163.6,
+        "transferMs": 66.26,
+        "evalTotalMs": 230.06,
+        "decodeMs": 57.26,
+        "pngBytes": 436731,
+        "pngSha256": "fec4b33ed86a26b5285c215b024bffd706e4e5296898cbdfcaa01cde07a795de",
+        "pixelSha256": "fe0c2ac9ba87d9cf4c4dc15ad3170695f6ab2e102052609136bb447fcc4e2bf5",
+        "markerValue": 50,
+        "markerOk": true,
+        "meanLuminance": 89.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 51,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 167.8,
+        "transferMs": 65.28,
+        "evalTotalMs": 233.28,
+        "decodeMs": 57.37,
+        "pngBytes": 438644,
+        "pngSha256": "99fe93f4c0144f99a84328be676d08a7e5bfe09bee86b3c16cde2720594482f4",
+        "pixelSha256": "d819e0afb01dc53bc92f812073b549187606799ae22f5261ce877393a4fc647a",
+        "markerValue": 51,
+        "markerOk": true,
+        "meanLuminance": 89.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 52,
+        "word": "CORAÇÃO",
+        "drawMs": 0.3,
+        "captureMs": 157.5,
+        "transferMs": 68.51,
+        "evalTotalMs": 226.31,
+        "decodeMs": 60.86,
+        "pngBytes": 438920,
+        "pngSha256": "c45d49a88ebc85b23d3e62cb7624ad037fddcc554f2c893c5c5908bc87521fd6",
+        "pixelSha256": "27ae7b69e1732a10265158a5b511dc0b138e2fa8f3c2af53845dacd176701aa4",
+        "markerValue": 52,
+        "markerOk": true,
+        "meanLuminance": 89.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 53,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 157,
+        "transferMs": 39.48,
+        "evalTotalMs": 196.68,
+        "decodeMs": 62.59,
+        "pngBytes": 438541,
+        "pngSha256": "6a18c553e587c94704f31fd9f690e1243a0fcbf87a77a1634f9549fcdd48fbae",
+        "pixelSha256": "e385f0a9c5a6ea9ad54df9154447ad3e029fba3856eaf38c09215686f4274abe",
+        "markerValue": 53,
+        "markerOk": true,
+        "meanLuminance": 89.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 54,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 170.8,
+        "transferMs": 55.44,
+        "evalTotalMs": 226.44,
+        "decodeMs": 58,
+        "pngBytes": 438935,
+        "pngSha256": "2f8d395fcb5a7c805318a0c30838f0abd89a105df5c7f4c5838a4449364af91e",
+        "pixelSha256": "7a42c594fb6e040a84d25fbd7ec775fab3e0c08acce33d858558efd0cdc9c0b3",
+        "markerValue": 54,
+        "markerOk": true,
+        "meanLuminance": 89,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 55,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 109.5,
+        "transferMs": 61.81,
+        "evalTotalMs": 171.51,
+        "decodeMs": 83.99,
+        "pngBytes": 439874,
+        "pngSha256": "bfdfd62abb96c0244867badaa061cc8c3b67f29b49b0e2776c14c60c8d7e75af",
+        "pixelSha256": "e6e1a4b903ef498d5b93081a749ee4553c48a1bf326ea00b85d4ce0355f7bf00",
+        "markerValue": 55,
+        "markerOk": true,
+        "meanLuminance": 90.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 56,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 132.2,
+        "transferMs": 62.99,
+        "evalTotalMs": 195.39,
+        "decodeMs": 59.78,
+        "pngBytes": 439936,
+        "pngSha256": "e73671d9ffc5b461e6af3a99860d4f2a2896f7b8a952358de3d7152adc501ea8",
+        "pixelSha256": "57973d7bbcb2f15e03d63c839d4e0344aa4ba818d9a98be297d20ab2f2e5b8c5",
+        "markerValue": 56,
+        "markerOk": true,
+        "meanLuminance": 90.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 57,
+        "word": "CORAÇÃO",
+        "drawMs": 0.1,
+        "captureMs": 156.2,
+        "transferMs": 39.94,
+        "evalTotalMs": 196.24,
+        "decodeMs": 57.45,
+        "pngBytes": 440069,
+        "pngSha256": "9133e25abee707878c8319ea167fc8f13571f3bffbd956a87b8b62d1f4b95d91",
+        "pixelSha256": "727406adf1e8663b113aa07614a13b4481404a1fcc7ed97358f0973c86254509",
+        "markerValue": 57,
+        "markerOk": true,
+        "meanLuminance": 90,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 58,
+        "word": "CORAÇÃO",
+        "drawMs": 0.3,
+        "captureMs": 108.4,
+        "transferMs": 85.37,
+        "evalTotalMs": 194.07,
+        "decodeMs": 63.79,
+        "pngBytes": 440822,
+        "pngSha256": "936a6545db5d46bc9abf4c81525ab8fba28c8fe2c5816480d0b1af7a9acc4835",
+        "pixelSha256": "39a4cc13d159d397ecfafc1cec0af54087f861e286575311c536eb7adc44ffd3",
+        "markerValue": 58,
+        "markerOk": true,
+        "meanLuminance": 90.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 59,
+        "word": "CORAÇÃO",
+        "drawMs": 1.6,
+        "captureMs": 167.3,
+        "transferMs": 72.81,
+        "evalTotalMs": 241.71,
+        "decodeMs": 61.06,
+        "pngBytes": 440964,
+        "pngSha256": "34fdb7c8ad8c1e3a3ee03a1d283c693cff4cdbc8f15a03e8ea41a5e46abbbe6b",
+        "pixelSha256": "377be5301d4d5f4dca558322b04687f2e874739698fa548edf53b5632216a1f4",
+        "markerValue": 59,
+        "markerOk": true,
+        "meanLuminance": 91.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 60,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 193.8,
+        "transferMs": 47.25,
+        "evalTotalMs": 241.25,
+        "decodeMs": 57.37,
+        "pngBytes": 441298,
+        "pngSha256": "8d62dd20e75c6a16c633e87a3ce27eaa50c2eb708dd43441e1d79f90967d231e",
+        "pixelSha256": "cab980564edcde42a302b2ec2706a2ad5d1b588652dd97b788dbdab383138c60",
+        "markerValue": 60,
+        "markerOk": true,
+        "meanLuminance": 89.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 61,
+        "word": "CORAÇÃO",
+        "drawMs": 0.8,
+        "captureMs": 164.4,
+        "transferMs": 59.3,
+        "evalTotalMs": 224.5,
+        "decodeMs": 70.86,
+        "pngBytes": 439440,
+        "pngSha256": "5b0256e983171768a0cf8dce4e267687c754d93f56d2f2fedbfb286b5e0a9195",
+        "pixelSha256": "fec1b815c4337a7ccf5cc9a08248d84bb7a4a29d99b78a49597005126bce60a3",
+        "markerValue": 61,
+        "markerOk": true,
+        "meanLuminance": 91.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 62,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 170.8,
+        "transferMs": 40.99,
+        "evalTotalMs": 211.99,
+        "decodeMs": 57.13,
+        "pngBytes": 441885,
+        "pngSha256": "129b5e3681b8902a04b608914a9ad51e5a4931c09743dead13338b6f8057d54a",
+        "pixelSha256": "8ee9109afeee29fe6815a5cddf684283e9a54a1843f7d414c1117a5b9b80e328",
+        "markerValue": 62,
+        "markerOk": true,
+        "meanLuminance": 90.9,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 63,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 187.1,
+        "transferMs": 59.32,
+        "evalTotalMs": 246.62,
+        "decodeMs": 57.26,
+        "pngBytes": 442728,
+        "pngSha256": "973628b471e8525993b20935b881cc90c288d9e5cc7c272d1344c318ce7d3346",
+        "pixelSha256": "1d31d9283a5c743d7608e8e4d01aacc96ea0e1f8de6c454f6ab6e1dea008c5b9",
+        "markerValue": 63,
+        "markerOk": true,
+        "meanLuminance": 90.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 64,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 173.7,
+        "transferMs": 43.12,
+        "evalTotalMs": 217.02,
+        "decodeMs": 64.66,
+        "pngBytes": 443265,
+        "pngSha256": "5c4bcc7dc2f1ef3e8d0796de483b9511ebe3b46024d342a5c1d33a59e0d1bf35",
+        "pixelSha256": "c5338a1e63161965bf4c4ac812540621f1d4f05a275b802f729385a224ef4e7e",
+        "markerValue": 64,
+        "markerOk": true,
+        "meanLuminance": 89,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 65,
+        "word": "CORAÇÃO",
+        "drawMs": 0.2,
+        "captureMs": 180.2,
+        "transferMs": 59.54,
+        "evalTotalMs": 239.94,
+        "decodeMs": 57.82,
+        "pngBytes": 441177,
+        "pngSha256": "c4e0c1cd6379704363afbbddcf2dde0be5e5824049da338f0fd3cf9f96ed9e7b",
+        "pixelSha256": "9d3652ced1074d6a99659d47e318ac660ebc0d12584b9065211b878373356ccc",
+        "markerValue": 65,
+        "markerOk": true,
+        "meanLuminance": 89.4,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 66,
+        "word": "CORAÇÃO",
+        "drawMs": 0.3,
+        "captureMs": 203.6,
+        "transferMs": 53.52,
+        "evalTotalMs": 257.42,
+        "decodeMs": 57.71,
+        "pngBytes": 441258,
+        "pngSha256": "d093729f7ca6b13c107fc996347ba78d1163b0d57c9fb0c0c2a9108f7f0c4770",
+        "pixelSha256": "42607e02e7d8f05a592da1ad279566f04f3ed720a5c139b828069a7dc8596e5d",
+        "markerValue": 66,
+        "markerOk": true,
+        "meanLuminance": 89.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 67,
+        "word": "CORAÇÃO",
+        "drawMs": 0.3,
+        "captureMs": 175.9,
+        "transferMs": 39.69,
+        "evalTotalMs": 215.89,
+        "decodeMs": 69.05,
+        "pngBytes": 439578,
+        "pngSha256": "7245f00d3950cddaab4215c1b54ab57744075db5446eb241f2bd048cb19c5709",
+        "pixelSha256": "40f045db55f4ecd33a159596a924f0c208b4581943bd0d7699fa64801517f2ba",
+        "markerValue": 67,
+        "markerOk": true,
+        "meanLuminance": 91,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 68,
+        "word": "AÇAÍ",
+        "drawMs": 2,
+        "captureMs": 179.1,
+        "transferMs": 43.75,
+        "evalTotalMs": 224.85,
+        "decodeMs": 57.23,
+        "pngBytes": 430602,
+        "pngSha256": "6ca22cb465f4abc0d17ec2c1931a2fa29afb174d4e7ff97481c797d9a617becd",
+        "pixelSha256": "080123bc4534da6b7d5644ee8ce3c3add4c041c3e7563a4d08b0552acb9933da",
+        "markerValue": 68,
+        "markerOk": true,
+        "meanLuminance": 88.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 69,
+        "word": "AÇAÍ",
+        "drawMs": 0.1,
+        "captureMs": 154,
+        "transferMs": 40.68,
+        "evalTotalMs": 194.78,
+        "decodeMs": 57.27,
+        "pngBytes": 430932,
+        "pngSha256": "48a3acb2514cbfd003f1d05bf5cc8ad45d0cb9e78d0d44b80a5bb4b658a36a28",
+        "pixelSha256": "3025cc021277a15590227ac237bca1288864f35c7cf425ed96629627fbdcb09b",
+        "markerValue": 69,
+        "markerOk": true,
+        "meanLuminance": 89.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 70,
+        "word": "AÇAÍ",
+        "drawMs": 0.3,
+        "captureMs": 225.5,
+        "transferMs": 41.28,
+        "evalTotalMs": 267.08,
+        "decodeMs": 63.95,
+        "pngBytes": 429972,
+        "pngSha256": "7ee4441c1d1028caad61309c01c904c94cab407d4732bc912de710164db83954",
+        "pixelSha256": "500a9257dbe890c0e2b1cbd0338f8505c53598b9128968ea7c41bcbdd7b81d04",
+        "markerValue": 70,
+        "markerOk": true,
+        "meanLuminance": 89.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 71,
+        "word": "AÇAÍ",
+        "drawMs": 0.3,
+        "captureMs": 203.5,
+        "transferMs": 65.78,
+        "evalTotalMs": 269.58,
+        "decodeMs": 95.65,
+        "pngBytes": 431077,
+        "pngSha256": "135d23d1e291673aae845bc4eb14a43023a44e89a3ff7b7b3f692610ae6515b8",
+        "pixelSha256": "4616a05587a0ccfd66c61f114a4ca075d21fde5fead28ef1b68da2cd13284f00",
+        "markerValue": 71,
+        "markerOk": true,
+        "meanLuminance": 89.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 72,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 129.6,
+        "transferMs": 63.15,
+        "evalTotalMs": 192.95,
+        "decodeMs": 57.03,
+        "pngBytes": 431606,
+        "pngSha256": "38c1416d63447a01d5450b5694cf5dde3ac90f483c3ae130750d39e8c0a5b416",
+        "pixelSha256": "b28dd93f1f19c3c16eb8423b50e4e427e9e2119d630a52d4c78b0e09f1091c2e",
+        "markerValue": 72,
+        "markerOk": true,
+        "meanLuminance": 88.9,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 73,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 167.6,
+        "transferMs": 131.81,
+        "evalTotalMs": 299.61,
+        "decodeMs": 67.13,
+        "pngBytes": 429753,
+        "pngSha256": "207a6419c5315933257cb9a6a11204401d4cb578066fc3c8df5f946fb333b626",
+        "pixelSha256": "c87f1516d861febcdaca3776c2f4a1d39c7a2d77c0f85076be88c00d8d121c6c",
+        "markerValue": 73,
+        "markerOk": true,
+        "meanLuminance": 89.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 74,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 165.1,
+        "transferMs": 40.16,
+        "evalTotalMs": 205.46,
+        "decodeMs": 57.84,
+        "pngBytes": 430622,
+        "pngSha256": "aa9e8ad85d3802339e5e9202ef16f35b19ce1d413f0429bd473e2a46d94cc788",
+        "pixelSha256": "8343b41edcdfd27cf566baa89523ab3f1e6e8f52aaf43bf492b9d8924712507b",
+        "markerValue": 74,
+        "markerOk": true,
+        "meanLuminance": 89.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 75,
+        "word": "AÇAÍ",
+        "drawMs": 0.4,
+        "captureMs": 176,
+        "transferMs": 49.09,
+        "evalTotalMs": 225.49,
+        "decodeMs": 57.26,
+        "pngBytes": 432497,
+        "pngSha256": "6ce205f40753565fc43a34647d71e0d320aa0734437212628b35ad2f5bd58f87",
+        "pixelSha256": "5dc0c1fd39a50e046b109fb2277fbf2d18b90e3d76c8c39cbca806777e63270f",
+        "markerValue": 75,
+        "markerOk": true,
+        "meanLuminance": 90.2,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 76,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 130.2,
+        "transferMs": 79.46,
+        "evalTotalMs": 209.86,
+        "decodeMs": 62.62,
+        "pngBytes": 433193,
+        "pngSha256": "5881de3365ceaf1a6c59ab324f1d31a5638b7bf2d665f7ee15ee95ca4cad604e",
+        "pixelSha256": "d1264e860ff4e9a7372c335061f3fdc4504104696e968944cf7460647710466f",
+        "markerValue": 76,
+        "markerOk": true,
+        "meanLuminance": 89.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 77,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 147.6,
+        "transferMs": 66.6,
+        "evalTotalMs": 214.4,
+        "decodeMs": 57.36,
+        "pngBytes": 433583,
+        "pngSha256": "e20e7a0009ebf628454afe5b027b85ce8a2ef0cd4eaf4ab2c9c6ad0d2490a88a",
+        "pixelSha256": "dd4fbf03c963c5c5b22eafd986056269d20e6f8b1ce4972bb49a44d97bf20152",
+        "markerValue": 77,
+        "markerOk": true,
+        "meanLuminance": 89.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 78,
+        "word": "AÇAÍ",
+        "drawMs": 0.3,
+        "captureMs": 161.8,
+        "transferMs": 70.69,
+        "evalTotalMs": 232.79,
+        "decodeMs": 56.9,
+        "pngBytes": 434946,
+        "pngSha256": "7ff0a2af553d16cc78aebe6b9c9d33a8d31eb160c90d3cfbcaa57f7aad33d883",
+        "pixelSha256": "b419e423f475d3ac7a10da2fc8256a9c5214b75406002484932e847ae1714a4d",
+        "markerValue": 78,
+        "markerOk": true,
+        "meanLuminance": 89.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 79,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 152.7,
+        "transferMs": 54.26,
+        "evalTotalMs": 207.16,
+        "decodeMs": 68.43,
+        "pngBytes": 435466,
+        "pngSha256": "8996f722e5815487c7b717364d20d57829f41829598cb4185b02bc94edce0606",
+        "pixelSha256": "aa839565eea156906dd2473e0990b54247616e0f2c365e7ed62c7aeac395b868",
+        "markerValue": 79,
+        "markerOk": true,
+        "meanLuminance": 90.9,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 80,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 168.2,
+        "transferMs": 39.85,
+        "evalTotalMs": 208.25,
+        "decodeMs": 58.06,
+        "pngBytes": 435367,
+        "pngSha256": "5d562be0ce23d5dda137eed8d2884b15807a649fce57304211d52cab80c3518f",
+        "pixelSha256": "882e32b5baee8d181631d4ff07ae9e88d8099983ef860f47edf6b8a99f7c1999",
+        "markerValue": 80,
+        "markerOk": true,
+        "meanLuminance": 89,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 81,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 174.2,
+        "transferMs": 54.12,
+        "evalTotalMs": 228.52,
+        "decodeMs": 57.59,
+        "pngBytes": 435158,
+        "pngSha256": "e4f7773cb758d73b52319f1cf7768de70aa73f965b5985d47bc3c53e2656e367",
+        "pixelSha256": "a35b37f0ffef2df3a753b9c77db7a6e49de487703a7e62c55b27ccf4514b1c1a",
+        "markerValue": 81,
+        "markerOk": true,
+        "meanLuminance": 90.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 82,
+        "word": "AÇAÍ",
+        "drawMs": 0.3,
+        "captureMs": 155.5,
+        "transferMs": 39.66,
+        "evalTotalMs": 195.46,
+        "decodeMs": 69.79,
+        "pngBytes": 434644,
+        "pngSha256": "a1bc930872a9008b4075b6bbace74b74c895cefe684df58669b915f8db1b6b01",
+        "pixelSha256": "3743e3072716a69c85f44476fe8243a1bcc0a131a06806b155b2ebc130b63979",
+        "markerValue": 82,
+        "markerOk": true,
+        "meanLuminance": 90.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 83,
+        "word": "AÇAÍ",
+        "drawMs": 0.1,
+        "captureMs": 179.4,
+        "transferMs": 41.23,
+        "evalTotalMs": 220.73,
+        "decodeMs": 57.43,
+        "pngBytes": 435435,
+        "pngSha256": "3b341ef2c3a63570da1a557eca750f52c0758b703558ed28f6ef585153825b0c",
+        "pixelSha256": "d6a9cccdb4c5a8dc9abe1a027fdebddd5d1f2360b7e2f6b296c5ea9f95a82d8d",
+        "markerValue": 83,
+        "markerOk": true,
+        "meanLuminance": 90.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 84,
+        "word": "AÇAÍ",
+        "drawMs": 0.3,
+        "captureMs": 186.4,
+        "transferMs": 39.31,
+        "evalTotalMs": 226.01,
+        "decodeMs": 58.77,
+        "pngBytes": 435676,
+        "pngSha256": "e022ea2ee13a8e8e981effe37a2925bc052dd4e382a501d62d85833673afd537",
+        "pixelSha256": "037de600fe7e55417611a06eb61e1e936d981fefc357d5d01bf8e07be644a30a",
+        "markerValue": 84,
+        "markerOk": true,
+        "meanLuminance": 89.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 85,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 145.7,
+        "transferMs": 68.72,
+        "evalTotalMs": 214.62,
+        "decodeMs": 68.31,
+        "pngBytes": 437080,
+        "pngSha256": "3e56efa7e70c56ef61726dfcc02403aa755b89d24226dd17038c883cad163973",
+        "pixelSha256": "fcb40bbafb8bb7bb6a1d30d270f5cf3d48d36061b524a2d2939910a1b4d50c76",
+        "markerValue": 85,
+        "markerOk": true,
+        "meanLuminance": 89.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 86,
+        "word": "AÇAÍ",
+        "drawMs": 0.1,
+        "captureMs": 152.7,
+        "transferMs": 58.93,
+        "evalTotalMs": 211.73,
+        "decodeMs": 57.16,
+        "pngBytes": 437978,
+        "pngSha256": "09614ee1ae7e33559670b0aeda7f66e535c94f2c737cde6a418faf15c8b8c817",
+        "pixelSha256": "8e10bce720cb17ebc4be12fdbabf32fedc3b4c689dd9ef9439dfe2bbf99e740e",
+        "markerValue": 86,
+        "markerOk": true,
+        "meanLuminance": 89.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 87,
+        "word": "AÇAÍ",
+        "drawMs": 0.3,
+        "captureMs": 139.2,
+        "transferMs": 37.6,
+        "evalTotalMs": 177.1,
+        "decodeMs": 58.4,
+        "pngBytes": 437747,
+        "pngSha256": "820919dea40425aa29c5603cc4f92b325a4a2d7c08d578f9c1d9f821285bd9ed",
+        "pixelSha256": "ac7815513f562919cf6cd740ca8f57f697d160eb3b357dfa5801209460f88736",
+        "markerValue": 87,
+        "markerOk": true,
+        "meanLuminance": 91,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 88,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 129.4,
+        "transferMs": 56.41,
+        "evalTotalMs": 186.01,
+        "decodeMs": 61.23,
+        "pngBytes": 439706,
+        "pngSha256": "c7187fa2c0100d1e1adf562d150276eb53ed20669f2949f26822bb30829f7eb2",
+        "pixelSha256": "2a3bcfff48ef14d34e0fe6abb9aa6be685e76178491d528f12fa81e9ea3cf864",
+        "markerValue": 88,
+        "markerOk": true,
+        "meanLuminance": 90.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 89,
+        "word": "AÇAÍ",
+        "drawMs": 0.2,
+        "captureMs": 186,
+        "transferMs": 65.75,
+        "evalTotalMs": 251.95,
+        "decodeMs": 59.78,
+        "pngBytes": 440327,
+        "pngSha256": "733e7545ff56c43e7237ae0c72f7b3dd000f6856d72599bb812f8d082e080fbc",
+        "pixelSha256": "d5b74e279c9061ddb0e7f287fce6e0667c35d8870c682ebd985aa9938127bb60",
+        "markerValue": 89,
+        "markerOk": true,
+        "meanLuminance": 90.4,
+        "size": [
+          1080,
+          1920
+        ]
+      }
+    ]
+  },
+  "seqWebglTexL2": {
+    "summary": {
+      "mode": "webgltex",
+      "level": 2,
+      "framesRequested": 30,
+      "framesDone": 30,
+      "warmupMs": 737,
+      "markerOkCount": 30,
+      "blackFrames": 0,
+      "distinctPixelHashes": 30,
+      "drawMs": {
+        "n": 29,
+        "min": 0.2,
+        "median": 0.3,
+        "p95": 2.5,
+        "max": 4.5,
+        "mean": 0.66,
+        "sum": 19
+      },
+      "captureMs": {
+        "n": 29,
+        "min": 344.7,
+        "median": 400.3,
+        "p95": 489,
+        "max": 526.1,
+        "mean": 407.25,
+        "sum": 11810.2
+      },
+      "transferMs": {
+        "n": 29,
+        "min": 190.42,
+        "median": 197.68,
+        "p95": 237.79,
+        "max": 256.71,
+        "mean": 203.34,
+        "sum": 5896.96
+      },
+      "evalTotalMs": {
+        "n": 29,
+        "min": 539.21,
+        "median": 603.83,
+        "p95": 695.18,
+        "max": 726.9,
+        "mean": 611.25,
+        "sum": 17726.16
+      },
+      "decodeMs": {
+        "n": 29,
+        "min": 78.44,
+        "median": 80.52,
+        "p95": 85.65,
+        "max": 86.38,
+        "mean": 81.57,
+        "sum": 2365.46
+      },
+      "pngBytes": {
+        "n": 30,
+        "min": 2218307,
+        "median": 2223003,
+        "p95": 2226200,
+        "max": 2227232,
+        "mean": 2223113,
+        "sum": 66693380
+      }
+    },
+    "rows": [
+      {
+        "frame": 0,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 369.7,
+        "transferMs": 210.44,
+        "evalTotalMs": 580.44,
+        "decodeMs": 80.07,
+        "pngBytes": 2222984,
+        "pngSha256": "8be16a7b9aa0f1f917609990d96f618e65b20762c94cd17bc0c43384b8690eab",
+        "pixelSha256": "53dad42ef65f1029896c4e6ecae50562c75ac49c71236a83470730b16961868a",
+        "markerValue": 0,
+        "markerOk": true,
+        "meanLuminance": 80.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 1,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 387.6,
+        "transferMs": 191.69,
+        "evalTotalMs": 579.59,
+        "decodeMs": 82.8,
+        "pngBytes": 2218307,
+        "pngSha256": "d3aec07e37bbf36b8aaf92645e6f813281b0825599477d087a67bd9d731b0b4b",
+        "pixelSha256": "1aa64c21bafc16a85402adc3b3974edbf254c00ee74f806b9d3361850b5a0068",
+        "markerValue": 1,
+        "markerOk": true,
+        "meanLuminance": 81.4,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 2,
+        "word": "CHOVE",
+        "drawMs": 2.5,
+        "captureMs": 433.7,
+        "transferMs": 256.71,
+        "evalTotalMs": 692.91,
+        "decodeMs": 85.21,
+        "pngBytes": 2221456,
+        "pngSha256": "0d1b7c823951f17dd7c9007ef32e0ebdcb8713ea68306c59d76aee20b9e56f77",
+        "pixelSha256": "4c5b8891a6e4e3131546087d533404268dfc199be6ae3a9f11f37ebe00fafe5c",
+        "markerValue": 2,
+        "markerOk": true,
+        "meanLuminance": 81.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 3,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 413.3,
+        "transferMs": 200.53,
+        "evalTotalMs": 614.13,
+        "decodeMs": 80.34,
+        "pngBytes": 2221786,
+        "pngSha256": "4c3800867e126126c88b011712d45cd1d131e845d50a1dba7c40ac0ff6132132",
+        "pixelSha256": "e8159c3dd581cdbeff8b202f7c06c32eede23768e6b3e81d21a2688cf5c29315",
+        "markerValue": 3,
+        "markerOk": true,
+        "meanLuminance": 81.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 4,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 404.6,
+        "transferMs": 195.33,
+        "evalTotalMs": 600.23,
+        "decodeMs": 80.17,
+        "pngBytes": 2219929,
+        "pngSha256": "d4bc005946b12c6aab5dbea2abd89f7efdd14cbac46b2f1d3f5512167a753d54",
+        "pixelSha256": "97a585223a2256e691d5d46345cbde68510965669ab6cdf1cf311d09cc828498",
+        "markerValue": 4,
+        "markerOk": true,
+        "meanLuminance": 81.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 5,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 346.6,
+        "transferMs": 204.65,
+        "evalTotalMs": 551.55,
+        "decodeMs": 80.3,
+        "pngBytes": 2221955,
+        "pngSha256": "930b190b8fcc46b5c99d73014c9d9ec5c8d0b2d64fa4d310f33d44d2f8217083",
+        "pixelSha256": "111667a6001136b3157586c7dc8bab7e97af5593dd0cbf3c64f1dff59fc01dbe",
+        "markerValue": 5,
+        "markerOk": true,
+        "meanLuminance": 81.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 6,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 396.2,
+        "transferMs": 237.79,
+        "evalTotalMs": 634.19,
+        "decodeMs": 80.52,
+        "pngBytes": 2225747,
+        "pngSha256": "09c64aa332fc94717a6bcb81fbed3f97633d9fc66108363040e058b610a30a8c",
+        "pixelSha256": "5852aa3653510f7fb89b8450dbe2adc074656ea4ae7dbcfd65f9d27680691281",
+        "markerValue": 6,
+        "markerOk": true,
+        "meanLuminance": 81.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 7,
+        "word": "CHOVE",
+        "drawMs": 2.5,
+        "captureMs": 384.7,
+        "transferMs": 190.42,
+        "evalTotalMs": 577.62,
+        "decodeMs": 78.44,
+        "pngBytes": 2223964,
+        "pngSha256": "0e11833a535061e5b3ea25082f229e84007ab8c0d6501c96581d233a50309e98",
+        "pixelSha256": "211144301b946ede83225b6136018221eef2550cb470b9195eb65287cf56cb70",
+        "markerValue": 7,
+        "markerOk": true,
+        "meanLuminance": 82.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 8,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 378.2,
+        "transferMs": 199.39,
+        "evalTotalMs": 577.89,
+        "decodeMs": 81.83,
+        "pngBytes": 2223588,
+        "pngSha256": "a1d02342e776b38a5bd519a8d146247406c9f9ab5bac9f0580f89dcae8b16a05",
+        "pixelSha256": "397a6a4903dbb35bf98604d1c72992af8ad6782aed3c4c966117dd45e6bcadf7",
+        "markerValue": 8,
+        "markerOk": true,
+        "meanLuminance": 81.9,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 9,
+        "word": "CHOVE",
+        "drawMs": 0.5,
+        "captureMs": 449.2,
+        "transferMs": 207.96,
+        "evalTotalMs": 657.66,
+        "decodeMs": 81.25,
+        "pngBytes": 2224394,
+        "pngSha256": "9a3c970c33fe95f5ec1d9580450724d0b9e63deee5c32957dc76814c5d8da8fc",
+        "pixelSha256": "b51c6094cad223b92dd7c56efd7346ff8bae94325927dde65f53cf1edca8d15d",
+        "markerValue": 9,
+        "markerOk": true,
+        "meanLuminance": 81.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 10,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 526.1,
+        "transferMs": 200.5,
+        "evalTotalMs": 726.9,
+        "decodeMs": 83.87,
+        "pngBytes": 2223574,
+        "pngSha256": "49741798c66c6eeb4d5377f0f535bf5b76933cdf5b6d089642b24241ea522dd3",
+        "pixelSha256": "172fff9e30f291bff336434e08f1d35a95f3991653712558a07b8835577fe6f3",
+        "markerValue": 10,
+        "markerOk": true,
+        "meanLuminance": 82.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 11,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 489,
+        "transferMs": 205.88,
+        "evalTotalMs": 695.18,
+        "decodeMs": 79.59,
+        "pngBytes": 2221336,
+        "pngSha256": "6508911717fe04585b7f890bc1e241c8b1d6a0478a4bb40c12f937681e6d34f8",
+        "pixelSha256": "b9a6e04f137e8919737911ec25d2ef213a1853263a7f7dee65ff9271f95cb09f",
+        "markerValue": 11,
+        "markerOk": true,
+        "meanLuminance": 82.9,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 12,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 400.3,
+        "transferMs": 205.61,
+        "evalTotalMs": 606.21,
+        "decodeMs": 82.32,
+        "pngBytes": 2220691,
+        "pngSha256": "178cd25c4ac9e92e62d58328116e4609b2a2fce2add7b3f40272320c8de2231a",
+        "pixelSha256": "f12b330479f5aa206fc74b7eb05ee9222e87d54032e988a6e21f5d4f98c42e08",
+        "markerValue": 12,
+        "markerOk": true,
+        "meanLuminance": 81.3,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 13,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 344.7,
+        "transferMs": 194.21,
+        "evalTotalMs": 539.21,
+        "decodeMs": 79.72,
+        "pngBytes": 2220996,
+        "pngSha256": "7094a881ddafdd06ca5cdaf96425f15f2d4ef48b836c687800bbead9994a2a71",
+        "pixelSha256": "8ab9fdb41bf154d13adb199d6474f459b56405f9eedd1783b16ba3e8f41d73a9",
+        "markerValue": 13,
+        "markerOk": true,
+        "meanLuminance": 82.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 14,
+        "word": "CHOVE",
+        "drawMs": 0.4,
+        "captureMs": 393.8,
+        "transferMs": 194.01,
+        "evalTotalMs": 588.21,
+        "decodeMs": 79.54,
+        "pngBytes": 2222201,
+        "pngSha256": "afe646635eb4bd6a66477ac1857272241341cb9498b3e444964b45ceb2028084",
+        "pixelSha256": "4489f6629b54d248aa59ec5c831a6e4d02c2e77b2788496ccc9c895795448b53",
+        "markerValue": 14,
+        "markerOk": true,
+        "meanLuminance": 82.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 15,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 364.2,
+        "transferMs": 194.27,
+        "evalTotalMs": 558.67,
+        "decodeMs": 82.99,
+        "pngBytes": 2224201,
+        "pngSha256": "5d6928bcb06ea0bbacd1b868365be3abbf7a5dc2dca1ea9b3729c151f1dbb20b",
+        "pixelSha256": "0df8d88df6d033faa90d8abe9b094d28ecacaf4e924dc1d1d56c9d87170e5bd5",
+        "markerValue": 15,
+        "markerOk": true,
+        "meanLuminance": 82.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 16,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 413.4,
+        "transferMs": 222.09,
+        "evalTotalMs": 635.79,
+        "decodeMs": 85.51,
+        "pngBytes": 2222554,
+        "pngSha256": "318bcc90aa8992b3432a9d6f0f0794b92769b5c974df3e2e15b40d26cc00d12b",
+        "pixelSha256": "368d77a322fa21c37ca67109c30810aba83135eafb54cd5eeb8bd760b5ea4178",
+        "markerValue": 16,
+        "markerOk": true,
+        "meanLuminance": 82.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 17,
+        "word": "CHOVE",
+        "drawMs": 0.3,
+        "captureMs": 367.4,
+        "transferMs": 192.83,
+        "evalTotalMs": 560.53,
+        "decodeMs": 79.79,
+        "pngBytes": 2226101,
+        "pngSha256": "4d299d3ae6c74cd3ee5302669e7f9c4a0bdc53ed5e76c8d32f0cca932a192753",
+        "pixelSha256": "47f7e685e6c13903e3b010ce6f8bea7b3534262a61bf2009f94bd505c324ed75",
+        "markerValue": 17,
+        "markerOk": true,
+        "meanLuminance": 81.9,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 18,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 393.2,
+        "transferMs": 210.43,
+        "evalTotalMs": 603.83,
+        "decodeMs": 82.45,
+        "pngBytes": 2222061,
+        "pngSha256": "86baaec99cd8871ac8ce1b42a8ee99382c8e2c35d58327f5c8fff8b6ba30a910",
+        "pixelSha256": "895ab9ef9f2f342b398429150f7359df1a7383b04dea9608adeefa055bc91412",
+        "markerValue": 18,
+        "markerOk": true,
+        "meanLuminance": 82,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 19,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 399.3,
+        "transferMs": 193.95,
+        "evalTotalMs": 593.45,
+        "decodeMs": 80.31,
+        "pngBytes": 2225782,
+        "pngSha256": "cb2d6e585ff0ff9472b1e43f265b67b28500cb3ba3cf2a372a27907711821368",
+        "pixelSha256": "40e19645fe2b8f17f99a82aea66911a08ad9d2005d6b8cb5c6e3c426130a56d8",
+        "markerValue": 19,
+        "markerOk": true,
+        "meanLuminance": 83.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 20,
+        "word": "CHOVE",
+        "drawMs": 1.6,
+        "captureMs": 416.4,
+        "transferMs": 223.21,
+        "evalTotalMs": 641.21,
+        "decodeMs": 80.11,
+        "pngBytes": 2225884,
+        "pngSha256": "40f0f51fcc39d4e7320ef959153345af7c72302a10a86705d7e87b2f4b914539",
+        "pixelSha256": "b6186682ee2821b4749406e6b8e2681c742717932e2ca8575e3bf1ed8e841a44",
+        "markerValue": 20,
+        "markerOk": true,
+        "meanLuminance": 81.6,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 21,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 425.9,
+        "transferMs": 194.39,
+        "evalTotalMs": 620.49,
+        "decodeMs": 86.38,
+        "pngBytes": 2222166,
+        "pngSha256": "fb126495bf036b65917fae766b7c0686b599ce4ba848b08a16feda2f340a6ae8",
+        "pixelSha256": "3dff84fee0665c6cdba337d42cf217ec2958e67e4c9dc2332a2e911f4b384563",
+        "markerValue": 21,
+        "markerOk": true,
+        "meanLuminance": 83.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 22,
+        "word": "CHOVE",
+        "drawMs": 0.2,
+        "captureMs": 384.7,
+        "transferMs": 191.33,
+        "evalTotalMs": 576.23,
+        "decodeMs": 80.27,
+        "pngBytes": 2226200,
+        "pngSha256": "074d32904b72899db716f691031de4e9407dedd236588b5783ccdfd57132f26f",
+        "pixelSha256": "7f4644e77f19bfb4a8292d4355d22562144501a2c254a7f21cb8db258852eadc",
+        "markerValue": 22,
+        "markerOk": true,
+        "meanLuminance": 82.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 23,
+        "word": "CHUVA",
+        "drawMs": 1.4,
+        "captureMs": 435.3,
+        "transferMs": 205.58,
+        "evalTotalMs": 642.28,
+        "decodeMs": 80.94,
+        "pngBytes": 2223003,
+        "pngSha256": "7df3ae6a890ddbe5e3154be11d764c24cbd2c6a7071908238a35fc2d03db724e",
+        "pixelSha256": "8c8ed5f5cf5938e9097da1e99ff555660986caed841340a607293769b093058e",
+        "markerValue": 23,
+        "markerOk": true,
+        "meanLuminance": 82.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 24,
+        "word": "CHUVA",
+        "drawMs": 0.3,
+        "captureMs": 418.1,
+        "transferMs": 195.85,
+        "evalTotalMs": 614.25,
+        "decodeMs": 81.94,
+        "pngBytes": 2221502,
+        "pngSha256": "47e7fda3c94bbf1cf5657f655e0bf06503f2f36b70ba4d13d76965042cc50b79",
+        "pixelSha256": "1a283c3a09ec7b89d8b3ccfcc91a37e8e3acff06b5fece3b06defa0a92d5b5a1",
+        "markerValue": 24,
+        "markerOk": true,
+        "meanLuminance": 82.1,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 25,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 396.7,
+        "transferMs": 192.81,
+        "evalTotalMs": 589.71,
+        "decodeMs": 79.68,
+        "pngBytes": 2221426,
+        "pngSha256": "9ad17a292603473e076d439c6f6435ec01b39e8e3daccc1f9ffd14fb2c599253",
+        "pixelSha256": "dcf2711572159f5427da491b6cfa77024f76e893c70269f2ce8a699363b52566",
+        "markerValue": 25,
+        "markerOk": true,
+        "meanLuminance": 82.7,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 26,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 367.2,
+        "transferMs": 191.18,
+        "evalTotalMs": 558.58,
+        "decodeMs": 85.65,
+        "pngBytes": 2224359,
+        "pngSha256": "630f177133459ca20d35af22bb81d5e3383a0ae5b5ea4d569f4aa1742933841f",
+        "pixelSha256": "03fb2fc9d5744dda28d782d38b4ff17bafddff6a764247357c8020f29db6640c",
+        "markerValue": 26,
+        "markerOk": true,
+        "meanLuminance": 83.5,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 27,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 404.8,
+        "transferMs": 195.93,
+        "evalTotalMs": 600.93,
+        "decodeMs": 79.87,
+        "pngBytes": 2223306,
+        "pngSha256": "dd82956f59929cf631d19998bda2b10e99b8a318afdfa06ec5a46254dbdc1dec",
+        "pixelSha256": "f4a320097de6d4165012db027d4ed37585b1a6a8529d8266d765da23144d7de6",
+        "markerValue": 27,
+        "markerOk": true,
+        "meanLuminance": 82.8,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 28,
+        "word": "CHUVA",
+        "drawMs": 4.5,
+        "captureMs": 413.4,
+        "transferMs": 210.75,
+        "evalTotalMs": 628.65,
+        "decodeMs": 79.82,
+        "pngBytes": 2224695,
+        "pngSha256": "d836d11f3cc1ebfedbdb2d3013bd0bed3064bb1530384c94aefbd440521dd59e",
+        "pixelSha256": "5c8bfcef87ed96975dada423b3389b7c3c5d6b0ed99d2fa7f50cdf16114609a7",
+        "markerValue": 28,
+        "markerOk": true,
+        "meanLuminance": 82.4,
+        "size": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 29,
+        "word": "CHUVA",
+        "drawMs": 0.2,
+        "captureMs": 462.2,
+        "transferMs": 197.68,
+        "evalTotalMs": 660.08,
+        "decodeMs": 83.85,
+        "pngBytes": 2227232,
+        "pngSha256": "4dd50c7dd975ff766359842cc410cb6ac3051b4304b19b1b23892299cef5481e",
+        "pixelSha256": "6bc7e34121d424be1f6a0e17dab7a99a500d8b251900dc56ed5ae0f36834bceb",
+        "markerValue": 29,
+        "markerOk": true,
+        "meanLuminance": 82.7,
+        "size": [
+          1080,
+          1920
+        ]
+      }
+    ]
+  },
+  "monitor": {
+    "label": "F0",
+    "peakChromeTreeRssMiB": 1270.5,
+    "peakChromeTreePssMiB": 499.8,
+    "peakProcs": 11,
+    "minMemAvailableMiB": 296.4,
+    "swapUsedStartMiB": 450.1,
+    "swapUsedPeakMiB": 475.3,
+    "swapUsedEndMiB": 474.7,
+    "memAvailableEndMiB": 394.2,
+    "samples": 227,
+    "abortReason": null
+  }
+}

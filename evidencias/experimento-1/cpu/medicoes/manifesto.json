@@ -1,0 +1,73 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executavel": "/home/hatch/workspace/tools/mpb-tools/venv/bin/python",
+  "plataforma": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "cv2": "5.1.0",
+  "cairo": "AUSENTE (ModuleNotFoundError: No module named 'cairo')",
+  "gi": "AUSENTE (ModuleNotFoundError: No module named 'gi')",
+  "pangocffi": "AUSENTE (ModuleNotFoundError: No module named 'pangocffi')",
+  "cairocffi": "AUSENTE (ModuleNotFoundError: No module named 'cairocffi')",
+  "skia": "AUSENTE (ModuleNotFoundError: No module named 'skia')",
+  "pyvips": "AUSENTE (ModuleNotFoundError: No module named 'pyvips')",
+  "pillow_features": {
+    "freetype2": true,
+    "raqm": true,
+    "littlecms2": true,
+    "webp": true
+  },
+  "fonte_declarada": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+  "ffmpeg -version": [
+    "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "built with gcc 13 (Ubuntu 13.3.0-6ubuntu2~24.04.1)",
+    "configuration: --prefix=/usr --extra-version= --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-libplacebo --enable-frei0r --enable-sdl2 --enable-librav1e --enable-librsvg --disable-libplacebo --enable-shared",
+    "libavutil      60. 26.102 / 60. 26.102"
+  ],
+  "ffprobe -version": [
+    "ffprobe version 8.1.2 Copyright (c) 2007-2026 the FFmpeg developers",
+    "built with gcc 13 (Ubuntu 13.3.0-6ubuntu2~24.04.1)",
+    "configuration: --prefix=/usr --extra-version= --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-libplacebo --enable-frei0r --enable-sdl2 --enable-librav1e --enable-librsvg --disable-libplacebo --enable-shared",
+    "libavutil      60. 26.102 / 60. 26.102"
+  ],
+  "pkg-config --modversion cairo": [
+    "1.18.0"
+  ],
+  "pkg-config --modversion pango": [
+    "1.52.1"
+  ],
+  "pkg-config --modversion pangocairo": [
+    "1.52.1"
+  ],
+  "pkg-config --modversion harfbuzz": [
+    "8.3.0"
+  ],
+  "pkg-config --modversion freetype2": [
+    "26.1.20"
+  ],
+  "pkg-config --modversion fontconfig": [
+    "2.15.0"
+  ],
+  "nproc": [
+    "4"
+  ],
+  "free -h": [
+    "total        used        free      shared  buff/cache   available",
+    "Mem:           7.8Gi       6.9Gi       151Mi        69Mi       1.1Gi       901Mi",
+    "Swap:          1.0Gi       311Mi       712Mi"
+  ],
+  "df -h /home/hatch/workspace/motor-validacao/experimento-1/cpu": [
+    "Filesystem      Size  Used Avail Use% Mounted on",
+    "/dev/mapper/rv  150G   33G  117G  23% /home/hatch"
+  ],
+  "python_sistema": [
+    "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "Pillow 10.2.0",
+    "numpy 1.26.4",
+    "scipy 1.11.4",
+    "cv2 AUSENTE",
+    "cairo AUSENTE",
+    "gi AUSENTE"
+  ]
+}

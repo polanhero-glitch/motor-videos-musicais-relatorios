@@ -1,0 +1,1177 @@
+{
+  "phase": "repeat",
+  "flagset": "F0",
+  "flags": [
+    "--headless",
+    "--no-sandbox",
+    "--disable-setuid-sandbox",
+    "--disable-dev-shm-usage",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--disable-extensions",
+    "--disable-background-networking",
+    "--disable-component-update",
+    "--disable-sync",
+    "--mute-audio",
+    "--hide-scrollbars",
+    "--force-device-scale-factor=1",
+    "--window-size=1080,1920",
+    "--remote-debugging-port=0",
+    "--user-data-dir=/tmp/exp1-profile-F0-7986-1797143187594"
+  ],
+  "initMs": {
+    "spawnToDevtools": 345.7,
+    "spawnToPageReady": 869.6
+  },
+  "seqCanvasL1": {
+    "repeatSummary": {
+      "mode": "canvas",
+      "level": 1,
+      "framesRequested": 90,
+      "framesDone": 90,
+      "warmupMs": 200.1,
+      "markerOkCount": 90,
+      "blackFrames": 0,
+      "distinctPixelHashes": 90,
+      "drawMs": {
+        "n": 89,
+        "min": 14.2,
+        "median": 14.6,
+        "p95": 21.1,
+        "max": 25.4,
+        "mean": 15.18,
+        "sum": 1351.1
+      },
+      "captureMs": {
+        "n": 89,
+        "min": 26.2,
+        "median": 28.6,
+        "p95": 33,
+        "max": 48.7,
+        "mean": 29.22,
+        "sum": 2600.8
+      },
+      "transferMs": {
+        "n": 89,
+        "min": 36.5,
+        "median": 39.61,
+        "p95": 52.37,
+        "max": 63.07,
+        "mean": 41.33,
+        "sum": 3678.08
+      },
+      "evalTotalMs": {
+        "n": 89,
+        "min": 77.72,
+        "median": 83.7,
+        "p95": 103.2,
+        "max": 118.47,
+        "mean": 85.73,
+        "sum": 7629.98
+      },
+      "decodeMs": {
+        "n": 89,
+        "min": 47.16,
+        "median": 52.92,
+        "p95": 98.48,
+        "max": 118.6,
+        "mean": 56.71,
+        "sum": 5047.63
+      },
+      "pngBytes": {
+        "n": 90,
+        "min": 424366,
+        "median": 433477,
+        "p95": 441065,
+        "max": 442530,
+        "mean": 433454,
+        "sum": 39010846
+      }
+    },
+    "repeatIdentical": 90,
+    "repeatTotal": 90,
+    "repeatPngIdentical": 90,
+    "cmp": [
+      {
+        "frame": 0,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 1,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 2,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 3,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 4,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 5,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 6,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 7,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 8,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 9,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 10,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 11,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 12,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 13,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 14,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 15,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 16,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 17,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 18,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 19,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 20,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 21,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 22,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 23,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 24,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 25,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 26,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 27,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 28,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 29,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 30,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 31,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 32,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 33,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 34,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 35,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 36,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 37,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 38,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 39,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 40,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 41,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 42,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 43,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 44,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 45,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 46,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 47,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 48,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 49,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 50,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 51,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 52,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 53,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 54,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 55,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 56,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 57,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 58,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 59,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 60,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 61,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 62,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 63,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 64,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 65,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 66,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 67,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 68,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 69,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 70,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 71,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 72,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 73,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 74,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 75,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 76,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 77,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 78,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 79,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 80,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 81,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 82,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 83,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 84,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 85,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 86,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 87,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 88,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 89,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      }
+    ],
+    "outOfOrder": [
+      {
+        "frame": 45,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 0,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 89,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 23,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 44,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 1,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 68,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 22,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 67,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      }
+    ],
+    "outOfOrderIdentical": 9
+  },
+  "seqWebglL1": {
+    "repeatSummary": {
+      "mode": "webgl",
+      "level": 1,
+      "framesRequested": 90,
+      "framesDone": 90,
+      "warmupMs": 2186.7,
+      "markerOkCount": 90,
+      "blackFrames": 0,
+      "distinctPixelHashes": 90,
+      "drawMs": {
+        "n": 89,
+        "min": 0.2,
+        "median": 0.3,
+        "p95": 2.1,
+        "max": 26.3,
+        "mean": 0.76,
+        "sum": 67.8
+      },
+      "captureMs": {
+        "n": 89,
+        "min": 1638.9,
+        "median": 1814.9,
+        "p95": 2052.9,
+        "max": 2301.1,
+        "mean": 1832.95,
+        "sum": 163132.3
+      },
+      "transferMs": {
+        "n": 89,
+        "min": 12.06,
+        "median": 13.77,
+        "p95": 33.05,
+        "max": 56.39,
+        "mean": 16.15,
+        "sum": 1437.77
+      },
+      "evalTotalMs": {
+        "n": 89,
+        "min": 1652.7,
+        "median": 1830.46,
+        "p95": 2067.33,
+        "max": 2339.96,
+        "mean": 1849.86,
+        "sum": 164637.87
+      },
+      "decodeMs": {
+        "n": 89,
+        "min": 52.16,
+        "median": 54.14,
+        "p95": 75.25,
+        "max": 88.03,
+        "mean": 56.85,
+        "sum": 5060.02
+      },
+      "pngBytes": {
+        "n": 90,
+        "min": 129920,
+        "median": 131366,
+        "p95": 140898,
+        "max": 141159,
+        "mean": 133499,
+        "sum": 12014907
+      }
+    },
+    "repeatIdentical": 90,
+    "repeatTotal": 90,
+    "repeatPngIdentical": 90,
+    "cmp": [
+      {
+        "frame": 0,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 1,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 2,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 3,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 4,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 5,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 6,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 7,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 8,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 9,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 10,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 11,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 12,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 13,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 14,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 15,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 16,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 17,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 18,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 19,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 20,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 21,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 22,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 23,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 24,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 25,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 26,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 27,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 28,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 29,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 30,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 31,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 32,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 33,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 34,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 35,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 36,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 37,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 38,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 39,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 40,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 41,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 42,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 43,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 44,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 45,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 46,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 47,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 48,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 49,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 50,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 51,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 52,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 53,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 54,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 55,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 56,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 57,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 58,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 59,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 60,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 61,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 62,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 63,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 64,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 65,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 66,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 67,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 68,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 69,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 70,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 71,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 72,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 73,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 74,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 75,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 76,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 77,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 78,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 79,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 80,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 81,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 82,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 83,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 84,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 85,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 86,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 87,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 88,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      },
+      {
+        "frame": 89,
+        "pixelHashIdentical": true,
+        "pngHashIdentical": true
+      }
+    ],
+    "outOfOrder": [
+      {
+        "frame": 45,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 0,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 89,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 23,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 44,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 1,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 68,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 22,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      },
+      {
+        "frame": 67,
+        "pixelHashIdentical": true,
+        "markerOk": true
+      }
+    ],
+    "outOfOrderIdentical": 9
+  },
+  "monitor": {
+    "label": "F0",
+    "peakChromeTreeRssMiB": 1298,
+    "peakChromeTreePssMiB": 494.5,
+    "peakProcs": 11,
+    "minMemAvailableMiB": 217.3,
+    "swapUsedStartMiB": 474.3,
+    "swapUsedPeakMiB": 497.4,
+    "swapUsedEndMiB": 486.2,
+    "memAvailableEndMiB": 228.8,
+    "samples": 1024,
+    "abortReason": null
+  }
+}

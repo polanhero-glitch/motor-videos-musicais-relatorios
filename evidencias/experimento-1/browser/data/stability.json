@@ -1,0 +1,73 @@
+{
+  "flagset": "F0",
+  "runs": [
+    {
+      "run": 1,
+      "ok": true,
+      "initMs": {
+        "spawnToDevtools": 323.7,
+        "spawnToPageReady": 961.1
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "monitor": {
+        "label": "F0",
+        "peakChromeTreeRssMiB": 1114.2,
+        "peakChromeTreePssMiB": 391.7,
+        "peakProcs": 11,
+        "minMemAvailableMiB": 655.9,
+        "swapUsedStartMiB": 508.4,
+        "swapUsedPeakMiB": 508.4,
+        "swapUsedEndMiB": 508.4,
+        "memAvailableEndMiB": 655.9,
+        "samples": 2,
+        "abortReason": null
+      }
+    },
+    {
+      "run": 2,
+      "ok": true,
+      "initMs": {
+        "spawnToDevtools": 248.1,
+        "spawnToPageReady": 767.4
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "monitor": {
+        "label": "F0",
+        "peakChromeTreeRssMiB": 1115.5,
+        "peakChromeTreePssMiB": 386.8,
+        "peakProcs": 11,
+        "minMemAvailableMiB": 649.3,
+        "swapUsedStartMiB": 508.4,
+        "swapUsedPeakMiB": 508.4,
+        "swapUsedEndMiB": 508.4,
+        "memAvailableEndMiB": 649.3,
+        "samples": 2,
+        "abortReason": null
+      }
+    },
+    {
+      "run": 3,
+      "ok": true,
+      "initMs": {
+        "spawnToDevtools": 323.5,
+        "spawnToPageReady": 875.6
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "monitor": {
+        "label": "F0",
+        "peakChromeTreeRssMiB": 1119.3,
+        "peakChromeTreePssMiB": 397.8,
+        "peakProcs": 11,
+        "minMemAvailableMiB": 617.2,
+        "swapUsedStartMiB": 508.2,
+        "swapUsedPeakMiB": 508.2,
+        "swapUsedEndMiB": 508.1,
+        "memAvailableEndMiB": 617.2,
+        "samples": 2,
+        "abortReason": null
+      }
+    }
+  ],
+  "success": 3,
+  "total": 3
+}

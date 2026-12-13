@@ -1,0 +1,10 @@
+{
+  "arquivo": "/home/hatch/workspace/motor-validacao/experimento-1/cpu/video/cliques.wav",
+  "sample_rate": 48000,
+  "duracao_s": 3.0,
+  "cliques_s": [
+    0.5,
+    2.5
+  ],
+  "clique": "burst seno 2000Hz, 5ms, janela Hann, amp 0.9, mono 16bit"
+}

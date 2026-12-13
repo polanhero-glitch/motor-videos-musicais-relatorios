@@ -1,0 +1,106 @@
+{
+  "arquivo": "video/s_rawpipe.mp4",
+  "label": "rawpipe",
+  "frames": {
+    "0": {
+      "marcador_esperado": 0,
+      "marcador_lido": 0,
+      "marcador_ok": true,
+      "luminancias": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mae_vs_fonte": 1.3046494020061727,
+      "erro_max": 169,
+      "psnr_db": 39.80684262601221,
+      "sha256_decodificado_rgb": "c4fa845c931365df1832af254f5eb2e90de3300cb27cbf241cc479f4a47dc816"
+    },
+    "45": {
+      "marcador_esperado": 45,
+      "marcador_lido": 45,
+      "marcador_ok": true,
+      "luminancias": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        255.0,
+        0.0,
+        255.0,
+        255.0,
+        0.0,
+        255.0
+      ],
+      "mae_vs_fonte": 1.3157399369855967,
+      "erro_max": 182,
+      "psnr_db": 39.873637020717744,
+      "sha256_decodificado_rgb": "855405759f18002b0d2e27153e2bcfb22c149490308428adaa244d120c6911a3"
+    },
+    "89": {
+      "marcador_esperado": 89,
+      "marcador_lido": 89,
+      "marcador_ok": true,
+      "luminancias": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        255.0,
+        0.0,
+        255.0,
+        255.0,
+        0.0,
+        0.0,
+        255.0
+      ],
+      "mae_vs_fonte": 1.3270651684670782,
+      "erro_max": 189,
+      "psnr_db": 39.73356601860547,
+      "sha256_decodificado_rgb": "7d0560fc7b3c7a45634ba9b16aaa23447ae3546f571c4f4b5d746677de919f43"
+    }
+  },
+  "audio": {
+    "samples_decodificados": 144384,
+    "duracao_s": 3.008,
+    "picos": [
+      {
+        "esperado_s": 0.5,
+        "pico_s": 0.502375,
+        "offset_ms": 2.375000000000016,
+        "amplitude": 0.894775390625
+      },
+      {
+        "esperado_s": 2.5,
+        "pico_s": 2.502375,
+        "offset_ms": 2.374999999999794,
+        "amplitude": 0.894683837890625
+      }
+    ],
+    "max_fora_das_janelas": 0.0
+  }
+}

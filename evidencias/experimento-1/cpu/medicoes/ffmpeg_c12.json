@@ -1,0 +1,59 @@
+{
+  "gblur": {
+    "rc": 0,
+    "tempo_total_s": 3.4911473940001088,
+    "s_por_frame": 0.11637157980000362,
+    "filtergraph": "[0:v]format=rgb24,gblur=sigma=10[out]",
+    "ultima_linha_frame": "frame=   30 fps=9.4 q=-0.0 Lsize=N/A time=00:00:01.00 bitrate=N/A speed=0.313x elapsed=0:00:03.19    ",
+    "erro_literal": null
+  },
+  "overlay": {
+    "rc": 0,
+    "tempo_total_s": 2.0134476010000526,
+    "s_por_frame": 0.0671149200333351,
+    "filtergraph": "[0:v]format=rgb24[base];[1:v]format=rgba,colorchannelmixer=aa=0.8[box];[base][box]overlay=x='100+20*n':y='700+5*n':format=rgb[out]",
+    "ultima_linha_frame": "frame=   30 fps= 19 q=-0.0 Lsize=N/A time=00:00:01.00 bitrate=N/A speed=0.619x elapsed=0:00:01.61    ",
+    "erro_literal": null
+  },
+  "blend_screen": {
+    "rc": 0,
+    "tempo_total_s": 4.682900915000118,
+    "s_por_frame": 0.1560966971666706,
+    "filtergraph": "[0:v]format=rgb24[a];[1:v]format=rgb24[b];[a][b]blend=all_mode=screen:all_opacity=0.5[out]",
+    "ultima_linha_frame": "frame=   30 fps=7.2 q=-0.0 Lsize=N/A time=00:00:01.00 bitrate=N/A speed=0.239x elapsed=0:00:04.19    ",
+    "erro_literal": null
+  },
+  "displace": {
+    "rc": 0,
+    "tempo_total_s": 5.400719959000071,
+    "s_por_frame": 0.1800239986333357,
+    "filtergraph": "[0:v]format=rgb24[a];[1:v]format=gray[x];[2:v]format=gray[y];[a][x][y]displace=edge=wrap[out]",
+    "ultima_linha_frame": "frame=   30 fps=6.0 q=-0.0 Lsize=N/A time=00:00:01.00 bitrate=N/A speed= 0.2x elapsed=0:00:05.00    ",
+    "erro_literal": null
+  },
+  "drawtext_acentos": {
+    "rc": 0,
+    "tempo_total_s": 2.982651621000059,
+    "s_por_frame": 0.09942172070000196,
+    "filtergraph": "[0:v]format=rgb24,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:textfile=/home/hatch/workspace/motor-validacao/experimento-1/cpu/scripts/l0_texto.txt:fontsize=64:fontcolor=white:borderw=3:bordercolor=black:x=60:y=300[out]",
+    "ultima_linha_frame": "frame=   30 fps= 12 q=-0.0 Lsize=N/A time=00:00:01.00 bitrate=N/A speed=0.389x elapsed=0:00:02.57    ",
+    "erro_literal": null
+  },
+  "vignette_noise": {
+    "rc": 0,
+    "tempo_total_s": 3.3928063430000748,
+    "s_por_frame": 0.11309354476666916,
+    "filtergraph": "[0:v]format=rgb24,vignette=angle=0.7,noise=alls=8:allf=t+u[out]",
+    "ultima_linha_frame": "frame=   30 fps=9.4 q=-0.0 Lsize=N/A time=00:00:01.00 bitrate=N/A speed=0.313x elapsed=0:00:03.19    ",
+    "erro_literal": null
+  },
+  "combinado": {
+    "rc": 0,
+    "tempo_total_s": 8.23525416099983,
+    "s_por_frame": 0.2745084720333277,
+    "filtergraph": "[0:v]format=rgb24,split[a][b];[b]gblur=sigma=12[blur];[a][blur]blend=all_mode=screen:all_opacity=0.35[glow];[1:v]format=rgba,colorchannelmixer=aa=0.85[box];[glow][box]overlay=x='100+20*n':y='700+5*n':format=rgb,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:textfile=/home/hatch/workspace/motor-validacao/experimento-1/cpu/scripts/l0_texto.txt:fontsize=64:fontcolor=white:borderw=3:bordercolor=black:x=60:y=300,vignette=angle=0.7,noise=alls=8:allf=t+u[out]",
+    "ultima_linha_frame": "frame=   30 fps=3.8 q=-0.0 Lsize=       3KiB time=00:00:01.00 bitrate=  20.9kbits/s speed=0.125x elapsed=0:00:07.99    ",
+    "erro_literal": null
+  },
+  "combinado_frame0_png_rc": 0
+}

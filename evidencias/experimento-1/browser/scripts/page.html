@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Experimento 1 — navegador</title>
+<style>
+  html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#ddd}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+  #stage>*{position:absolute;left:0;top:0}
+  canvas{display:block}
+</style></head>
+<body><div id="stage"></div>
+<script>
+'use strict';
+const W=1080,H=1920;
+const FONT='"DejaVu Sans",sans-serif';
+const L0_TEXT='Chove chuva, coração, açaí';
+const WORDS=['CHOVE','CHUVA','CORAÇÃO','AÇAÍ'];
+const wordFor=i=>WORDS[i<23?0:i<45?1:i<68?2:3];
+
+// ---------- marcador binário (16 células de 60px, x0=60, y=1820..1880, faixa preta 1800..1920)
+function markerBits(value){
+  const bits=[1];
+  for(let i=7;i>=0;i--) bits.push((value>>i)&1);
+  let p=0; for(let i=1;i<=8;i++) p^=bits[i];
+  bits.push(p); bits.push(1,0,1,0,1,0);
+  return bits;
+}
+function markerMask(value){ let m=0; for(const b of markerBits(value)) m=(m<<1)|b; return m; }
+function drawMarker2d(ctx,value){
+  ctx.fillStyle='#000'; ctx.fillRect(0,1800,W,120);
+  const bits=markerBits(value);
+  for(let i=0;i<16;i++){ ctx.fillStyle=bits[i]?'#fff':'#000'; ctx.fillRect(60+i*60,1820,60,60); }
+}
+
+// ---------- PRNG semeado
+function mulberry32(seed){ return function(){ seed|=0; seed=seed+0x6D2B79F5|0;
+  let t=Math.imul(seed^seed>>>15,1|seed); t=t+Math.imul(t^t>>>7,61|t)^t;
+  return ((t^t>>>14)>>>0)/4294967296; }; }
+// "foto sintética": 40 círculos estáticos semeados, mesmos no Canvas2D e no WebGL
+const PHOTO=(()=>{ const rnd=mulberry32(1234); const arr=[];
+  for(let i=0;i<40;i++) arr.push({x:rnd()*W,y:rnd()*1500,r:40+rnd()*180,a:0.10+rnd()*0.25});
+  return arr; })();
+const PALETTE=['#ffd166','#06d6a0','#118ab2','#ef476f','#f78c6b'];
+const PALETTE_RGB=[[1,.82,.4],[.02,.84,.63],[.07,.54,.7],[.94,.28,.44],[.97,.55,.42]];
+
+// posição dos objetos móveis em função do frame (sem relógio de parede)
+function sceneGeom(i){
+  const u=i/89;
+  return { rectX:80+u*760, rectY:520+120*Math.sin(u*2*Math.PI), rectW:240, rectH:160,
+           circX:900-u*720, circY:980+160*Math.cos(u*2*Math.PI), circR:110,
+           word:wordFor(i), progress:u };
+}
+
+// ================= L0 =================
+const L0_COLORS=['#ff0000','#00ff00','#0000ff','#808080','#000000','#ffffff'];
+function drawL0Canvas(ctx,value){
+  ctx.fillStyle='#dddddd'; ctx.fillRect(0,0,W,H);
+  L0_COLORS.forEach((c,i)=>{ ctx.fillStyle=c; ctx.fillRect(i*180,0,180,200); });
+  const g=ctx.createLinearGradient(0,0,W,0); g.addColorStop(0,'#000'); g.addColorStop(1,'#fff');
+  ctx.fillStyle=g; ctx.fillRect(0,200,W,200);
+  ctx.fillStyle='#ff8000'; ctx.beginPath(); ctx.arc(270,600,150,0,2*Math.PI); ctx.fill();
+  ctx.fillStyle='#000'; ctx.fillRect(0,800,W,1); ctx.fillRect(540,400,1,600);
+  // xadrez alpha 50% vermelho sobre branco (esq.) e preto (dir.)
+  ctx.fillStyle='#fff'; ctx.fillRect(0,900,540,200);
+  ctx.fillStyle='#000'; ctx.fillRect(540,900,540,200);
+  ctx.fillStyle='rgba(255,0,0,0.5)';
+  for(let cx=0;cx<1080/50;cx++) for(let cy=0;cy<4;cy++)
+    if((cx+cy)%2===0) ctx.fillRect(cx*50,900+cy*50,50,50);
+  ctx.fillStyle='#000'; ctx.font='64px '+FONT; ctx.textBaseline='alphabetic';
+  ctx.fillText(L0_TEXT,60,1240);
+  drawMarker2d(ctx,value);
+}
+function drawL0Dom(stage,value){
+  stage.innerHTML=''; stage.style.background='#dddddd';
+  const div=(css)=>{ const d=document.createElement('div'); d.style.cssText='position:absolute;'+css; stage.appendChild(d); return d; };
+  L0_COLORS.forEach((c,i)=>div(`left:${i*180}px;top:0;width:180px;height:200px;background:${c}`));
+  div('left:0;top:200px;width:1080px;height:200px;background:linear-gradient(to right,#000,#fff)');
+  div('left:120px;top:450px;width:300px;height:300px;border-radius:50%;background:#ff8000');
+  div('left:0;top:800px;width:1080px;height:1px;background:#000');
+  div('left:540px;top:400px;width:1px;height:600px;background:#000');
+  div('left:0;top:900px;width:540px;height:200px;background:#fff');
+  div('left:540px;top:900px;width:540px;height:200px;background:#000');
+  div('left:0;top:900px;width:1080px;height:200px;background:repeating-conic-gradient(rgba(255,0,0,0.5) 0% 25%,transparent 0% 50%);background-size:100px 100px;background-position:50px 0');
+  const t=div(`left:60px;top:1176px;font:64px ${FONT};color:#000;white-space:nowrap`); t.textContent=L0_TEXT;
+  div('left:0;top:1800px;width:1080px;height:120px;background:#000');
+  markerBits(value).forEach((b,i)=>div(`left:${60+i*60}px;top:1820px;width:60px;height:60px;background:${b?'#fff':'#000'}`));
+}
+function drawL0Svg(stage,value){
+  const NS='http://www.w3.org/2000/svg';
+  stage.innerHTML=''; stage.style.background='#dddddd';
+  const svg=document.createElementNS(NS,'svg');
+  svg.setAttribute('width',W); svg.setAttribute('height',H); svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const el=(name,attrs,text)=>{ const e=document.createElementNS(NS,name);
+    for(const k in attrs) e.setAttribute(k,attrs[k]); if(text!=null)e.textContent=text; svg.appendChild(e); return e; };
+  const defs=el('defs',{});
+  const grad=document.createElementNS(NS,'linearGradient');
+  grad.setAttribute('id','g'); grad.setAttribute('gradientUnits','userSpaceOnUse');
+  grad.setAttribute('x1',0); grad.setAttribute('x2',W);
+  for(const [o,c] of [[0,'#000'],[1,'#fff']]){ const s=document.createElementNS(NS,'stop');
+    s.setAttribute('offset',o); s.setAttribute('stop-color',c); grad.appendChild(s); }
+  defs.appendChild(grad);
+  el('rect',{x:0,y:0,width:W,height:H,fill:'#dddddd'});
+  L0_COLORS.forEach((c,i)=>el('rect',{x:i*180,y:0,width:180,height:200,fill:c}));
+  el('rect',{x:0,y:200,width:W,height:200,fill:'url(#g)'});
+  el('circle',{cx:270,cy:600,r:150,fill:'#ff8000'});
+  el('rect',{x:0,y:800,width:W,height:1,fill:'#000'});
+  el('rect',{x:540,y:400,width:1,height:600,fill:'#000'});
+  el('rect',{x:0,y:900,width:540,height:200,fill:'#fff'});
+  el('rect',{x:540,y:900,width:540,height:200,fill:'#000'});
+  for(let cx=0;cx<1080/50;cx++) for(let cy=0;cy<4;cy++)
+    if((cx+cy)%2===0) el('rect',{x:cx*50,y:900+cy*50,width:50,height:50,fill:'rgba(255,0,0,0.5)'});
+  el('text',{x:60,y:1240,'font-family':'DejaVu Sans','font-size':64,fill:'#000'},L0_TEXT);
+  el('rect',{x:0,y:1800,width:W,height:120,fill:'#000'});
+  markerBits(value).forEach((b,i)=>el('rect',{x:60+i*60,y:1820,width:60,height:60,fill:b?'#fff':'#000'}));
+  stage.appendChild(svg);
+}
+
+// ================= WebGL2 =================
+const VS=`#version 300 es
+layout(location=0) in vec2 aPos; void main(){ gl_Position=vec4(aPos,0.,1.); }`;
+const GLSL_COMMON=`
+uniform int uMask; uniform sampler2D uText; uniform vec4 uTextBox; // x,y,w,h (top-left)
+vec3 marker(vec2 p, vec3 col){
+  if(p.y>=1800.){ col=vec3(0.);
+    if(p.y>=1820.&&p.y<1880.&&p.x>=60.&&p.x<1020.){
+      int i=int((p.x-60.)/60.); int bit=(uMask>>(15-i))&1; col=vec3(float(bit)); } }
+  return col;
+}
+vec4 textSample(vec2 p){
+  if(p.x>=uTextBox.x&&p.x<uTextBox.x+uTextBox.z&&p.y>=uTextBox.y&&p.y<uTextBox.y+uTextBox.w){
+    vec2 uv=vec2((p.x-uTextBox.x)/uTextBox.z,(p.y-uTextBox.y)/uTextBox.w);
+    return texture(uText,uv); }
+  return vec4(0.);
+}`;
+const FS_L0=`#version 300 es
+precision highp float; out vec4 o; ${GLSL_COMMON}
+void main(){
+  vec2 p=vec2(gl_FragCoord.x, ${H}.0-gl_FragCoord.y);
+  vec3 col=vec3(221./255.);
+  if(p.y<200.){ int i=int(p.x/180.);
+    col = i==0?vec3(1,0,0):i==1?vec3(0,1,0):i==2?vec3(0,0,1):
+          i==3?vec3(128./255.):i==4?vec3(0):vec3(1); }
+  else if(p.y<400.){ col=vec3(p.x/1080.); }
+  if(distance(p,vec2(270,600))<150.) col=vec3(1.,128./255.,0.);
+  if(p.y>=800.&&p.y<801.) col=vec3(0.);
+  if(p.x>=540.&&p.x<541.&&p.y>=400.&&p.y<1000.) col=vec3(0.);
+  if(p.y>=900.&&p.y<1100.){
+    col = p.x<540.?vec3(1.):vec3(0.);
+    int cx=int(p.x/50.); int cy=int((p.y-900.)/50.);
+    if((cx+cy)%2==0) col=mix(col,vec3(1,0,0),0.5);
+  }
+  vec4 tx=textSample(p); col=mix(col,tx.rgb,tx.a);
+  col=marker(p,col);
+  o=vec4(col,1.);
+}`;
+const FS_L1=`#version 300 es
+precision highp float; out vec4 o; ${GLSL_COMMON}
+uniform vec4 uRect; uniform vec3 uCirc; uniform float uProgress;
+uniform vec4 uPhoto[40]; uniform vec3 uPalette[5];
+vec3 scene(vec2 p){
+  float v=clamp(p.y/1920.,0.,1.);
+  vec3 col = v<0.55 ? mix(vec3(.043,.063,.149),vec3(.055,.353,.427),v/0.55)
+                    : mix(vec3(.055,.353,.427),vec3(.949,.647,.255),(v-0.55)/0.45);
+  for(int i=0;i<40;i++){ vec4 c=uPhoto[i];
+    if(distance(p,c.xy)<c.z) col=mix(col,uPalette[i%5],c.w); }
+  if(p.x>=uRect.x&&p.x<uRect.x+uRect.z&&p.y>=uRect.y&&p.y<uRect.y+uRect.w) col=vec3(1.,.812,.247);
+  if(distance(p,uCirc.xy)<uCirc.z) col=vec3(1.,.302,.427);
+  if(p.x>=90.&&p.x<990.&&p.y>=1320.&&p.y<1520.) col=mix(col,vec3(0.),0.45);
+  vec4 tx=textSample(p); col=mix(col,tx.rgb,tx.a);
+  if(p.y>=1760.&&p.y<1780.) col = p.x<uProgress*1080.?vec3(1.):vec3(.2);
+  return col;
+}
+void main(){
+  vec2 p=vec2(gl_FragCoord.x, ${H}.0-gl_FragCoord.y);
+  o=vec4(marker(p,scene(p)),1.);
+}`;
+// Variante realista: fundo (gradiente+foto) pré-renderizado 1x como textura;
+// por frame só compõe objetos móveis/texto/marcador.
+const FS_L1TEX=`#version 300 es
+precision highp float; out vec4 o; ${GLSL_COMMON}
+uniform sampler2D uBg; uniform vec4 uRect; uniform vec3 uCirc; uniform float uProgress;
+void main(){
+  vec2 p=vec2(gl_FragCoord.x, ${H}.0-gl_FragCoord.y);
+  vec3 col=texture(uBg,vec2(p.x/1080.,p.y/1920.)).rgb;
+  if(p.x>=uRect.x&&p.x<uRect.x+uRect.z&&p.y>=uRect.y&&p.y<uRect.y+uRect.w) col=vec3(1.,.812,.247);
+  if(distance(p,uCirc.xy)<uCirc.z) col=vec3(1.,.302,.427);
+  if(p.x>=90.&&p.x<990.&&p.y>=1320.&&p.y<1520.) col=mix(col,vec3(0.),0.45);
+  vec4 tx=textSample(p); col=mix(col,tx.rgb,tx.a);
+  if(p.y>=1760.&&p.y<1780.) col = p.x<uProgress*1080.?vec3(1.):vec3(.2);
+  o=vec4(marker(p,col),1.);
+}`;
+const FS_POST=`#version 300 es
+precision highp float; out vec4 o; ${GLSL_COMMON}
+uniform sampler2D uScene; uniform float uSeed;
+float hash(vec2 p){ return fract(sin(dot(p,vec2(127.1,311.7))+uSeed*17.0)*43758.5453); }
+void main(){
+  vec2 p=vec2(gl_FragCoord.x, ${H}.0-gl_FragCoord.y);
+  vec2 uv=gl_FragCoord.xy/vec2(1080.,1920.);
+  vec2 px=vec2(3./1080.,3./1920.);
+  vec3 col=texture(uScene,uv).rgb*0.4;
+  col+=texture(uScene,uv+vec2(px.x,0)).rgb*0.15;
+  col+=texture(uScene,uv-vec2(px.x,0)).rgb*0.15;
+  col+=texture(uScene,uv+vec2(0,px.y)).rgb*0.15;
+  col+=texture(uScene,uv-vec2(0,px.y)).rgb*0.15;
+  float d=distance(p,vec2(540,960))/1100.;
+  col*=1.0-0.55*smoothstep(0.45,1.15,d);           // vinheta
+  col+=(hash(floor(p/3.))-0.5)*0.14;               // grain semeado
+  col=marker(p,col);                                // marcador por cima (instrumento)
+  o=vec4(col,1.);
+}`;
+
+let glState=null;
+function initGL(){
+  if(glState) return glState;
+  const canvas=document.createElement('canvas'); canvas.width=W; canvas.height=H;
+  const gl=canvas.getContext('webgl2',{preserveDrawingBuffer:true,antialias:false,alpha:false});
+  if(!gl) throw new Error('webgl2 context null');
+  const compile=(type,src)=>{ const s=gl.createShader(type); gl.shaderSource(s,src); gl.compileShader(s);
+    if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)) throw new Error('shader: '+gl.getShaderInfoLog(s)); return s; };
+  const program=(fs)=>{ const pr=gl.createProgram();
+    gl.attachShader(pr,compile(gl.VERTEX_SHADER,VS)); gl.attachShader(pr,compile(gl.FRAGMENT_SHADER,fs));
+    gl.linkProgram(pr);
+    if(!gl.getProgramParameter(pr,gl.LINK_STATUS)) throw new Error('link: '+gl.getProgramInfoLog(pr));
+    return pr; };
+  const vao=gl.createVertexArray(); gl.bindVertexArray(vao);
+  const buf=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+  const textTex=gl.createTexture();
+  // FBO para o passe de blur do L2
+  const fboTex=gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D,fboTex);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,W,H,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  const fbo=gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,fboTex,0);
+  const fboStatus=gl.checkFramebufferStatus(gl.FRAMEBUFFER);
+  gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+  glState={canvas,gl,vao,textTex,fbo,fboTex,fboStatus,bgTex:null,
+    progL0:program(FS_L0),progL1:program(FS_L1),progL1Tex:program(FS_L1TEX),
+    progPost:program(FS_POST),textKey:null};
+  return glState;
+}
+function setTextTexture(key,draw,w,h){
+  const s=glState; if(s.textKey===key) return;
+  const c=document.createElement('canvas'); c.width=w; c.height=h;
+  draw(c.getContext('2d'));
+  const gl=s.gl; gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D,s.textTex);
+  gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false); // uv v cresce para baixo no shader
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  s.textKey=key;
+}
+function glDraw(prog,setup){
+  const {gl,vao}=glState;
+  gl.viewport(0,0,W,H); gl.useProgram(prog); gl.bindVertexArray(vao);
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D,glState.textTex);
+  gl.uniform1i(gl.getUniformLocation(prog,'uText'),0);
+  setup(gl,prog);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+}
+function drawL0GL(value){
+  initGL();
+  setTextTexture('l0',ctx=>{ ctx.clearRect(0,0,960,160); ctx.fillStyle='#000';
+    ctx.font='64px '+FONT; ctx.fillText(L0_TEXT,0,124); },960,160);
+  glDraw(glState.progL0,(gl,pr)=>{
+    gl.uniform1i(gl.getUniformLocation(pr,'uMask'),markerMask(value));
+    gl.uniform4f(gl.getUniformLocation(pr,'uTextBox'),60,1116,960,160);
+  });
+  glState.gl.finish();
+}
+function drawL1GL(i,toFbo){
+  initGL(); const g=sceneGeom(i); const {gl}=glState;
+  setTextTexture('word:'+g.word,ctx=>{ ctx.clearRect(0,0,900,200); ctx.fillStyle='#fff';
+    ctx.font='bold 110px '+FONT; ctx.textAlign='center'; ctx.textBaseline='middle';
+    ctx.fillText(g.word,450,104); },900,200);
+  if(toFbo) gl.bindFramebuffer(gl.FRAMEBUFFER,glState.fbo);
+  glDraw(glState.progL1,(gl2,pr)=>{
+    gl2.uniform1i(gl2.getUniformLocation(pr,'uMask'),markerMask(i));
+    gl2.uniform4f(gl2.getUniformLocation(pr,'uTextBox'),90,1320,900,200);
+    gl2.uniform4f(gl2.getUniformLocation(pr,'uRect'),g.rectX,g.rectY,g.rectW,g.rectH);
+    gl2.uniform3f(gl2.getUniformLocation(pr,'uCirc'),g.circX,g.circY,g.circR);
+    gl2.uniform1f(gl2.getUniformLocation(pr,'uProgress'),g.progress);
+    const photo=new Float32Array(40*4);
+    PHOTO.forEach((c,k)=>{ photo.set([c.x,c.y,c.r,c.a],k*4); });
+    gl2.uniform4fv(gl2.getUniformLocation(pr,'uPhoto[0]'),photo);
+    gl2.uniform3fv(gl2.getUniformLocation(pr,'uPalette[0]'),new Float32Array(PALETTE_RGB.flat()));
+  });
+  if(toFbo) gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+}
+function ensureBgTexture(){
+  const s=glState; if(s.bgTex) return;
+  const c=document.createElement('canvas'); c.width=W; c.height=H;
+  const ctx=c.getContext('2d');
+  const grad=ctx.createLinearGradient(0,0,0,H);
+  grad.addColorStop(0,'#0b1026'); grad.addColorStop(0.55,'#0e5a6d'); grad.addColorStop(1,'#f2a541');
+  ctx.fillStyle=grad; ctx.fillRect(0,0,W,H);
+  PHOTO.forEach((p,k)=>{ ctx.globalAlpha=p.a; ctx.fillStyle=PALETTE[k%5];
+    ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,2*Math.PI); ctx.fill(); });
+  ctx.globalAlpha=1;
+  const gl=s.gl; s.bgTex=gl.createTexture();
+  gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D,s.bgTex);
+  gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+}
+function drawL1GLTex(i,toFbo){
+  initGL(); ensureBgTexture(); const g=sceneGeom(i); const {gl}=glState;
+  setTextTexture('word:'+g.word,ctx=>{ ctx.clearRect(0,0,900,200); ctx.fillStyle='#fff';
+    ctx.font='bold 110px '+FONT; ctx.textAlign='center'; ctx.textBaseline='middle';
+    ctx.fillText(g.word,450,104); },900,200);
+  if(toFbo) gl.bindFramebuffer(gl.FRAMEBUFFER,glState.fbo);
+  gl.viewport(0,0,W,H); gl.useProgram(glState.progL1Tex); gl.bindVertexArray(glState.vao);
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D,glState.textTex);
+  gl.uniform1i(gl.getUniformLocation(glState.progL1Tex,'uText'),0);
+  gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D,glState.bgTex);
+  gl.uniform1i(gl.getUniformLocation(glState.progL1Tex,'uBg'),2);
+  const pr=glState.progL1Tex;
+  gl.uniform1i(gl.getUniformLocation(pr,'uMask'),markerMask(i));
+  gl.uniform4f(gl.getUniformLocation(pr,'uTextBox'),90,1320,900,200);
+  gl.uniform4f(gl.getUniformLocation(pr,'uRect'),g.rectX,g.rectY,g.rectW,g.rectH);
+  gl.uniform3f(gl.getUniformLocation(pr,'uCirc'),g.circX,g.circY,g.circR);
+  gl.uniform1f(gl.getUniformLocation(pr,'uProgress'),g.progress);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+  if(toFbo) gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+}
+function drawL2GLTex(i){
+  drawL1GLTex(i,true);
+  const {gl}=glState;
+  gl.viewport(0,0,W,H); gl.useProgram(glState.progPost); gl.bindVertexArray(glState.vao);
+  gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D,glState.fboTex);
+  gl.uniform1i(gl.getUniformLocation(glState.progPost,'uScene'),1);
+  gl.uniform1i(gl.getUniformLocation(glState.progPost,'uMask'),markerMask(i));
+  gl.uniform4f(gl.getUniformLocation(glState.progPost,'uTextBox'),0,-10000,10,10);
+  gl.uniform1f(gl.getUniformLocation(glState.progPost,'uSeed'),i+1);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+  gl.finish();
+}
+function drawL2GL(i){
+  drawL1GL(i,true);
+  const {gl}=glState;
+  gl.viewport(0,0,W,H); gl.useProgram(glState.progPost); gl.bindVertexArray(glState.vao);
+  gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D,glState.fboTex);
+  gl.uniform1i(gl.getUniformLocation(glState.progPost,'uScene'),1);
+  gl.uniform1i(gl.getUniformLocation(glState.progPost,'uMask'),markerMask(i));
+  gl.uniform4f(gl.getUniformLocation(glState.progPost,'uTextBox'),0,-10000,10,10);
+  gl.uniform1f(gl.getUniformLocation(glState.progPost,'uSeed'),i+1);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+  gl.finish();
+}
+
+// ================= L1/L2 Canvas2D =================
+let canvas2d=null, offCanvas=null;
+function getCanvas2d(){
+  if(!canvas2d){ canvas2d=document.createElement('canvas'); canvas2d.width=W; canvas2d.height=H; }
+  return canvas2d;
+}
+function drawL1Canvas(ctx,i){
+  const g=sceneGeom(i);
+  const grad=ctx.createLinearGradient(0,0,0,H);
+  grad.addColorStop(0,'#0b1026'); grad.addColorStop(0.55,'#0e5a6d'); grad.addColorStop(1,'#f2a541');
+  ctx.fillStyle=grad; ctx.fillRect(0,0,W,H);
+  PHOTO.forEach((c,k)=>{ ctx.globalAlpha=c.a; ctx.fillStyle=PALETTE[k%5];
+    ctx.beginPath(); ctx.arc(c.x,c.y,c.r,0,2*Math.PI); ctx.fill(); });
+  ctx.globalAlpha=1;
+  ctx.fillStyle='#ffcf3f'; ctx.fillRect(g.rectX,g.rectY,g.rectW,g.rectH);
+  ctx.fillStyle='#ff4d6d'; ctx.beginPath(); ctx.arc(g.circX,g.circY,g.circR,0,2*Math.PI); ctx.fill();
+  ctx.fillStyle='rgba(0,0,0,0.45)'; ctx.fillRect(90,1320,900,200);
+  ctx.fillStyle='#fff'; ctx.font='bold 110px '+FONT; ctx.textAlign='center'; ctx.textBaseline='middle';
+  ctx.fillText(g.word,540,1424); ctx.textAlign='left'; ctx.textBaseline='alphabetic';
+  ctx.fillStyle='#333'; ctx.fillRect(0,1760,W,20);
+  ctx.fillStyle='#fff'; ctx.fillRect(0,1760,g.progress*W,20);
+  drawMarker2d(ctx,i);
+}
+function drawL2Canvas(ctx,i){
+  if(!offCanvas){ offCanvas=document.createElement('canvas'); offCanvas.width=W; offCanvas.height=H; }
+  drawL1Canvas(offCanvas.getContext('2d'),i);
+  const g=sceneGeom(i);
+  ctx.filter='blur(6px)'; ctx.drawImage(offCanvas,-12,-12,W+24,H+24); ctx.filter='none';
+  // glow
+  ctx.save(); ctx.shadowBlur=60; ctx.shadowColor='#ffcf3f';
+  ctx.fillStyle='#ffcf3f'; ctx.fillRect(g.rectX,g.rectY,g.rectW,g.rectH);
+  ctx.shadowColor='#fff'; ctx.fillStyle='#fff'; ctx.font='bold 110px '+FONT;
+  ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillText(g.word,540,1424); ctx.restore();
+  ctx.textAlign='left'; ctx.textBaseline='alphabetic';
+  // vinheta
+  const vg=ctx.createRadialGradient(540,960,500,540,960,1250);
+  vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(0,0,0,0.55)');
+  ctx.fillStyle=vg; ctx.fillRect(0,0,W,H);
+  // grain semeado (tile 270x480 ampliado, seed=frame)
+  const tile=document.createElement('canvas'); tile.width=270; tile.height=480;
+  const tctx=tile.getContext('2d'); const img=tctx.createImageData(270,480);
+  const rnd=mulberry32(9000+i);
+  for(let k=0;k<img.data.length;k+=4){ const v=(rnd()*255)|0;
+    img.data[k]=img.data[k+1]=img.data[k+2]=v; img.data[k+3]=30; }
+  tctx.putImageData(img,0,0);
+  ctx.imageSmoothingEnabled=false; ctx.drawImage(tile,0,0,W,H); ctx.imageSmoothingEnabled=true;
+  drawMarker2d(ctx,i); // marcador por cima (instrumento)
+}
+
+// ================= API chamada via CDP =================
+const stage=document.getElementById('stage');
+window.__drawL0=(mode,value=42)=>{
+  const t0=performance.now(); let info={mode};
+  if(mode==='dom') drawL0Dom(stage,value);
+  else if(mode==='svg') drawL0Svg(stage,value);
+  else if(mode==='canvas'){ stage.innerHTML=''; stage.style.background='';
+    const c=getCanvas2d(); stage.appendChild(c); drawL0Canvas(c.getContext('2d'),value); }
+  else if(mode==='webgl'){ stage.innerHTML=''; stage.style.background='';
+    initGL(); stage.appendChild(glState.canvas); drawL0GL(value);
+    info.fboStatus=glState.fboStatus; }
+  else throw new Error('mode '+mode);
+  info.drawMs=performance.now()-t0;
+  return info;
+};
+window.__canvasDataUrl=(mode)=>{
+  const t0=performance.now();
+  const c=mode==='webgl'?glState.canvas:getCanvas2d();
+  const url=c.toDataURL('image/png');
+  return {dataUrl:url,captureMs:performance.now()-t0,bytes:url.length};
+};
+window.__readPixelsSample=(mode)=>{
+  // leitura direta de amostras (sem passar por PNG)
+  if(mode==='webgl'){ const gl=glState.gl; const px=new Uint8Array(4);
+    const pts=[[90,100],[450,100],[90,1850],[150,1850]];
+    return pts.map(([x,y])=>{ gl.readPixels(x,H-1-y,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);
+      return {x,y,rgba:[...px]}; }); }
+  const ctx=getCanvas2d().getContext('2d');
+  return [[90,100],[450,100],[90,1850],[150,1850]].map(([x,y])=>
+    ({x,y,rgba:[...ctx.getImageData(x,y,1,1).data]}));
+};
+// um frame da sequência: render(t) explícito + captura, tempos separados
+window.__frame=(mode,i,level)=>{
+  const t0=performance.now();
+  if(mode==='canvas'){ stage.innerHTML=''; const c=getCanvas2d();
+    if(c.parentNode!==stage) stage.appendChild(c);
+    const ctx=c.getContext('2d');
+    if(level===2) drawL2Canvas(ctx,i); else drawL1Canvas(ctx,i);
+    ctx.getImageData(540,960,1,1); // tenta forçar raster antes de fechar o tempo de desenho
+  } else if(mode==='webgl'||mode==='webgltex'){ stage.innerHTML=''; initGL();
+    if(glState.canvas.parentNode!==stage) stage.appendChild(glState.canvas);
+    if(mode==='webgl'){ if(level===2) drawL2GL(i); else { drawL1GL(i,false); glState.gl.finish(); } }
+    else { if(level===2) drawL2GLTex(i); else { drawL1GLTex(i,false); glState.gl.finish(); } }
+  } else throw new Error('mode '+mode);
+  const t1=performance.now();
+  const cap=window.__canvasDataUrl(mode==='canvas'?'canvas':'webgl');
+  return {frame:i,word:wordFor(i),drawMs:t1-t0,captureMs:cap.captureMs,dataUrl:cap.dataUrl};
+};
+
+// ================= sonda de capacidades =================
+window.__probe=async()=>{
+  const out={userAgent:navigator.userAgent,devicePixelRatio:window.devicePixelRatio,
+    inner:[window.innerWidth,window.innerHeight],hardwareConcurrency:navigator.hardwareConcurrency,
+    fonts:{dejavu:document.fonts.check('64px "DejaVu Sans"')}};
+  const glInfo=(kind)=>{
+    try{
+      const c=document.createElement('canvas'); c.width=W; c.height=H;
+      const gl=c.getContext(kind,{preserveDrawingBuffer:true});
+      if(!gl) return {ok:false,error:'getContext retornou null'};
+      const dbg=gl.getExtension('WEBGL_debug_renderer_info');
+      const r={ok:true,version:gl.getParameter(gl.VERSION),
+        shadingLanguage:gl.getParameter(gl.SHADING_LANGUAGE_VERSION),
+        vendor:gl.getParameter(gl.VENDOR),renderer:gl.getParameter(gl.RENDERER),
+        unmaskedVendor:dbg?gl.getParameter(dbg.UNMASKED_VENDOR_WEBGL):null,
+        unmaskedRenderer:dbg?gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL):null,
+        maxTextureSize:gl.getParameter(gl.MAX_TEXTURE_SIZE),
+        maxViewportDims:[...gl.getParameter(gl.MAX_VIEWPORT_DIMS)],
+        maxRenderbufferSize:gl.getParameter(gl.MAX_RENDERBUFFER_SIZE),
+        drawingBuffer:[gl.drawingBufferWidth,gl.drawingBufferHeight],
+        extensions:(gl.getSupportedExtensions()||[]).length,
+        contextLost:gl.isContextLost()};
+      // desenha vermelho e lê de volta
+      gl.clearColor(1,0,0,1); gl.clear(gl.COLOR_BUFFER_BIT);
+      const px=new Uint8Array(4); gl.readPixels(10,10,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);
+      r.readback=[...px];
+      const lose=gl.getExtension('WEBGL_lose_context'); if(lose) lose.loseContext();
+      return r;
+    }catch(e){ return {ok:false,error:String(e&&e.stack||e)}; }
+  };
+  out.webgl1=glInfo('webgl');
+  out.webgl2=glInfo('webgl2');
+  // Canvas2D
+  try{ const t0=performance.now(); const c=document.createElement('canvas');
+    c.width=W; c.height=H; const ctx=c.getContext('2d');
+    ctx.fillStyle='#ff0000'; ctx.fillRect(0,0,W,H);
+    const px=[...ctx.getImageData(10,10,1,1).data];
+    out.canvas2d={ok:true,buffer:[c.width,c.height],readback:px,ms:performance.now()-t0,
+      filterSupported:typeof ctx.filter==='string'};
+  }catch(e){ out.canvas2d={ok:false,error:String(e&&e.stack||e)}; }
+  // SVG
+  try{ const NS='http://www.w3.org/2000/svg'; const svg=document.createElementNS(NS,'svg');
+    svg.setAttribute('width',W); svg.setAttribute('height',H);
+    const t=document.createElementNS(NS,'text'); t.setAttribute('x',60); t.setAttribute('y',1240);
+    t.setAttribute('font-family','DejaVu Sans'); t.setAttribute('font-size',64);
+    t.textContent=L0_TEXT; svg.appendChild(t); stage.appendChild(svg);
+    const bb=t.getBBox(); out.svg={ok:true,textBBox:{x:bb.x,y:bb.y,width:bb.width,height:bb.height}};
+    stage.innerHTML='';
+  }catch(e){ out.svg={ok:false,error:String(e&&e.stack||e)}; }
+  // OffscreenCanvas em worker
+  out.offscreenWorker=await new Promise((resolve)=>{
+    try{
+      const code=`onmessage=async()=>{ try{
+        const c=new OffscreenCanvas(1080,1920); const ctx=c.getContext('2d');
+        ctx.fillStyle='#00ff00'; ctx.fillRect(0,0,1080,1920);
+        ctx.fillStyle='#000'; ctx.font='64px "DejaVu Sans"'; ctx.fillText('${L0_TEXT}',60,1240);
+        const blob=await c.convertToBlob({type:'image/png'});
+        const glc=new OffscreenCanvas(64,64); const gl=glc.getContext('webgl2');
+        postMessage({ok:true,pngBytes:blob.size,webgl2InWorker:!!gl,
+          renderer:gl?gl.getParameter(gl.RENDERER):null});
+      }catch(e){ postMessage({ok:false,error:String(e&&e.stack||e)}); } };`;
+      const w=new Worker(URL.createObjectURL(new Blob([code],{type:'text/javascript'})));
+      const to=setTimeout(()=>{ w.terminate(); resolve({ok:false,error:'timeout 10s'}); },10000);
+      w.onmessage=(e)=>{ clearTimeout(to); w.terminate(); resolve(e.data); };
+      w.onerror=(e)=>{ clearTimeout(to); resolve({ok:false,error:'worker onerror: '+e.message}); };
+      w.postMessage('go');
+    }catch(e){ resolve({ok:false,error:String(e&&e.stack||e)}); }
+  });
+  // WebGPU
+  try{
+    if(!navigator.gpu) out.webgpu={ok:false,error:'navigator.gpu ausente'};
+    else{
+      const t0=performance.now();
+      const adapter=await Promise.race([navigator.gpu.requestAdapter(),
+        new Promise((_,rej)=>setTimeout(()=>rej(new Error('requestAdapter timeout 15s')),15000))]);
+      if(!adapter) out.webgpu={ok:false,error:'requestAdapter retornou null',ms:performance.now()-t0};
+      else{
+        const info=adapter.info?{vendor:adapter.info.vendor,architecture:adapter.info.architecture,
+          device:adapter.info.device,description:adapter.info.description,
+          isFallbackAdapter:adapter.info.isFallbackAdapter}:null;
+        out.webgpu={ok:true,adapterMs:performance.now()-t0,info,
+          isFallbackAdapter:adapter.isFallbackAdapter??(info?info.isFallbackAdapter:null),
+          features:[...adapter.features].slice(0,40),
+          limits:{maxTextureDimension2D:adapter.limits.maxTextureDimension2D,
+                  maxBufferSize:adapter.limits.maxBufferSize}};
+        try{
+          const device=await Promise.race([adapter.requestDevice(),
+            new Promise((_,rej)=>setTimeout(()=>rej(new Error('requestDevice timeout 15s')),15000))]);
+          // render mínimo 1080x1920 vermelho e leitura de 1 pixel via buffer
+          const tex=device.createTexture({size:[W,H],format:'rgba8unorm',
+            usage:GPUTextureUsage.RENDER_ATTACHMENT|GPUTextureUsage.COPY_SRC});
+          const enc=device.createCommandEncoder();
+          const pass=enc.beginRenderPass({colorAttachments:[{view:tex.createView(),
+            clearValue:{r:1,g:0,b:0,a:1},loadOp:'clear',storeOp:'store'}]});
+          pass.end();
+          const buf=device.createBuffer({size:256,usage:GPUBufferUsage.COPY_DST|GPUBufferUsage.MAP_READ});
+          enc.copyTextureToBuffer({texture:tex,origin:{x:10,y:10}},{buffer:buf,bytesPerRow:256},
+            {width:1,height:1});
+          device.queue.submit([enc.finish()]);
+          await device.queue.onSubmittedWorkDone();
+          await buf.mapAsync(GPUMapMode.READ);
+          out.webgpu.deviceOk=true;
+          out.webgpu.readback=[...new Uint8Array(buf.getMappedRange()).slice(0,4)];
+          buf.unmap(); device.destroy();
+        }catch(e){ out.webgpu.deviceOk=false; out.webgpu.deviceError=String(e&&e.stack||e); }
+      }
+    }
+  }catch(e){ out.webgpu={ok:false,error:String(e&&e.stack||e)}; }
+  return out;
+};
+
+// ================= falha alta: fonte/imagem inexistentes =================
+window.__failureTest=async()=>{
+  const out={};
+  out.img=await new Promise((resolve)=>{
+    const img=new Image();
+    img.onload=()=>resolve({event:'onload',naturalWidth:img.naturalWidth});
+    img.onerror=(e)=>resolve({event:'onerror',naturalWidth:img.naturalWidth,complete:img.complete});
+    img.src='file:///tmp/exp1-nao-existe-imagem-xyz.png';
+    setTimeout(()=>resolve({event:'timeout',complete:img.complete,naturalWidth:img.naturalWidth}),5000);
+  });
+  try{
+    const ff=new FontFace('FonteInexistenteXYZ','url(file:///tmp/exp1-nao-existe-fonte-xyz.woff2)');
+    document.fonts.add(ff);
+    await ff.load();
+    out.font={loaded:true,status:ff.status,check:document.fonts.check('64px "FonteInexistenteXYZ"')};
+  }catch(e){ out.font={loaded:false,error:String(e&&e.message||e),
+    check:document.fonts.check('64px "FonteInexistenteXYZ"')}; }
+  try{
+    const r=await fetch('file:///tmp/exp1-nao-existe-dados-xyz.json');
+    out.fetch={ok:r.ok,status:r.status};
+  }catch(e){ out.fetch={ok:false,error:String(e&&e.message||e)}; }
+  return out;
+};
+window.__ready=true;
+</script></body></html>

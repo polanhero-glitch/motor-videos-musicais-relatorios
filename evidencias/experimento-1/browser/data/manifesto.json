@@ -1,0 +1,15 @@
+{
+  "chromeVersion": "Google Chrome for Testing 158.0.8127.107",
+  "chromePath": "/home/hatch/workspace/tools/mpb-tools/browsers/chrome/linux-158.0.8127.107/chrome-linux64/chrome",
+  "chromeBinarySha256": "eb4d6471bafd4eef111ec65b930be80dbd9543d10fd9bfcc7909914a61ab5058",
+  "chromeBinaryBytes": 309214536,
+  "node": "v24.22.1",
+  "os": "Ubuntu 24.04.5 LTS, kernel 7.0.0-56-generic x86_64",
+  "cpu": "AMD EPYC 9D25 126-Core Processor (4 vCPUs visíveis)",
+  "ramTotalGiB": 7.8,
+  "gpu": "nenhuma (sem GPU; SwiftShader em CPU)",
+  "cdpClient": "implementação mínima própria via WebSocket nativo do Node 24 (global WebSocket); nenhum cliente CDP/ws existia em ~/workspace/tools/mpb-tools/node_modules (só pacotes de request/7zip)",
+  "fonteSistema": "DejaVu Sans (/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf)",
+  "rede": "não usada; páginas file:// locais, --disable-background-networking, perfil descartável em /tmp",
+  "instalacoes": "nenhuma"
+}
