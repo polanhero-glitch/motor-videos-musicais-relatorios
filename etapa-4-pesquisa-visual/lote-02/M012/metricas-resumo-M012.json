@@ -1,0 +1,150 @@
+{
+ "id": "M012",
+ "arquivo": "M012/M012-farra-e-comigo.mp4",
+ "fps": 23.976,
+ "frames": 4127,
+ "duracao_s": 172.13,
+ "diff_mediana": 8.2,
+ "diff_p90": 17.28,
+ "diff_max": 89.95,
+ "frames_quase_parados_diff_le_0_6": 262,
+ "frames_diff_gt_2": 3760,
+ "limiar_corte": 54.17,
+ "n_cortes_candidatos": 20,
+ "cortes_candidatos": [
+  {
+   "frame": 21,
+   "t": 0.876,
+   "diff": 66.07,
+   "changed_pct": 84.49
+  },
+  {
+   "frame": 62,
+   "t": 2.586,
+   "diff": 89.95,
+   "changed_pct": 83.99
+  },
+  {
+   "frame": 199,
+   "t": 8.3,
+   "diff": 68.44,
+   "changed_pct": 73.65
+  },
+  {
+   "frame": 375,
+   "t": 15.641,
+   "diff": 61.05,
+   "changed_pct": 79.06
+  },
+  {
+   "frame": 475,
+   "t": 19.811,
+   "diff": 59.2,
+   "changed_pct": 81.17
+  },
+  {
+   "frame": 486,
+   "t": 20.27,
+   "diff": 55.12,
+   "changed_pct": 75.99
+  },
+  {
+   "frame": 679,
+   "t": 28.32,
+   "diff": 54.48,
+   "changed_pct": 75.66
+  },
+  {
+   "frame": 826,
+   "t": 34.451,
+   "diff": 61.17,
+   "changed_pct": 74.5
+  },
+  {
+   "frame": 848,
+   "t": 35.369,
+   "diff": 60.29,
+   "changed_pct": 74.83
+  },
+  {
+   "frame": 901,
+   "t": 37.579,
+   "diff": 61.59,
+   "changed_pct": 78.1
+  },
+  {
+   "frame": 934,
+   "t": 38.956,
+   "diff": 76.08,
+   "changed_pct": 76.19
+  },
+  {
+   "frame": 1016,
+   "t": 42.376,
+   "diff": 57.58,
+   "changed_pct": 75.59
+  },
+  {
+   "frame": 1047,
+   "t": 43.669,
+   "diff": 61.66,
+   "changed_pct": 82.33
+  },
+  {
+   "frame": 1271,
+   "t": 53.011,
+   "diff": 54.72,
+   "changed_pct": 86.44
+  },
+  {
+   "frame": 1362,
+   "t": 56.807,
+   "diff": 62.97,
+   "changed_pct": 83.65
+  },
+  {
+   "frame": 1393,
+   "t": 58.1,
+   "diff": 61.58,
+   "changed_pct": 82.76
+  },
+  {
+   "frame": 1521,
+   "t": 63.438,
+   "diff": 57.54,
+   "changed_pct": 76.6
+  },
+  {
+   "frame": 2402,
+   "t": 100.183,
+   "diff": 67.29,
+   "changed_pct": 78.7
+  },
+  {
+   "frame": 2779,
+   "t": 115.907,
+   "diff": 64.22,
+   "changed_pct": 73.09
+  },
+  {
+   "frame": 3452,
+   "t": 143.977,
+   "diff": 56.17,
+   "changed_pct": 80.85
+  }
+ ],
+ "luma_media": 47.7,
+ "saturacao_media_pct": 41.8,
+ "rgb_medio": [
+  60.3,
+  47.9,
+  35.0
+ ],
+ "audio": {
+  "rms_mediana": 0.3832,
+  "rms_p95": 0.6108,
+  "rms_max": 0.7858,
+  "silencio_pct_rms_lt_0_005": 6.3,
+  "onsets_estimados": 51
+ }
+}

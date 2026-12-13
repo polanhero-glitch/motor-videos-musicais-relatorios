@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>M016 passagem integral</title>
+<body style="margin:0;background:#111">
+<video id="v" src="file:///home/hatch/workspace/motor-validacao/etapa-4-lote2/M016/M016.mp4" width="840" height="630" muted playsinline></video>
+<script>
+const v=document.getElementById('v');
+const log={inicio_wall:new Date().toISOString(),amostras:[],eventos:[]};
+['play','playing','pause','seeking','seeked','waiting','stalled','ended'].forEach(e=>v.addEventListener(e,()=>log.eventos.push({e,t:v.currentTime,wall:new Date().toISOString()})));
+v.addEventListener('loadedmetadata',()=>{log.duracao=v.duration;v.playbackRate=1.0;v.play();});
+const iv=setInterval(()=>{log.amostras.push({t:+v.currentTime.toFixed(3),rate:v.playbackRate,paused:v.paused,ready:v.readyState});},1000);
+v.addEventListener('ended',()=>{clearInterval(iv);log.fim_wall=new Date().toISOString();log.posicao_final=v.currentTime;log.ended=v.ended;
+fetch('http://127.0.0.1:8916/log',{method:'POST',mode:'no-cors',body:JSON.stringify(log)});document.title='M016 CONCLUIDO';});
+</script></body>

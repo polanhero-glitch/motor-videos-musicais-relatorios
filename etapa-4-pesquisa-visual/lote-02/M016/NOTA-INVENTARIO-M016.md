@@ -1,0 +1,3 @@
+# Nota de inventário — M016
+
+Inventário integral medido frame a frame (5.089 frames): `inventario-M016-todos-frames.csv` mantido no workspace de validação (`~/workspace/motor-validacao/etapa-4-lote2/M016/`), não publicado integralmente por tamanho. Publicado aqui: `inventario-M016-resumido.csv` (1 linha/segundo + linhas de corte detectado), `metricas-resumo-M016.json` e `audio-envelope-M016.json` (medição de envelope/onsets, sem escuta). Reprodução: baixar a obra da fonte declarada em `ANALISE-M016.md` e rodar o pipeline adaptado do Lote 1 (ffmpeg + PIL/NumPy, sem OpenCV; decode integral em 160×90 RGB, aspecto preservado).

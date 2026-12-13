@@ -1,0 +1,168 @@
+{
+ "id": "M011",
+ "arquivo": "M011/M011-deixa-de-onda.mp4",
+ "fps": 25.0,
+ "frames": 4501,
+ "duracao_s": 180.04,
+ "diff_mediana": 4.57,
+ "diff_p90": 11.33,
+ "diff_max": 112.0,
+ "frames_quase_parados_diff_le_0_6": 289,
+ "frames_diff_gt_2": 3413,
+ "limiar_corte": 40.12,
+ "n_cortes_candidatos": 23,
+ "cortes_candidatos": [
+  {
+   "frame": 125,
+   "t": 5.0,
+   "diff": 45.44,
+   "changed_pct": 57.97
+  },
+  {
+   "frame": 1710,
+   "t": 68.4,
+   "diff": 52.78,
+   "changed_pct": 58.93
+  },
+  {
+   "frame": 2100,
+   "t": 84.0,
+   "diff": 40.38,
+   "changed_pct": 48.83
+  },
+  {
+   "frame": 2315,
+   "t": 92.6,
+   "diff": 45.6,
+   "changed_pct": 59.66
+  },
+  {
+   "frame": 2393,
+   "t": 95.72,
+   "diff": 49.92,
+   "changed_pct": 54.72
+  },
+  {
+   "frame": 2415,
+   "t": 96.6,
+   "diff": 46.47,
+   "changed_pct": 67.9
+  },
+  {
+   "frame": 2558,
+   "t": 102.32,
+   "diff": 40.18,
+   "changed_pct": 63.35
+  },
+  {
+   "frame": 2682,
+   "t": 107.28,
+   "diff": 54.68,
+   "changed_pct": 64.13
+  },
+  {
+   "frame": 2711,
+   "t": 108.44,
+   "diff": 42.33,
+   "changed_pct": 59.37
+  },
+  {
+   "frame": 2735,
+   "t": 109.4,
+   "diff": 43.52,
+   "changed_pct": 59.19
+  },
+  {
+   "frame": 3068,
+   "t": 122.72,
+   "diff": 48.72,
+   "changed_pct": 62.68
+  },
+  {
+   "frame": 3202,
+   "t": 128.08,
+   "diff": 95.65,
+   "changed_pct": 71.36
+  },
+  {
+   "frame": 3301,
+   "t": 132.04,
+   "diff": 47.77,
+   "changed_pct": 50.02
+  },
+  {
+   "frame": 3322,
+   "t": 132.88,
+   "diff": 40.52,
+   "changed_pct": 49.44
+  },
+  {
+   "frame": 3692,
+   "t": 147.68,
+   "diff": 62.53,
+   "changed_pct": 57.64
+  },
+  {
+   "frame": 3733,
+   "t": 149.32,
+   "diff": 40.58,
+   "changed_pct": 41.58
+  },
+  {
+   "frame": 3764,
+   "t": 150.56,
+   "diff": 46.32,
+   "changed_pct": 46.65
+  },
+  {
+   "frame": 3786,
+   "t": 151.44,
+   "diff": 47.82,
+   "changed_pct": 46.77
+  },
+  {
+   "frame": 3809,
+   "t": 152.36,
+   "diff": 51.04,
+   "changed_pct": 48.62
+  },
+  {
+   "frame": 3859,
+   "t": 154.36,
+   "diff": 60.73,
+   "changed_pct": 57.02
+  },
+  {
+   "frame": 3883,
+   "t": 155.32,
+   "diff": 48.93,
+   "changed_pct": 55.92
+  },
+  {
+   "frame": 4414,
+   "t": 176.56,
+   "diff": 51.61,
+   "changed_pct": 69.78
+  },
+  {
+   "frame": 4500,
+   "t": 180.0,
+   "diff": 112.0,
+   "changed_pct": 71.32
+  }
+ ],
+ "luma_media": 70.8,
+ "saturacao_media_pct": 40.3,
+ "rgb_medio": [
+  89.9,
+  67.9,
+  54.6
+ ],
+ "audio": {
+  "rms_mediana": 0.0892,
+  "rms_p95": 0.1414,
+  "rms_max": 0.1781,
+  "silencio_pct_rms_lt_0_005": 0.1,
+  "onsets_estimados": 54
+ }
+}

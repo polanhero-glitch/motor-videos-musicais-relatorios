@@ -1,0 +1,57 @@
+# Etapa 4, Lote 2 (M011-M020): publica as imagens de evidência como Actions
+# Artifact, obtendo o ZIP da Release e falhando se tamanho/hash divergirem.
+# ZIP: etapa4_lote02_evidencias.zip, 15983137 bytes,
+# sha256 46958c2b7279ccc0533af2f4eee45a49f5091fefde7088954b6c52a2854fba34
+# Destino ao publicar: .github/workflows/etapa4-lote-02-artifact.yml
+# Artifact expira (retention-days); a origem duravel e o asset da Release
+# com a tag etapa4-lote-02.
+
+name: Evidencias do Lote 2 da Etapa 4 como Artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa4-lote-02/etapa4_lote02_evidencias.zip"
+  TAMANHO_ZIP_ESPERADO: "15983137"
+  SHA256_ZIP_ESPERADO: "46958c2b7279ccc0533af2f4eee45a49f5091fefde7088954b6c52a2854fba34"
+
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o ZIP e conferir tamanho e SHA-256 exatos
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o etapa4_lote02_evidencias.zip "$URL_ZIP"
+          tamanho="$(stat -c %s etapa4_lote02_evidencias.zip)"
+          if [ "$tamanho" != "$TAMANHO_ZIP_ESPERADO" ]; then
+            echo "::error::Tamanho divergente: $tamanho"
+            exit 1
+          fi
+          echo "$SHA256_ZIP_ESPERADO  etapa4_lote02_evidencias.zip" | sha256sum -c -
+      - name: Extrair e conferir cada evidencia
+        run: |
+          set -euo pipefail
+          unzip -q etapa4_lote02_evidencias.zip
+          cd pacote-evidencias-lote-02
+          test -f README.md && test -f SHA256SUMS.txt
+          for r in M011 M012 M013 M014 M015 M016 M017 M018 M019 M020; do
+            test -d "$r" || { echo "::error::Ausente: $r"; exit 1; }
+            ls "$r"/*.jpg > /dev/null
+          done
+          n="$(find . -name '*.jpg' | wc -l)"
+          echo "$n imagens de evidencia"
+          test "$n" = "43"
+          sha256sum -c SHA256SUMS.txt
+      - name: Publicar evidencias como Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa4-lote-02-evidencias
+          path: pacote-evidencias-lote-02/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error

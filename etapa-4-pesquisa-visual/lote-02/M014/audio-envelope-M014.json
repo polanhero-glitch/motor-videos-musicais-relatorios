@@ -1,0 +1,16 @@
+{
+ "rms_mediano": 0.155,
+ "rms_p95": 0.2061,
+ "rms_max": 0.238,
+ "silencio_pct": 1.1,
+ "n_onsets": 6,
+ "onsets_s": [
+  15.8,
+  16.1,
+  178.9,
+  179.2,
+  179.5,
+  180.1
+ ],
+ "metodo": "RMS mono 16kHz janelas 100ms; onset = RMS > max(0.02, 2.2x mediana das 10 janelas anteriores), agrupado 0.25s; medicao apenas, sem escuta"
+}

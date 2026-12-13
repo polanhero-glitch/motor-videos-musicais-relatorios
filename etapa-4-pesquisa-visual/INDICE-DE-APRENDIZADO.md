@@ -1,6 +1,6 @@
 # Índice de aprendizado — Etapa 4
 
-Lote 1 (M001–M010) completo em 2026-12-13, aguardando auditoria. Síntese e briefings: [APRENDIZADO-POR-LOTE/LOTE-01.md](APRENDIZADO-POR-LOTE/LOTE-01.md). Corpus: [CORPUS-150-REFERENCIAS.md](CORPUS-150-REFERENCIAS.md).
+Lote 1 (M001–M010) completo e aprovado com ressalvas; Lote 2 (M011–M020) completo em 2026-12-13, aguardando auditoria. Sínteses e briefings: [LOTE-01](APRENDIZADO-POR-LOTE/LOTE-01.md), [LOTE-02](APRENDIZADO-POR-LOTE/LOTE-02.md). Corpus: [CORPUS-150-REFERENCIAS.md](CORPUS-150-REFERENCIAS.md).
 
 | ID | Referência | Status | Tags | Fichas |
 |---|---|---|---|---|
@@ -15,6 +15,19 @@ Lote 1 (M001–M010) completo em 2026-12-13, aguardando auditoria. Síntese e br
 | M009 | Hans Richter — Rhythmus 21, 1921 | ANALISADA_COMPLETA | cinema absoluto, hold longo, inversão 1 frame, escala-respiração, papel recortado | STYLE-M009, TECH-M009, PRINCIPIO-M009 |
 | M010 | Humberto Mauro/INCE — Brasilianas, 1945 | ANALISADA_COMPLETA | cinema brasileiro, canção com casa, moldura natural, pauta sobre paisagem, plano longo | STYLE-M010, TECH-M010, PRINCIPIO-M010 |
 
+| M011 | Dennis, Ludmilla e Xamã — "Deixa de Onda" (2021) | ANALISADA_COMPLETA | funk/trap, três paletas, símbolo que cresce, virada de mundo, coração-objeto | STYLE-M011, TECH-M011, PRINCIPIO-M011 |
+| M012 | Mari Fernandez e Eduardinho dos Teclados — "Farra É Comigo" (2026) | ANALISADA_COMPLETA | forró/piseiro, teal×laranja, multidão-textura, corredor-respiro, paredão | STYLE-M012, TECH-M012, PRINCIPIO-M012 |
+| M013 | IZA — "Sem Filtro" (2021) | ANALISADA_COMPLETA | pop sci-fi, capítulos de cor, título-cartaz, caleidoscópio de corpos, simetria | STYLE-M013, TECH-M013, PRINCIPIO-M013 |
+| M014 | HUNTR/X — "How It's Done" (lyric video, 2025) | ANALISADA_COMPLETA | lyric video, acumulação de palavras, eco tipográfico, flanqueio, neon saturado | STYLE-M014, TECH-M014, PRINCIPIO-M014 |
+| M015 | Sega Sisters — "Bloom & Decay" (2020) | ANALISADA_COMPLETA | stop-motion, massinha, metamorfose sem corte, formar e dissolver | STYLE-M015, TECH-M015, PRINCIPIO-M015 |
+| M016 | Nina Paley — This Land Is Mine (2012) | ANALISADA_COMPLETA | 2.5D, parallax, friso lateral, repetição com variação, CC BY-SA | STYLE-M016, TECH-M016, PRINCIPIO-M016 |
+| M017 | BTS — "IDOL" (Coreia do Sul) | ANALISADA_COMPLETA | K-pop, palavra-cenário, troca de mundos, cor saturada, formação | STYLE-M017, TECH-M017, PRINCIPIO-M017 |
+| M018 | Burna Boy — "Gbona" (Nigéria) | ANALISADA_COMPLETA | afrobeats, título na paisagem, painel geométrico, silhueta, identidade-cenografia | STYLE-M018, TECH-M018, PRINCIPIO-M018 |
+| M019 | "Balam Pichkari", Yeh Jawaani Hai Deewani (Índia) | ANALISADA_COMPLETA | Bollywood, Holi, cor que acumula no corpo, câmera lenta, festa cromática | STYLE-M019, TECH-M019, PRINCIPIO-M019 |
+| M020 | LILI's FILM #4 — Lisa | ANALISADA_COMPLETA | dança contemporânea filmada, corpo inteiro, câmera parceira, cartela-assinatura | STYLE-M020, TECH-M020, PRINCIPIO-M020 |
+
 Evidências piloto M001: contato_1fps.jpg SHA-256 fe88d006502dca3954e238d2ca8681690132f3eeff319baa462b9de7a8712b0d; contato_transicao_mao.jpg 5829e1bcd6635b423ef86deab517d903a0297e846166709e08e8e1e254a97f5f (pacote próprio anterior; obra integral não redistribuída).
 
-Evidências Lote 1 (M002–M010): pacote `etapa4_lote01_evidencias.zip` (14256697 bytes, SHA-256 `12af51d9c9692a0fb32cfcb200b1d1b4ced54bac85811a7d44d893320ddff40b`), 47 contato sheets/capturas + README + SHA256SUMS; rota Release `etapa4-lote-01` → workflow → artifact `etapa4-lote-01-evidencias` (ver `lote-01/EVIDENCIAS-LOTE-01.md`). Obras integrais não redistribuídas.
+Evidências Lote 1 (M002–M010): pacote `etapa4_lote01_evidencias.zip` (14256697 bytes, SHA-256 `12af51d9c9692a0fb32cfcb200b1d1b4ced54bac85811a7d44d893320ddff40b`), 47 imagens de evidência (contato sheets/capturas) + README + SHA256SUMS; rota Release `etapa4-lote-01` → workflow → artifact `etapa4-lote-01-evidencias` (ver `lote-01/EVIDENCIAS-LOTE-01.md`). Obras integrais não redistribuídas.
+
+Evidências Lote 2 (M011–M020): pacote `etapa4_lote02_evidencias.zip`, 43 imagens de evidência + README + SHA256SUMS; rota Release `etapa4-lote-02` → workflow → artifact `etapa4-lote-02-evidencias` (ver `lote-02/EVIDENCIAS-LOTE-02.md`). Obras integrais não redistribuídas.

@@ -1,6 +1,6 @@
 # Corpus de 150 referências — Muse (Etapa 4)
 
-Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lote 1 (M001–M010) completo, aguardando auditoria; Lote 2 não iniciado.**
+Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lotes 1 (M001–M010, aprovado com ressalvas) e 2 (M011–M020) completos; Lote 2 aguardando auditoria; Lote 3 não iniciado.**
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -14,16 +14,16 @@ Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lote 1 (M001–M010
 | M008 | Billy Burt — A Jazz Etude (soundie), 1941 | corpo/dança filmada | ANALISADA_COMPLETA | [lote-01/M008/ANALISE-M008.md](lote-01/M008/ANALISE-M008.md) |
 | M009 | Hans Richter — Rhythmus 21, 1921 | cinema absoluto / matéria | ANALISADA_COMPLETA | [lote-01/M009/ANALISE-M009.md](lote-01/M009/ANALISE-M009.md) |
 | M010 | Humberto Mauro/INCE — Brasilianas, 1945 | cinema brasileiro / canção com casa | ANALISADA_COMPLETA | [lote-01/M010/ANALISE-M010.md](lote-01/M010/ANALISE-M010.md) |
-| M011 | — | — | PENDENTE | — |
-| M012 | — | — | PENDENTE | — |
-| M013 | — | — | PENDENTE | — |
-| M014 | — | — | PENDENTE | — |
-| M015 | — | — | PENDENTE | — |
-| M016 | — | — | PENDENTE | — |
-| M017 | — | — | PENDENTE | — |
-| M018 | — | — | PENDENTE | — |
-| M019 | — | — | PENDENTE | — |
-| M020 | — | — | PENDENTE | — |
+| M011 | Dennis, Ludmilla e Xamã — "Deixa de Onda" (2021) | funk/trap brasileiro / três mundos que se fundem | ANALISADA_COMPLETA | [lote-02/M011/ANALISE-M011.md](lote-02/M011/ANALISE-M011.md) |
+| M012 | Mari Fernandez e Eduardinho dos Teclados — "Farra É Comigo" (2026) | forró/piseiro atual / festa noturna | ANALISADA_COMPLETA | [lote-02/M012/ANALISE-M012.md](lote-02/M012/ANALISE-M012.md) |
+| M013 | IZA — "Sem Filtro" (2021) | pop brasileiro sci-fi / capítulos de cor | ANALISADA_COMPLETA | [lote-02/M013/ANALISE-M013.md](lote-02/M013/ANALISE-M013.md) |
+| M014 | HUNTR/X — "How It's Done" (lyric video, 2025) | lyric/motion editorial / letra-coreografia neon | ANALISADA_COMPLETA | [lote-02/M014/ANALISE-M014.md](lote-02/M014/ANALISE-M014.md) |
+| M015 | Sega Sisters — "Bloom & Decay" (2020) | stop-motion de massinha | ANALISADA_COMPLETA | [lote-02/M015/ANALISE-M015.md](lote-02/M015/ANALISE-M015.md) |
+| M016 | Nina Paley — This Land Is Mine (2012) | 2.5D/parallax / friso que anda | ANALISADA_COMPLETA | [lote-02/M016/ANALISE-M016.md](lote-02/M016/ANALISE-M016.md) |
+| M017 | BTS — "IDOL" (Coreia do Sul) | K-pop / mundos tipográficos | ANALISADA_COMPLETA | [lote-02/M017/ANALISE-M017.md](lote-02/M017/ANALISE-M017.md) |
+| M018 | Burna Boy — "Gbona" (Nigéria) | afrobeats / título na paisagem | ANALISADA_COMPLETA | [lote-02/M018/ANALISE-M018.md](lote-02/M018/ANALISE-M018.md) |
+| M019 | "Balam Pichkari", Yeh Jawaani Hai Deewani (Índia) | Bollywood/Holi / cor como partícula | ANALISADA_COMPLETA | [lote-02/M019/ANALISE-M019.md](lote-02/M019/ANALISE-M019.md) |
+| M020 | LILI's FILM #4 — Lisa | filme de dança atual / garagem neon | ANALISADA_COMPLETA | [lote-02/M020/ANALISE-M020.md](lote-02/M020/ANALISE-M020.md) |
 | M021 | — | — | PENDENTE | — |
 | M022 | — | — | PENDENTE | — |
 | M023 | — | — | PENDENTE | — |
