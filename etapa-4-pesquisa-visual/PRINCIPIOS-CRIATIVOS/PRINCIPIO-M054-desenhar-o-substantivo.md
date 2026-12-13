@@ -1,0 +1,2 @@
+# Princípio — Desenhar o substantivo, escrever o resto (M054)
+Evidência: M054, 28–44 s; "temporal", "rocha", "porta", "mão" viram desenho, enquanto verbos e conectivos ficam só no texto — a imagem carrega o concreto. Por que funciona: memória visual ancora a palavra cantada, sobretudo sem voz (playback). Uso: verso com substantivo forte, público que lê devagar. Aplicação original: MPB com substantivo desenhado original (violão, janela, mar) e resto tipográfico. Subversão: desenhar o verbo e escrever o substantivo, para estranhamento.

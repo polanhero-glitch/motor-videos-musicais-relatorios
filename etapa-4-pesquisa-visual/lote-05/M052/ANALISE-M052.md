@@ -1,0 +1,43 @@
+# M052 — Nelson Cavaquinho e Cartola, "A Flor e o Espinho" (arquivo colorido; título do item declara 1972) — a mesa de bar no morro
+
+**Status: ANALISADA_COMPLETA**.
+
+## Identificação e acesso
+- Obra: samba de raiz filmado na rua — Nelson Cavaquinho com o violão e Cartola à mesa de um bar, garrafas sobre a mesa, vizinhos e crianças olhando, casas do morro ao fundo. É o samba como lugar e narrativa, sem palco, sem arena e sem roda montada: a canção acontece onde os compositores moram.
+- Fonte direta: https://archive.org/details/youtube-OMGqfncSefM — derivativo MP4 baixado do download oferecido pelo archive.org em 2026-12-13 (9.789.131 bytes, confere com os metadados do item; título declarado: `Nelson Cavaquinho e Cartola - A Flor e o Espinho (1972)`; criador declarado: HistoryCutsBrazil; data declarada do item: 2023-10-10). O ano 1972 é declaração do item, não verificação independente desta análise. O item também oferece o arquivo original em WebM (9.391.875 bytes), não baixado; a análise vale para o derivativo MP4.
+- **Status de acesso: LOCAL_COMPLETO** (obra integral, 101,58 s). Data de consulta: 2026-12-13.
+- Licença/origem: metadados sem licença declarada; obra protegida, análise interna apenas, não redistribuída; evidências só contato sheets reduzidas. Download oferecido não é licença de reutilização.
+- Arquivo: 854×480 (conteúdo 4:3 com barras laterais), 24 fps, H.264+AAC, 2.438 frames, SHA-256 `a72a2b087dfadb04446740d888951c599c23671ccd4b023175d8e33c74b2e273`. Derivativo reduzido, não master.
+
+## Método
+Mesmo pipeline dos Lotes 1–4: todos os **2.438 frames** decodificados e medidos (decode integral 160×90), contato 1 fps + 2 densas (0–16 s, abertura no letreiro da sapataria até a mesa; 84–100 s, saída do close para o panorama do morro), envelope/onsets medidos sem escuta, passagem integral no Chrome for Testing/Xvfb com áudio `muted` e log, segunda passagem de inspeção com pausas sobre folhas e eventos. Observação separada de hipótese; sincronismo fino não é alegado (sem escuta). Inventário computacional de todos os frames ≠ inspeção humana de todos os frames.
+
+## Inventário temporal (observado/medido)
+- Diff mediano 2,65/255, p90 9,13; só 3 frames quase parados — câmera de mão/documental em movimento contínuo, mesmo nos planos longos. Luma médio 98,2, saturação média 18,5%, RGB médio (92,2; 93,4; 109,0): cor de filme desbotada puxando para o azul-esverdeado, típica de cópia de arquivo.
+- Limiar de corte do pipeline (diff ≥ 18) captura só 2 picos: 46,5 s (entrada do close de Nelson) e 101,5 s (último frame). Grupos diff ≥ 10 concentram-se na abertura (3,2–11,0 s, a câmera descendo do letreiro para a rua) e no fecho (98,8–99,8 s, panorama): o movimento editorial está em chegar e em ir embora; o meio é permanência.
+- Áudio medido: RMS mediano 0,014, p95 0,030, máximo 0,048, silêncio 23,9%, 0 onsets pelo critério de salto — nível de arquivo muito baixo; medição declarada, não leitura musical.
+
+### Blocos (observado nas folhas 1 fps e densas, com timestamps)
+1. **0–11 s — o letreiro antes da canção.** Abertura no letreiro pintado "SAPATARIA São SEBASTIÃO" com figura desenhada na parede e crianças na porta (densa 0–16 s); a câmera desce e abre: multidão de vizinhos, casas de telha, a rua do morro. Nenhum músico nos primeiros ~9 s — primeiro o lugar, depois a música.
+2. **11–46 s — a mesa.** Nelson entra em quadro com o violão (~10–12 s) e a câmera se acomoda: os dois compositores à mesa de bar na rua, garrafas entre eles, Cartola de camisa branca e óculos de costas/perfil para a câmera, Nelson de frente tocando. Plano longo com deriva de mão; quem passa atrás faz parte do plano. É a anti-roda: dois homens, uma mesa, a rua trabalhando em volta.
+3. **46–66 s — o close que a rua permite.** Corte (46,5 s, maior diff editorial, 44,4) para plano mais fechado de Nelson cantando/tocando, com uma mulher em pé atrás e garrafas em primeiro plano desfocadas. O fundo continua sendo o morro — o close não apaga o lugar.
+4. **66–84 s — alternância curta.** Retorno breve a Cartola em perfil (~66–71 s, grupos diff ≥ 10 em 66,5–66,8 s) e de volta ao close de Nelson com a mulher e um homem de chapéu ao fundo (~72–84 s). A conversa visual é entre os dois compositores, sem plateia encenada.
+5. **84–101,6 s — a canção devolve o morro.** A câmera sobe/afasta do close (densa 84–100 s): Nelson sai por baixo do quadro (~87–88 s) e o plano vira panorama das casas do morro, telhados e árvores, até o fim. Luma sobe para 106–116 nos blocos de 85–100 s — o fecho clareia para a paisagem. A última imagem não é o cantor: é onde a canção mora.
+
+## Técnica/visual
+- **Lugar antes da canção**: ~9 s de letreiro, parede pintada e vizinhos antes do primeiro músico — o cenário apresenta os autores melhor que qualquer crédito (não há texto sobreposto na obra; o único texto é o letreiro real da sapataria).
+- **Mesa como palco mínimo**: garrafas em primeiro plano, dois compositores, rua ao fundo; a intimidade vem de não isolar ninguém do entorno.
+- **Cor de arquivo desbotada**: saturação 18,5% com viés azul-esverdeado (B=109,0 contra R=92,2) — a cópia gasta vira paleta, como o preto e branco de M051 vira textura.
+- **Fecho em panorama**: sair do rosto para as casas (~87–101,6 s) transforma a canção em endereço; inverso do fecho em close.
+- **Relação com a música (hipótese sem escuta)**: a subida para o panorama provavelmente acompanha o trecho final da canção; afirmo o movimento observado, não a correspondência.
+
+## Leitura humanizada
+Sensação: fim de tarde no morro, mesa de bar na calçada, dois velhos mestres tocando como quem conversa — e a rua inteira fingindo que não está escutando. Gancho (1–3 s): o letreiro pintado da sapataria com crianças na porta; você entra pelo bairro, não pelo artista, e fica para descobrir quem vai tocar. Momento memorável: a câmera abandonando o close e subindo para os telhados do morro (~87–95 s), com a canção ainda no ar (hipótese sem escuta) — o samba volta para as casas. O que a música ganha: endereço e vizinhança; "a flor e o espinho" deixa de ser metáfora e vira a rua onde os dois envelheceram. Espontâneo/artesanal/autoral: registro documental com câmera de mão; o autoral está em começar pelo letreiro e terminar na paisagem. Princípio sem copiar: apresentar o lugar antes do artista e devolver a canção ao lugar no fim. Ideia original para música brasileira: edit de samba/MPB que abre num letreiro real de bairro (padaria, sapataria, bar) recortado, desce para a mesa onde o artista recortado toca, letra escrita como giz de lousa de bar sobre a mesa, e fecha subindo para o panorama do bairro com o @ pintado como letreiro. Por que merece espaço entre 300: é o samba de raiz fora de palco e de arena — narrativa de lugar em 100 segundos, transferível para qualquer canção com endereço.
+
+## Transferência (sem copiar)
+Princípio: `../../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M052-a-cancao-mora-na-rua.md`. Style: `../../BIBLIOTECA-DE-ESTILOS/STYLE-M052-mesa-de-bar-no-morro.md`. Técnica: `../../BIBLIOTECA-DE-TECNICAS/TECH-M052-lugar-antes-da-cancao.md`. Evitar cópia: letreiro, mesa e morro específicos; o transferível é a estrutura lugar → mesa → paisagem e a cor de arquivo como paleta.
+
+**ANALISADA_COMPLETA**: obra integral baixada da fonte que oferece download, inventário completo medido, contato 1 fps + 2 densas inspecionadas com timestamps, observação/interpretação separadas, cards e princípio produzidos. Limitações: sem escuta (muted), sincronismo fino é hipótese; derivativo 854×480 com conteúdo 4:3, não master; ano 1972 é declaração do item, não verificação; licença não declarada — uso interno.
+
+## Registro da passagem integral (2026-12-13)
+Reprodução visual real em janela do Chrome for Testing 158.0.8127.107 sobre display virtual Xvfb, `playbackRate=1`, áudio `muted` (sem escuta alegada), sem seek: início 2026-12-13T18:52:09.771Z, fim 2026-12-13T18:54:58.526Z, duração reportada 101,583 s, posição final 101,583 s, `ended=true`, 167 amostras de posição (nenhuma pausada, eventos só play/playing no início e pause/ended no fim). Limitação declarada: o relógio de parede (168,8 s) ficou acima da duração sob contenção de CPU da VM (display virtual/SwiftShader) — a reprodução avançou sem saltos nem pausas, mas abaixo do tempo real estrito; não alego sincronismo fino nem escuta. Log bruto: `log-reproducao-integral-M052.json`; player: `player-passagem-integral-M052.html`; capturas da janela durante a reprodução (8, 53, 98, 143 s de parede): `evidencias/M052/capturas-passagem-integral-M052.jpg`. Segunda passagem de inspeção pausada sobre contato 1 fps e densas 0–16 s e 84–100 s.

@@ -1,0 +1,329 @@
+{
+ "id": "M070",
+ "arquivo": "M070.mp4",
+ "duracao_s": 218.967,
+ "fps": 30.0,
+ "resolucao": "480x360",
+ "codec_video": "h264",
+ "tamanho_bytes": 22711487,
+ "frames_decodificados": 6569,
+ "diff_mediano": 4.89,
+ "diff_p90": 18.04,
+ "diff_max": 238.91,
+ "frames_quase_parados": 563,
+ "frames_diff_gt_2": 4984,
+ "limiar_corte": 54.23,
+ "n_cortes": 12,
+ "cortes": [
+  {
+   "frame": 356,
+   "t": 11.867,
+   "diff": 68.29
+  },
+  {
+   "frame": 442,
+   "t": 14.733,
+   "diff": 220.21
+  },
+  {
+   "frame": 478,
+   "t": 15.933,
+   "diff": 58.59
+  },
+  {
+   "frame": 818,
+   "t": 27.267,
+   "diff": 87.21
+  },
+  {
+   "frame": 1261,
+   "t": 42.033,
+   "diff": 234.55
+  },
+  {
+   "frame": 1512,
+   "t": 50.4,
+   "diff": 76.24
+  },
+  {
+   "frame": 1684,
+   "t": 56.133,
+   "diff": 238.91
+  },
+  {
+   "frame": 1882,
+   "t": 62.733,
+   "diff": 56.43
+  },
+  {
+   "frame": 4574,
+   "t": 152.467,
+   "diff": 81.98
+  },
+  {
+   "frame": 4600,
+   "t": 153.333,
+   "diff": 76.36
+  },
+  {
+   "frame": 5333,
+   "t": 177.767,
+   "diff": 55.46
+  },
+  {
+   "frame": 6512,
+   "t": 217.067,
+   "diff": 61.96
+  }
+ ],
+ "n_transicoes_fortes_diff25": 54,
+ "transicoes_fortes_t": [
+  1.6,
+  11.867,
+  14.733,
+  15.4,
+  15.933,
+  26.533,
+  27.267,
+  28.1,
+  35.267,
+  35.8,
+  40.667,
+  42.033,
+  45.4,
+  48.967,
+  50.4,
+  50.833,
+  52.667,
+  56.133,
+  62.733,
+  63.6,
+  83.4,
+  109.033,
+  110.433,
+  115.667,
+  117.1,
+  119.167,
+  120.467,
+  121.6,
+  122.2,
+  122.9,
+  139.433,
+  142.0,
+  146.4,
+  147.267,
+  152.467,
+  153.333,
+  153.967,
+  159.667,
+  161.4,
+  167.367,
+  167.8,
+  177.333,
+  177.767,
+  178.4,
+  178.8,
+  180.1,
+  187.533,
+  209.167,
+  210.567,
+  212.2,
+  212.667,
+  215.133,
+  215.6,
+  217.067
+ ],
+ "luma_medio": 115.7,
+ "sat_media_pct": 0.0,
+ "rgb_medio": [
+  115.7,
+  115.7,
+  115.7
+ ],
+ "blocos_10s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 10,
+   "diff_mediano": 2.9,
+   "luma_medio": 134.6,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 20,
+   "diff_mediano": 3.4,
+   "luma_medio": 133.9,
+   "sat_media_pct": 0.0,
+   "cortes": 3
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 30,
+   "diff_mediano": 2.69,
+   "luma_medio": 85.3,
+   "sat_media_pct": 0.0,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 30,
+   "fim_s": 40,
+   "diff_mediano": 5.74,
+   "luma_medio": 180.4,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 40,
+   "fim_s": 50,
+   "diff_mediano": 4.93,
+   "luma_medio": 66.7,
+   "sat_media_pct": 0.0,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 50,
+   "fim_s": 60,
+   "diff_mediano": 6.1,
+   "luma_medio": 78.1,
+   "sat_media_pct": 0.0,
+   "cortes": 2
+  },
+  {
+   "inicio_s": 60,
+   "fim_s": 70,
+   "diff_mediano": 7.19,
+   "luma_medio": 83.2,
+   "sat_media_pct": 0.0,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 70,
+   "fim_s": 80,
+   "diff_mediano": 3.47,
+   "luma_medio": 76.7,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 80,
+   "fim_s": 90,
+   "diff_mediano": 1.83,
+   "luma_medio": 74.7,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 90,
+   "fim_s": 100,
+   "diff_mediano": 7.04,
+   "luma_medio": 145.5,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 100,
+   "fim_s": 110,
+   "diff_mediano": 1.69,
+   "luma_medio": 64.0,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 110,
+   "fim_s": 120,
+   "diff_mediano": 9.8,
+   "luma_medio": 198.3,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 120,
+   "fim_s": 130,
+   "diff_mediano": 9.73,
+   "luma_medio": 126.1,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 130,
+   "fim_s": 140,
+   "diff_mediano": 2.76,
+   "luma_medio": 196.9,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 140,
+   "fim_s": 150,
+   "diff_mediano": 3.8,
+   "luma_medio": 77.3,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 150,
+   "fim_s": 160,
+   "diff_mediano": 4.36,
+   "luma_medio": 115.7,
+   "sat_media_pct": 0.0,
+   "cortes": 2
+  },
+  {
+   "inicio_s": 160,
+   "fim_s": 170,
+   "diff_mediano": 3.74,
+   "luma_medio": 192.3,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 170,
+   "fim_s": 180,
+   "diff_mediano": 5.18,
+   "luma_medio": 207.1,
+   "sat_media_pct": 0.0,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 180,
+   "fim_s": 190,
+   "diff_mediano": 8.01,
+   "luma_medio": 53.0,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 190,
+   "fim_s": 200,
+   "diff_mediano": 3.75,
+   "luma_medio": 46.4,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 200,
+   "fim_s": 210,
+   "diff_mediano": 3.08,
+   "luma_medio": 105.7,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 210,
+   "fim_s": 219.0,
+   "diff_mediano": 10.11,
+   "luma_medio": 101.8,
+   "sat_media_pct": 0.0,
+   "cortes": 1
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.3368,
+  "rms_p95": 0.4135,
+  "rms_max": 0.4814,
+  "silencio_pct": 1.7,
+  "n_onsets": 189
+ },
+ "metodo": "ffmpeg decode integral scale 160x120 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s"
+}

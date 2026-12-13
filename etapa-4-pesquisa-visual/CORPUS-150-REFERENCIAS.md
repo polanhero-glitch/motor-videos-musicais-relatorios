@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M030 aprovadas com ressalvas; M031–M050 com aprovação condicionada, correções publicadas e aguardando conferência final.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M030 aprovadas com ressalvas; M031–M050 aprovadas com ressalvas; M051–M070 completas e aguardando auditoria.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -54,26 +54,26 @@ Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2
 | M048 | Björk — "Hyperballad" (1996) | motion / rosto como tela de projeção | ANALISADA_COMPLETA | [lote-04/M048/ANALISE-M048.md](lote-04/M048/ANALISE-M048.md) |
 | M049 | Peter Gabriel — "Sledgehammer" (1986) | motion / stop-motion de objetos vivos | ANALISADA_COMPLETA | [lote-04/M049/ANALISE-M049.md](lote-04/M049/ANALISE-M049.md) |
 | M050 | Bob Dylan — "Subterranean Homesick Blues" (1965) | tipografia física / cartão-objeto | ANALISADA_COMPLETA | [lote-04/M050/ANALISE-M050.md](lote-04/M050/ANALISE-M050.md) |
-| M051 | — | — | PENDENTE | — |
-| M052 | — | — | PENDENTE | — |
-| M053 | — | — | PENDENTE | — |
-| M054 | — | — | PENDENTE | — |
-| M055 | — | — | PENDENTE | — |
-| M056 | — | — | PENDENTE | — |
-| M057 | — | — | PENDENTE | — |
-| M058 | — | — | PENDENTE | — |
-| M059 | — | — | PENDENTE | — |
-| M060 | — | — | PENDENTE | — |
-| M061 | — | — | PENDENTE | — |
-| M062 | — | — | PENDENTE | — |
-| M063 | — | — | PENDENTE | — |
-| M064 | — | — | PENDENTE | — |
-| M065 | — | — | PENDENTE | — |
-| M066 | — | — | PENDENTE | — |
-| M067 | — | — | PENDENTE | — |
-| M068 | — | — | PENDENTE | — |
-| M069 | — | — | PENDENTE | — |
-| M070 | — | — | PENDENTE | — |
+| M051 | João Gilberto — "Corcovado" (arquivo, item declara Carnegie Hall 1962) | A bossa íntima / banquinhos vazios, plano longo | ANALISADA_COMPLETA | [lote-05/M051/ANALISE-M051.md](lote-05/M051/ANALISE-M051.md) |
+| M052 | Nelson Cavaquinho e Cartola — "A Flor e o Espinho" (arquivo, item declara 1972) | A samba de raiz / mesa de bar no morro | ANALISADA_COMPLETA | [lote-05/M052/ANALISE-M052.md](lote-05/M052/ANALISE-M052.md) |
+| M053 | Anderson Freire — "Raridade" VideoLETRA® oficial (2013) | B lyric convencional BR / palavra-monumento | ANALISADA_COMPLETA | [lote-05/M053/ANALISE-M053.md](lote-05/M053/ANALISE-M053.md) |
+| M054 | Aline Barros — "Lugar Seguro" playback com letra (2015) | B playback/karaokê ilustrado / pictograma literal | ANALISADA_COMPLETA | [lote-05/M054/ANALISE-M054.md](lote-05/M054/ANALISE-M054.md) |
+| M055 | Cássia Eller — "Malandragem (letra)" upload de fã | B lyric convencional de fã MPB / estrofe-serifa | ANALISADA_COMPLETA | [lote-05/M055/ANALISE-M055.md](lote-05/M055/ANALISE-M055.md) |
+| M056 | AOA — "흔들려 (Confused)" MV com legendas de fã | B adjacente / hangul+romanização+inglês | ANALISADA_COMPLETA | [lote-05/M056/ANALISE-M056.md](lote-05/M056/ANALISE-M056.md) |
+| M057 | Bruno Mars — "Just the Way You Are" (2010) | B adjacente / palavra-objeto de fita cassete | ANALISADA_COMPLETA | [lote-05/M057/ANALISE-M057.md](lote-05/M057/ANALISE-M057.md) |
+| M058 | Anamanaguchi feat. Hatsune Miku — "Miku" lyric oficial (2016) | B lyric convencional mínimo / legenda sussurro | ANALISADA_COMPLETA | [lote-05/M058/ANALISE-M058.md](lote-05/M058/ANALISE-M058.md) |
+| M059 | Maroon 5 feat. Wiz Khalifa — "Payphone" lyric oficial (2012) | B lyric convencional exuberante / balão de HQ | ANALISADA_COMPLETA | [lote-05/M059/ANALISE-M059.md](lote-05/M059/ANALISE-M059.md) |
+| M060 | "BRAZIL" — tebode (2024) | C edit vertical anime/phonk / strobe e blackout | ANALISADA_COMPLETA | [lote-05/M060/ANALISE-M060.md](lote-05/M060/ANALISE-M060.md) |
+| M061 | "#WONYOUNG | tacata" — atlxq.aep (2023) | C fan edit vertical K-pop / frase bilíngue | ANALISADA_COMPLETA | [lote-05/M061/ANALISE-M061.md](lote-05/M061/ANALISE-M061.md) |
+| M062 | "yuki is so adorable" — bangxans/XANS (2024) | C anime edit vertical / moldura que abre | ANALISADA_COMPLETA | [lote-05/M062/ANALISE-M062.md](lote-05/M062/ANALISE-M062.md) |
+| M063 | "Collab completa com @ImRedZz" — darkizin.editzxx (2025) | C collab velocity BR / dois mundos | ANALISADA_COMPLETA | [lote-05/M063/ANALISE-M063.md](lote-05/M063/ANALISE-M063.md) |
+| M064 | Bruce Conner — Cosmic Ray (1961/1962) | C colagem de arquivo / percussão visual | ANALISADA_COMPLETA | [lote-05/M064/ANALISE-M064.md](lote-05/M064/ANALISE-M064.md) |
+| M065 | Jorge Furtado — Ilha das Flores (1989) | C edit brasileiro / cadeia de definições | ANALISADA_COMPLETA | [lote-05/M065/ANALISE-M065.md](lote-05/M065/ANALISE-M065.md) |
+| M066 | Jonathan McIntosh — Buffy vs Edward: Twilight Remixed (2009) | C remix narrativo / conversa entre arquivos | ANALISADA_COMPLETA | [lote-05/M066/ANALISE-M066.md](lote-05/M066/ANALISE-M066.md) |
+| M067 | Norman McLaren — Synchromy (1971) | D visualizer puro / som gráfico por colunas | ANALISADA_COMPLETA | [lote-05/M067/ANALISE-M067.md](lote-05/M067/ANALISE-M067.md) |
+| M068 | Norman McLaren — Dots (1940) | D motion mínimo / um elemento que deforma | ANALISADA_COMPLETA | [lote-05/M068/ANALISE-M068.md](lote-05/M068/ANALISE-M068.md) |
+| M069 | Future Crew — Second Reality (1993) | D demoscene generativa / capítulos de efeito | ANALISADA_COMPLETA | [lote-05/M069/ANALISE-M069.md](lote-05/M069/ANALISE-M069.md) |
+| M070 | Bad Apple!! PV de sombras (2009) | D motion binário / silhueta e inversão | ANALISADA_COMPLETA | [lote-05/M070/ANALISE-M070.md](lote-05/M070/ANALISE-M070.md) |
 | M071 | — | — | PENDENTE | — |
 | M072 | — | — | PENDENTE | — |
 | M073 | — | — | PENDENTE | — |

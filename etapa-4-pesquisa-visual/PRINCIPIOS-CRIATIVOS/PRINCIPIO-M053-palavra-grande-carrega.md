@@ -1,0 +1,2 @@
+# Princípio — A palavra grande carrega a frase (M053)
+Evidência: M053, 21–33 s e 82–91 s; quem lê só TUDO, RIQUEZA, VOCÊ, OURO, DEUS, VALOR já entendeu a tese da canção — a hierarquia é a interpretação. Por que funciona: em tela pequena e leitura rápida, peso tipográfico substitui sintaxe. Uso: refrão de afirmação, gancho de 3 s com uma palavra só. Aplicação original: palavra-âncora de MPB (ex. "CHOVE" gigante, "chuva" miúdo caindo) sobre recorte real, sem foto de banco nem grade pixel. Subversão: inverter — conectivo gigante e palavra sagrada miúda, para ironia.

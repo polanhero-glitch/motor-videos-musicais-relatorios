@@ -1,0 +1,2 @@
+# Princípio — A página aguenta a canção inteira (M055)
+Evidência: M055, 10–225 s; quatro minutos de preto e serifa sustentam uma MPB de letra densa porque a estrofe é a unidade de sentido. Por que funciona: contraste máximo e zero distração transformam o lyric em leitura acompanhada. Uso: letra que merece ser lida, não só ouvida; respiro entre edits agitados. Aplicação original: bloco-estrofe com linha atual acesa e título-respiro, sem assinatura de canal. Subversão: bloco que se apaga linha a linha conforme a voz passa.

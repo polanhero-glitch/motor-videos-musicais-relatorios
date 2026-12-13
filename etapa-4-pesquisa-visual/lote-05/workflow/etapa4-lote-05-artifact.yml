@@ -1,0 +1,57 @@
+# Etapa 4, entrega M051-M070 (Lote 5): publica as imagens de evidência como
+# Actions Artifact, obtendo o ZIP da Release e falhando se tamanho/hash divergirem.
+# ZIP: etapa4_lote05_evidencias.zip, 30383025 bytes,
+# sha256 3bc6a588302710e7eb67bd67f58e3f3f759c5f247b9f86896ceb372622eb703e
+# Destino ao publicar: .github/workflows/etapa4-lote-05-artifact.yml
+# Artifact expira (retention-days); a origem duravel e o asset da Release
+# com a tag etapa4-lote-05.
+
+name: Evidencias do Lote 5 da Etapa 4 como Artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa4-lote-05/etapa4_lote05_evidencias.zip"
+  TAMANHO_ZIP_ESPERADO: "30383025"
+  SHA256_ZIP_ESPERADO: "3bc6a588302710e7eb67bd67f58e3f3f759c5f247b9f86896ceb372622eb703e"
+
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o ZIP e conferir tamanho e SHA-256 exatos
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o etapa4_lote05_evidencias.zip "$URL_ZIP"
+          tamanho="$(stat -c %s etapa4_lote05_evidencias.zip)"
+          if [ "$tamanho" != "$TAMANHO_ZIP_ESPERADO" ]; then
+            echo "::error::Tamanho divergente: $tamanho"
+            exit 1
+          fi
+          echo "$SHA256_ZIP_ESPERADO  etapa4_lote05_evidencias.zip" | sha256sum -c -
+      - name: Extrair e conferir cada evidencia
+        run: |
+          set -euo pipefail
+          unzip -q etapa4_lote05_evidencias.zip
+          cd pacote-evidencias-lote-05
+          test -f README.md && test -f SHA256SUMS.txt
+          for r in M051 M052 M053 M054 M055 M056 M057 M058 M059 M060 M061 M062 M063 M064 M065 M066 M067 M068 M069 M070; do
+            test -d "$r" || { echo "::error::Ausente: $r"; exit 1; }
+            ls "$r"/*.jpg > /dev/null
+          done
+          n="$(find . -name '*.jpg' | wc -l)"
+          echo "$n imagens de evidencia"
+          test "$n" = "80"
+          sha256sum -c SHA256SUMS.txt
+      - name: Publicar evidencias como Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa4-lote-05-evidencias
+          path: pacote-evidencias-lote-05/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error

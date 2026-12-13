@@ -1,0 +1,45 @@
+# M051 — João Gilberto, "Corcovado" (arquivo em preto e branco; título do item declara Carnegie Hall, 1962) — os banquinhos vazios
+
+**Status: ANALISADA_COMPLETA**.
+
+## Identificação e acesso
+- Obra: performance de bossa nova em preto e branco — João Gilberto sentado com o violão num palco escuro, cercado de banquinhos altos vazios, com piano e banda ao fundo nos planos gerais. É a primeira referência de bossa nova do corpus e o extremo minimalista da categoria A: quase nada se move, e é isso que toca.
+- Fonte direta: https://archive.org/details/youtube-gPlSmvIU6-Y — derivativo MP4 baixado do download oferecido pelo archive.org em 2026-12-13 (17.767.184 bytes, confere com os metadados do item; título declarado: `RARO! "Corcovado" - João Gilberto no Carnegie Hall, 21 de novembro de 1962`; criador declarado: HistoryCutsBrazil; data declarada do item: 2023-10-27). Local e data da gravação são declaração do item, não verificação independente desta análise. O item também oferece o arquivo original em WebM (8.000.425 bytes), não baixado; a análise vale para o derivativo MP4.
+- **Status de acesso: LOCAL_COMPLETO** (obra integral, 183,65 s). Data de consulta: 2026-12-13.
+- Licença/origem: metadados sem licença declarada; obra protegida, análise interna apenas, não redistribuída; evidências só contato sheets reduzidas. Download oferecido não é licença de reutilização. Observado no quadro: marca d'água pequena no canto inferior direito (legível "MINISTÉRIO DA JUSTIÇA" nas capturas) e crédito "JOÃO GILBERTO" sobreposto só aos ~147–153 s — sinais de cópia de arquivo remontada, declarados como observação, sem identificar a fonte primária.
+- Arquivo: 854×480 (conteúdo 4:3 com barras laterais), 23,98 fps, H.264+AAC, 4.404 frames, SHA-256 `2213d53dedb08244fcea68f0b37702ebe6ac9043088e206663625981ec82c161`. Derivativo reduzido, não master.
+
+## Método
+Mesmo pipeline dos Lotes 1–4: todos os **4.404 frames** decodificados e medidos (decode integral 160×90), contato 1 fps + 2 densas (24–40 s, corte para o rosto desfocado; 144–160 s, close das mãos com crédito), envelope/onsets medidos sem escuta, passagem integral no Chrome for Testing/Xvfb com áudio `muted` e log, segunda passagem de inspeção com pausas sobre folhas e eventos. Observação separada de hipótese; sincronismo fino não é alegado (sem escuta). Inventário computacional de todos os frames ≠ inspeção humana de todos os frames.
+
+## Inventário temporal (observado/medido)
+- Diff mediano 0,74/255, p90 1,98 — o menor movimento medido entre as referências de performance deste recorte; 1.701 frames quase parados (diff ≤ 0,6). Luma médio 46,0, saturação 0,0% (preto e branco puro nos três canais).
+- Limiar de corte do pipeline (diff ≥ 18) captura só 5 picos: 27,4 s, 29,9 s, 43,6 s, 46,7 s e 146,5 s — exatamente as entradas/saídas dos closes de rosto e das mãos. O resto é plano longo com deriva lenta de câmera; grupos diff ≥ 10 somam 11 eventos em 183,7 s.
+- Áudio medido: RMS mediano 0,016, p95 0,062, máximo 0,105, silêncio 30,1%, 0 onsets pelo critério de salto — gravação de arquivo em nível muito baixo; medição declarada, não leitura musical.
+
+### Blocos (observado nas folhas 1 fps e densas, com timestamps)
+1. **0–12 s — o palco quase vazio.** Plano geral escuro: piano à esquerda, banquinhos altos enfileirados, João pequeno à direita com o violão. A luz desenha um círculo e o resto é preto. O gancho não é um rosto: é o vazio arrumado.
+2. **12–27 s — o plano que fica.** Plano médio de perfil: João sentado, violão no colo, três banquinhos vazios ocupando o centro-direita do quadro como personagens. A câmera deriva devagar; nada "acontece" além da mão no violão.
+3. **27–30 s — rosto desfocado.** Corte seco (27,4 s, densa 24–40 s) para um close de rosto masculino fora de foco, em névoa de luz, por ~2,5 s; volta ao plano médio (29,9 s). Não identifico a pessoa a partir do quadro borrado — observação é o desfoque, não o nome.
+4. **30–59 s — espera e segundo rosto.** O plano médio continua por quase meio minuto; aos 43,6 s novo corte para close desfocado, agora de uma mulher, ~3 s, e retorno (46,7 s). Os dois rostos funcionam como respiros dentro do plano longo, não como cobertura.
+5. **59–146 s — a longa duração.** Alternância lenta entre plano geral da banda (~59–61 s, ~96–107 s) e o plano médio dos banquinhos, com aproximações graduais (~84–95 s, ~108–143 s). Luma cai para 36,8–43 nos blocos de 55–140 s: a imagem escurece conforme a canção avança (observado; correspondência musical é hipótese sem escuta).
+6. **146–154 s — as mãos e o crédito.** Corte (146,5 s, maior diff da obra, 37,8) para close extremo das mãos no braço do violão, desfocado, com "JOÃO GILBERTO" sobreposto embaixo (~147–153 s, densa 144–160 s). É o único texto da obra — e chega a 80% do caminho, sobre a mão, não sobre o rosto.
+7. **154–183,7 s — retorno ao plano médio.** Volta ao enquadramento dos banquinhos e fica até o fim, sem cartão final nem aplauso visual; a obra termina dentro do mesmo plano que a sustentou.
+
+## Técnica/visual
+- **Vazio como cenografia**: banquinhos sem ninguém ocupam mais quadro que o cantor. A bossa aqui é visualmente o que é musicalmente — pouco, no lugar certo, com o resto em silêncio (hipótese de leitura, apoiada no diff mediano de 0,74).
+- **Plano longo com respiros desfocados**: dois closes borrados de ~3 s (27–30 s, 44–47 s) quebram a duração sem virar montagem; o desfoque mantém o clima de memória em vez de informação.
+- **Preto e branco de arquivo**: luma médio 46,0, saturação zero, grão e névoa de luz nos closes; a baixa qualidade não é defeito a corrigir, é a textura da intimidade.
+- **Crédito tardio sobre a mão**: o nome só aparece sobre o gesto que faz a música (~147 s), inverso do crédito sobre o rosto de M002.
+- **Relação com a música (hipótese sem escuta)**: os cortes de rosto/mãos provavelmente caem em viradas de frase; afirmo os timestamps observados, não a correspondência.
+
+## Leitura humanizada
+Sensação: sala escura, madrugada, alguém tocando baixinho para quase ninguém — e os banquinhos vazios escutando. Gancho (1–3 s): o palco escuro com a fileira de banquinhos e uma figura pequena com violão; em três segundos você entende que aqui o espetáculo é o contrário de espetáculo. Momento memorável: o close desfocado das mãos com o nome aparecendo embaixo (~147–153 s) — a assinatura vem da mão. O que a música ganha: escala de sussurro; a imagem prova que a canção não precisa de nada em volta. Espontâneo/artesanal/autoral: registro de arquivo com montagem mínima; o autoral está na paciência de não cortar. Princípio sem copiar: deixar o vazio tocar junto — um objeto repetido e desocupado segurando o quadro enquanto a canção acontece pequena. Ideia original para música brasileira: edit de bossa/MPB em 9:16 com o artista recortado pequeno num canto e três cadeiras vazias desenhadas/recortadas ocupando o resto, a letra entrando só nos respiros, em fonte fina, e o @ aparecendo sobre a mão no violão no último refrão. Por que merece espaço entre 300: é a bossa nova em estado puro de linguagem — minimalismo, arquivo e intimidade sem palco repetido, transferível para qualquer canção de sussurro.
+
+## Transferência (sem copiar)
+Princípio: `../../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M051-o-vazio-toca-junto.md`. Style: `../../BIBLIOTECA-DE-ESTILOS/STYLE-M051-banquinhos-vazios-preto-e-branco.md`. Técnica: `../../BIBLIOTECA-DE-TECNICAS/TECH-M051-plano-longo-e-rosto-desfocado.md`. Evitar cópia: banquinhos específicos, figurino e enquadramento de arquivo; o transferível é o vazio repetido, o plano que fica e o crédito sobre o gesto.
+
+**ANALISADA_COMPLETA**: obra integral baixada da fonte que oferece download, inventário completo medido, contato 1 fps + 2 densas inspecionadas com timestamps, observação/interpretação separadas, cards e princípio produzidos. Limitações: sem escuta (muted), sincronismo fino é hipótese; derivativo 854×480 com conteúdo 4:3, não master; local/data (Carnegie Hall, 1962) são declaração do item, não verificação; licença não declarada — uso interno.
+
+## Registro da passagem integral (2026-12-13)
+Reprodução visual real em janela do Chrome for Testing 158.0.8127.107 sobre display virtual Xvfb, `playbackRate=1`, áudio `muted` (sem escuta alegada), sem seek: início 2026-12-13T18:47:53.834Z, fim 2026-12-13T18:52:02.264Z, duração reportada 183,654 s, posição final 183,654 s, `ended=true`, 248 amostras de posição (salto máximo 1,002 s, nenhuma pausada, eventos só play/playing no início e pause/ended no fim). Limitação declarada: o relógio de parede (248,4 s) ficou acima da duração sob contenção de CPU da VM (display virtual/SwiftShader) — a reprodução avançou sem saltos nem pausas, mas abaixo do tempo real estrito; não alego sincronismo fino nem escuta. Log bruto: `log-reproducao-integral-M051.json`; player: `player-passagem-integral-M051.html`; capturas da janela durante a reprodução (8, 53, 98, 143, 188, 233 s de parede): `evidencias/M051/capturas-passagem-integral-M051.jpg`. Segunda passagem de inspeção pausada sobre contato 1 fps e densas 24–40 s e 144–160 s.

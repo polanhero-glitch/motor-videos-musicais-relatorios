@@ -1,0 +1,2 @@
+# Princípio — Três leitores, três zonas (M056)
+Evidência: M056, 30 s e 95 s; cada escrita tem zona fixa e nunca mistura com a outra — o olho aprende onde olhar conforme o que quer (cantar, ler, entender). Por que funciona: previsibilidade espacial substitui hierarquia de tamanho. Uso: alfabeto não latino, público internacional, karaokê de fã. Aplicação original: MPB para fora — português grande no topo, tradução miúda na base, zona fixa. Subversão: trocar as zonas no refrão para forçar leitura da tradução.
