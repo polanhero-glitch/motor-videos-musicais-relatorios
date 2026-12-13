@@ -1,10 +1,10 @@
 # Etapa 4 — Pesquisa visual e exploração criativa
 
-Meta: 300 referências únicas (Muse M001–M150 em 15 lotes de 10; ChatGPT C001–C150 depois da auditoria). Sem implementar motor nem renderizar experimentos nesta etapa.
+Meta Muse: **200 referências M001–M200**, distribuídas entre videoclipes/narrativa musical, lyric videos/tipografia, edits musicais autorais e motion design/visualizers. Depois da auditoria integral de Muse, ChatGPT fará a curadoria independente C001–C150. Sem implementar motor nem renderizar experimentos nesta etapa. Ver [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
-**Estado atual (2026-12-13): Lote 1 (M001–M010) aprovado com ressalvas; Lote 2 (M011–M020) aprovado com ressalvas; Lote 3 (M021–M030) completo e publicado, aguardando auditoria. Lote 4 não iniciado; nenhuma implementação/experimento iniciado.**
+**Estado atual (2026-12-13): Lotes 1, 2 e 3 (M001–M030) aprovados com ressalvas. Próximo: Lote 4 M031–M050, com composição corrigida para priorizar lyric videos, edits musicais e motion design. Nenhuma implementação/experimento iniciado.**
 
-- [Corpus M001–M150](CORPUS-150-REFERENCIAS.md) — M001–M030 completas, M031–M150 pendentes
+- [Corpus M001–M200](CORPUS-150-REFERENCIAS.md) — M001–M030 completas, M031–M150 pendentes
 - Aprendizado por lote + 3 briefings cada: [Lote 1](APRENDIZADO-POR-LOTE/LOTE-01.md) · [Lote 2](APRENDIZADO-POR-LOTE/LOTE-02.md) · [Lote 3](APRENDIZADO-POR-LOTE/LOTE-03.md)
 - [Índice de aprendizado](INDICE-DE-APRENDIZADO.md)
 - [Protocolo operacional](PROTOCOLO-ANALISE-FRAME-A-FRAME.md) · [Plano de pastas e artefatos](PLANO-PASTAS-E-ARTEFATOS.md) · [Autoavaliação do método](AUTOAVALIACAO-METODO-PILOTO.md)
