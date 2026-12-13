@@ -1,0 +1,2 @@
+# Princípio — A câmera nunca assenta (M001)
+Evidência: M001 inteiro; repouso aparente é dolly-out + deriva. Por que funciona: o olho persegue o conjunto que foge, e cada corte no ataque renova a perseguição — atenção sem efeito gratuito. Uso: pôsteres/quadros por verso, colagem editorial. Aplicação original: parede de quadros de um samba, câmera afastando revela o próximo verso. Subversão: câmera aproxima sem parar até o texto estourar a tela no refrão (o próprio M001 faz isso no fecho, 16,9–19,2 s).
