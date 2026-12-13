@@ -1,0 +1,1236 @@
+{
+ "arquivos": [
+  {
+   "file": "RESUMO-FRENTE-A.md",
+   "sha256": "b836e5fa3af7d0347726eb40426355d4b2bccc43a95266e434322506b005f480",
+   "bytes": 13885
+  },
+  {
+   "file": "contrato-erro/CONTRATO-ERRO.md",
+   "sha256": "3317f3e0a0bc72eea6905efb98581d90a6e4a8fbe90fbec42f75b4bfdd56d540",
+   "bytes": 9582
+  },
+  {
+   "file": "contrato-erro/fixtures/helper_falso.py",
+   "sha256": "00afc55f8bcd00255f76d1bb2260595cf5a755136d2a0b12a8743fceeda114bb",
+   "bytes": 1322
+  },
+  {
+   "file": "contrato-erro/fixtures/notosans_truncada_4096.ttf",
+   "sha256": "914394f8187fe249d0b248acbce958c55dccb412b5b6cabe6302d11f18f94cef",
+   "bytes": 4096
+  },
+  {
+   "file": "contrato-erro/fixtures/notosans_truncada_65536.ttf",
+   "sha256": "02b43516627b31080ba35f503bc617073810acd8453cd385eb23d2845fa7c9c9",
+   "bytes": 65536
+  },
+  {
+   "file": "contrato-erro/hb_shape_seguro.py",
+   "sha256": "e2a94c2b14946a2a675bcb6d3ff142305f985bb02179dc3ad6129419b2d17bf6",
+   "bytes": 15292
+  },
+  {
+   "file": "contrato-erro/resultados_testes.json",
+   "sha256": "d6c666bb5b2257909c7fc8bc761ad840636988554cd15ff3388fd2246d4bd337",
+   "bytes": 29413
+  },
+  {
+   "file": "contrato-erro/resultados_testes.log",
+   "sha256": "b4bfbcb2e9df557a30974a0fae5538334cf2984e63d0cb9722e2f62f71e4598a",
+   "bytes": 25577
+  },
+  {
+   "file": "contrato-erro/test_contrato_erro.py",
+   "sha256": "54cbf8eb3585d7df88cf620375a9fb1944d97302f0c9ff03a36eddac7362ba09",
+   "bytes": 12556
+  },
+  {
+   "file": "dados/animacao.json",
+   "sha256": "5a7e87f6ab97fb96b4b8214ce73a8117379feedb83b60e92f97637c008950ff1",
+   "bytes": 30334
+  },
+  {
+   "file": "dados/casos.csv",
+   "sha256": "82dc700ca5fd4cd6e416cb710d9517b0b8ca3c282e5d94ef9a727dd79b684b38",
+   "bytes": 10615
+  },
+  {
+   "file": "dados/controle_c_caveat_coracao.pgm",
+   "sha256": "76cea2959f61e1c208d9341b85efcaaf032d1175ee220152548224c46fc3a459",
+   "bytes": 288015
+  },
+  {
+   "file": "dados/controle_c_caveat_coracao_aflicao.pgm",
+   "sha256": "55c8f4ba3b688b58f1ac24a5187e9d7ee429ef0613cdd0be1213c031dbdfb992",
+   "bytes": 288015
+  },
+  {
+   "file": "dados/controle_c_caveat_coracao_nfd.pgm",
+   "sha256": "76cea2959f61e1c208d9341b85efcaaf032d1175ee220152548224c46fc3a459",
+   "bytes": 288015
+  },
+  {
+   "file": "dados/controle_c_caveat_ligaduras.pgm",
+   "sha256": "22cc213b74270c87238e2ed0023bc3a732f88d73e2e80f7e4955eb3de1bc1815",
+   "bytes": 288015
+  },
+  {
+   "file": "dados/controle_c_cobertura_nfc.pgm",
+   "sha256": "759e33004ec59a07f477308028129b72a0d72276723ee6e14265eb42660dfb51",
+   "bytes": 283215
+  },
+  {
+   "file": "dados/controle_c_cobertura_nfd.pgm",
+   "sha256": "759e33004ec59a07f477308028129b72a0d72276723ee6e14265eb42660dfb51",
+   "bytes": 283215
+  },
+  {
+   "file": "dados/controle_c_frase_longa.pgm",
+   "sha256": "43830d090a66755da0d4956ef47a151e748f36bfb0e6ec7ddfc067b2cd873029",
+   "bytes": 1094416
+  },
+  {
+   "file": "dados/controle_c_frase_manha.pgm",
+   "sha256": "4c04186ec12ef1396864cfb0e58c2ffba068000afba2b6586e33fa17191bd175",
+   "bytes": 382516
+  },
+  {
+   "file": "dados/controle_c_frase_voltar.pgm",
+   "sha256": "152628de58254b4dd5aff1337c5ab80a322b7a6d6d053440ffd86545f06fa74e",
+   "bytes": 352216
+  },
+  {
+   "file": "dados/controle_c_kern_AV.pgm",
+   "sha256": "8f047c81cd17cb8759d0cb7c25bf2c4c9146fed4f0f497a31c13973c2390c124",
+   "bytes": 59715
+  },
+  {
+   "file": "dados/controle_c_kern_To.pgm",
+   "sha256": "8015f483a538253478450a42559874ed5cc58364fa26b33e10f973566409befc",
+   "bytes": 56715
+  },
+  {
+   "file": "dados/controle_c_kern_To_circ.pgm",
+   "sha256": "4fb76ce64e48f5feae6ee595dd24e2e8525179636e70623f1d6ef01bcba910b2",
+   "bytes": 56715
+  },
+  {
+   "file": "dados/controle_c_kern_Tom.pgm",
+   "sha256": "4233e77e48197b34f0d2b012d21e32c5c399854d064aa1109bb2c8bd4911b981",
+   "bytes": 84615
+  },
+  {
+   "file": "dados/controle_c_kern_Va.pgm",
+   "sha256": "8da55d7a527e0646a19c0840194a481b627cc9bcfa2d1cbf84973c176452738c",
+   "bytes": 58215
+  },
+  {
+   "file": "dados/controle_c_kern_Valsa.pgm",
+   "sha256": "752b8875605a72a7f796614f3c3fd832cc21e7f50a792e2c899adc2612477576",
+   "bytes": 96915
+  },
+  {
+   "file": "dados/controle_c_kern_Yo.pgm",
+   "sha256": "a6d6c88e900dd2b3818f5a8472a5a6e4cc391bc41f534a747170f4d425684e54",
+   "bytes": 57615
+  },
+  {
+   "file": "dados/controle_c_kern_rponto.pgm",
+   "sha256": "10ad4f05839d143b6025449c033723f5c2aaa9e8be90fdf81367283eef82f06a",
+   "bytes": 39615
+  },
+  {
+   "file": "dados/controle_c_liga_aflicao.pgm",
+   "sha256": "bb0dc3cabb6d9261257882dedee39d7b53c7a134c7255f63dbb9206be1b774e3",
+   "bytes": 115815
+  },
+  {
+   "file": "dados/controle_c_liga_ffi.pgm",
+   "sha256": "87574649047472b814f25809815e5fd80aa170110311cd3756d804b434bb8f84",
+   "bytes": 52215
+  },
+  {
+   "file": "dados/controle_c_liga_fl.pgm",
+   "sha256": "5ad4f6a36526370eaafeb65e50e92052127d75c184f2b94d437d7eff437653df",
+   "bytes": 42015
+  },
+  {
+   "file": "dados/controle_c_liga_flor.pgm",
+   "sha256": "3e4a4c6478711c939dcc036ecce05b9df23a22b60ed64d7c49aeba5fd7895738",
+   "bytes": 72615
+  },
+  {
+   "file": "dados/controle_c_marca_dupla.pgm",
+   "sha256": "9918217a0b88a281935dc792a5fe34bbbb52af209a208923f38acf3600b6ade0",
+   "bytes": 40815
+  },
+  {
+   "file": "dados/controle_c_marca_linguica.pgm",
+   "sha256": "01021968aa82ec4a2940a10574bf60f953c1c34c546a5c95e412e4c823e38b6e",
+   "bytes": 133815
+  },
+  {
+   "file": "dados/controle_c_marca_maiuscula.pgm",
+   "sha256": "3215e63f31b6e8e201fd8ba6badfb3982990a7af87a935d106cf7449da99774b",
+   "bytes": 42915
+  },
+  {
+   "file": "dados/controle_c_marca_pos_ligadura.pgm",
+   "sha256": "5a9b5733371fa1f51205d08396f3719e78bfa64ed8a7bf3487b85d629dc80103",
+   "bytes": 42015
+  },
+  {
+   "file": "dados/controle_c_nfd_acai.pgm",
+   "sha256": "e5d83c941e8b7ed24a37b8d1ac3c9f94c54427fbd584f2f372804c6d08fc17ba",
+   "bytes": 79515
+  },
+  {
+   "file": "dados/controle_c_nfd_manha.pgm",
+   "sha256": "cfa5cd1fe0f0a9583db92c1d10ef3602a339d921828ac15e7164e0e6c0520935",
+   "bytes": 122715
+  },
+  {
+   "file": "dados/controle_c_nove_c00.pgm",
+   "sha256": "4fe07de362aeda6554d5bb19575df29041035f2b0320484215e2dbdc077464ac",
+   "bytes": 134415
+  },
+  {
+   "file": "dados/controle_c_nove_c00_nfd.pgm",
+   "sha256": "4fe07de362aeda6554d5bb19575df29041035f2b0320484215e2dbdc077464ac",
+   "bytes": 134415
+  },
+  {
+   "file": "dados/controle_c_nove_c01.pgm",
+   "sha256": "cfa5cd1fe0f0a9583db92c1d10ef3602a339d921828ac15e7164e0e6c0520935",
+   "bytes": 122715
+  },
+  {
+   "file": "dados/controle_c_nove_c02.pgm",
+   "sha256": "e5d83c941e8b7ed24a37b8d1ac3c9f94c54427fbd584f2f372804c6d08fc17ba",
+   "bytes": 79515
+  },
+  {
+   "file": "dados/controle_c_nove_c09.pgm",
+   "sha256": "62fe7de19071a76c220172cc1bc6a4e733728b7f62dc18b30bb4d6d3c0b6e54e",
+   "bytes": 144315
+  },
+  {
+   "file": "dados/controle_c_nove_c15.pgm",
+   "sha256": "2cfda0727872be101afe0bfa0c81a004000ff898438732c50aff3b2a5dac5535",
+   "bytes": 391816
+  },
+  {
+   "file": "dados/controle_c_nove_c25.pgm",
+   "sha256": "e56cb9094f2ca7680e7a582ece470c1b2c9130c72f5e13dd577ca4dd9685bf81",
+   "bytes": 150015
+  },
+  {
+   "file": "dados/controle_c_nove_c31.pgm",
+   "sha256": "8a0d393bc170f3242742913ad3536fb997c402b1ed3df75e1b8784f8239e13de",
+   "bytes": 86415
+  },
+  {
+   "file": "dados/controle_c_nove_c33.pgm",
+   "sha256": "ca4e0d036627aac0ced1e4db3b3b525b302c252fe57d652e6c9667d1b716d89b",
+   "bytes": 100515
+  },
+  {
+   "file": "dados/e8_ampliada.csv",
+   "sha256": "09fea92fec0a4fd05c3cef985dea12dea76884e21f65bb926476eae7b5b53a6a",
+   "bytes": 17618
+  },
+  {
+   "file": "dados/e8_ampliada.json",
+   "sha256": "b6ba628288072f2b7f11af02f268945b63b2fd789347ef223ce3326952c937c9",
+   "bytes": 172662
+  },
+  {
+   "file": "dados/resultados.json",
+   "sha256": "f732e21eb6eab593e039953d60bb46fa4ffb936464ee3d85c605bd8ee5c23dc9",
+   "bytes": 149895
+  },
+  {
+   "file": "dados/shaping_casos.json",
+   "sha256": "07e52a4c84041992854b8525e1a347be72fd2a08272737d85a5f1ea42ada9055",
+   "bytes": 100624
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_000.png",
+   "sha256": "bc2357b5bdede309c1beea171eb09a259f6d1963fbfa9b840692b5c12dc07ff6",
+   "bytes": 1608
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_001.png",
+   "sha256": "e2a472963983d484ad07ef3a2f750e6d8fa379640c7972e4568107c4efd7c842",
+   "bytes": 2996
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_002.png",
+   "sha256": "0c71d0fbd2b6d6b10fcf8dd351579bb4ab98754c13fd584722ce5ed908b9cadc",
+   "bytes": 3238
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_003.png",
+   "sha256": "a014678a3f66a414046dcf6ae5e79bc120f8901775ecb42a3972e7759865f47e",
+   "bytes": 4591
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_004.png",
+   "sha256": "b273bd9861441596215650c75ba94ce41b71f9baf32ebccb8afa8a2c258b0dfe",
+   "bytes": 4866
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_005.png",
+   "sha256": "f5ddb620e51e2a50c8cd796940f2a4861e2e2c12bdeabaa012462dd2875d3d71",
+   "bytes": 5913
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_006.png",
+   "sha256": "219039a4a2364101d421bfdd92dbe98f91c9600a31fe698e8ddfaa78974dd0da",
+   "bytes": 6175
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_007.png",
+   "sha256": "8c3df06be026481bc772b7ab4a0a9c8715abf8d7101f06c0567a261981a66583",
+   "bytes": 7655
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_008.png",
+   "sha256": "abeecafddaf1ab8ea0e35af7c82f08d42dc97b05c712b9c5a589856699270c4b",
+   "bytes": 8135
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_009.png",
+   "sha256": "94f0773f6ad27defb0c1d2a6986ef28b74f14e13831971a27d88f77670037e1f",
+   "bytes": 9565
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_010.png",
+   "sha256": "8c3c9eb20285ef6a6ed360280e260aaa0011c12d022735e19e72f8063b77ed18",
+   "bytes": 10207
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_011.png",
+   "sha256": "edc252f7104fbfca5309cda88ec42b9100129a2429f3cdd6bc74a6fc89ba8018",
+   "bytes": 11253
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_012.png",
+   "sha256": "56d58d3ee6bace17dd08df365543ba52a8544fee796134d0156ae4f762963c38",
+   "bytes": 12901
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_013.png",
+   "sha256": "0388b65c38491886cece51f20eb70f6af88244032476f1c510b03d46aea4a99e",
+   "bytes": 13226
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_014.png",
+   "sha256": "ebc2d82f76ac608f9ed14a07c0a719f3933430520c32b208cf4c9253965003c6",
+   "bytes": 14494
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_015.png",
+   "sha256": "4cf00ced02dc27f59543e55ff22b93456194ac1c069bbe5f881fc7f4fa251bf2",
+   "bytes": 14767
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_016.png",
+   "sha256": "4ea5182870f2c63c0dcba2974d903144d6119b03958052c339c81980854d995d",
+   "bytes": 15042
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_017.png",
+   "sha256": "a6cff38740be2ab5f5b4b6b123b8d87e961a24283bfb32f337f82c1d0c9c9b3e",
+   "bytes": 15054
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_018.png",
+   "sha256": "74a637832c9c460fb9b55edcf67ebdbd152d147ac7e523abf0364fc337d67175",
+   "bytes": 15113
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_019.png",
+   "sha256": "41df3a4d35da52d75a5d8da2f9a04fd0fa24abd55775a4c834975cae84a26a39",
+   "bytes": 15087
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_020.png",
+   "sha256": "971ef4814311f740b7395c1a160b47e8dd54744ef74e66e8d561f90a25eb0b64",
+   "bytes": 15053
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_021.png",
+   "sha256": "5643ed5dfc551c6a21a6b8935a15ac04873ccf5177a0ed392aa588a93c2b3fe1",
+   "bytes": 14982
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_022.png",
+   "sha256": "2ad489aa677443f30867c5f1696169ae8bd52c0134b6a056ea8be7e435db28b4",
+   "bytes": 14983
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_023.png",
+   "sha256": "464afb505c88da0afb8a97e0e186ee3628a1bbd9e30ac3527c9da10f718e5a4a",
+   "bytes": 14891
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_024.png",
+   "sha256": "0bb7a2c24ee0d807cd7ce30f84dd9b81cbee83a2c77f64341045f1f8856a8640",
+   "bytes": 14897
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_025.png",
+   "sha256": "1647eba4149b093cf84df527b8f56f7c42e6c6e47af462d413cf9c135467eefa",
+   "bytes": 14905
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_026.png",
+   "sha256": "6874e4d8e69afa2a65c6ab6914d05145bb994d9dfa84b28ea7abebe5ede3537f",
+   "bytes": 14865
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_027.png",
+   "sha256": "bf1bef3d52703d39311249f01a72e3e9101eb12d8ef77b7f089d65961ecb97ac",
+   "bytes": 14781
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_028.png",
+   "sha256": "4430cc434f91864c369debe00b7f2c7beaae78bcb5060a0183281da0ae398b9d",
+   "bytes": 14734
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_029.png",
+   "sha256": "c3bb0ab700426da92ba5b8c5e787eee9b220ff2d5c2a5de67f08351d26b8004f",
+   "bytes": 14781
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_030.png",
+   "sha256": "f30fc11fdb4fcd0574479aee07dcac819e20262ca1503e637391917552a8e755",
+   "bytes": 14733
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_031.png",
+   "sha256": "0273ebad9bd8ca5224bcc5d7c3ad40dcafd3d4ff935bf8b3a4323568374ca7bd",
+   "bytes": 14668
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_032.png",
+   "sha256": "92c71e846d63cb5cb3ae3a32f2fc8cbefc288f1ad5ace6d0939f24571b02f37e",
+   "bytes": 14640
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_033.png",
+   "sha256": "295a13d1d88921258fff51dc2fe4039147463f14b0cf9ebfba0d0a9b494caa94",
+   "bytes": 14544
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_034.png",
+   "sha256": "81e3e7bbbd3cba91cb6b61fb1e93020fd8a403138d631389b0956e9fd68142a5",
+   "bytes": 14520
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_035.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_036.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_037.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_038.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_039.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_040.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_041.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_042.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_043.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_caveat_cluster/frame_044.png",
+   "sha256": "793f9a86ae9684ed9485596d7ca111e62eb00d51131cbf137674c2fea19aec87",
+   "bytes": 14510
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_000.png",
+   "sha256": "2b915ee022acb26239f15836bfacca7cd22a385daead66cb0e8592e3163bfad4",
+   "bytes": 2206
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_001.png",
+   "sha256": "0b6fd6fdd95eb7232984c4b300787872e3c34d2e483edb1a2d607f46b9cb5b85",
+   "bytes": 3249
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_002.png",
+   "sha256": "18261a6d0f2c6d5cecdc07c5d25db5a49f2a96b784ab43962c826907a09522bb",
+   "bytes": 3444
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_003.png",
+   "sha256": "46dda45ffc1aac351eacb3d96d621d4aa966f8061259f7bccb77f7d07c0d7674",
+   "bytes": 4790
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_004.png",
+   "sha256": "97d55e3c6888964e7edad79fff1b435774f2a594b9017722c411dc96f6e2b1b7",
+   "bytes": 5060
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_005.png",
+   "sha256": "334012249ff16bfe3d62ed9ea32698123a3ab5296bdeb9966ccb91393bbe534b",
+   "bytes": 5861
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_006.png",
+   "sha256": "ae68988dcd6a6c3118566e8a9d1f4814733f2d5a1db65ee89490e139d80ae5fe",
+   "bytes": 6063
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_007.png",
+   "sha256": "81ad89585303947a478ad2340075a0d19a6f010bea05afc59e6da0e6359106e5",
+   "bytes": 6231
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_008.png",
+   "sha256": "0cdcf186df5f91f69f3179a72d6d258020ca3b9898ba08fc0a871d6513762ff1",
+   "bytes": 6308
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_009.png",
+   "sha256": "ede346078b2d658ca007e8d03cd618310e4008feecc48cc253131d3e5183c62f",
+   "bytes": 7198
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_010.png",
+   "sha256": "39206e1dc06a89f9c96869552894baff95005a620776d1916c97666693e4a463",
+   "bytes": 7539
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_011.png",
+   "sha256": "9adbb5436a0b078cfc20610cb4f71309f0d11584bde1d347a4eeff3fd890270a",
+   "bytes": 8176
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_012.png",
+   "sha256": "052de49fef26ea4837d6625822c086b533140da57af3e69d39ab311237bd5fb0",
+   "bytes": 9260
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_013.png",
+   "sha256": "a8951825314652941cf52a3d086cda3f3cc76c2819f878161ac881f603ae18fb",
+   "bytes": 9489
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_014.png",
+   "sha256": "3b7a4b2bab7333d459be576b780f4819a5cb5d9fabf753dac8c0f955a37a240f",
+   "bytes": 10088
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_015.png",
+   "sha256": "cbc1f7ffdb1ed6999b63c034b296027e08bafa531b257f411c534a902d5a7164",
+   "bytes": 10226
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_016.png",
+   "sha256": "b6263e568980140a270267c8d8d22db78eb552b7de485c0d4fbfe2a1d8e1a615",
+   "bytes": 11712
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_017.png",
+   "sha256": "600474b95709704af599d5e99cecd1879bf3383fd39a81100b44b38ec4993f21",
+   "bytes": 11921
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_018.png",
+   "sha256": "b1026f457f089071678377b0923a7624ea7dab6532e8c9ec14e77ddcb1f95984",
+   "bytes": 13408
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_019.png",
+   "sha256": "b8312fc65b40aed4265fe1d806f154e26f62613fecfb7374b4ce905707eb015c",
+   "bytes": 13741
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_020.png",
+   "sha256": "9175fc4e9aa815bf2e8d1dfa3007bdabc8917e06841e0dacd577fc57e7b8c209",
+   "bytes": 15219
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_021.png",
+   "sha256": "c674b0439faba9a5b42e41a2ad9f54060de1eeea6f989a1f23a9c5105923bc30",
+   "bytes": 15959
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_022.png",
+   "sha256": "9c32d9e9502f50971a51d21d1eab1b678ed13b5c92187549b32784201faab3f6",
+   "bytes": 17008
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_023.png",
+   "sha256": "3e0ba5eeebd88eeca565177faeb398f071b25a8687a92a7af09c50b215ba2bf5",
+   "bytes": 17888
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_024.png",
+   "sha256": "2075eda3acb8c195958432d9e8604c37cdff51ee4e017c1a8389d2effe2cf8c2",
+   "bytes": 18031
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_025.png",
+   "sha256": "e4c612507f4b9e476c6837c30c2fb108d9afbce0501616af608c0c177c3657ba",
+   "bytes": 18278
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_026.png",
+   "sha256": "40b83daabe2736e1e44b95f89bf9dde4178a32b579556b0eb8ea02f3c307797b",
+   "bytes": 18199
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_027.png",
+   "sha256": "f0de615ef60d5bdb0dce7ce67bf923b7a97fc58899333e36d05470e6c4d78b48",
+   "bytes": 18935
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_028.png",
+   "sha256": "c3c873fafbdf3e6011a9f86b0215d21d99b053c168021bebb3ddef5ec2b9a5f7",
+   "bytes": 18975
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_029.png",
+   "sha256": "c00ea238e0fb0d69a1d6a9672d3829fcfe3c167f395db126e3151b4b7f750b20",
+   "bytes": 20647
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_030.png",
+   "sha256": "d83abf1931a1b5e3959478d6927dfdff32d90a10864d035f2eeecb4003776578",
+   "bytes": 21037
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_031.png",
+   "sha256": "784178aae1eb655c388855edbf3cdc04e11ae5236c871f2161fe33e3cb042145",
+   "bytes": 22310
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_032.png",
+   "sha256": "acd9bf7fce2741ceb855a579ba637352076a3d8862160702bff0d58028b10d76",
+   "bytes": 22658
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_033.png",
+   "sha256": "35f9a4772a581e2793080a2b3ebd5f2c084580136969794ef679552e7f19bfac",
+   "bytes": 22602
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_034.png",
+   "sha256": "801782f6208e9df97261743269265959536b4f0368011d6c92b36787df08909b",
+   "bytes": 22414
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_035.png",
+   "sha256": "eaf14b131cea16c07a04fd7c0aabd242b3bb01653feaf2bcfdfa5fcfa5db1ebc",
+   "bytes": 22782
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_036.png",
+   "sha256": "19ac8708f535f1e2201f88c989d9dfa35ee8e338399f7aae181bc948da500e4a",
+   "bytes": 23786
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_037.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_038.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_039.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_040.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_041.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_042.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_043.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_cluster/frame_044.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_000.png",
+   "sha256": "2b915ee022acb26239f15836bfacca7cd22a385daead66cb0e8592e3163bfad4",
+   "bytes": 2206
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_001.png",
+   "sha256": "3d24ede5714f94f11f02fed07b60f44243bd5baa24ed2a6c7ada75d378abdac4",
+   "bytes": 4992
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_002.png",
+   "sha256": "b1232f412340aca082a82bc1729e8f67b444dc94ad9291203b671dac8756a3c2",
+   "bytes": 5516
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_003.png",
+   "sha256": "06ab0e1f7dc4a8f7019d1c8c23bfe145e7d25f680b7f939d6b0dea4fb4510275",
+   "bytes": 12843
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_004.png",
+   "sha256": "932bf5873624144c4fc584b367aac0eada11d222ca2eda6299e355674d22609e",
+   "bytes": 14638
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_005.png",
+   "sha256": "f536dc36826a1853824d10d201a1ee8fcfcac04e96540e75db07f729837ae4db",
+   "bytes": 18708
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_006.png",
+   "sha256": "5c21087df77f37e932de17e764dfb50c9c5890e06ef3c3efcc9f46122bd5d1b4",
+   "bytes": 20116
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_007.png",
+   "sha256": "f402a6e4ee0bbc0eabae8b587fbbc352ab29f518965691e33b54150726358e0c",
+   "bytes": 26219
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_008.png",
+   "sha256": "f4327a9ef320c35c3ba48471d93f06819a1e2ac20d73431fc6bdae59072a0791",
+   "bytes": 28785
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_009.png",
+   "sha256": "42164c145f50a419c833b565c7260be7801ea1c827dc19adbe47ef4924beafd6",
+   "bytes": 29524
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_010.png",
+   "sha256": "2bb6c9917a120fd20c758aa18d037bc7fd3f3bd26c2866e3efebc2cf8029ed2a",
+   "bytes": 30056
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_011.png",
+   "sha256": "cb1c8115ebc8270aea1ed89f904a91154f3ffd56109bbb1de9ad33a2ca5e9ccf",
+   "bytes": 30497
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_012.png",
+   "sha256": "2e86a0dbfa85bf690bf3d7d18a5865568bd57b4cae267bff847187a04e2955a2",
+   "bytes": 30698
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_013.png",
+   "sha256": "6b751e351cb7b06081d97bc21e155ab202db1517cac1b4a765f08551b259dbf4",
+   "bytes": 30945
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_014.png",
+   "sha256": "571a7c7b08445c037d1e89e452c95c2d7d793810ac21a8a2a08d9c5d15f5be5c",
+   "bytes": 31384
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_015.png",
+   "sha256": "548100ccd92fb155db520b67765efc6aa317fb076f19d8edd4f36e9076b35e8e",
+   "bytes": 31351
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_016.png",
+   "sha256": "1105ca16cd809e3adffbc18e6d715c8ad3a6b252ff915a1f73dae60b894a9791",
+   "bytes": 31256
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_017.png",
+   "sha256": "e5980338fcea6a44f2dc7acd5e0feca7e5f4c38aff0d41346e538317f1fa891c",
+   "bytes": 31279
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_018.png",
+   "sha256": "fab8c4ee171a2d6563b1032f04c17845eae4a37ae166253bf98e38edcbf8c2d0",
+   "bytes": 31035
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_019.png",
+   "sha256": "598699f791e5e479a06024d1c68c7d4243356ba55dca52601e14814b7aefbc27",
+   "bytes": 30726
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_020.png",
+   "sha256": "7af7690f3c137de9ebb6082ff07f38b051bd2f91ff5f5dbbf0c914383be54a3b",
+   "bytes": 30903
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_021.png",
+   "sha256": "44f167a602dea3243633911458cbf867062e1f2573f541f7847f16ed4e818ac4",
+   "bytes": 30810
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_022.png",
+   "sha256": "fd1aa00426df87a8891f91cd590e508df65361b369b2818d429f0d1c4b45f8af",
+   "bytes": 30281
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_023.png",
+   "sha256": "f4ead2d22fd94ae0d01466de135c2917b93b0b9fae2172e4dd817d6f8da6ee24",
+   "bytes": 29878
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_024.png",
+   "sha256": "0966fe37040d3bdf79145dfa981c64871271943a37419238489979280b0991a3",
+   "bytes": 29778
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_025.png",
+   "sha256": "b0a22d26c9f88ec453367669619f565d94b3c35b403ef3e4f0cbc6b55d782eaf",
+   "bytes": 29760
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_026.png",
+   "sha256": "a639c8da4771fec2c82ca4e3f4b16ce9faca93681989d30838f59a8d59782372",
+   "bytes": 29565
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_027.png",
+   "sha256": "9fdb006bcad7507b68064ecd6678e95a85037a7e0eb67605fc2f10849496be49",
+   "bytes": 29376
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_028.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_029.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_030.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_031.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_032.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_033.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_034.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_035.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_036.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_037.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_038.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_039.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_040.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_041.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_042.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_043.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_palavra/frame_044.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_000.png",
+   "sha256": "2b915ee022acb26239f15836bfacca7cd22a385daead66cb0e8592e3163bfad4",
+   "bytes": 2206
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_001.png",
+   "sha256": "3d24ede5714f94f11f02fed07b60f44243bd5baa24ed2a6c7ada75d378abdac4",
+   "bytes": 4992
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_002.png",
+   "sha256": "b1232f412340aca082a82bc1729e8f67b444dc94ad9291203b671dac8756a3c2",
+   "bytes": 5516
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_003.png",
+   "sha256": "ac4146614a1187142dbd3f09dbdae59ecd010dc50de24d2eda3c8c092c1cc39f",
+   "bytes": 8022
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_004.png",
+   "sha256": "a624801ac018a4a74632147cd2c60b9dece34053c3f0bb30869604cdaa7144d6",
+   "bytes": 8584
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_005.png",
+   "sha256": "dd6caf02b5b02af7ea6d516758a7e774f228d7f6755afff9301879471311020f",
+   "bytes": 10617
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_006.png",
+   "sha256": "7b48de727410984ca8b2a2bc783964e1a08ee520577bdd07dea14a865a1fad11",
+   "bytes": 11241
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_007.png",
+   "sha256": "551e8474123e59a1def09fc01336324f38e6bbef15eeda617e5d24d7017c233b",
+   "bytes": 15206
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_008.png",
+   "sha256": "c6aa43c1c98152c292729cd3d0233fefb8fa5fb23a9aa9ea6c740261bf36cf8f",
+   "bytes": 16547
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_009.png",
+   "sha256": "53e846dbde204a8a06c3a4048dc5e0790b154be8a16dbaf68828978d740dff3d",
+   "bytes": 19661
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_010.png",
+   "sha256": "f72b50ac517da803eedf805ffe737b539a014188110ed7664f1f12df62b507f7",
+   "bytes": 21207
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_011.png",
+   "sha256": "31dacf56c744c068e7b4aed6b4590d5af593e1b4fba41564ec24584eef6e55c2",
+   "bytes": 22340
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_012.png",
+   "sha256": "c4cdf5ce0f6ff6c737729bf41a56abfb96f14b4f706da5c5e8fbb7dafd8f485c",
+   "bytes": 23556
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_013.png",
+   "sha256": "671d4c6c754ace17088491e43027000b91ded6d72366acdb8a910a4274940a06",
+   "bytes": 24064
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_014.png",
+   "sha256": "47a9218fff379b902b4d4a16e2ccb43e6abd98fc4eaa49c763d32c408cd17459",
+   "bytes": 28188
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_015.png",
+   "sha256": "3ae536d0a50754ae803199b859ab3dab215fe84a20ff6f0bcb37141c0ee41202",
+   "bytes": 29017
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_016.png",
+   "sha256": "f860f83821e321a3acf29ac8dff95e47213efd42e44417a61bda2efdd7b7962a",
+   "bytes": 31105
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_017.png",
+   "sha256": "7bb280b3c14ac5bd63e9187076628cf3fa74bd890ce02e22f900d1734fe00728",
+   "bytes": 31359
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_018.png",
+   "sha256": "3356843ccedcf0381302f8cd733d8f407a67cf9456c9fbc678f6ecd07e26880d",
+   "bytes": 31542
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_019.png",
+   "sha256": "17ae6759aaf0a830b8c934e580df03ef85426ec8a3f87f51939750f267a44b0b",
+   "bytes": 31670
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_020.png",
+   "sha256": "604dd544f5c0bd3b3905fa99e66b1dbda5fb0bfa423c4d9304f25ce09256c0a3",
+   "bytes": 31559
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_021.png",
+   "sha256": "0fa6ec61e5075b41c1d6b592e6e35133799a7697ef772d341589ca1f58209573",
+   "bytes": 31701
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_022.png",
+   "sha256": "23035e30f20593bca180c96d71f4e2ee8059c2a7bacf4898bba30ba11ce97d9a",
+   "bytes": 31626
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_023.png",
+   "sha256": "b0348bf691ecf0d704864a6ba1bbc3e7ef0001b32cc843a8aa1d773cd0c98413",
+   "bytes": 31597
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_024.png",
+   "sha256": "d29baa7bba7ef3f2b3a07d8cf192e4d47fa211c1b78b2206b4fca7750e1a9599",
+   "bytes": 31518
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_025.png",
+   "sha256": "c900ec0cefce76954e4ca1f1824a658c9c0d890f2403914ebcf4f2b6095044d6",
+   "bytes": 31258
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_026.png",
+   "sha256": "6ab2ace5ff37c1b2ffbe100be84ba73eafdff30207e6eaa3e0cf8bfaabdbc316",
+   "bytes": 31117
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_027.png",
+   "sha256": "8d30b2af797a91b8437d64e5210498ed121f9b97e2c0e5131e7fbf4b7faa5ef4",
+   "bytes": 30692
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_028.png",
+   "sha256": "2ac6211c7d1e238f2c669130e0825d751947b6aec4314a5e9411eadb44b7f0a1",
+   "bytes": 30465
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_029.png",
+   "sha256": "61240a9ec2d687e1623f01108ab82ae749cb3372907ba22ccbeba4b449c1b648",
+   "bytes": 30294
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_030.png",
+   "sha256": "b07ab64c6913577e424d150ae26c0ea1132793d6698ad7db727959329f96bf3f",
+   "bytes": 29965
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_031.png",
+   "sha256": "193327c5ebc8a5e645e25a00a627a6d3b01733be7253663e1784f268afa4c02a",
+   "bytes": 29989
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_032.png",
+   "sha256": "a928bf7ebef9f20d30930a6ecad8bf2dedb1e4202681d2fc416b2df4b79e8a61",
+   "bytes": 29596
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_033.png",
+   "sha256": "1e12207e62a87adcc5b272ba1054a2547d8b1b582bd21d5206e8ac23a791d0a5",
+   "bytes": 29369
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_034.png",
+   "sha256": "e91f42fc0d0b060a19246d68d3336364e0d6306f2475f928dd0cc045f347e6b7",
+   "bytes": 29379
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_035.png",
+   "sha256": "d6a4d257db5d757876384cc762f5132d02035f175619acc98a8db82e0addf21e",
+   "bytes": 29316
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_036.png",
+   "sha256": "8570ca737223567e4d611f6e5e2fe8006770ed96706b36878e01fe4872078329",
+   "bytes": 29291
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_037.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_038.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_039.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_040.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_041.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_042.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_043.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/anim_frase_silaba/frame_044.png",
+   "sha256": "973a682bb60eabd8ba6f7307f24007682927a61aa094875e73f4a864ecf414eb",
+   "bytes": 29254
+  },
+  {
+   "file": "frames/prancha_repouso_glyphid.png",
+   "sha256": "4380a4b63de44d3d1689a98e1772c034898686a5536777bd3519c5abc7baca55",
+   "bytes": 212905
+  },
+  {
+   "file": "frames/stagger_caveat_cluster.mp4",
+   "sha256": "176d3871b6eb6ba65c2c8d6b1fbd34646a3087c496d5e73e2ed50d15254668fd",
+   "bytes": 21172
+  },
+  {
+   "file": "frames/stagger_frase_cluster.mp4",
+   "sha256": "2ee4fa46be6bda3c1ba21f4644f5c1f18971f7e8a755922428a81a30639025fe",
+   "bytes": 37840
+  },
+  {
+   "file": "frames/stagger_frase_palavra.mp4",
+   "sha256": "ab60cd223452349f493484e6da8890062bf4310b5ffbd7d4fc0bdfeeeec13aa8",
+   "bytes": 45131
+  },
+  {
+   "file": "frames/stagger_frase_silaba.mp4",
+   "sha256": "c9d664fa5aba1c9316fdcd7bd2d2ee8e209675db9266ad6bd959bc4aebcd9e09",
+   "bytes": 49327
+  },
+  {
+   "file": "logs/compile-glyphid.log",
+   "sha256": "0f282ab0964fc381ea5359e1311919ff639a292ab6cc5df4c284d53a6c9892fe",
+   "bytes": 525
+  },
+  {
+   "file": "logs/ffmpeg_stagger_caveat_cluster.log",
+   "sha256": "450a0ad55053a070d78a8d0db7efe69810c663a8a19a8a09899cd66d86640187",
+   "bytes": 5217
+  },
+  {
+   "file": "logs/ffmpeg_stagger_frase_cluster.log",
+   "sha256": "589f042124ecf72321c06803da4c2dd4dbe72a0ba145130809c2df9cce19ff89",
+   "bytes": 5337
+  },
+  {
+   "file": "logs/ffmpeg_stagger_frase_palavra.log",
+   "sha256": "13258947989c5eb806d75bbdaa3fc4ed5ba1556030608196f1114659bb99b7e7",
+   "bytes": 5288
+  },
+  {
+   "file": "logs/ffmpeg_stagger_frase_silaba.log",
+   "sha256": "c6246a10ca2ced93a067929fb7104109d8986da23141e10b7f4c7ae96ce1c81c",
+   "bytes": 5335
+  },
+  {
+   "file": "logs/frente_a.log",
+   "sha256": "d49a16959564486e71edac84ba7fca7624e69108a1126bf030dc5a202259b733",
+   "bytes": 11666
+  },
+  {
+   "file": "scripts/frente_a.py",
+   "sha256": "5690fcc96c0db3690e5d960c448c1ca06c417375922d73db24a3ea02d830e973",
+   "bytes": 48408
+  },
+  {
+   "file": "scripts/glyphid",
+   "sha256": "0a720dcb1ad0bb0bc4616c367210d5c98b6f3559eb33f197699a0a2826469047",
+   "bytes": 30800
+  },
+  {
+   "file": "scripts/glyphid.c",
+   "sha256": "f7f4302836e428fd1821410c28ed8b98b39801f46ec76eb6aedabcdf6c6ce91f",
+   "bytes": 11119
+  }
+ ],
+ "contadores": {
+  "shape_batch_calls": 4,
+  "shape_rows": 1611,
+  "bitmaps_batch_calls": 118,
+  "bitmap_rasterizacoes": 502,
+  "render_batch_calls": 1
+ }
+}

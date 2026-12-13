@@ -1,0 +1,7042 @@
+{
+ "casos": [
+  {
+   "id": "nove_c00",
+   "categoria": "nove_frente_c",
+   "texto": "coração",
+   "codepoints": [
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+00E7",
+    "U+00E3",
+    "U+006F"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    448,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 368.484375,
+   "pillow_getlength_px": 368.484375,
+   "n_glifos": 7,
+   "n_clusters": 7,
+   "glyph_ids": [
+    70,
+    82,
+    85,
+    68,
+    169,
+    165,
+    82
+   ],
+   "glyph_names": [
+    "c",
+    "o",
+    "r",
+    "a",
+    "ccedilla",
+    "atilde",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "c",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "r",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "a",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 8,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 9,
+     "cluster_text": "o",
+     "glyph_indices": [
+      6
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 5,
+   "max_frac_x_64": 63,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+   "hash_agrupado_cluster": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+   "hash_tile_cluster": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+   "hash_controle_c": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+   "hash_raqm_pillow": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+   "hash_inteiro_nohint": "e9f261d28dcc1e9f1e347dd7db95d96db8e286efaec5c2821241b006fa687fd4",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2456,
+    "pixels_diferentes_gt10": 1735,
+    "max_abs_diff": 186,
+    "mean_abs_diff": 0.735379
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1690,
+    "pixels_diferentes_gt10": 839,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.275342
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 2216,
+    "pixels_diferentes_gt10": 1356,
+    "max_abs_diff": 180,
+    "mean_abs_diff": 0.585007
+   },
+   "hash_hint_inteiro": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "nove_c00_nfd",
+   "categoria": "nove_frente_c",
+   "texto": "coração",
+   "codepoints": [
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+0063",
+    "U+0327",
+    "U+0061",
+    "U+0303",
+    "U+006F"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    448,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 368.484375,
+   "pillow_getlength_px": 368.484375,
+   "n_glifos": 7,
+   "n_clusters": 7,
+   "glyph_ids": [
+    70,
+    82,
+    85,
+    68,
+    169,
+    165,
+    82
+   ],
+   "glyph_names": [
+    "c",
+    "o",
+    "r",
+    "a",
+    "ccedilla",
+    "atilde",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    10
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "c",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "r",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "a",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 7,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 7,
+     "cluster_byte_end": 10,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 11,
+     "cluster_text": "o",
+     "glyph_indices": [
+      6
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 5,
+   "max_frac_x_64": 63,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+   "hash_agrupado_cluster": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+   "hash_tile_cluster": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+   "hash_controle_c": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+   "hash_raqm_pillow": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+   "hash_inteiro_nohint": "e9f261d28dcc1e9f1e347dd7db95d96db8e286efaec5c2821241b006fa687fd4",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2456,
+    "pixels_diferentes_gt10": 1735,
+    "max_abs_diff": 186,
+    "mean_abs_diff": 0.735379
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1690,
+    "pixels_diferentes_gt10": 839,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.275342
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 2216,
+    "pixels_diferentes_gt10": 1356,
+    "max_abs_diff": 180,
+    "mean_abs_diff": 0.585007
+   },
+   "hash_hint_inteiro": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "nove_c01",
+   "categoria": "nove_frente_c",
+   "texto": "manhã",
+   "codepoints": [
+    "U+006D",
+    "U+0061",
+    "U+006E",
+    "U+0068",
+    "U+00E3"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    409,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 329.28125,
+   "pillow_getlength_px": 329.28125,
+   "n_glifos": 5,
+   "n_clusters": 5,
+   "glyph_ids": [
+    80,
+    68,
+    81,
+    75,
+    165
+   ],
+   "glyph_names": [
+    "m",
+    "a",
+    "n",
+    "h",
+    "atilde"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "m",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "a",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "n",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "h",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      4
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 4,
+   "max_frac_x_64": 38,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "72c809d06c8120af98b3835afa6dfa384b4c27b748b74ab7a44e4aeca81b9729",
+   "hash_agrupado_cluster": "72c809d06c8120af98b3835afa6dfa384b4c27b748b74ab7a44e4aeca81b9729",
+   "hash_tile_cluster": "72c809d06c8120af98b3835afa6dfa384b4c27b748b74ab7a44e4aeca81b9729",
+   "hash_controle_c": "72c809d06c8120af98b3835afa6dfa384b4c27b748b74ab7a44e4aeca81b9729",
+   "hash_raqm_pillow": "2b3a34ac8ba3431c19d5f06161705c21f5a5f7d00d0b4f4d9be78fde102e0a97",
+   "hash_inteiro_nohint": "6865e75520630cf11361a49984a5980c96cb60c4cfdb02a42cc53f2aa1920435",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1961,
+    "pixels_diferentes_gt10": 1693,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 1.019535
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1600,
+    "pixels_diferentes_gt10": 1281,
+    "max_abs_diff": 129,
+    "mean_abs_diff": 0.664051
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1374,
+    "pixels_diferentes_gt10": 984,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.501108
+   },
+   "hash_hint_inteiro": "2b3a34ac8ba3431c19d5f06161705c21f5a5f7d00d0b4f4d9be78fde102e0a97",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "2b3a34ac8ba3431c19d5f06161705c21f5a5f7d00d0b4f4d9be78fde102e0a97",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "nove_c02",
+   "categoria": "nove_frente_c",
+   "texto": "açaí",
+   "codepoints": [
+    "U+0061",
+    "U+00E7",
+    "U+0061",
+    "U+00ED"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    265,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 185.984375,
+   "pillow_getlength_px": 185.984375,
+   "n_glifos": 4,
+   "n_clusters": 4,
+   "glyph_ids": [
+    68,
+    169,
+    68,
+    175
+   ],
+   "glyph_names": [
+    "a",
+    "ccedilla",
+    "a",
+    "iacute"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "a",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 3,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "a",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "í",
+     "glyph_indices": [
+      3
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 3,
+   "max_frac_x_64": 12,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "db5ed7c996851ecb6f2d8394e1a119a49669fa86079aa0d9fae054ce0ab146bc",
+   "hash_agrupado_cluster": "db5ed7c996851ecb6f2d8394e1a119a49669fa86079aa0d9fae054ce0ab146bc",
+   "hash_tile_cluster": "db5ed7c996851ecb6f2d8394e1a119a49669fa86079aa0d9fae054ce0ab146bc",
+   "hash_controle_c": "db5ed7c996851ecb6f2d8394e1a119a49669fa86079aa0d9fae054ce0ab146bc",
+   "hash_raqm_pillow": "e11aa696b4898d65d4fc89f604698d53aef63fbb1e08436daa98933f01d75e7c",
+   "hash_inteiro_nohint": "598a08a2afda3cac1d9077105ce45814fef31000b5fbcf242b2b0365ada32415",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1292,
+    "pixels_diferentes_gt10": 966,
+    "max_abs_diff": 183,
+    "mean_abs_diff": 0.65444
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 854,
+    "pixels_diferentes_gt10": 472,
+    "max_abs_diff": 49,
+    "mean_abs_diff": 0.186792
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1084,
+    "pixels_diferentes_gt10": 697,
+    "max_abs_diff": 180,
+    "mean_abs_diff": 0.511119
+   },
+   "hash_hint_inteiro": "e11aa696b4898d65d4fc89f604698d53aef63fbb1e08436daa98933f01d75e7c",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "e11aa696b4898d65d4fc89f604698d53aef63fbb1e08436daa98933f01d75e7c",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "nove_c09",
+   "categoria": "nove_frente_c",
+   "texto": "saudade",
+   "codepoints": [
+    "U+0073",
+    "U+0061",
+    "U+0075",
+    "U+0064",
+    "U+0061",
+    "U+0064",
+    "U+0065"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    481,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 401.296875,
+   "pillow_getlength_px": 401.296875,
+   "n_glifos": 7,
+   "n_clusters": 7,
+   "glyph_ids": [
+    86,
+    68,
+    88,
+    71,
+    68,
+    71,
+    72
+   ],
+   "glyph_names": [
+    "s",
+    "a",
+    "u",
+    "d",
+    "a",
+    "d",
+    "e"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "s",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "a",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "u",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "d",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "a",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 5,
+     "cluster_byte_end": 6,
+     "cluster_text": "d",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 7,
+     "cluster_text": "e",
+     "glyph_indices": [
+      6
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 5,
+   "max_frac_x_64": 58,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "eb150ad468e2f1e458af4f78f540595d982ed11a4d4330b3afa5b1a1cc47425f",
+   "hash_agrupado_cluster": "eb150ad468e2f1e458af4f78f540595d982ed11a4d4330b3afa5b1a1cc47425f",
+   "hash_tile_cluster": "eb150ad468e2f1e458af4f78f540595d982ed11a4d4330b3afa5b1a1cc47425f",
+   "hash_controle_c": "eb150ad468e2f1e458af4f78f540595d982ed11a4d4330b3afa5b1a1cc47425f",
+   "hash_raqm_pillow": "1f0b07cf78e6ece0883e94696f51e90feb5d2e9460c575a7771bcedb7e887ebe",
+   "hash_inteiro_nohint": "7099f3dd3cfa7b96d96161e716a81548ffcdb5026091cec18491a2a32744b3b5",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2477,
+    "pixels_diferentes_gt10": 1940,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.768766
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1889,
+    "pixels_diferentes_gt10": 1281,
+    "max_abs_diff": 100,
+    "mean_abs_diff": 0.426015
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 2050,
+    "pixels_diferentes_gt10": 1215,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.450942
+   },
+   "hash_hint_inteiro": "1f0b07cf78e6ece0883e94696f51e90feb5d2e9460c575a7771bcedb7e887ebe",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "1f0b07cf78e6ece0883e94696f51e90feb5d2e9460c575a7771bcedb7e887ebe",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "nove_c31",
+   "categoria": "nove_frente_c",
+   "texto": "filho",
+   "codepoints": [
+    "U+0066",
+    "U+0069",
+    "U+006C",
+    "U+0068",
+    "U+006F"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    288,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 208.296875,
+   "pillow_getlength_px": 208.296875,
+   "n_glifos": 4,
+   "n_clusters": 4,
+   "glyph_ids": [
+    1967,
+    79,
+    75,
+    82
+   ],
+   "glyph_names": [
+    "fi",
+    "l",
+    "h",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 2,
+     "cluster_text": "fi",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "l",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "h",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "o",
+     "glyph_indices": [
+      3
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 2,
+   "max_frac_x_64": 51,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "4a7446b0db6418f80c1f2b88beaabfea77be9ea03a6c3f948448bcda193fcc5f",
+   "hash_agrupado_cluster": "4a7446b0db6418f80c1f2b88beaabfea77be9ea03a6c3f948448bcda193fcc5f",
+   "hash_tile_cluster": "4a7446b0db6418f80c1f2b88beaabfea77be9ea03a6c3f948448bcda193fcc5f",
+   "hash_controle_c": "4a7446b0db6418f80c1f2b88beaabfea77be9ea03a6c3f948448bcda193fcc5f",
+   "hash_raqm_pillow": "ab071a87327eabd7ff19800060ff3362da618b2229ece2ddd2e6cfc68fb10562",
+   "hash_inteiro_nohint": "a942bf65946e466ca4e1e39dff01b9a0cf7f959b6ec4cbb74e9e5be2ba789fb5",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 907,
+    "pixels_diferentes_gt10": 753,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.531146
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 517,
+    "pixels_diferentes_gt10": 415,
+    "max_abs_diff": 52,
+    "mean_abs_diff": 0.207199
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 726,
+    "pixels_diferentes_gt10": 488,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.36941
+   },
+   "hash_hint_inteiro": "ab071a87327eabd7ff19800060ff3362da618b2229ece2ddd2e6cfc68fb10562",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "ab071a87327eabd7ff19800060ff3362da618b2229ece2ddd2e6cfc68fb10562",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "nove_c33",
+   "categoria": "nove_frente_c",
+   "texto": "ofício",
+   "codepoints": [
+    "U+006F",
+    "U+0066",
+    "U+00ED",
+    "U+0063",
+    "U+0069",
+    "U+006F"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    335,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 255.0,
+   "pillow_getlength_px": 255.0,
+   "n_glifos": 6,
+   "n_clusters": 6,
+   "glyph_ids": [
+    82,
+    73,
+    175,
+    70,
+    76,
+    82
+   ],
+   "glyph_names": [
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "o",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "f",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 4,
+     "cluster_text": "í",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "c",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 5,
+     "cluster_byte_end": 6,
+     "cluster_text": "i",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 7,
+     "cluster_text": "o",
+     "glyph_indices": [
+      5
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 5,
+   "max_frac_x_64": 58,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "befcfab4e5be5cdc7df5cdee09642f2073ded463a7a204d25c3c2bb4a71b49bf",
+   "hash_agrupado_cluster": "befcfab4e5be5cdc7df5cdee09642f2073ded463a7a204d25c3c2bb4a71b49bf",
+   "hash_tile_cluster": "befcfab4e5be5cdc7df5cdee09642f2073ded463a7a204d25c3c2bb4a71b49bf",
+   "hash_controle_c": "befcfab4e5be5cdc7df5cdee09642f2073ded463a7a204d25c3c2bb4a71b49bf",
+   "hash_raqm_pillow": "49907d1a1553cda1a9cc66deeb8c8513f83f535c3d0fd7ebbdad5d069cdd2203",
+   "hash_inteiro_nohint": "2870adc65d480ad6b504877d502300f7db04d058f4eaa4aeb9f115c0968b207f",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1677,
+    "pixels_diferentes_gt10": 1367,
+    "max_abs_diff": 195,
+    "mean_abs_diff": 0.933542
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1234,
+    "pixels_diferentes_gt10": 1040,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.665721
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1258,
+    "pixels_diferentes_gt10": 782,
+    "max_abs_diff": 180,
+    "mean_abs_diff": 0.446985
+   },
+   "hash_hint_inteiro": "49907d1a1553cda1a9cc66deeb8c8513f83f535c3d0fd7ebbdad5d069cdd2203",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "49907d1a1553cda1a9cc66deeb8c8513f83f535c3d0fd7ebbdad5d069cdd2203",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "nove_c25",
+   "categoria": "nove_frente_c",
+   "texto": "AVENIDA",
+   "codepoints": [
+    "U+0041",
+    "U+0056",
+    "U+0045",
+    "U+004E",
+    "U+0049",
+    "U+0044",
+    "U+0041"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    500,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 420.3125,
+   "pillow_getlength_px": 420.3125,
+   "n_glifos": 7,
+   "n_clusters": 7,
+   "glyph_ids": [
+    36,
+    57,
+    40,
+    49,
+    44,
+    39,
+    36
+   ],
+   "glyph_names": [
+    "A",
+    "V",
+    "E",
+    "N",
+    "I",
+    "D",
+    "A"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "A",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "V",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "E",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "N",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "I",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 5,
+     "cluster_byte_end": 6,
+     "cluster_text": "D",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 7,
+     "cluster_text": "A",
+     "glyph_indices": [
+      6
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 6,
+   "max_frac_x_64": 58,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "0f12315960ca1fa5dcd5aba76340cceb8e214e693847e5246e1cba90177f0171",
+   "hash_agrupado_cluster": "0f12315960ca1fa5dcd5aba76340cceb8e214e693847e5246e1cba90177f0171",
+   "hash_tile_cluster": "0f12315960ca1fa5dcd5aba76340cceb8e214e693847e5246e1cba90177f0171",
+   "hash_controle_c": "0f12315960ca1fa5dcd5aba76340cceb8e214e693847e5246e1cba90177f0171",
+   "hash_raqm_pillow": "420a3ead0e4dc196a9ee106635bb3472b4af08410d156f337da466916acd1f49",
+   "hash_inteiro_nohint": "802bf169dca4c909166d728849c4f0ba006a6a3f04e4e990ef20446ba2676481",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 3137,
+    "pixels_diferentes_gt10": 2616,
+    "max_abs_diff": 211,
+    "mean_abs_diff": 1.279033
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2368,
+    "pixels_diferentes_gt10": 2110,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.8569
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1993,
+    "pixels_diferentes_gt10": 1214,
+    "max_abs_diff": 230,
+    "mean_abs_diff": 0.541787
+   },
+   "hash_hint_inteiro": "420a3ead0e4dc196a9ee106635bb3472b4af08410d156f337da466916acd1f49",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "420a3ead0e4dc196a9ee106635bb3472b4af08410d156f337da466916acd1f49",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "nove_c15",
+   "categoria": "nove_frente_c",
+   "texto": "meu coração não aguenta",
+   "codepoints": [
+    "U+006D",
+    "U+0065",
+    "U+0075",
+    "U+0020",
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+00E7",
+    "U+00E3",
+    "U+006F",
+    "U+0020",
+    "U+006E",
+    "U+00E3",
+    "U+006F",
+    "U+0020",
+    "U+0061",
+    "U+0067",
+    "U+0075",
+    "U+0065",
+    "U+006E",
+    "U+0074",
+    "U+0061"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    1306,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 1226.359375,
+   "pillow_getlength_px": 1226.359375,
+   "n_glifos": 23,
+   "n_clusters": 23,
+   "glyph_ids": [
+    80,
+    72,
+    88,
+    3,
+    70,
+    82,
+    85,
+    68,
+    169,
+    165,
+    82,
+    3,
+    81,
+    165,
+    82,
+    3,
+    68,
+    74,
+    88,
+    72,
+    81,
+    87,
+    68
+   ],
+   "glyph_names": [
+    "m",
+    "e",
+    "u",
+    "space",
+    "c",
+    "o",
+    "r",
+    "a",
+    "ccedilla",
+    "atilde",
+    "o",
+    "space",
+    "n",
+    "atilde",
+    "o",
+    "space",
+    "a",
+    "g",
+    "u",
+    "e",
+    "n",
+    "t",
+    "a"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "m",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "e",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "u",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": " ",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "c",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 5,
+     "cluster_byte_end": 6,
+     "cluster_text": "o",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 7,
+     "cluster_text": "r",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 7,
+     "cluster_byte_end": 8,
+     "cluster_text": "a",
+     "glyph_indices": [
+      7
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 10,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      8
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 12,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      9
+     ]
+    },
+    {
+     "cluster_byte": 12,
+     "cluster_byte_end": 13,
+     "cluster_text": "o",
+     "glyph_indices": [
+      10
+     ]
+    },
+    {
+     "cluster_byte": 13,
+     "cluster_byte_end": 14,
+     "cluster_text": " ",
+     "glyph_indices": [
+      11
+     ]
+    },
+    {
+     "cluster_byte": 14,
+     "cluster_byte_end": 15,
+     "cluster_text": "n",
+     "glyph_indices": [
+      12
+     ]
+    },
+    {
+     "cluster_byte": 15,
+     "cluster_byte_end": 17,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      13
+     ]
+    },
+    {
+     "cluster_byte": 17,
+     "cluster_byte_end": 18,
+     "cluster_text": "o",
+     "glyph_indices": [
+      14
+     ]
+    },
+    {
+     "cluster_byte": 18,
+     "cluster_byte_end": 19,
+     "cluster_text": " ",
+     "glyph_indices": [
+      15
+     ]
+    },
+    {
+     "cluster_byte": 19,
+     "cluster_byte_end": 20,
+     "cluster_text": "a",
+     "glyph_indices": [
+      16
+     ]
+    },
+    {
+     "cluster_byte": 20,
+     "cluster_byte_end": 21,
+     "cluster_text": "g",
+     "glyph_indices": [
+      17
+     ]
+    },
+    {
+     "cluster_byte": 21,
+     "cluster_byte_end": 22,
+     "cluster_text": "u",
+     "glyph_indices": [
+      18
+     ]
+    },
+    {
+     "cluster_byte": 22,
+     "cluster_byte_end": 23,
+     "cluster_text": "e",
+     "glyph_indices": [
+      19
+     ]
+    },
+    {
+     "cluster_byte": 23,
+     "cluster_byte_end": 24,
+     "cluster_text": "n",
+     "glyph_indices": [
+      20
+     ]
+    },
+    {
+     "cluster_byte": 24,
+     "cluster_byte_end": 25,
+     "cluster_text": "t",
+     "glyph_indices": [
+      21
+     ]
+    },
+    {
+     "cluster_byte": 25,
+     "cluster_byte_end": 26,
+     "cluster_text": "a",
+     "glyph_indices": [
+      22
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 22,
+   "max_frac_x_64": 63,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "0f3818c568fd88949f19fd949060509466bcac37075379953fd733260cb7d3c4",
+   "hash_agrupado_cluster": "0f3818c568fd88949f19fd949060509466bcac37075379953fd733260cb7d3c4",
+   "hash_tile_cluster": "0f3818c568fd88949f19fd949060509466bcac37075379953fd733260cb7d3c4",
+   "hash_controle_c": "0f3818c568fd88949f19fd949060509466bcac37075379953fd733260cb7d3c4",
+   "hash_raqm_pillow": "b49a7852ecb537035900fa671b574be27b6a621f2f4e194f9cd82f36bfa28421",
+   "hash_inteiro_nohint": "2be7892dd4499156cb52a7118aacb20427595cfa954bcb6deab739adea1dd3a2",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 7485,
+    "pixels_diferentes_gt10": 6022,
+    "max_abs_diff": 202,
+    "mean_abs_diff": 0.930036
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 6620,
+    "pixels_diferentes_gt10": 4590,
+    "max_abs_diff": 129,
+    "mean_abs_diff": 0.608961
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 5762,
+    "pixels_diferentes_gt10": 3568,
+    "max_abs_diff": 180,
+    "mean_abs_diff": 0.506889
+   },
+   "hash_hint_inteiro": "b49a7852ecb537035900fa671b574be27b6a621f2f4e194f9cd82f36bfa28421",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_frente_c_controle": "b49a7852ecb537035900fa671b574be27b6a621f2f4e194f9cd82f36bfa28421",
+   "raqm_hash_igual_frente_c": true,
+   "glyphid_hash_igual_frente_c": false,
+   "hint_inteiro_hash_igual_frente_c": true
+  },
+  {
+   "id": "liga_ffi",
+   "categoria": "ligadura",
+   "texto": "ffi",
+   "codepoints": [
+    "U+0066",
+    "U+0066",
+    "U+0069"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    174,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 94.59375,
+   "pillow_getlength_px": 94.59375,
+   "n_glifos": 1,
+   "n_clusters": 1,
+   "glyph_ids": [
+    1969
+   ],
+   "glyph_names": [
+    "f_f_i"
+   ],
+   "cluster_bytes": [
+    0
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 3,
+     "cluster_text": "ffi",
+     "glyph_indices": [
+      0
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 0,
+   "max_frac_x_64": 0,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "ff5b4a5c86a254e9d3f490ffcb272f94d4a9a66c248daa58bf63d750c09f1625",
+   "hash_agrupado_cluster": "ff5b4a5c86a254e9d3f490ffcb272f94d4a9a66c248daa58bf63d750c09f1625",
+   "hash_tile_cluster": "ff5b4a5c86a254e9d3f490ffcb272f94d4a9a66c248daa58bf63d750c09f1625",
+   "hash_controle_c": "ff5b4a5c86a254e9d3f490ffcb272f94d4a9a66c248daa58bf63d750c09f1625",
+   "hash_raqm_pillow": "51853f8af7c3ba266ae5066f349a423570bdf55e0fc401f72e9b713931f3bdbb",
+   "hash_inteiro_nohint": "ff5b4a5c86a254e9d3f490ffcb272f94d4a9a66c248daa58bf63d750c09f1625",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 363,
+    "pixels_diferentes_gt10": 303,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.359866
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 363,
+    "pixels_diferentes_gt10": 303,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.359866
+   },
+   "hash_hint_inteiro": "51853f8af7c3ba266ae5066f349a423570bdf55e0fc401f72e9b713931f3bdbb",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "liga_fl",
+   "categoria": "ligadura",
+   "texto": "fl",
+   "codepoints": [
+    "U+0066",
+    "U+006C"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    140,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 60.203125,
+   "pillow_getlength_px": 60.203125,
+   "n_glifos": 1,
+   "n_clusters": 1,
+   "glyph_ids": [
+    1968
+   ],
+   "glyph_names": [
+    "fl"
+   ],
+   "cluster_bytes": [
+    0
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 2,
+     "cluster_text": "fl",
+     "glyph_indices": [
+      0
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 0,
+   "max_frac_x_64": 0,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "f674b430968792592b155fb4080cd200d328153b71dd92720b6ac8c11c3e7c6a",
+   "hash_agrupado_cluster": "f674b430968792592b155fb4080cd200d328153b71dd92720b6ac8c11c3e7c6a",
+   "hash_tile_cluster": "f674b430968792592b155fb4080cd200d328153b71dd92720b6ac8c11c3e7c6a",
+   "hash_controle_c": "f674b430968792592b155fb4080cd200d328153b71dd92720b6ac8c11c3e7c6a",
+   "hash_raqm_pillow": "c82063bf664e47fa0d48a73d717363bf29eba722dcb66b3ecfd9e554f0dd3cdc",
+   "hash_inteiro_nohint": "f674b430968792592b155fb4080cd200d328153b71dd92720b6ac8c11c3e7c6a",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 162,
+    "pixels_diferentes_gt10": 138,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.241119
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 162,
+    "pixels_diferentes_gt10": 138,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.241119
+   },
+   "hash_hint_inteiro": "c82063bf664e47fa0d48a73d717363bf29eba722dcb66b3ecfd9e554f0dd3cdc",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "liga_aflicao",
+   "categoria": "ligadura",
+   "texto": "aflição",
+   "codepoints": [
+    "U+0061",
+    "U+0066",
+    "U+006C",
+    "U+0069",
+    "U+00E7",
+    "U+00E3",
+    "U+006F"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    386,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 306.6875,
+   "pillow_getlength_px": 306.6875,
+   "n_glifos": 6,
+   "n_clusters": 6,
+   "glyph_ids": [
+    68,
+    1968,
+    76,
+    169,
+    165,
+    82
+   ],
+   "glyph_names": [
+    "a",
+    "fl",
+    "i",
+    "ccedilla",
+    "atilde",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "a",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 3,
+     "cluster_text": "fl",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "i",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 8,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 9,
+     "cluster_text": "o",
+     "glyph_indices": [
+      5
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 5,
+   "max_frac_x_64": 19,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "63854990739b6d81a2d293e6972679863122b322cc79e9cecc9bbfe317bdf0d4",
+   "hash_agrupado_cluster": "63854990739b6d81a2d293e6972679863122b322cc79e9cecc9bbfe317bdf0d4",
+   "hash_tile_cluster": "63854990739b6d81a2d293e6972679863122b322cc79e9cecc9bbfe317bdf0d4",
+   "hash_controle_c": "63854990739b6d81a2d293e6972679863122b322cc79e9cecc9bbfe317bdf0d4",
+   "hash_raqm_pillow": "46bf9a4b8c3aab1461e64defcd6783f02c06c27c30af0fc0bfb43ccb6d84e2b5",
+   "hash_inteiro_nohint": "a47ca9227707b72b4ff03380dbb072bb0a3fa968ed36ad8a7962e1a78d324850",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2220,
+    "pixels_diferentes_gt10": 1768,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.804344
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1684,
+    "pixels_diferentes_gt10": 1075,
+    "max_abs_diff": 76,
+    "mean_abs_diff": 0.308843
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1715,
+    "pixels_diferentes_gt10": 1111,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.573791
+   },
+   "hash_hint_inteiro": "46bf9a4b8c3aab1461e64defcd6783f02c06c27c30af0fc0bfb43ccb6d84e2b5",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "liga_flor",
+   "categoria": "ligadura",
+   "texto": "flor",
+   "codepoints": [
+    "U+0066",
+    "U+006C",
+    "U+006F",
+    "U+0072"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    242,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 162.0,
+   "pillow_getlength_px": 162.0,
+   "n_glifos": 3,
+   "n_clusters": 3,
+   "glyph_ids": [
+    1968,
+    82,
+    85
+   ],
+   "glyph_names": [
+    "fl",
+    "o",
+    "r"
+   ],
+   "cluster_bytes": [
+    0,
+    2,
+    3
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 2,
+     "cluster_text": "fl",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "r",
+     "glyph_indices": [
+      2
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 2,
+   "max_frac_x_64": 45,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "bed344cc1fbc243f10349243ca815ed01e19ce864816e65cfc2a349221d392b4",
+   "hash_agrupado_cluster": "bed344cc1fbc243f10349243ca815ed01e19ce864816e65cfc2a349221d392b4",
+   "hash_tile_cluster": "bed344cc1fbc243f10349243ca815ed01e19ce864816e65cfc2a349221d392b4",
+   "hash_controle_c": "bed344cc1fbc243f10349243ca815ed01e19ce864816e65cfc2a349221d392b4",
+   "hash_raqm_pillow": "90ca21167a277d5cd889a7c4641384b139f857ea6f7f809c0566a5e5eaf7f2c1",
+   "hash_inteiro_nohint": "f8fc37f3de11aae04a5fc9f92481a26c03a5ecae4b977450ee15c53d9e147538",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 732,
+    "pixels_diferentes_gt10": 602,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.50916
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 551,
+    "pixels_diferentes_gt10": 424,
+    "max_abs_diff": 77,
+    "mean_abs_diff": 0.273085
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 619,
+    "pixels_diferentes_gt10": 401,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.337617
+   },
+   "hash_hint_inteiro": "90ca21167a277d5cd889a7c4641384b139f857ea6f7f809c0566a5e5eaf7f2c1",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "nfd_manha",
+   "categoria": "nfc_nfd",
+   "texto": "manhã",
+   "codepoints": [
+    "U+006D",
+    "U+0061",
+    "U+006E",
+    "U+0068",
+    "U+0061",
+    "U+0303"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    409,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 329.28125,
+   "pillow_getlength_px": 329.28125,
+   "n_glifos": 5,
+   "n_clusters": 5,
+   "glyph_ids": [
+    80,
+    68,
+    81,
+    75,
+    165
+   ],
+   "glyph_names": [
+    "m",
+    "a",
+    "n",
+    "h",
+    "atilde"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "m",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "a",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "n",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "h",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 7,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      4
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 4,
+   "max_frac_x_64": 38,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "72c809d06c8120af98b3835afa6dfa384b4c27b748b74ab7a44e4aeca81b9729",
+   "hash_agrupado_cluster": "72c809d06c8120af98b3835afa6dfa384b4c27b748b74ab7a44e4aeca81b9729",
+   "hash_tile_cluster": "72c809d06c8120af98b3835afa6dfa384b4c27b748b74ab7a44e4aeca81b9729",
+   "hash_controle_c": "72c809d06c8120af98b3835afa6dfa384b4c27b748b74ab7a44e4aeca81b9729",
+   "hash_raqm_pillow": "2b3a34ac8ba3431c19d5f06161705c21f5a5f7d00d0b4f4d9be78fde102e0a97",
+   "hash_inteiro_nohint": "6865e75520630cf11361a49984a5980c96cb60c4cfdb02a42cc53f2aa1920435",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1961,
+    "pixels_diferentes_gt10": 1693,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 1.019535
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1600,
+    "pixels_diferentes_gt10": 1281,
+    "max_abs_diff": 129,
+    "mean_abs_diff": 0.664051
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1374,
+    "pixels_diferentes_gt10": 984,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.501108
+   },
+   "hash_hint_inteiro": "2b3a34ac8ba3431c19d5f06161705c21f5a5f7d00d0b4f4d9be78fde102e0a97",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "nfd_acai",
+   "categoria": "nfc_nfd",
+   "texto": "açaí",
+   "codepoints": [
+    "U+0061",
+    "U+0063",
+    "U+0327",
+    "U+0061",
+    "U+0069",
+    "U+0301"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    265,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 185.984375,
+   "pillow_getlength_px": 185.984375,
+   "n_glifos": 4,
+   "n_clusters": 4,
+   "glyph_ids": [
+    68,
+    169,
+    68,
+    175
+   ],
+   "glyph_names": [
+    "a",
+    "ccedilla",
+    "a",
+    "iacute"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "a",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 4,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "a",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 5,
+     "cluster_byte_end": 8,
+     "cluster_text": "í",
+     "glyph_indices": [
+      3
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 3,
+   "max_frac_x_64": 12,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "db5ed7c996851ecb6f2d8394e1a119a49669fa86079aa0d9fae054ce0ab146bc",
+   "hash_agrupado_cluster": "db5ed7c996851ecb6f2d8394e1a119a49669fa86079aa0d9fae054ce0ab146bc",
+   "hash_tile_cluster": "db5ed7c996851ecb6f2d8394e1a119a49669fa86079aa0d9fae054ce0ab146bc",
+   "hash_controle_c": "db5ed7c996851ecb6f2d8394e1a119a49669fa86079aa0d9fae054ce0ab146bc",
+   "hash_raqm_pillow": "e11aa696b4898d65d4fc89f604698d53aef63fbb1e08436daa98933f01d75e7c",
+   "hash_inteiro_nohint": "598a08a2afda3cac1d9077105ce45814fef31000b5fbcf242b2b0365ada32415",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1292,
+    "pixels_diferentes_gt10": 966,
+    "max_abs_diff": 183,
+    "mean_abs_diff": 0.65444
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 854,
+    "pixels_diferentes_gt10": 472,
+    "max_abs_diff": 49,
+    "mean_abs_diff": 0.186792
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1084,
+    "pixels_diferentes_gt10": 697,
+    "max_abs_diff": 180,
+    "mean_abs_diff": 0.511119
+   },
+   "hash_hint_inteiro": "e11aa696b4898d65d4fc89f604698d53aef63fbb1e08436daa98933f01d75e7c",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "cobertura_nfc",
+   "categoria": "nfc_nfd",
+   "texto": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "codepoints": [
+    "U+00C1",
+    "U+00C9",
+    "U+00CE",
+    "U+00D5",
+    "U+00DC",
+    "U+0020",
+    "U+00C7",
+    "U+00C3",
+    "U+00D5",
+    "U+0020",
+    "U+00C0",
+    "U+00C8",
+    "U+00CC",
+    "U+00D2",
+    "U+00D9"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    944,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 864.390625,
+   "pillow_getlength_px": 864.390625,
+   "n_glifos": 15,
+   "n_clusters": 15,
+   "glyph_ids": [
+    131,
+    139,
+    144,
+    151,
+    158,
+    3,
+    137,
+    133,
+    151,
+    3,
+    130,
+    138,
+    142,
+    148,
+    155
+   ],
+   "glyph_names": [
+    "Aacute",
+    "Eacute",
+    "Icircumflex",
+    "Otilde",
+    "Udieresis",
+    "space",
+    "Ccedilla",
+    "Atilde",
+    "Otilde",
+    "space",
+    "Agrave",
+    "Egrave",
+    "Igrave",
+    "Ograve",
+    "Ugrave"
+   ],
+   "cluster_bytes": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    11,
+    13,
+    15,
+    17,
+    18,
+    20,
+    22,
+    24,
+    26
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 2,
+     "cluster_text": "Á",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 4,
+     "cluster_text": "É",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "Î",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 8,
+     "cluster_text": "Õ",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 10,
+     "cluster_text": "Ü",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 11,
+     "cluster_text": " ",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 11,
+     "cluster_byte_end": 13,
+     "cluster_text": "Ç",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 13,
+     "cluster_byte_end": 15,
+     "cluster_text": "Ã",
+     "glyph_indices": [
+      7
+     ]
+    },
+    {
+     "cluster_byte": 15,
+     "cluster_byte_end": 17,
+     "cluster_text": "Õ",
+     "glyph_indices": [
+      8
+     ]
+    },
+    {
+     "cluster_byte": 17,
+     "cluster_byte_end": 18,
+     "cluster_text": " ",
+     "glyph_indices": [
+      9
+     ]
+    },
+    {
+     "cluster_byte": 18,
+     "cluster_byte_end": 20,
+     "cluster_text": "À",
+     "glyph_indices": [
+      10
+     ]
+    },
+    {
+     "cluster_byte": 20,
+     "cluster_byte_end": 22,
+     "cluster_text": "È",
+     "glyph_indices": [
+      11
+     ]
+    },
+    {
+     "cluster_byte": 22,
+     "cluster_byte_end": 24,
+     "cluster_text": "Ì",
+     "glyph_indices": [
+      12
+     ]
+    },
+    {
+     "cluster_byte": 24,
+     "cluster_byte_end": 26,
+     "cluster_text": "Ò",
+     "glyph_indices": [
+      13
+     ]
+    },
+    {
+     "cluster_byte": 26,
+     "cluster_byte_end": 28,
+     "cluster_text": "Ù",
+     "glyph_indices": [
+      14
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 14,
+   "max_frac_x_64": 58,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "23f492281977df59b7709c5f1e5eeaad340e6fe200823f7bd92db4cab34ce09f",
+   "hash_agrupado_cluster": "23f492281977df59b7709c5f1e5eeaad340e6fe200823f7bd92db4cab34ce09f",
+   "hash_tile_cluster": "23f492281977df59b7709c5f1e5eeaad340e6fe200823f7bd92db4cab34ce09f",
+   "hash_controle_c": "23f492281977df59b7709c5f1e5eeaad340e6fe200823f7bd92db4cab34ce09f",
+   "hash_raqm_pillow": "c21f197d27d1a019096bf1b85ea2f70de415eb739b7237ff0f69366044f3d122",
+   "hash_inteiro_nohint": "b3ef0994aac23496e48285a9d96f4d708a2ad837f42822a4cfd65b6dce787612",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 6858,
+    "pixels_diferentes_gt10": 5766,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 1.510088
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 5402,
+    "pixels_diferentes_gt10": 4431,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.850286
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 5299,
+    "pixels_diferentes_gt10": 3399,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.942507
+   },
+   "hash_hint_inteiro": "c21f197d27d1a019096bf1b85ea2f70de415eb739b7237ff0f69366044f3d122",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "cobertura_nfd",
+   "categoria": "nfc_nfd",
+   "texto": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ",
+   "codepoints": [
+    "U+0041",
+    "U+0301",
+    "U+0045",
+    "U+0301",
+    "U+0049",
+    "U+0302",
+    "U+004F",
+    "U+0303",
+    "U+0055",
+    "U+0308",
+    "U+0020",
+    "U+0043",
+    "U+0327",
+    "U+0041",
+    "U+0303",
+    "U+004F",
+    "U+0303",
+    "U+0020",
+    "U+0041",
+    "U+0300",
+    "U+0045",
+    "U+0300",
+    "U+0049",
+    "U+0300",
+    "U+004F",
+    "U+0300",
+    "U+0055",
+    "U+0300"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    944,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 864.390625,
+   "pillow_getlength_px": 864.390625,
+   "n_glifos": 15,
+   "n_clusters": 15,
+   "glyph_ids": [
+    131,
+    139,
+    144,
+    151,
+    158,
+    3,
+    137,
+    133,
+    151,
+    3,
+    130,
+    138,
+    142,
+    148,
+    155
+   ],
+   "glyph_names": [
+    "Aacute",
+    "Eacute",
+    "Icircumflex",
+    "Otilde",
+    "Udieresis",
+    "space",
+    "Ccedilla",
+    "Atilde",
+    "Otilde",
+    "space",
+    "Agrave",
+    "Egrave",
+    "Igrave",
+    "Ograve",
+    "Ugrave"
+   ],
+   "cluster_bytes": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    16,
+    19,
+    22,
+    25,
+    26,
+    29,
+    32,
+    35,
+    38
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 3,
+     "cluster_text": "Á",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 6,
+     "cluster_text": "É",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 9,
+     "cluster_text": "Î",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 9,
+     "cluster_byte_end": 12,
+     "cluster_text": "Õ",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 12,
+     "cluster_byte_end": 15,
+     "cluster_text": "Ü",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 15,
+     "cluster_byte_end": 16,
+     "cluster_text": " ",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 16,
+     "cluster_byte_end": 19,
+     "cluster_text": "Ç",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 19,
+     "cluster_byte_end": 22,
+     "cluster_text": "Ã",
+     "glyph_indices": [
+      7
+     ]
+    },
+    {
+     "cluster_byte": 22,
+     "cluster_byte_end": 25,
+     "cluster_text": "Õ",
+     "glyph_indices": [
+      8
+     ]
+    },
+    {
+     "cluster_byte": 25,
+     "cluster_byte_end": 26,
+     "cluster_text": " ",
+     "glyph_indices": [
+      9
+     ]
+    },
+    {
+     "cluster_byte": 26,
+     "cluster_byte_end": 29,
+     "cluster_text": "À",
+     "glyph_indices": [
+      10
+     ]
+    },
+    {
+     "cluster_byte": 29,
+     "cluster_byte_end": 32,
+     "cluster_text": "È",
+     "glyph_indices": [
+      11
+     ]
+    },
+    {
+     "cluster_byte": 32,
+     "cluster_byte_end": 35,
+     "cluster_text": "Ì",
+     "glyph_indices": [
+      12
+     ]
+    },
+    {
+     "cluster_byte": 35,
+     "cluster_byte_end": 38,
+     "cluster_text": "Ò",
+     "glyph_indices": [
+      13
+     ]
+    },
+    {
+     "cluster_byte": 38,
+     "cluster_byte_end": 41,
+     "cluster_text": "Ù",
+     "glyph_indices": [
+      14
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 14,
+   "max_frac_x_64": 58,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "23f492281977df59b7709c5f1e5eeaad340e6fe200823f7bd92db4cab34ce09f",
+   "hash_agrupado_cluster": "23f492281977df59b7709c5f1e5eeaad340e6fe200823f7bd92db4cab34ce09f",
+   "hash_tile_cluster": "23f492281977df59b7709c5f1e5eeaad340e6fe200823f7bd92db4cab34ce09f",
+   "hash_controle_c": "23f492281977df59b7709c5f1e5eeaad340e6fe200823f7bd92db4cab34ce09f",
+   "hash_raqm_pillow": "c21f197d27d1a019096bf1b85ea2f70de415eb739b7237ff0f69366044f3d122",
+   "hash_inteiro_nohint": "b3ef0994aac23496e48285a9d96f4d708a2ad837f42822a4cfd65b6dce787612",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 6858,
+    "pixels_diferentes_gt10": 5766,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 1.510088
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 5402,
+    "pixels_diferentes_gt10": 4431,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.850286
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 5299,
+    "pixels_diferentes_gt10": 3399,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.942507
+   },
+   "hash_hint_inteiro": "c21f197d27d1a019096bf1b85ea2f70de415eb739b7237ff0f69366044f3d122",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "marca_dupla",
+   "categoria": "marcas",
+   "texto": "á̃",
+   "codepoints": [
+    "U+0061",
+    "U+0301",
+    "U+0303"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    136,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 56.09375,
+   "pillow_getlength_px": 56.09375,
+   "n_glifos": 2,
+   "n_clusters": 1,
+   "glyph_ids": [
+    163,
+    3001
+   ],
+   "glyph_names": [
+    "aacute",
+    "tildecomb"
+   ],
+   "cluster_bytes": [
+    0,
+    0
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 5,
+     "cluster_text": "á̃",
+     "glyph_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 1,
+   "max_frac_x_64": 58,
+   "offsets_nao_zero": [
+    {
+     "glyph_name": "tildecomb",
+     "x_offset_64": 180,
+     "y_offset_64": 1472
+    }
+   ],
+   "hash_controle_glyphid": "816a0bb646e17ac1bd8bd84c9463c7fe93ec5efbab37e4dd4d4af8faa03ef0f8",
+   "hash_agrupado_cluster": "816a0bb646e17ac1bd8bd84c9463c7fe93ec5efbab37e4dd4d4af8faa03ef0f8",
+   "hash_tile_cluster": "816a0bb646e17ac1bd8bd84c9463c7fe93ec5efbab37e4dd4d4af8faa03ef0f8",
+   "hash_controle_c": "816a0bb646e17ac1bd8bd84c9463c7fe93ec5efbab37e4dd4d4af8faa03ef0f8",
+   "hash_raqm_pillow": "465fa3e7b899b43be2083555359d5d4830d0c094872717dcaf304fb3726e877d",
+   "hash_inteiro_nohint": "be6ed75ccee52edaf915a1dfbe84efd06a216a9a0fe686f0a10cda5fc454d34a",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 542,
+    "pixels_diferentes_gt10": 386,
+    "max_abs_diff": 172,
+    "mean_abs_diff": 0.568897
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 108,
+    "pixels_diferentes_gt10": 48,
+    "max_abs_diff": 24,
+    "mean_abs_diff": 0.02826
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 545,
+    "pixels_diferentes_gt10": 398,
+    "max_abs_diff": 163,
+    "mean_abs_diff": 0.581716
+   },
+   "hash_hint_inteiro": "465fa3e7b899b43be2083555359d5d4830d0c094872717dcaf304fb3726e877d",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "marca_pos_ligadura",
+   "categoria": "marcas",
+   "texto": "fí",
+   "codepoints": [
+    "U+0066",
+    "U+0069",
+    "U+0301"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    140,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 60.203125,
+   "pillow_getlength_px": 60.203125,
+   "n_glifos": 2,
+   "n_clusters": 2,
+   "glyph_ids": [
+    73,
+    175
+   ],
+   "glyph_names": [
+    "f",
+    "iacute"
+   ],
+   "cluster_bytes": [
+    0,
+    1
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "f",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 4,
+     "cluster_text": "í",
+     "glyph_indices": [
+      1
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 1,
+   "max_frac_x_64": 26,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "449f0cbad4a76e72d550b555957a816b01367332147ed909c23a23ba29b8da77",
+   "hash_agrupado_cluster": "449f0cbad4a76e72d550b555957a816b01367332147ed909c23a23ba29b8da77",
+   "hash_tile_cluster": "449f0cbad4a76e72d550b555957a816b01367332147ed909c23a23ba29b8da77",
+   "hash_controle_c": "449f0cbad4a76e72d550b555957a816b01367332147ed909c23a23ba29b8da77",
+   "hash_raqm_pillow": "04c95f4b52dea34531d0758b8b55cc2a56941899908e9070a2b88b6c3065cc97",
+   "hash_inteiro_nohint": "82eed03765c1d0c41c31bb99f866330d4842a5351cd1b388e450f0d1f441d531",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 353,
+    "pixels_diferentes_gt10": 320,
+    "max_abs_diff": 164,
+    "mean_abs_diff": 0.643595
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 174,
+    "pixels_diferentes_gt10": 163,
+    "max_abs_diff": 104,
+    "mean_abs_diff": 0.344381
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 236,
+    "pixels_diferentes_gt10": 202,
+    "max_abs_diff": 128,
+    "mean_abs_diff": 0.30269
+   },
+   "hash_hint_inteiro": "04c95f4b52dea34531d0758b8b55cc2a56941899908e9070a2b88b6c3065cc97",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "marca_maiuscula",
+   "categoria": "marcas",
+   "texto": "Ã",
+   "codepoints": [
+    "U+0041",
+    "U+0303"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    143,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 63.90625,
+   "pillow_getlength_px": 63.90625,
+   "n_glifos": 1,
+   "n_clusters": 1,
+   "glyph_ids": [
+    133
+   ],
+   "glyph_names": [
+    "Atilde"
+   ],
+   "cluster_bytes": [
+    0
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 3,
+     "cluster_text": "Ã",
+     "glyph_indices": [
+      0
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 0,
+   "max_frac_x_64": 0,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "ea33fe744bc08005686f1de8170c8f1c8ee87891cc7b85ea90466bff953f11ec",
+   "hash_agrupado_cluster": "ea33fe744bc08005686f1de8170c8f1c8ee87891cc7b85ea90466bff953f11ec",
+   "hash_tile_cluster": "ea33fe744bc08005686f1de8170c8f1c8ee87891cc7b85ea90466bff953f11ec",
+   "hash_controle_c": "ea33fe744bc08005686f1de8170c8f1c8ee87891cc7b85ea90466bff953f11ec",
+   "hash_raqm_pillow": "3cbf1eddd5069d1e1158a2763ccaf556b587714dc5f8c51a249292dfe4bab237",
+   "hash_inteiro_nohint": "ea33fe744bc08005686f1de8170c8f1c8ee87891cc7b85ea90466bff953f11ec",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 525,
+    "pixels_diferentes_gt10": 280,
+    "max_abs_diff": 205,
+    "mean_abs_diff": 0.386807
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 525,
+    "pixels_diferentes_gt10": 280,
+    "max_abs_diff": 205,
+    "mean_abs_diff": 0.386807
+   },
+   "hash_hint_inteiro": "3cbf1eddd5069d1e1158a2763ccaf556b587714dc5f8c51a249292dfe4bab237",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "marca_linguica",
+   "categoria": "marcas",
+   "texto": "lingüiça",
+   "codepoints": [
+    "U+006C",
+    "U+0069",
+    "U+006E",
+    "U+0067",
+    "U+00FC",
+    "U+0069",
+    "U+00E7",
+    "U+0061"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    446,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 366.578125,
+   "pillow_getlength_px": 366.578125,
+   "n_glifos": 8,
+   "n_clusters": 8,
+   "glyph_ids": [
+    79,
+    76,
+    81,
+    74,
+    190,
+    76,
+    169,
+    68
+   ],
+   "glyph_names": [
+    "l",
+    "i",
+    "n",
+    "g",
+    "udieresis",
+    "i",
+    "ccedilla",
+    "a"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "l",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "i",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "n",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "g",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "ü",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 7,
+     "cluster_text": "i",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 7,
+     "cluster_byte_end": 9,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 9,
+     "cluster_byte_end": 10,
+     "cluster_text": "a",
+     "glyph_indices": [
+      7
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 7,
+   "max_frac_x_64": 57,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "9f6ac6c074d6377ba177481b6666eeab68e338f18347d8c1890480b2c7327058",
+   "hash_agrupado_cluster": "9f6ac6c074d6377ba177481b6666eeab68e338f18347d8c1890480b2c7327058",
+   "hash_tile_cluster": "9f6ac6c074d6377ba177481b6666eeab68e338f18347d8c1890480b2c7327058",
+   "hash_controle_c": "9f6ac6c074d6377ba177481b6666eeab68e338f18347d8c1890480b2c7327058",
+   "hash_raqm_pillow": "9114c8a0388ca0a5b7b2742d5e66872e413f643da77c553becc92582780f88dc",
+   "hash_inteiro_nohint": "7074c2eb8d26b4c72b001809efc3c862b8d745111a9b6854e3538db4db8af6f7",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2604,
+    "pixels_diferentes_gt10": 2203,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 1.185762
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2429,
+    "pixels_diferentes_gt10": 1959,
+    "max_abs_diff": 124,
+    "mean_abs_diff": 0.871442
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1605,
+    "pixels_diferentes_gt10": 949,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.461271
+   },
+   "hash_hint_inteiro": "9114c8a0388ca0a5b7b2742d5e66872e413f643da77c553becc92582780f88dc",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "kern_AV",
+   "categoria": "kerning",
+   "texto": "AV",
+   "codepoints": [
+    "U+0041",
+    "U+0056"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    199,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 119.90625,
+   "pillow_getlength_px": 119.90625,
+   "n_glifos": 2,
+   "n_clusters": 2,
+   "glyph_ids": [
+    36,
+    57
+   ],
+   "glyph_names": [
+    "A",
+    "V"
+   ],
+   "cluster_bytes": [
+    0,
+    1
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "A",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "V",
+     "glyph_indices": [
+      1
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 1,
+   "max_frac_x_64": 58,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "0b6e24aa03c7e6e5b3481d6a328fefeb47ece9c174448ead97e135c6b754a712",
+   "hash_agrupado_cluster": "0b6e24aa03c7e6e5b3481d6a328fefeb47ece9c174448ead97e135c6b754a712",
+   "hash_tile_cluster": "0b6e24aa03c7e6e5b3481d6a328fefeb47ece9c174448ead97e135c6b754a712",
+   "hash_controle_c": "0b6e24aa03c7e6e5b3481d6a328fefeb47ece9c174448ead97e135c6b754a712",
+   "hash_raqm_pillow": "59c9f3347dac13cf966c0745b2c0a590917b0276a74a6cd42f59da1949ae7a0a",
+   "hash_inteiro_nohint": "22df37daa6447fd6a8b3513018ca0658f366a812eabe76199464edd1fa62bd27",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 747,
+    "pixels_diferentes_gt10": 394,
+    "max_abs_diff": 151,
+    "mean_abs_diff": 0.26464
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 357,
+    "pixels_diferentes_gt10": 280,
+    "max_abs_diff": 25,
+    "mean_abs_diff": 0.106365
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 749,
+    "pixels_diferentes_gt10": 403,
+    "max_abs_diff": 151,
+    "mean_abs_diff": 0.243936
+   },
+   "hash_hint_inteiro": "59c9f3347dac13cf966c0745b2c0a590917b0276a74a6cd42f59da1949ae7a0a",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "kern_To",
+   "categoria": "kerning",
+   "texto": "To",
+   "codepoints": [
+    "U+0054",
+    "U+006F"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    189,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 109.09375,
+   "pillow_getlength_px": 109.09375,
+   "n_glifos": 2,
+   "n_clusters": 2,
+   "glyph_ids": [
+    55,
+    82
+   ],
+   "glyph_names": [
+    "T",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "T",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 1,
+   "max_frac_x_64": 38,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "db871e0e8c95fee470fb627c28f276beb4dda3333901ab0e47555aaf4ec60eff",
+   "hash_agrupado_cluster": "db871e0e8c95fee470fb627c28f276beb4dda3333901ab0e47555aaf4ec60eff",
+   "hash_tile_cluster": "db871e0e8c95fee470fb627c28f276beb4dda3333901ab0e47555aaf4ec60eff",
+   "hash_controle_c": "db871e0e8c95fee470fb627c28f276beb4dda3333901ab0e47555aaf4ec60eff",
+   "hash_raqm_pillow": "93b231c631aa23b42c913e26dc82146d1f558db3ec7ec0e5ab3b4cf8f498a3c1",
+   "hash_inteiro_nohint": "2252e56b0e5bec6aa125969eba7324506658809703708232c47e724261930461",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 556,
+    "pixels_diferentes_gt10": 491,
+    "max_abs_diff": 167,
+    "mean_abs_diff": 0.794691
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 401,
+    "pixels_diferentes_gt10": 327,
+    "max_abs_diff": 104,
+    "mean_abs_diff": 0.352787
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 494,
+    "pixels_diferentes_gt10": 331,
+    "max_abs_diff": 167,
+    "mean_abs_diff": 0.535168
+   },
+   "hash_hint_inteiro": "93b231c631aa23b42c913e26dc82146d1f558db3ec7ec0e5ab3b4cf8f498a3c1",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "kern_Va",
+   "categoria": "kerning",
+   "texto": "Va",
+   "codepoints": [
+    "U+0056",
+    "U+0061"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    194,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 114.09375,
+   "pillow_getlength_px": 114.09375,
+   "n_glifos": 2,
+   "n_clusters": 2,
+   "glyph_ids": [
+    57,
+    68
+   ],
+   "glyph_names": [
+    "V",
+    "a"
+   ],
+   "cluster_bytes": [
+    0,
+    1
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "V",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "a",
+     "glyph_indices": [
+      1
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 0,
+   "max_frac_x_64": 0,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "1eba6c42ed2ec6393f1fb799d72ac83095aaae43d436696cf7eaf70dcfbb3458",
+   "hash_agrupado_cluster": "1eba6c42ed2ec6393f1fb799d72ac83095aaae43d436696cf7eaf70dcfbb3458",
+   "hash_tile_cluster": "1eba6c42ed2ec6393f1fb799d72ac83095aaae43d436696cf7eaf70dcfbb3458",
+   "hash_controle_c": "1eba6c42ed2ec6393f1fb799d72ac83095aaae43d436696cf7eaf70dcfbb3458",
+   "hash_raqm_pillow": "8f24fe8201e43a1a15d60793646fc10524f0e411e122d72eb0727b6ccaf5351a",
+   "hash_inteiro_nohint": "1eba6c42ed2ec6393f1fb799d72ac83095aaae43d436696cf7eaf70dcfbb3458",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 703,
+    "pixels_diferentes_gt10": 467,
+    "max_abs_diff": 151,
+    "mean_abs_diff": 0.37067
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 703,
+    "pixels_diferentes_gt10": 467,
+    "max_abs_diff": 151,
+    "mean_abs_diff": 0.37067
+   },
+   "hash_hint_inteiro": "8f24fe8201e43a1a15d60793646fc10524f0e411e122d72eb0727b6ccaf5351a",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "kern_Yo",
+   "categoria": "kerning",
+   "texto": "Yo",
+   "codepoints": [
+    "U+0059",
+    "U+006F"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    192,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 112.09375,
+   "pillow_getlength_px": 112.09375,
+   "n_glifos": 2,
+   "n_clusters": 2,
+   "glyph_ids": [
+    60,
+    82
+   ],
+   "glyph_names": [
+    "Y",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "Y",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 1,
+   "max_frac_x_64": 38,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "91121663fa25782883aaef8ad1105435a52300e6a1deaeb810680aba28402831",
+   "hash_agrupado_cluster": "91121663fa25782883aaef8ad1105435a52300e6a1deaeb810680aba28402831",
+   "hash_tile_cluster": "91121663fa25782883aaef8ad1105435a52300e6a1deaeb810680aba28402831",
+   "hash_controle_c": "91121663fa25782883aaef8ad1105435a52300e6a1deaeb810680aba28402831",
+   "hash_raqm_pillow": "4b52f5d3046495a1d89b96d58cef72c74e3518ff25525cccac9a3c9fcf3e1179",
+   "hash_inteiro_nohint": "020582ee10b6e867f9ce3e267c445092e06e0135c1d629df63a0f0f88c4f4afd",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 693,
+    "pixels_diferentes_gt10": 575,
+    "max_abs_diff": 164,
+    "mean_abs_diff": 0.641962
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 401,
+    "pixels_diferentes_gt10": 327,
+    "max_abs_diff": 104,
+    "mean_abs_diff": 0.347274
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 631,
+    "pixels_diferentes_gt10": 415,
+    "max_abs_diff": 152,
+    "mean_abs_diff": 0.386493
+   },
+   "hash_hint_inteiro": "4b52f5d3046495a1d89b96d58cef72c74e3518ff25525cccac9a3c9fcf3e1179",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "kern_rponto",
+   "categoria": "kerning",
+   "texto": "r.",
+   "codepoints": [
+    "U+0072",
+    "U+002E"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    132,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 52.09375,
+   "pillow_getlength_px": 52.09375,
+   "n_glifos": 2,
+   "n_clusters": 2,
+   "glyph_ids": [
+    85,
+    17
+   ],
+   "glyph_names": [
+    "r",
+    "period"
+   ],
+   "cluster_bytes": [
+    0,
+    1
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "r",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": ".",
+     "glyph_indices": [
+      1
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 1,
+   "max_frac_x_64": 19,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "b2be6579da44734171f8a87e75a7b949912cb4fd5f5ed2a1fee35ca06efc5bc1",
+   "hash_agrupado_cluster": "b2be6579da44734171f8a87e75a7b949912cb4fd5f5ed2a1fee35ca06efc5bc1",
+   "hash_tile_cluster": "b2be6579da44734171f8a87e75a7b949912cb4fd5f5ed2a1fee35ca06efc5bc1",
+   "hash_controle_c": "b2be6579da44734171f8a87e75a7b949912cb4fd5f5ed2a1fee35ca06efc5bc1",
+   "hash_raqm_pillow": "09099532f93ca42b73e1c8798cfb53f868e9c2cc285334ca2f0bdb1a2b9174c1",
+   "hash_inteiro_nohint": "53740457bd79300ea137a8fb01a61d0ef205bb4144ca401e83ca21011cb9f56d",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 173,
+    "pixels_diferentes_gt10": 133,
+    "max_abs_diff": 235,
+    "mean_abs_diff": 0.25404
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 53,
+    "pixels_diferentes_gt10": 40,
+    "max_abs_diff": 76,
+    "mean_abs_diff": 0.051389
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 172,
+    "pixels_diferentes_gt10": 132,
+    "max_abs_diff": 231,
+    "mean_abs_diff": 0.236793
+   },
+   "hash_hint_inteiro": "09099532f93ca42b73e1c8798cfb53f868e9c2cc285334ca2f0bdb1a2b9174c1",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "kern_To_circ",
+   "categoria": "kerning",
+   "texto": "Tô",
+   "codepoints": [
+    "U+0054",
+    "U+00F4"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    189,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 109.09375,
+   "pillow_getlength_px": 109.09375,
+   "n_glifos": 2,
+   "n_clusters": 2,
+   "glyph_ids": [
+    55,
+    182
+   ],
+   "glyph_names": [
+    "T",
+    "ocircumflex"
+   ],
+   "cluster_bytes": [
+    0,
+    1
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "T",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 3,
+     "cluster_text": "ô",
+     "glyph_indices": [
+      1
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 1,
+   "max_frac_x_64": 38,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "8a16e6e47526be3f11e28b6fa2facbbbf3512bc9620ee9b2561dc982fb9dd48c",
+   "hash_agrupado_cluster": "8a16e6e47526be3f11e28b6fa2facbbbf3512bc9620ee9b2561dc982fb9dd48c",
+   "hash_tile_cluster": "8a16e6e47526be3f11e28b6fa2facbbbf3512bc9620ee9b2561dc982fb9dd48c",
+   "hash_controle_c": "8a16e6e47526be3f11e28b6fa2facbbbf3512bc9620ee9b2561dc982fb9dd48c",
+   "hash_raqm_pillow": "9c31f2e83e5066aa92bdc229c9dd7e1d92f8fceda08b7d88e1ac2a22379e8868",
+   "hash_inteiro_nohint": "89de9684eb22b74b8d511618182c77a42df085757b5b0624e7278fe62f2698dd",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 689,
+    "pixels_diferentes_gt10": 578,
+    "max_abs_diff": 167,
+    "mean_abs_diff": 0.92769
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 517,
+    "pixels_diferentes_gt10": 415,
+    "max_abs_diff": 104,
+    "mean_abs_diff": 0.443757
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 621,
+    "pixels_diferentes_gt10": 441,
+    "max_abs_diff": 167,
+    "mean_abs_diff": 0.654797
+   },
+   "hash_hint_inteiro": "9c31f2e83e5066aa92bdc229c9dd7e1d92f8fceda08b7d88e1ac2a22379e8868",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "kern_Tom",
+   "categoria": "kerning",
+   "texto": "Tom",
+   "codepoints": [
+    "U+0054",
+    "U+006F",
+    "U+006D"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    282,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 202.59375,
+   "pillow_getlength_px": 202.59375,
+   "n_glifos": 3,
+   "n_clusters": 3,
+   "glyph_ids": [
+    55,
+    82,
+    80
+   ],
+   "glyph_names": [
+    "T",
+    "o",
+    "m"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "T",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "m",
+     "glyph_indices": [
+      2
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 2,
+   "max_frac_x_64": 38,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "963c68e1d2b20ca667665cff887af4fe7dd433c57b72a497ce813f9372046c04",
+   "hash_agrupado_cluster": "963c68e1d2b20ca667665cff887af4fe7dd433c57b72a497ce813f9372046c04",
+   "hash_tile_cluster": "963c68e1d2b20ca667665cff887af4fe7dd433c57b72a497ce813f9372046c04",
+   "hash_controle_c": "963c68e1d2b20ca667665cff887af4fe7dd433c57b72a497ce813f9372046c04",
+   "hash_raqm_pillow": "082ca3536519431ec6401b9dd636b8c87ba7741c6c66aaa041f46415593c27d9",
+   "hash_inteiro_nohint": "6b58238f6d85eef4276fa20170a63f1e6f7a3ce76acc63f25683eff22aa14b7e",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1031,
+    "pixels_diferentes_gt10": 921,
+    "max_abs_diff": 167,
+    "mean_abs_diff": 0.754054
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 844,
+    "pixels_diferentes_gt10": 656,
+    "max_abs_diff": 104,
+    "mean_abs_diff": 0.330106
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 759,
+    "pixels_diferentes_gt10": 537,
+    "max_abs_diff": 167,
+    "mean_abs_diff": 0.513617
+   },
+   "hash_hint_inteiro": "082ca3536519431ec6401b9dd636b8c87ba7741c6c66aaa041f46415593c27d9",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "kern_Valsa",
+   "categoria": "kerning",
+   "texto": "Valsa",
+   "codepoints": [
+    "U+0056",
+    "U+0061",
+    "U+006C",
+    "U+0073",
+    "U+0061"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    323,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 243.890625,
+   "pillow_getlength_px": 243.890625,
+   "n_glifos": 5,
+   "n_clusters": 5,
+   "glyph_ids": [
+    57,
+    68,
+    79,
+    86,
+    68
+   ],
+   "glyph_names": [
+    "V",
+    "a",
+    "l",
+    "s",
+    "a"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "V",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "a",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "l",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "s",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "a",
+     "glyph_indices": [
+      4
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 3,
+   "max_frac_x_64": 57,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "5aaeb21bc003a09612c31946fe55ad4fceecd62ce4f880aa45febc80075b8dbe",
+   "hash_agrupado_cluster": "5aaeb21bc003a09612c31946fe55ad4fceecd62ce4f880aa45febc80075b8dbe",
+   "hash_tile_cluster": "5aaeb21bc003a09612c31946fe55ad4fceecd62ce4f880aa45febc80075b8dbe",
+   "hash_controle_c": "5aaeb21bc003a09612c31946fe55ad4fceecd62ce4f880aa45febc80075b8dbe",
+   "hash_raqm_pillow": "3a487feb166028e144b3ca03c301043227938b17f369294aa2b5b22189aa8b4a",
+   "hash_inteiro_nohint": "35c81735c505c213f15145b4361780bfabdac663afb8e460fbe53734e646ec41",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 1576,
+    "pixels_diferentes_gt10": 1200,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.580062
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 822,
+    "pixels_diferentes_gt10": 520,
+    "max_abs_diff": 53,
+    "mean_abs_diff": 0.16612
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 1343,
+    "pixels_diferentes_gt10": 909,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.473282
+   },
+   "hash_hint_inteiro": "3a487feb166028e144b3ca03c301043227938b17f369294aa2b5b22189aa8b4a",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "frase_longa",
+   "categoria": "frase_longa",
+   "texto": "meu coração não aguenta a manhã de açúcar e café você também vai voltar",
+   "codepoints": [
+    "U+006D",
+    "U+0065",
+    "U+0075",
+    "U+0020",
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+00E7",
+    "U+00E3",
+    "U+006F",
+    "U+0020",
+    "U+006E",
+    "U+00E3",
+    "U+006F",
+    "U+0020",
+    "U+0061",
+    "U+0067",
+    "U+0075",
+    "U+0065",
+    "U+006E",
+    "U+0074",
+    "U+0061",
+    "U+0020",
+    "U+0061",
+    "U+0020",
+    "U+006D",
+    "U+0061",
+    "U+006E",
+    "U+0068",
+    "U+00E3",
+    "U+0020",
+    "U+0064",
+    "U+0065",
+    "U+0020",
+    "U+0061",
+    "U+00E7",
+    "U+00FA",
+    "U+0063",
+    "U+0061",
+    "U+0072",
+    "U+0020",
+    "U+0065",
+    "U+0020",
+    "U+0063",
+    "U+0061",
+    "U+0066",
+    "U+00E9",
+    "U+0020",
+    "U+0076",
+    "U+006F",
+    "U+0063",
+    "U+00EA",
+    "U+0020",
+    "U+0074",
+    "U+0061",
+    "U+006D",
+    "U+0062",
+    "U+00E9",
+    "U+006D",
+    "U+0020",
+    "U+0076",
+    "U+0061",
+    "U+0069",
+    "U+0020",
+    "U+0076",
+    "U+006F",
+    "U+006C",
+    "U+0074",
+    "U+0061",
+    "U+0072"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    3648,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 3568.296875,
+   "pillow_getlength_px": 3568.296875,
+   "n_glifos": 71,
+   "n_clusters": 71,
+   "glyph_ids": [
+    80,
+    72,
+    88,
+    3,
+    70,
+    82,
+    85,
+    68,
+    169,
+    165,
+    82,
+    3,
+    81,
+    165,
+    82,
+    3,
+    68,
+    74,
+    88,
+    72,
+    81,
+    87,
+    68,
+    3,
+    68,
+    3,
+    80,
+    68,
+    81,
+    75,
+    165,
+    3,
+    71,
+    72,
+    3,
+    68,
+    169,
+    188,
+    70,
+    68,
+    85,
+    3,
+    72,
+    3,
+    70,
+    68,
+    73,
+    171,
+    3,
+    89,
+    82,
+    70,
+    172,
+    3,
+    87,
+    68,
+    80,
+    69,
+    171,
+    80,
+    3,
+    89,
+    68,
+    76,
+    3,
+    89,
+    82,
+    79,
+    87,
+    68,
+    85
+   ],
+   "glyph_names": [
+    "m",
+    "e",
+    "u",
+    "space",
+    "c",
+    "o",
+    "r",
+    "a",
+    "ccedilla",
+    "atilde",
+    "o",
+    "space",
+    "n",
+    "atilde",
+    "o",
+    "space",
+    "a",
+    "g",
+    "u",
+    "e",
+    "n",
+    "t",
+    "a",
+    "space",
+    "a",
+    "space",
+    "m",
+    "a",
+    "n",
+    "h",
+    "atilde",
+    "space",
+    "d",
+    "e",
+    "space",
+    "a",
+    "ccedilla",
+    "uacute",
+    "c",
+    "a",
+    "r",
+    "space",
+    "e",
+    "space",
+    "c",
+    "a",
+    "f",
+    "eacute",
+    "space",
+    "v",
+    "o",
+    "c",
+    "ecircumflex",
+    "space",
+    "t",
+    "a",
+    "m",
+    "b",
+    "eacute",
+    "m",
+    "space",
+    "v",
+    "a",
+    "i",
+    "space",
+    "v",
+    "o",
+    "l",
+    "t",
+    "a",
+    "r"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "m",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "e",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "u",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": " ",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "c",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 5,
+     "cluster_byte_end": 6,
+     "cluster_text": "o",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 7,
+     "cluster_text": "r",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 7,
+     "cluster_byte_end": 8,
+     "cluster_text": "a",
+     "glyph_indices": [
+      7
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 10,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      8
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 12,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      9
+     ]
+    },
+    {
+     "cluster_byte": 12,
+     "cluster_byte_end": 13,
+     "cluster_text": "o",
+     "glyph_indices": [
+      10
+     ]
+    },
+    {
+     "cluster_byte": 13,
+     "cluster_byte_end": 14,
+     "cluster_text": " ",
+     "glyph_indices": [
+      11
+     ]
+    },
+    {
+     "cluster_byte": 14,
+     "cluster_byte_end": 15,
+     "cluster_text": "n",
+     "glyph_indices": [
+      12
+     ]
+    },
+    {
+     "cluster_byte": 15,
+     "cluster_byte_end": 17,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      13
+     ]
+    },
+    {
+     "cluster_byte": 17,
+     "cluster_byte_end": 18,
+     "cluster_text": "o",
+     "glyph_indices": [
+      14
+     ]
+    },
+    {
+     "cluster_byte": 18,
+     "cluster_byte_end": 19,
+     "cluster_text": " ",
+     "glyph_indices": [
+      15
+     ]
+    },
+    {
+     "cluster_byte": 19,
+     "cluster_byte_end": 20,
+     "cluster_text": "a",
+     "glyph_indices": [
+      16
+     ]
+    },
+    {
+     "cluster_byte": 20,
+     "cluster_byte_end": 21,
+     "cluster_text": "g",
+     "glyph_indices": [
+      17
+     ]
+    },
+    {
+     "cluster_byte": 21,
+     "cluster_byte_end": 22,
+     "cluster_text": "u",
+     "glyph_indices": [
+      18
+     ]
+    },
+    {
+     "cluster_byte": 22,
+     "cluster_byte_end": 23,
+     "cluster_text": "e",
+     "glyph_indices": [
+      19
+     ]
+    },
+    {
+     "cluster_byte": 23,
+     "cluster_byte_end": 24,
+     "cluster_text": "n",
+     "glyph_indices": [
+      20
+     ]
+    },
+    {
+     "cluster_byte": 24,
+     "cluster_byte_end": 25,
+     "cluster_text": "t",
+     "glyph_indices": [
+      21
+     ]
+    },
+    {
+     "cluster_byte": 25,
+     "cluster_byte_end": 26,
+     "cluster_text": "a",
+     "glyph_indices": [
+      22
+     ]
+    },
+    {
+     "cluster_byte": 26,
+     "cluster_byte_end": 27,
+     "cluster_text": " ",
+     "glyph_indices": [
+      23
+     ]
+    },
+    {
+     "cluster_byte": 27,
+     "cluster_byte_end": 28,
+     "cluster_text": "a",
+     "glyph_indices": [
+      24
+     ]
+    },
+    {
+     "cluster_byte": 28,
+     "cluster_byte_end": 29,
+     "cluster_text": " ",
+     "glyph_indices": [
+      25
+     ]
+    },
+    {
+     "cluster_byte": 29,
+     "cluster_byte_end": 30,
+     "cluster_text": "m",
+     "glyph_indices": [
+      26
+     ]
+    },
+    {
+     "cluster_byte": 30,
+     "cluster_byte_end": 31,
+     "cluster_text": "a",
+     "glyph_indices": [
+      27
+     ]
+    },
+    {
+     "cluster_byte": 31,
+     "cluster_byte_end": 32,
+     "cluster_text": "n",
+     "glyph_indices": [
+      28
+     ]
+    },
+    {
+     "cluster_byte": 32,
+     "cluster_byte_end": 33,
+     "cluster_text": "h",
+     "glyph_indices": [
+      29
+     ]
+    },
+    {
+     "cluster_byte": 33,
+     "cluster_byte_end": 35,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      30
+     ]
+    },
+    {
+     "cluster_byte": 35,
+     "cluster_byte_end": 36,
+     "cluster_text": " ",
+     "glyph_indices": [
+      31
+     ]
+    },
+    {
+     "cluster_byte": 36,
+     "cluster_byte_end": 37,
+     "cluster_text": "d",
+     "glyph_indices": [
+      32
+     ]
+    },
+    {
+     "cluster_byte": 37,
+     "cluster_byte_end": 38,
+     "cluster_text": "e",
+     "glyph_indices": [
+      33
+     ]
+    },
+    {
+     "cluster_byte": 38,
+     "cluster_byte_end": 39,
+     "cluster_text": " ",
+     "glyph_indices": [
+      34
+     ]
+    },
+    {
+     "cluster_byte": 39,
+     "cluster_byte_end": 40,
+     "cluster_text": "a",
+     "glyph_indices": [
+      35
+     ]
+    },
+    {
+     "cluster_byte": 40,
+     "cluster_byte_end": 42,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      36
+     ]
+    },
+    {
+     "cluster_byte": 42,
+     "cluster_byte_end": 44,
+     "cluster_text": "ú",
+     "glyph_indices": [
+      37
+     ]
+    },
+    {
+     "cluster_byte": 44,
+     "cluster_byte_end": 45,
+     "cluster_text": "c",
+     "glyph_indices": [
+      38
+     ]
+    },
+    {
+     "cluster_byte": 45,
+     "cluster_byte_end": 46,
+     "cluster_text": "a",
+     "glyph_indices": [
+      39
+     ]
+    },
+    {
+     "cluster_byte": 46,
+     "cluster_byte_end": 47,
+     "cluster_text": "r",
+     "glyph_indices": [
+      40
+     ]
+    },
+    {
+     "cluster_byte": 47,
+     "cluster_byte_end": 48,
+     "cluster_text": " ",
+     "glyph_indices": [
+      41
+     ]
+    },
+    {
+     "cluster_byte": 48,
+     "cluster_byte_end": 49,
+     "cluster_text": "e",
+     "glyph_indices": [
+      42
+     ]
+    },
+    {
+     "cluster_byte": 49,
+     "cluster_byte_end": 50,
+     "cluster_text": " ",
+     "glyph_indices": [
+      43
+     ]
+    },
+    {
+     "cluster_byte": 50,
+     "cluster_byte_end": 51,
+     "cluster_text": "c",
+     "glyph_indices": [
+      44
+     ]
+    },
+    {
+     "cluster_byte": 51,
+     "cluster_byte_end": 52,
+     "cluster_text": "a",
+     "glyph_indices": [
+      45
+     ]
+    },
+    {
+     "cluster_byte": 52,
+     "cluster_byte_end": 53,
+     "cluster_text": "f",
+     "glyph_indices": [
+      46
+     ]
+    },
+    {
+     "cluster_byte": 53,
+     "cluster_byte_end": 55,
+     "cluster_text": "é",
+     "glyph_indices": [
+      47
+     ]
+    },
+    {
+     "cluster_byte": 55,
+     "cluster_byte_end": 56,
+     "cluster_text": " ",
+     "glyph_indices": [
+      48
+     ]
+    },
+    {
+     "cluster_byte": 56,
+     "cluster_byte_end": 57,
+     "cluster_text": "v",
+     "glyph_indices": [
+      49
+     ]
+    },
+    {
+     "cluster_byte": 57,
+     "cluster_byte_end": 58,
+     "cluster_text": "o",
+     "glyph_indices": [
+      50
+     ]
+    },
+    {
+     "cluster_byte": 58,
+     "cluster_byte_end": 59,
+     "cluster_text": "c",
+     "glyph_indices": [
+      51
+     ]
+    },
+    {
+     "cluster_byte": 59,
+     "cluster_byte_end": 61,
+     "cluster_text": "ê",
+     "glyph_indices": [
+      52
+     ]
+    },
+    {
+     "cluster_byte": 61,
+     "cluster_byte_end": 62,
+     "cluster_text": " ",
+     "glyph_indices": [
+      53
+     ]
+    },
+    {
+     "cluster_byte": 62,
+     "cluster_byte_end": 63,
+     "cluster_text": "t",
+     "glyph_indices": [
+      54
+     ]
+    },
+    {
+     "cluster_byte": 63,
+     "cluster_byte_end": 64,
+     "cluster_text": "a",
+     "glyph_indices": [
+      55
+     ]
+    },
+    {
+     "cluster_byte": 64,
+     "cluster_byte_end": 65,
+     "cluster_text": "m",
+     "glyph_indices": [
+      56
+     ]
+    },
+    {
+     "cluster_byte": 65,
+     "cluster_byte_end": 66,
+     "cluster_text": "b",
+     "glyph_indices": [
+      57
+     ]
+    },
+    {
+     "cluster_byte": 66,
+     "cluster_byte_end": 68,
+     "cluster_text": "é",
+     "glyph_indices": [
+      58
+     ]
+    },
+    {
+     "cluster_byte": 68,
+     "cluster_byte_end": 69,
+     "cluster_text": "m",
+     "glyph_indices": [
+      59
+     ]
+    },
+    {
+     "cluster_byte": 69,
+     "cluster_byte_end": 70,
+     "cluster_text": " ",
+     "glyph_indices": [
+      60
+     ]
+    },
+    {
+     "cluster_byte": 70,
+     "cluster_byte_end": 71,
+     "cluster_text": "v",
+     "glyph_indices": [
+      61
+     ]
+    },
+    {
+     "cluster_byte": 71,
+     "cluster_byte_end": 72,
+     "cluster_text": "a",
+     "glyph_indices": [
+      62
+     ]
+    },
+    {
+     "cluster_byte": 72,
+     "cluster_byte_end": 73,
+     "cluster_text": "i",
+     "glyph_indices": [
+      63
+     ]
+    },
+    {
+     "cluster_byte": 73,
+     "cluster_byte_end": 74,
+     "cluster_text": " ",
+     "glyph_indices": [
+      64
+     ]
+    },
+    {
+     "cluster_byte": 74,
+     "cluster_byte_end": 75,
+     "cluster_text": "v",
+     "glyph_indices": [
+      65
+     ]
+    },
+    {
+     "cluster_byte": 75,
+     "cluster_byte_end": 76,
+     "cluster_text": "o",
+     "glyph_indices": [
+      66
+     ]
+    },
+    {
+     "cluster_byte": 76,
+     "cluster_byte_end": 77,
+     "cluster_text": "l",
+     "glyph_indices": [
+      67
+     ]
+    },
+    {
+     "cluster_byte": 77,
+     "cluster_byte_end": 78,
+     "cluster_text": "t",
+     "glyph_indices": [
+      68
+     ]
+    },
+    {
+     "cluster_byte": 78,
+     "cluster_byte_end": 79,
+     "cluster_text": "a",
+     "glyph_indices": [
+      69
+     ]
+    },
+    {
+     "cluster_byte": 79,
+     "cluster_byte_end": 80,
+     "cluster_text": "r",
+     "glyph_indices": [
+      70
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 69,
+   "max_frac_x_64": 63,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "ad62a66ee9ccad000cfb572220ae075c275330ebc54bfacbac2ddf1c49ffee2a",
+   "hash_agrupado_cluster": "ad62a66ee9ccad000cfb572220ae075c275330ebc54bfacbac2ddf1c49ffee2a",
+   "hash_tile_cluster": "ad62a66ee9ccad000cfb572220ae075c275330ebc54bfacbac2ddf1c49ffee2a",
+   "hash_controle_c": "ad62a66ee9ccad000cfb572220ae075c275330ebc54bfacbac2ddf1c49ffee2a",
+   "hash_raqm_pillow": "daba70bea48797e61a7c7ab152a3fdcdea5034eaba32d4264fd35a5a733292dd",
+   "hash_inteiro_nohint": "d055dd58575e0c8cae4be0a3625a55a04f31e83d4f0dc8e688b6e94613a0d5ad",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 21501,
+    "pixels_diferentes_gt10": 17429,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.967192
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 19348,
+    "pixels_diferentes_gt10": 13371,
+    "max_abs_diff": 129,
+    "mean_abs_diff": 0.63599
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 16205,
+    "pixels_diferentes_gt10": 10361,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.52359
+   },
+   "hash_hint_inteiro": "daba70bea48797e61a7c7ab152a3fdcdea5034eaba32d4264fd35a5a733292dd",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "frase_manha",
+   "categoria": "frase",
+   "texto": "a manhã de açúcar e café",
+   "codepoints": [
+    "U+0061",
+    "U+0020",
+    "U+006D",
+    "U+0061",
+    "U+006E",
+    "U+0068",
+    "U+00E3",
+    "U+0020",
+    "U+0064",
+    "U+0065",
+    "U+0020",
+    "U+0061",
+    "U+00E7",
+    "U+00FA",
+    "U+0063",
+    "U+0061",
+    "U+0072",
+    "U+0020",
+    "U+0065",
+    "U+0020",
+    "U+0063",
+    "U+0061",
+    "U+0066",
+    "U+00E9"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    1275,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 1195.875,
+   "pillow_getlength_px": 1195.875,
+   "n_glifos": 24,
+   "n_clusters": 24,
+   "glyph_ids": [
+    68,
+    3,
+    80,
+    68,
+    81,
+    75,
+    165,
+    3,
+    71,
+    72,
+    3,
+    68,
+    169,
+    188,
+    70,
+    68,
+    85,
+    3,
+    72,
+    3,
+    70,
+    68,
+    73,
+    171
+   ],
+   "glyph_names": [
+    "a",
+    "space",
+    "m",
+    "a",
+    "n",
+    "h",
+    "atilde",
+    "space",
+    "d",
+    "e",
+    "space",
+    "a",
+    "ccedilla",
+    "uacute",
+    "c",
+    "a",
+    "r",
+    "space",
+    "e",
+    "space",
+    "c",
+    "a",
+    "f",
+    "eacute"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "a",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": " ",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "m",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "a",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 5,
+     "cluster_text": "n",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 5,
+     "cluster_byte_end": 6,
+     "cluster_text": "h",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 8,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 9,
+     "cluster_text": " ",
+     "glyph_indices": [
+      7
+     ]
+    },
+    {
+     "cluster_byte": 9,
+     "cluster_byte_end": 10,
+     "cluster_text": "d",
+     "glyph_indices": [
+      8
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 11,
+     "cluster_text": "e",
+     "glyph_indices": [
+      9
+     ]
+    },
+    {
+     "cluster_byte": 11,
+     "cluster_byte_end": 12,
+     "cluster_text": " ",
+     "glyph_indices": [
+      10
+     ]
+    },
+    {
+     "cluster_byte": 12,
+     "cluster_byte_end": 13,
+     "cluster_text": "a",
+     "glyph_indices": [
+      11
+     ]
+    },
+    {
+     "cluster_byte": 13,
+     "cluster_byte_end": 15,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      12
+     ]
+    },
+    {
+     "cluster_byte": 15,
+     "cluster_byte_end": 17,
+     "cluster_text": "ú",
+     "glyph_indices": [
+      13
+     ]
+    },
+    {
+     "cluster_byte": 17,
+     "cluster_byte_end": 18,
+     "cluster_text": "c",
+     "glyph_indices": [
+      14
+     ]
+    },
+    {
+     "cluster_byte": 18,
+     "cluster_byte_end": 19,
+     "cluster_text": "a",
+     "glyph_indices": [
+      15
+     ]
+    },
+    {
+     "cluster_byte": 19,
+     "cluster_byte_end": 20,
+     "cluster_text": "r",
+     "glyph_indices": [
+      16
+     ]
+    },
+    {
+     "cluster_byte": 20,
+     "cluster_byte_end": 21,
+     "cluster_text": " ",
+     "glyph_indices": [
+      17
+     ]
+    },
+    {
+     "cluster_byte": 21,
+     "cluster_byte_end": 22,
+     "cluster_text": "e",
+     "glyph_indices": [
+      18
+     ]
+    },
+    {
+     "cluster_byte": 22,
+     "cluster_byte_end": 23,
+     "cluster_text": " ",
+     "glyph_indices": [
+      19
+     ]
+    },
+    {
+     "cluster_byte": 23,
+     "cluster_byte_end": 24,
+     "cluster_text": "c",
+     "glyph_indices": [
+      20
+     ]
+    },
+    {
+     "cluster_byte": 24,
+     "cluster_byte_end": 25,
+     "cluster_text": "a",
+     "glyph_indices": [
+      21
+     ]
+    },
+    {
+     "cluster_byte": 25,
+     "cluster_byte_end": 26,
+     "cluster_text": "f",
+     "glyph_indices": [
+      22
+     ]
+    },
+    {
+     "cluster_byte": 26,
+     "cluster_byte_end": 28,
+     "cluster_text": "é",
+     "glyph_indices": [
+      23
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 23,
+   "max_frac_x_64": 62,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "aeda4b56633a460c02a73f9ff47a2349c31040f65632b53b45b18ce1e909ab0f",
+   "hash_agrupado_cluster": "aeda4b56633a460c02a73f9ff47a2349c31040f65632b53b45b18ce1e909ab0f",
+   "hash_tile_cluster": "aeda4b56633a460c02a73f9ff47a2349c31040f65632b53b45b18ce1e909ab0f",
+   "hash_controle_c": "aeda4b56633a460c02a73f9ff47a2349c31040f65632b53b45b18ce1e909ab0f",
+   "hash_raqm_pillow": "5d584a39eee33d8d26b50a4e24541d485e4721ae6efa8a263cd5d0561dba6b8b",
+   "hash_inteiro_nohint": "eef5e1da1608a3ee2d1fd5e248e3d51939d7e12c415bb6891ebdeb95668f441f",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 7355,
+    "pixels_diferentes_gt10": 6070,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 1.02782
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 6316,
+    "pixels_diferentes_gt10": 4388,
+    "max_abs_diff": 124,
+    "mean_abs_diff": 0.624214
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 5463,
+    "pixels_diferentes_gt10": 3582,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.537252
+   },
+   "hash_hint_inteiro": "5d584a39eee33d8d26b50a4e24541d485e4721ae6efa8a263cd5d0561dba6b8b",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "frase_voltar",
+   "categoria": "frase",
+   "texto": "você também vai voltar",
+   "codepoints": [
+    "U+0076",
+    "U+006F",
+    "U+0063",
+    "U+00EA",
+    "U+0020",
+    "U+0074",
+    "U+0061",
+    "U+006D",
+    "U+0062",
+    "U+00E9",
+    "U+006D",
+    "U+0020",
+    "U+0076",
+    "U+0061",
+    "U+0069",
+    "U+0020",
+    "U+0076",
+    "U+006F",
+    "U+006C",
+    "U+0074",
+    "U+0061",
+    "U+0072"
+   ],
+   "fonte": "Noto Sans Regular",
+   "fonte_arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "size_px": 100,
+   "canvas": [
+    1174,
+    300
+   ],
+   "ox": 40,
+   "baseline": 177,
+   "total_px": 1094.0625,
+   "pillow_getlength_px": 1094.0625,
+   "n_glifos": 22,
+   "n_clusters": 22,
+   "glyph_ids": [
+    89,
+    82,
+    70,
+    172,
+    3,
+    87,
+    68,
+    80,
+    69,
+    171,
+    80,
+    3,
+    89,
+    68,
+    76,
+    3,
+    89,
+    82,
+    79,
+    87,
+    68,
+    85
+   ],
+   "glyph_names": [
+    "v",
+    "o",
+    "c",
+    "ecircumflex",
+    "space",
+    "t",
+    "a",
+    "m",
+    "b",
+    "eacute",
+    "m",
+    "space",
+    "v",
+    "a",
+    "i",
+    "space",
+    "v",
+    "o",
+    "l",
+    "t",
+    "a",
+    "r"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "v",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "c",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 5,
+     "cluster_text": "ê",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 5,
+     "cluster_byte_end": 6,
+     "cluster_text": " ",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 7,
+     "cluster_text": "t",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 7,
+     "cluster_byte_end": 8,
+     "cluster_text": "a",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 9,
+     "cluster_text": "m",
+     "glyph_indices": [
+      7
+     ]
+    },
+    {
+     "cluster_byte": 9,
+     "cluster_byte_end": 10,
+     "cluster_text": "b",
+     "glyph_indices": [
+      8
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 12,
+     "cluster_text": "é",
+     "glyph_indices": [
+      9
+     ]
+    },
+    {
+     "cluster_byte": 12,
+     "cluster_byte_end": 13,
+     "cluster_text": "m",
+     "glyph_indices": [
+      10
+     ]
+    },
+    {
+     "cluster_byte": 13,
+     "cluster_byte_end": 14,
+     "cluster_text": " ",
+     "glyph_indices": [
+      11
+     ]
+    },
+    {
+     "cluster_byte": 14,
+     "cluster_byte_end": 15,
+     "cluster_text": "v",
+     "glyph_indices": [
+      12
+     ]
+    },
+    {
+     "cluster_byte": 15,
+     "cluster_byte_end": 16,
+     "cluster_text": "a",
+     "glyph_indices": [
+      13
+     ]
+    },
+    {
+     "cluster_byte": 16,
+     "cluster_byte_end": 17,
+     "cluster_text": "i",
+     "glyph_indices": [
+      14
+     ]
+    },
+    {
+     "cluster_byte": 17,
+     "cluster_byte_end": 18,
+     "cluster_text": " ",
+     "glyph_indices": [
+      15
+     ]
+    },
+    {
+     "cluster_byte": 18,
+     "cluster_byte_end": 19,
+     "cluster_text": "v",
+     "glyph_indices": [
+      16
+     ]
+    },
+    {
+     "cluster_byte": 19,
+     "cluster_byte_end": 20,
+     "cluster_text": "o",
+     "glyph_indices": [
+      17
+     ]
+    },
+    {
+     "cluster_byte": 20,
+     "cluster_byte_end": 21,
+     "cluster_text": "l",
+     "glyph_indices": [
+      18
+     ]
+    },
+    {
+     "cluster_byte": 21,
+     "cluster_byte_end": 22,
+     "cluster_text": "t",
+     "glyph_indices": [
+      19
+     ]
+    },
+    {
+     "cluster_byte": 22,
+     "cluster_byte_end": 23,
+     "cluster_text": "a",
+     "glyph_indices": [
+      20
+     ]
+    },
+    {
+     "cluster_byte": 23,
+     "cluster_byte_end": 24,
+     "cluster_text": "r",
+     "glyph_indices": [
+      21
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 21,
+   "max_frac_x_64": 57,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "e2fb5be6b9737305ca31d76a270932cfe4be252ec728a50fc483ae17e559a3a7",
+   "hash_agrupado_cluster": "e2fb5be6b9737305ca31d76a270932cfe4be252ec728a50fc483ae17e559a3a7",
+   "hash_tile_cluster": "e2fb5be6b9737305ca31d76a270932cfe4be252ec728a50fc483ae17e559a3a7",
+   "hash_controle_c": "e2fb5be6b9737305ca31d76a270932cfe4be252ec728a50fc483ae17e559a3a7",
+   "hash_raqm_pillow": "19d53b401f567df642de183874c49e2c9d4e13b3c3fb381debf9114bfce14278",
+   "hash_inteiro_nohint": "684280ed99136148e6d2c9590bb9ade8473d34bbb95a77338343d0b76179652c",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 6768,
+    "pixels_diferentes_gt10": 5622,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.974483
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 5985,
+    "pixels_diferentes_gt10": 4620,
+    "max_abs_diff": 125,
+    "mean_abs_diff": 0.684225
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 4980,
+    "pixels_diferentes_gt10": 3211,
+    "max_abs_diff": 255,
+    "mean_abs_diff": 0.479611
+   },
+   "hash_hint_inteiro": "19d53b401f567df642de183874c49e2c9d4e13b3c3fb381debf9114bfce14278",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "caveat_coracao",
+   "categoria": "caveat",
+   "texto": "coração",
+   "codepoints": [
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+00E7",
+    "U+00E3",
+    "U+006F"
+   ],
+   "fonte": "Caveat Regular (wght default 400)",
+   "fonte_arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+   "size_px": 140,
+   "canvas": [
+    900,
+    320
+   ],
+   "ox": 40,
+   "baseline": 210,
+   "total_px": 365.984375,
+   "pillow_getlength_px": 365.984375,
+   "n_glifos": 7,
+   "n_clusters": 7,
+   "glyph_ids": [
+    233,
+    311,
+    405,
+    388,
+    236,
+    229,
+    311
+   ],
+   "glyph_names": [
+    "c",
+    "o",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "c",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "r",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "a",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 8,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 9,
+     "cluster_text": "o",
+     "glyph_indices": [
+      6
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 6,
+   "max_frac_x_64": 45,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_agrupado_cluster": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_tile_cluster": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_controle_c": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_raqm_pillow": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95",
+   "hash_inteiro_nohint": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2344,
+    "pixels_diferentes_gt10": 1877,
+    "max_abs_diff": 121,
+    "mean_abs_diff": 0.355319
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2344,
+    "pixels_diferentes_gt10": 1877,
+    "max_abs_diff": 121,
+    "mean_abs_diff": 0.355319
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_hint_inteiro": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "caveat_coracao_aflicao",
+   "categoria": "caveat",
+   "texto": "coração aflição",
+   "codepoints": [
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+00E7",
+    "U+00E3",
+    "U+006F",
+    "U+0020",
+    "U+0061",
+    "U+0066",
+    "U+006C",
+    "U+0069",
+    "U+00E7",
+    "U+00E3",
+    "U+006F"
+   ],
+   "fonte": "Caveat Regular (wght default 400)",
+   "fonte_arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+   "size_px": 140,
+   "canvas": [
+    900,
+    320
+   ],
+   "ox": 40,
+   "baseline": 210,
+   "total_px": 706.90625,
+   "pillow_getlength_px": 706.90625,
+   "n_glifos": 14,
+   "n_clusters": 14,
+   "glyph_ids": [
+    233,
+    311,
+    405,
+    388,
+    236,
+    229,
+    311,
+    917,
+    388,
+    444,
+    422,
+    236,
+    229,
+    311
+   ],
+   "glyph_names": [
+    "c",
+    "o",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o",
+    "space",
+    "a.ss01",
+    "f_l",
+    "i.ss02",
+    "ccedilla",
+    "atilde",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    16,
+    18
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "c",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "r",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "a",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 8,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 9,
+     "cluster_text": "o",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 9,
+     "cluster_byte_end": 10,
+     "cluster_text": " ",
+     "glyph_indices": [
+      7
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 11,
+     "cluster_text": "a",
+     "glyph_indices": [
+      8
+     ]
+    },
+    {
+     "cluster_byte": 11,
+     "cluster_byte_end": 13,
+     "cluster_text": "fl",
+     "glyph_indices": [
+      9
+     ]
+    },
+    {
+     "cluster_byte": 13,
+     "cluster_byte_end": 14,
+     "cluster_text": "i",
+     "glyph_indices": [
+      10
+     ]
+    },
+    {
+     "cluster_byte": 14,
+     "cluster_byte_end": 16,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      11
+     ]
+    },
+    {
+     "cluster_byte": 16,
+     "cluster_byte_end": 18,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      12
+     ]
+    },
+    {
+     "cluster_byte": 18,
+     "cluster_byte_end": 19,
+     "cluster_text": "o",
+     "glyph_indices": [
+      13
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 12,
+   "max_frac_x_64": 63,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "16e15aecd3fec2e21133f419f19bcd3770f1783079681b90143f2015975bb3d4",
+   "hash_agrupado_cluster": "16e15aecd3fec2e21133f419f19bcd3770f1783079681b90143f2015975bb3d4",
+   "hash_tile_cluster": "16e15aecd3fec2e21133f419f19bcd3770f1783079681b90143f2015975bb3d4",
+   "hash_controle_c": "16e15aecd3fec2e21133f419f19bcd3770f1783079681b90143f2015975bb3d4",
+   "hash_raqm_pillow": "a46e175a06f4a76f43123540ff1afe272dd8f133f7c945a4b3dd38ea7e8b3150",
+   "hash_inteiro_nohint": "a46e175a06f4a76f43123540ff1afe272dd8f133f7c945a4b3dd38ea7e8b3150",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 4287,
+    "pixels_diferentes_gt10": 3425,
+    "max_abs_diff": 124,
+    "mean_abs_diff": 0.637563
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 4287,
+    "pixels_diferentes_gt10": 3425,
+    "max_abs_diff": 124,
+    "mean_abs_diff": 0.637563
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_hint_inteiro": "a46e175a06f4a76f43123540ff1afe272dd8f133f7c945a4b3dd38ea7e8b3150",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "caveat_ligaduras",
+   "categoria": "caveat",
+   "texto": "aflição fi ffi fl",
+   "codepoints": [
+    "U+0061",
+    "U+0066",
+    "U+006C",
+    "U+0069",
+    "U+00E7",
+    "U+00E3",
+    "U+006F",
+    "U+0020",
+    "U+0066",
+    "U+0069",
+    "U+0020",
+    "U+0066",
+    "U+0066",
+    "U+0069",
+    "U+0020",
+    "U+0066",
+    "U+006C"
+   ],
+   "fonte": "Caveat Regular (wght default 400)",
+   "fonte_arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+   "size_px": 140,
+   "canvas": [
+    900,
+    320
+   ],
+   "ox": 40,
+   "baseline": 210,
+   "total_px": 633.953125,
+   "pillow_getlength_px": 633.953125,
+   "n_glifos": 12,
+   "n_clusters": 12,
+   "glyph_ids": [
+    217,
+    444,
+    396,
+    236,
+    229,
+    311,
+    917,
+    443,
+    917,
+    441,
+    917,
+    444
+   ],
+   "glyph_names": [
+    "a",
+    "f_l",
+    "i.ss01",
+    "ccedilla",
+    "atilde",
+    "o",
+    "space",
+    "f_i",
+    "space",
+    "f_f_i",
+    "space",
+    "f_l"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13,
+    16,
+    17
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "a",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 3,
+     "cluster_text": "fl",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "i",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 6,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 6,
+     "cluster_byte_end": 8,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 8,
+     "cluster_byte_end": 9,
+     "cluster_text": "o",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 9,
+     "cluster_byte_end": 10,
+     "cluster_text": " ",
+     "glyph_indices": [
+      6
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 12,
+     "cluster_text": "fi",
+     "glyph_indices": [
+      7
+     ]
+    },
+    {
+     "cluster_byte": 12,
+     "cluster_byte_end": 13,
+     "cluster_text": " ",
+     "glyph_indices": [
+      8
+     ]
+    },
+    {
+     "cluster_byte": 13,
+     "cluster_byte_end": 16,
+     "cluster_text": "ffi",
+     "glyph_indices": [
+      9
+     ]
+    },
+    {
+     "cluster_byte": 16,
+     "cluster_byte_end": 17,
+     "cluster_text": " ",
+     "glyph_indices": [
+      10
+     ]
+    },
+    {
+     "cluster_byte": 17,
+     "cluster_byte_end": 19,
+     "cluster_text": "fl",
+     "glyph_indices": [
+      11
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 11,
+   "max_frac_x_64": 62,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "7037111df39c82c4d7d669304a1c7f0805d561d48b54e76d11da7f85677fa7b1",
+   "hash_agrupado_cluster": "7037111df39c82c4d7d669304a1c7f0805d561d48b54e76d11da7f85677fa7b1",
+   "hash_tile_cluster": "7037111df39c82c4d7d669304a1c7f0805d561d48b54e76d11da7f85677fa7b1",
+   "hash_controle_c": "7037111df39c82c4d7d669304a1c7f0805d561d48b54e76d11da7f85677fa7b1",
+   "hash_raqm_pillow": "707c17ba5457dfc1241c948c1d95dfcea78218020f72151e542efe64f5ae71a5",
+   "hash_inteiro_nohint": "707c17ba5457dfc1241c948c1d95dfcea78218020f72151e542efe64f5ae71a5",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 4399,
+    "pixels_diferentes_gt10": 3039,
+    "max_abs_diff": 124,
+    "mean_abs_diff": 0.540698
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 4399,
+    "pixels_diferentes_gt10": 3039,
+    "max_abs_diff": 124,
+    "mean_abs_diff": 0.540698
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_hint_inteiro": "707c17ba5457dfc1241c948c1d95dfcea78218020f72151e542efe64f5ae71a5",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "caveat_coracao_nfd",
+   "categoria": "caveat",
+   "texto": "coração",
+   "codepoints": [
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+0063",
+    "U+0327",
+    "U+0061",
+    "U+0303",
+    "U+006F"
+   ],
+   "fonte": "Caveat Regular (wght default 400)",
+   "fonte_arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+   "size_px": 140,
+   "canvas": [
+    900,
+    320
+   ],
+   "ox": 40,
+   "baseline": 210,
+   "total_px": 365.984375,
+   "pillow_getlength_px": 365.984375,
+   "n_glifos": 7,
+   "n_clusters": 7,
+   "glyph_ids": [
+    233,
+    311,
+    405,
+    388,
+    236,
+    229,
+    311
+   ],
+   "glyph_names": [
+    "c",
+    "o",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o"
+   ],
+   "cluster_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    10
+   ],
+   "clusters": [
+    {
+     "cluster_byte": 0,
+     "cluster_byte_end": 1,
+     "cluster_text": "c",
+     "glyph_indices": [
+      0
+     ]
+    },
+    {
+     "cluster_byte": 1,
+     "cluster_byte_end": 2,
+     "cluster_text": "o",
+     "glyph_indices": [
+      1
+     ]
+    },
+    {
+     "cluster_byte": 2,
+     "cluster_byte_end": 3,
+     "cluster_text": "r",
+     "glyph_indices": [
+      2
+     ]
+    },
+    {
+     "cluster_byte": 3,
+     "cluster_byte_end": 4,
+     "cluster_text": "a",
+     "glyph_indices": [
+      3
+     ]
+    },
+    {
+     "cluster_byte": 4,
+     "cluster_byte_end": 7,
+     "cluster_text": "ç",
+     "glyph_indices": [
+      4
+     ]
+    },
+    {
+     "cluster_byte": 7,
+     "cluster_byte_end": 10,
+     "cluster_text": "ã",
+     "glyph_indices": [
+      5
+     ]
+    },
+    {
+     "cluster_byte": 10,
+     "cluster_byte_end": 11,
+     "cluster_text": "o",
+     "glyph_indices": [
+      6
+     ]
+    }
+   ],
+   "glifos_com_frac_x": 6,
+   "max_frac_x_64": 45,
+   "offsets_nao_zero": [],
+   "hash_controle_glyphid": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_agrupado_cluster": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_tile_cluster": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_controle_c": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_raqm_pillow": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95",
+   "hash_inteiro_nohint": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95",
+   "agrupado_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "tile_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "controle_c_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "raqm_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2344,
+    "pixels_diferentes_gt10": 1877,
+    "max_abs_diff": 121,
+    "mean_abs_diff": 0.355319
+   },
+   "inteiro_vs_controle_glyphid": {
+    "pixels_diferentes_gt0": 2344,
+    "pixels_diferentes_gt10": 1877,
+    "max_abs_diff": 121,
+    "mean_abs_diff": 0.355319
+   },
+   "raqm_vs_inteiro": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hash_hint_inteiro": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95",
+   "hint_inteiro_vs_raqm": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   }
+  }
+ ],
+ "caveat_vs_e11": {
+  "e11_pgm_sha256": "793191faac2b08bd0c9eabc3cb0cb09c65ff4ffff9d6783504a7160354f45105",
+  "e11_repouso_glyphid_pgm_sha256": "793191faac2b08bd0c9eabc3cb0cb09c65ff4ffff9d6783504a7160354f45105",
+  "e11_hash_alfa_convertido": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95",
+  "subpixel_vs_e11_hbvar": {
+   "pixels_diferentes_gt0": 2344,
+   "pixels_diferentes_gt10": 1877,
+   "max_abs_diff": 121,
+   "mean_abs_diff": 0.355319
+  },
+  "inteiro_vs_e11_hbvar": {
+   "pixels_diferentes_gt0": 0,
+   "pixels_diferentes_gt10": 0,
+   "max_abs_diff": 0,
+   "mean_abs_diff": 0.0
+  },
+  "raqm_vs_e11_hbvar": {
+   "pixels_diferentes_gt0": 0,
+   "pixels_diferentes_gt10": 0,
+   "max_abs_diff": 0,
+   "mean_abs_diff": 0.0
+  },
+  "nota": "hb_var (E11) arredonda origem do glifo p/ pixel inteiro (lround), FT_LOAD_NO_HINTING, composicao dst*(255-a)/255 truncada sobre branco; aqui subpixel exato 1/64 + alpha-over float rint."
+ },
+ "probe_hinting_aa": [
+  {
+   "id": "nove_c00",
+   "texto": "coração",
+   "fonte": "Noto Sans Regular",
+   "hashes": {
+    "nohint_subpixel": "2281968a2d407d0aabcdef72f2a7cf0b45ea377bef4d792f7580158ddff66de2",
+    "nohint_inteiro": "e9f261d28dcc1e9f1e347dd7db95d96db8e286efaec5c2821241b006fa687fd4",
+    "hint_subpixel": "88ddee12a350764e24d54890c01979d60d1ee3b10b0a409e16bc3d28a98a500e",
+    "hint_inteiro": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af"
+   },
+   "vs_nohint_subpixel": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 1690,
+     "pixels_diferentes_gt10": 839,
+     "max_abs_diff": 128,
+     "mean_abs_diff": 0.275342
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 2199,
+     "pixels_diferentes_gt10": 1364,
+     "max_abs_diff": 183,
+     "mean_abs_diff": 0.585164
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 2456,
+     "pixels_diferentes_gt10": 1735,
+     "max_abs_diff": 186,
+     "mean_abs_diff": 0.735379
+    }
+   },
+   "vs_raqm_pillow": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 2456,
+     "pixels_diferentes_gt10": 1735,
+     "max_abs_diff": 186,
+     "mean_abs_diff": 0.735379
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 2216,
+     "pixels_diferentes_gt10": 1356,
+     "max_abs_diff": 180,
+     "mean_abs_diff": 0.585007
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 1656,
+     "pixels_diferentes_gt10": 848,
+     "max_abs_diff": 128,
+     "mean_abs_diff": 0.277195
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    }
+   }
+  },
+  {
+   "id": "nove_c25",
+   "texto": "AVENIDA",
+   "fonte": "Noto Sans Regular",
+   "hashes": {
+    "nohint_subpixel": "0f12315960ca1fa5dcd5aba76340cceb8e214e693847e5246e1cba90177f0171",
+    "nohint_inteiro": "802bf169dca4c909166d728849c4f0ba006a6a3f04e4e990ef20446ba2676481",
+    "hint_subpixel": "f5cd889854d72f9f663561878c5ce4324938a2a7d2d335a51e0f166367dddea4",
+    "hint_inteiro": "420a3ead0e4dc196a9ee106635bb3472b4af08410d156f337da466916acd1f49"
+   },
+   "vs_nohint_subpixel": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 2368,
+     "pixels_diferentes_gt10": 2110,
+     "max_abs_diff": 128,
+     "mean_abs_diff": 0.8569
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 1998,
+     "pixels_diferentes_gt10": 1212,
+     "max_abs_diff": 231,
+     "mean_abs_diff": 0.54186
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 3137,
+     "pixels_diferentes_gt10": 2616,
+     "max_abs_diff": 211,
+     "mean_abs_diff": 1.279033
+    }
+   },
+   "vs_raqm_pillow": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 3137,
+     "pixels_diferentes_gt10": 2616,
+     "max_abs_diff": 211,
+     "mean_abs_diff": 1.279033
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 1993,
+     "pixels_diferentes_gt10": 1214,
+     "max_abs_diff": 230,
+     "mean_abs_diff": 0.541787
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 2361,
+     "pixels_diferentes_gt10": 2119,
+     "max_abs_diff": 128,
+     "mean_abs_diff": 0.863493
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    }
+   }
+  },
+  {
+   "id": "nove_c31",
+   "texto": "filho",
+   "fonte": "Noto Sans Regular",
+   "hashes": {
+    "nohint_subpixel": "4a7446b0db6418f80c1f2b88beaabfea77be9ea03a6c3f948448bcda193fcc5f",
+    "nohint_inteiro": "a942bf65946e466ca4e1e39dff01b9a0cf7f959b6ec4cbb74e9e5be2ba789fb5",
+    "hint_subpixel": "48f25871f1d233ceb5d50e317401ddb8657269165dca39e2c22a3a1eec98c8b9",
+    "hint_inteiro": "ab071a87327eabd7ff19800060ff3362da618b2229ece2ddd2e6cfc68fb10562"
+   },
+   "vs_nohint_subpixel": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 517,
+     "pixels_diferentes_gt10": 415,
+     "max_abs_diff": 52,
+     "mean_abs_diff": 0.207199
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 730,
+     "pixels_diferentes_gt10": 489,
+     "max_abs_diff": 255,
+     "mean_abs_diff": 0.369317
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 907,
+     "pixels_diferentes_gt10": 753,
+     "max_abs_diff": 255,
+     "mean_abs_diff": 0.531146
+    }
+   },
+   "vs_raqm_pillow": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 907,
+     "pixels_diferentes_gt10": 753,
+     "max_abs_diff": 255,
+     "mean_abs_diff": 0.531146
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 726,
+     "pixels_diferentes_gt10": 488,
+     "max_abs_diff": 255,
+     "mean_abs_diff": 0.36941
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 519,
+     "pixels_diferentes_gt10": 425,
+     "max_abs_diff": 52,
+     "mean_abs_diff": 0.209306
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    }
+   }
+  },
+  {
+   "id": "marca_dupla",
+   "texto": "á̃",
+   "fonte": "Noto Sans Regular",
+   "hashes": {
+    "nohint_subpixel": "816a0bb646e17ac1bd8bd84c9463c7fe93ec5efbab37e4dd4d4af8faa03ef0f8",
+    "nohint_inteiro": "be6ed75ccee52edaf915a1dfbe84efd06a216a9a0fe686f0a10cda5fc454d34a",
+    "hint_subpixel": "eb350b75de7d38a5c0809b361ef44635edd853dce5a82256779d8bb6b34fd9fb",
+    "hint_inteiro": "465fa3e7b899b43be2083555359d5d4830d0c094872717dcaf304fb3726e877d"
+   },
+   "vs_nohint_subpixel": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 108,
+     "pixels_diferentes_gt10": 48,
+     "max_abs_diff": 24,
+     "mean_abs_diff": 0.02826
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 544,
+     "pixels_diferentes_gt10": 398,
+     "max_abs_diff": 164,
+     "mean_abs_diff": 0.581814
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 542,
+     "pixels_diferentes_gt10": 386,
+     "max_abs_diff": 172,
+     "mean_abs_diff": 0.568897
+    }
+   },
+   "vs_raqm_pillow": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 542,
+     "pixels_diferentes_gt10": 386,
+     "max_abs_diff": 172,
+     "mean_abs_diff": 0.568897
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 545,
+     "pixels_diferentes_gt10": 398,
+     "max_abs_diff": 163,
+     "mean_abs_diff": 0.581716
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 105,
+     "pixels_diferentes_gt10": 44,
+     "max_abs_diff": 25,
+     "mean_abs_diff": 0.028505
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    }
+   }
+  },
+  {
+   "id": "caveat_coracao",
+   "texto": "coração",
+   "fonte": "Caveat Regular (wght default 400)",
+   "hashes": {
+    "nohint_subpixel": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "nohint_inteiro": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95",
+    "hint_subpixel": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "hint_inteiro": "54f3393dc56cc9b83ad5170e8dbe9327a0388e1330ceb5d90ca7adff15ef0a95"
+   },
+   "vs_nohint_subpixel": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 2344,
+     "pixels_diferentes_gt10": 1877,
+     "max_abs_diff": 121,
+     "mean_abs_diff": 0.355319
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 2344,
+     "pixels_diferentes_gt10": 1877,
+     "max_abs_diff": 121,
+     "mean_abs_diff": 0.355319
+    }
+   },
+   "vs_raqm_pillow": {
+    "nohint_subpixel": {
+     "pixels_diferentes_gt0": 2344,
+     "pixels_diferentes_gt10": 1877,
+     "max_abs_diff": 121,
+     "mean_abs_diff": 0.355319
+    },
+    "nohint_inteiro": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    },
+    "hint_subpixel": {
+     "pixels_diferentes_gt0": 2344,
+     "pixels_diferentes_gt10": 1877,
+     "max_abs_diff": 121,
+     "mean_abs_diff": 0.355319
+    },
+    "hint_inteiro": {
+     "pixels_diferentes_gt0": 0,
+     "pixels_diferentes_gt10": 0,
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0
+    }
+   }
+  }
+ ],
+ "geometria": {
+  "noto_100": {
+   "ft_ascender_px": 107.0,
+   "pillow_ascender_px": 107,
+   "ft_descender_px": -30.0,
+   "pillow_descender_px": 30,
+   "baseline_usada": 177
+  },
+  "caveat_140": {
+   "ft_ascender_px": 135.0,
+   "pillow_ascender_px": 135,
+   "ft_descender_px": -42.0,
+   "pillow_descender_px": 42,
+   "baseline_usada": 210,
+   "ft_var_coords": "wght=400.00"
+  },
+  "escala": "HB scale=size*64 (advances/offsets em 1/64px); FT_Set_Pixel_Sizes(size); fracao subpixel da origem aplicada via FT_Outline_Translate em 1/64px.",
+  "hb_version": "8.3.0",
+  "ft_version": "2.13.2"
+ },
+ "contadores": {
+  "shape_batch_calls": 4,
+  "shape_rows": 1611,
+  "bitmaps_batch_calls": 118,
+  "bitmap_rasterizacoes": 502,
+  "render_batch_calls": 1
+ }
+}

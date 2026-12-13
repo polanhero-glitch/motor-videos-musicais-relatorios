@@ -13,3 +13,5 @@ Relatórios de investigação e planejamento do motor de criação e renderizaç
 5. [Relatório do Experimento 2 — núcleo tipográfico](RELATORIO-EXPERIMENTO-2-NUCLEO-TIPOGRAFICO.md) — shaping HarfBuzz+FreeType, clusters, acentos PT-BR, fonte variável (E6 executado), máscaras, controles negativos e matriz E1–E11, com [evidências](evidencias/experimento-2/) em texto e inventário SHA-256 dos binários não publicados pelo conector.
 
 Etapas de investigação, planejamento e validação prática. O motor definitivo não foi implementado.
+6. [Parecer independente — Experimento 2](PARECER-CHATGPT-EXPERIMENTO-2-REVISAO-INDEPENDENTE.md) — aprovação condicionada do núcleo de animação granular e complementação pontual obrigatória A–C.
+7. [Adendo ao Experimento 2 — rasterização glyph-ID](ADENDO-EXPERIMENTO-2-RASTERIZACAO-GLYPH-ID.md) — prova glyph-ID end-to-end (36/36 repouso exato, Caveat com `calt` preservado), limitação provada de publicação binária com pacote verificável por SHA-256, contrato robusto de erro do helper (22/22) e matriz E1–E11 atualizada, com [evidências](evidencias/experimento-2/complemento-glyph-id/).

@@ -1,0 +1,153 @@
+item,categoria,texto,unidade,erro_largura_px,glifos_correto,glifos_ingenuo,bitmap_diff_px,bitmap_max_diff,regua_antiga,regua_ampliada,sinais
+c00,acentos,coração,codepoint,2.0,7,7,2943,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c00,acentos,coração,grapheme,2.0,7,7,2943,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c01,acentos,manhã,codepoint,0.0,5,5,0,0,False,False,
+c01,acentos,manhã,grapheme,0.0,5,5,0,0,False,False,
+c02,acentos,açaí,codepoint,0.0,4,4,0,0,False,False,
+c02,acentos,açaí,grapheme,0.0,4,4,0,0,False,False,
+c03,acentos,açúcar,codepoint,0.0,6,6,0,0,False,False,
+c03,acentos,açúcar,grapheme,0.0,6,6,0,0,False,False,
+c04,acentos,ônibus,codepoint,0.0,6,6,0,0,False,False,
+c04,acentos,ônibus,grapheme,0.0,6,6,0,0,False,False,
+c05,acentos,avô,codepoint,0.0,3,3,0,0,False,False,
+c05,acentos,avô,grapheme,0.0,3,3,0,0,False,False,
+c06,acentos,avó,codepoint,0.0,3,3,0,0,False,False,
+c06,acentos,avó,grapheme,0.0,3,3,0,0,False,False,
+c07,acentos,pãozinho,codepoint,1.0,8,8,2144,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c07,acentos,pãozinho,grapheme,1.0,8,8,2144,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c08,acentos,história,codepoint,0.0,8,8,0,0,False,False,
+c08,acentos,história,grapheme,0.0,8,8,0,0,False,False,
+c09,acentos,saudade,codepoint,0.0,7,7,0,0,False,False,
+c09,acentos,saudade,grapheme,0.0,7,7,0,0,False,False,
+c10,acentos,você,codepoint,0.0,4,4,0,0,False,False,
+c10,acentos,você,grapheme,0.0,4,4,0,0,False,False,
+c11,acentos,também,codepoint,0.0,6,6,0,0,False,False,
+c11,acentos,também,grapheme,0.0,6,6,0,0,False,False,
+c12,acentos,órfão,codepoint,0.0,5,5,0,0,False,False,
+c12,acentos,órfão,grapheme,0.0,5,5,0,0,False,False,
+c13,acentos,índice,codepoint,0.0,6,6,0,0,False,False,
+c13,acentos,índice,grapheme,0.0,6,6,0,0,False,False,
+c14,cobertura,ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ,codepoint,2.0,15,15,5416,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c14,cobertura,ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ,grapheme,2.0,15,15,5416,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c15,frase,meu coração não aguenta,codepoint,2.0,23,23,10111,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c15,frase,meu coração não aguenta,grapheme,2.0,23,23,10111,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c16,frase,a manhã de açúcar e café,codepoint,0.0,24,24,0,0,False,False,
+c16,frase,a manhã de açúcar e café,grapheme,0.0,24,24,0,0,False,False,
+c17,frase,você também vai voltar,codepoint,0.0,22,22,0,0,False,False,
+c17,frase,você também vai voltar,grapheme,0.0,22,22,0,0,False,False,
+c18,frase_longa,meu coração não aguenta a manhã de açúcar e café você também vai voltar,codepoint,2.0,71,71,35903,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c18,frase_longa,meu coração não aguenta a manhã de açúcar e café você também vai voltar,grapheme,2.0,71,71,35903,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c19,kern,AV,codepoint,4.0,2,2,1366,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c19,kern,AV,grapheme,4.0,2,2,1366,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c20,kern,To,codepoint,7.0,2,2,1675,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c20,kern,To,grapheme,7.0,2,2,1675,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c21,kern,Va,codepoint,2.0,2,2,652,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c21,kern,Va,grapheme,2.0,2,2,652,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c22,kern,Yo,codepoint,5.0,2,2,1294,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c22,kern,Yo,grapheme,5.0,2,2,1294,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c23,kern,r.,codepoint,16.0,2,2,326,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c23,kern,r.,grapheme,16.0,2,2,326,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c24,kern,Tô,codepoint,7.0,2,2,2101,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c24,kern,Tô,grapheme,7.0,2,2,2101,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c25,kern,AVENIDA,codepoint,6.0,7,7,7975,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c25,kern,AVENIDA,grapheme,6.0,7,7,7975,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c26,kern,Tom,codepoint,7.0,3,3,4345,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c26,kern,Tom,grapheme,7.0,3,3,4345,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c27,kern,Valsa,codepoint,2.0,5,5,2331,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c27,kern,Valsa,grapheme,2.0,5,5,2331,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c28,liga,fi,codepoint,0.0,1,2,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c28,liga,fi,grapheme,0.0,1,2,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c29,liga,fl,codepoint,0.0,1,2,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c29,liga,fl,grapheme,0.0,1,2,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c30,liga,ffi,codepoint,0.0156,1,3,140,4,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c30,liga,ffi,grapheme,0.0156,1,3,140,4,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c31,liga,filho,codepoint,0.0,4,5,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c31,liga,filho,grapheme,0.0,4,5,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c32,liga,flor,codepoint,0.0,3,4,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c32,liga,flor,grapheme,0.0,3,4,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c33,liga,ofício,codepoint,0.0,6,6,0,0,False,False,
+c33,liga,ofício,grapheme,0.0,6,6,0,0,False,False,
+c34,liga,aflição,codepoint,0.0,6,7,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c34,liga,aflição,grapheme,0.0,6,7,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c35,silabas,rua,codepoint,0.0,3,3,0,0,False,False,
+c35,silabas,rua,grapheme,0.0,3,3,0,0,False,False,
+c36,silabas,chuva,codepoint,0.0,5,5,0,0,False,False,
+c36,silabas,chuva,grapheme,0.0,5,5,0,0,False,False,
+c37,silabas,quero,codepoint,2.0,5,5,713,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c37,silabas,quero,grapheme,2.0,5,5,713,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c38,silabas,água,codepoint,0.0,4,4,0,0,False,False,
+c38,silabas,água,grapheme,0.0,4,4,0,0,False,False,
+c39,contraforma,a e s o ç ã,codepoint,0.0,11,11,0,0,False,False,
+c39,contraforma,a e s o ç ã,grapheme,0.0,11,11,0,0,False,False,
+c40,pontuacao,d'água,codepoint,4.0,6,6,4859,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c40,pontuacao,d'água,grapheme,4.0,6,6,4859,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c41,pontuacao,— coração!,codepoint,2.0,10,10,3358,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c41,pontuacao,— coração!,grapheme,2.0,10,10,3358,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c42,pontuacao,coração…,codepoint,2.0,8,8,3250,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c42,pontuacao,coração…,grapheme,2.0,8,8,3250,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c43,pontuacao,“coração” (saudade) coração-saudade,codepoint,11.0,35,35,55877,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c43,pontuacao,“coração” (saudade) coração-saudade,grapheme,11.0,35,35,55877,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c44,combinante_explicito,lingüiça,codepoint,0.0,8,8,0,0,False,False,
+c44,combinante_explicito,lingüiça,grapheme,0.0,8,8,0,0,False,False,
+c45,estresse,Ã,codepoint,0.0,1,2,584,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c45,estresse,Ã,grapheme,0.0,1,1,0,0,False,False,
+c46,estresse,á̃,codepoint,0.0,2,3,667,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c46,estresse,á̃,grapheme,0.0,2,2,0,0,False,False,
+c47,estresse,fí,codepoint,0.0,2,3,318,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c47,estresse,fí,grapheme,0.0,2,2,0,0,False,False,
+c00_nfd,acentos_nfd,coração,codepoint,2.0,7,9,3236,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c00_nfd,acentos_nfd,coração,grapheme,2.0,7,7,2943,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c01_nfd,acentos_nfd,manhã,codepoint,0.0,5,6,245,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c01_nfd,acentos_nfd,manhã,grapheme,0.0,5,5,0,0,False,False,
+c02_nfd,acentos_nfd,açaí,codepoint,0.0,4,6,894,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c02_nfd,acentos_nfd,açaí,grapheme,0.0,4,4,0,0,False,False,
+c03_nfd,acentos_nfd,açúcar,codepoint,0.0,6,8,758,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c03_nfd,acentos_nfd,açúcar,grapheme,0.0,6,6,0,0,False,False,
+c04_nfd,acentos_nfd,ônibus,codepoint,0.0,6,7,598,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c04_nfd,acentos_nfd,ônibus,grapheme,0.0,6,6,0,0,False,False,
+c05_nfd,acentos_nfd,avô,codepoint,0.0,3,4,599,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c05_nfd,acentos_nfd,avô,grapheme,0.0,3,3,0,0,False,False,
+c06_nfd,acentos_nfd,avó,codepoint,0.0,3,4,178,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c06_nfd,acentos_nfd,avó,grapheme,0.0,3,3,0,0,False,False,
+c07_nfd,acentos_nfd,pãozinho,codepoint,1.0,8,9,2393,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c07_nfd,acentos_nfd,pãozinho,grapheme,1.0,8,8,2144,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c08_nfd,acentos_nfd,história,codepoint,0.0,8,9,183,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c08_nfd,acentos_nfd,história,grapheme,0.0,8,8,0,0,False,False,
+c10_nfd,acentos_nfd,você,codepoint,0.0,4,5,575,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c10_nfd,acentos_nfd,você,grapheme,0.0,4,4,0,0,False,False,
+c11_nfd,acentos_nfd,também,codepoint,0.0,6,7,101,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c11_nfd,acentos_nfd,também,grapheme,0.0,6,6,0,0,False,False,
+c12_nfd,acentos_nfd,órfão,codepoint,0.0,5,7,420,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c12_nfd,acentos_nfd,órfão,grapheme,0.0,5,5,0,0,False,False,
+c13_nfd,acentos_nfd,índice,codepoint,0.0,6,7,335,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c13_nfd,acentos_nfd,índice,grapheme,0.0,6,6,0,0,False,False,
+c14_nfd,cobertura_nfd,ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ,codepoint,2.0,15,28,9608,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c14_nfd,cobertura_nfd,ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ,grapheme,2.0,15,15,5416,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c15_nfd,frase_nfd,meu coração não aguenta,codepoint,2.0,23,26,10341,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c15_nfd,frase_nfd,meu coração não aguenta,grapheme,2.0,23,23,10111,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c16_nfd,frase_nfd,a manhã de açúcar e café,codepoint,0.0,24,28,1108,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c16_nfd,frase_nfd,a manhã de açúcar e café,grapheme,0.0,24,24,0,0,False,False,
+c17_nfd,frase_nfd,você também vai voltar,codepoint,0.0,22,24,674,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c17_nfd,frase_nfd,você também vai voltar,grapheme,0.0,22,22,0,0,False,False,
+c18_nfd,frase_longa_nfd,meu coração não aguenta a manhã de açúcar e café você também vai voltar,codepoint,2.0,71,80,37079,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c18_nfd,frase_longa_nfd,meu coração não aguenta a manhã de açúcar e café você também vai voltar,grapheme,2.0,71,71,35903,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c24_nfd,kern_nfd,Tô,codepoint,7.0,2,3,2290,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c24_nfd,kern_nfd,Tô,grapheme,7.0,2,2,2101,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c33_nfd,liga_nfd,ofício,codepoint,0.0,6,7,322,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c33_nfd,liga_nfd,ofício,grapheme,0.0,6,6,0,0,False,False,
+c34_nfd,liga_nfd,aflição,codepoint,0.0,6,9,801,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c34_nfd,liga_nfd,aflição,grapheme,0.0,6,7,0,0,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas"
+c38_nfd,silabas_nfd,água,codepoint,0.0,4,5,108,254,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c38_nfd,silabas_nfd,água,grapheme,0.0,4,4,0,0,False,False,
+c39_nfd,contraforma_nfd,a e s o ç ã,codepoint,0.0,11,13,795,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c39_nfd,contraforma_nfd,a e s o ç ã,grapheme,0.0,11,11,0,0,False,False,
+c40_nfd,pontuacao_nfd,d'água,codepoint,4.0,6,7,4911,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c40_nfd,pontuacao_nfd,d'água,grapheme,4.0,6,6,4859,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c41_nfd,pontuacao_nfd,— coração!,codepoint,2.0,10,12,3651,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c41_nfd,pontuacao_nfd,— coração!,grapheme,2.0,10,10,3358,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c42_nfd,pontuacao_nfd,coração…,codepoint,2.0,8,10,3543,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c42_nfd,pontuacao_nfd,coração…,grapheme,2.0,8,8,3250,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c43_nfd,pontuacao_nfd,“coração” (saudade) coração-saudade,codepoint,11.0,35,39,55969,255,True,True,"largura,contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c43_nfd,pontuacao_nfd,“coração” (saudade) coração-saudade,grapheme,11.0,35,35,55877,255,True,True,"largura,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c44_nfd,combinante_explicito_nfd,lingüiça,codepoint,0.0,8,10,875,255,True,True,"contagem_glifos,sequencia_glyph_ids,sequencia_clusters,advances_offsets,posicoes_absolutas,bitmap_repouso"
+c44_nfd,combinante_explicito_nfd,lingüiça,grapheme,0.0,8,8,0,0,False,False,

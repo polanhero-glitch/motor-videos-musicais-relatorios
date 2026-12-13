@@ -1,0 +1,1345 @@
+{
+ "animacoes": [
+  {
+   "modo": "frase_cluster",
+   "texto": "meu coração não aguenta",
+   "fonte": "Noto Sans Regular",
+   "unidades": [
+    {
+     "texto": "m",
+     "glyph_ids": [
+      80
+     ],
+     "glyph_names": [
+      "m"
+     ],
+     "cluster_bytes": [
+      0
+     ]
+    },
+    {
+     "texto": "e",
+     "glyph_ids": [
+      72
+     ],
+     "glyph_names": [
+      "e"
+     ],
+     "cluster_bytes": [
+      1
+     ]
+    },
+    {
+     "texto": "u",
+     "glyph_ids": [
+      88
+     ],
+     "glyph_names": [
+      "u"
+     ],
+     "cluster_bytes": [
+      2
+     ]
+    },
+    {
+     "texto": " ",
+     "glyph_ids": [
+      3
+     ],
+     "glyph_names": [
+      "space"
+     ],
+     "cluster_bytes": [
+      3
+     ]
+    },
+    {
+     "texto": "c",
+     "glyph_ids": [
+      70
+     ],
+     "glyph_names": [
+      "c"
+     ],
+     "cluster_bytes": [
+      4
+     ]
+    },
+    {
+     "texto": "o",
+     "glyph_ids": [
+      82
+     ],
+     "glyph_names": [
+      "o"
+     ],
+     "cluster_bytes": [
+      5
+     ]
+    },
+    {
+     "texto": "r",
+     "glyph_ids": [
+      85
+     ],
+     "glyph_names": [
+      "r"
+     ],
+     "cluster_bytes": [
+      6
+     ]
+    },
+    {
+     "texto": "a",
+     "glyph_ids": [
+      68
+     ],
+     "glyph_names": [
+      "a"
+     ],
+     "cluster_bytes": [
+      7
+     ]
+    },
+    {
+     "texto": "ç",
+     "glyph_ids": [
+      169
+     ],
+     "glyph_names": [
+      "ccedilla"
+     ],
+     "cluster_bytes": [
+      8
+     ]
+    },
+    {
+     "texto": "ã",
+     "glyph_ids": [
+      165
+     ],
+     "glyph_names": [
+      "atilde"
+     ],
+     "cluster_bytes": [
+      10
+     ]
+    },
+    {
+     "texto": "o",
+     "glyph_ids": [
+      82
+     ],
+     "glyph_names": [
+      "o"
+     ],
+     "cluster_bytes": [
+      12
+     ]
+    },
+    {
+     "texto": " ",
+     "glyph_ids": [
+      3
+     ],
+     "glyph_names": [
+      "space"
+     ],
+     "cluster_bytes": [
+      13
+     ]
+    },
+    {
+     "texto": "n",
+     "glyph_ids": [
+      81
+     ],
+     "glyph_names": [
+      "n"
+     ],
+     "cluster_bytes": [
+      14
+     ]
+    },
+    {
+     "texto": "ã",
+     "glyph_ids": [
+      165
+     ],
+     "glyph_names": [
+      "atilde"
+     ],
+     "cluster_bytes": [
+      15
+     ]
+    },
+    {
+     "texto": "o",
+     "glyph_ids": [
+      82
+     ],
+     "glyph_names": [
+      "o"
+     ],
+     "cluster_bytes": [
+      17
+     ]
+    },
+    {
+     "texto": " ",
+     "glyph_ids": [
+      3
+     ],
+     "glyph_names": [
+      "space"
+     ],
+     "cluster_bytes": [
+      18
+     ]
+    },
+    {
+     "texto": "a",
+     "glyph_ids": [
+      68
+     ],
+     "glyph_names": [
+      "a"
+     ],
+     "cluster_bytes": [
+      19
+     ]
+    },
+    {
+     "texto": "g",
+     "glyph_ids": [
+      74
+     ],
+     "glyph_names": [
+      "g"
+     ],
+     "cluster_bytes": [
+      20
+     ]
+    },
+    {
+     "texto": "u",
+     "glyph_ids": [
+      88
+     ],
+     "glyph_names": [
+      "u"
+     ],
+     "cluster_bytes": [
+      21
+     ]
+    },
+    {
+     "texto": "e",
+     "glyph_ids": [
+      72
+     ],
+     "glyph_names": [
+      "e"
+     ],
+     "cluster_bytes": [
+      22
+     ]
+    },
+    {
+     "texto": "n",
+     "glyph_ids": [
+      81
+     ],
+     "glyph_names": [
+      "n"
+     ],
+     "cluster_bytes": [
+      23
+     ]
+    },
+    {
+     "texto": "t",
+     "glyph_ids": [
+      87
+     ],
+     "glyph_names": [
+      "t"
+     ],
+     "cluster_bytes": [
+      24
+     ]
+    },
+    {
+     "texto": "a",
+     "glyph_ids": [
+      68
+     ],
+     "glyph_names": [
+      "a"
+     ],
+     "cluster_bytes": [
+      25
+     ]
+    }
+   ],
+   "canvas": [
+    1306,
+    360
+   ],
+   "frames": 45,
+   "fps": "30/1",
+   "mp4": "frames/stagger_frase_cluster.mp4",
+   "mp4_sha256": "2ee4fa46be6bda3c1ba21f4644f5c1f18971f7e8a755922428a81a30639025fe",
+   "mp4_bytes": 37840,
+   "ffmpeg_rc": 0,
+   "hash_alfa_controle": "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+   "hash_alfa_frame_final": "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+   "repouso_final_igual_controle": true,
+   "diff_frame_final_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hashes_alfa_frames": [
+    "3de618dcae8ea74c0b1b28a52f64d543acd90185e6fc42c0dde326f3480fdce7",
+    "399703c63db61e0e52e553c0fe1d1e35582d582bc6345e9fe65f130146e01aa2",
+    "793da66f1da2d32816f10fffe55da44f5b4af01e2a8e62f97966da701f5f38b7",
+    "8cf864f904d24bffd57ab3095465faa8f8f91283d417ae691b692554acaa3002",
+    "b6b72a977cacb67688fc1ddd4fd36bc9a31c2082c5e7f2f313c4de9cf603acaa",
+    "67036ab396d71fe9cf05d105bbae2b82c2fd2233f49a51627b38bf093e2b7cac",
+    "7c86ed0c4821651ca21e6db0f0ab6981898d8639500ae68b9fd8ca9b9d2d23cb",
+    "44da0aa13662ccbdee3f701350ebf0ebd2d8dab5245021520a73c5c202323fd0",
+    "2cc19ff490ccf43b31f33ba8629785483f4e56078c1ddf1528fd34bfd40b6aec",
+    "5c42d3511b9c1a322e37bdfb99eff5d560fdad660f03881071bf539ff1fc99c7",
+    "4995b706b4ce3dae9397e10d261b6b02f3d477dbb5258b5898045aa0eb9ab98a",
+    "cbc11801052ee8b62545e8b6ecbf2e613ab14b2ed7a6ea2561e596d317c57d65",
+    "82f6e4ba7385967e6affae8ec45b287921a17449b6150f70bb41c3c5fbad185f",
+    "0b9472beb905a45fe7e769dc2529d7d583d4e6211664232058a627fd621e721f",
+    "011ddfd53e74486c35a7dc7b6db8ad720e7f8c8ac267dc7cd73c583206808ecf",
+    "fa46db340a882bf26563994a45e4d24b5937b27fd9839d2a364b5acf6a6d4793",
+    "04e6ceed15285cdc45ac2537ff5ef6a686d0e7f0d7f345a01ceabd15fc13775f",
+    "403e0d8ce69820ae4228b63062bed7d0c07ab117a629ddfcd7708c92eef5c7a7",
+    "61e6668dc3c0b26b83937935331e997b6ceaddbd40ad8ef9d7855c7047b58b70",
+    "e6f1593a2ffe908b5649d53734aeeb1ec3285496837a7b5a5a6bc4519ba6114d",
+    "b2f9f40d7e63b1d4ace470ff937022b4eaac1c2b51b9c77e8822a8638792bae0",
+    "ce24611af4c321b0a3750baa523298c0c0ab39e4afd84a22eff06a73f63c330b",
+    "160ef53d194a8252ef44746e4595c39a35d870db051e74a00a390fd33312dde4",
+    "38baf6782a8e20066c25cd3abb911f3d17244025e819cbdfeef5e067c02ff5d1",
+    "61106bd700ce20141256fd297279d67e3e12e31eba1549782789a211dd980877",
+    "1bc87e8fa44be31294d65b2a7ca5e4e2205532626a31b96d2db6cf6429d2c0a3",
+    "a7e29f1b8bb11e0109ccc61e1c756356ea77786b1db337f9ed0ad5f01902ddeb",
+    "b3f07b9e8bf9c1c351c28166fd87e90f75c3965f90118c9d1c789efa9f032d8b",
+    "6721090bf06d67ff318db9b258e999c02d823d783367ef631b27d88c79900528",
+    "afe2054ca5129de5035509ed1d6a4d8b3f4142e3d1ed57d61bfdf8544116da59",
+    "4e9e388dcdfb1be3dc2d77b586249c3eba27c1d98b8eb99c458d84afa3f1ab5c",
+    "af3c0837a2c2f55c0c2bbb7e809b08be1164effc36983ba1a0b73e70922a4785",
+    "95c31b848a0e25787d44a89ff2925a95e95845257bd1a9ba7610edc684e9c1ef",
+    "c9aa969d573d972813ba3cf45abb60ab74e4de9e35b4dc4d89c53016e179d09a",
+    "39519f012cee42a9655f1c24d13667b6c93cf2bf6c32e10411834b2431b62110",
+    "ce6e237fea41b6c10075e5ec0a02aaa4de38ce5b4dcb21e58993e2b3e3c46c0a",
+    "6e43754952886110af0477a1c2f0cb15ef0e9e5be7d018f82dfc700c121d67cc",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d"
+   ],
+   "deslocamentos_frame_10": [
+    {
+     "unidade": "m",
+     "dy_px": 14,
+     "alpha": 0.7966
+    },
+    {
+     "unidade": "e",
+     "dy_px": 22,
+     "alpha": 0.6882
+    },
+    {
+     "unidade": "u",
+     "dy_px": 32,
+     "alpha": 0.5469
+    },
+    {
+     "unidade": " ",
+     "dy_px": 44,
+     "alpha": 0.3682
+    },
+    {
+     "unidade": "c",
+     "dy_px": 60,
+     "alpha": 0.1478
+    },
+    {
+     "unidade": "o",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "r",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "a",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "ç",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "ã",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "o",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": " ",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "n",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "ã",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "o",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": " ",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "a",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "g",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "u",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "e",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "n",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "t",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "a",
+     "dy_px": 70,
+     "alpha": 0.0
+    }
+   ],
+   "deslocamentos_frame_final": [
+    {
+     "unidade": "m",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "e",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "u",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": " ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "c",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "o",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "r",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "a",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "ç",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "ã",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "o",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": " ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "n",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "ã",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "o",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": " ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "a",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "g",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "u",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "e",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "n",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "t",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "a",
+     "dy_px": 0,
+     "alpha": 1.0
+    }
+   ]
+  },
+  {
+   "modo": "frase_silaba",
+   "texto": "meu coração não aguenta",
+   "fonte": "Noto Sans Regular",
+   "unidades": [
+    {
+     "texto": "meu ",
+     "glyph_ids": [
+      80,
+      72,
+      88,
+      3
+     ],
+     "glyph_names": [
+      "m",
+      "e",
+      "u",
+      "space"
+     ],
+     "cluster_bytes": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "texto": "co",
+     "glyph_ids": [
+      70,
+      82
+     ],
+     "glyph_names": [
+      "c",
+      "o"
+     ],
+     "cluster_bytes": [
+      4,
+      5
+     ]
+    },
+    {
+     "texto": "ra",
+     "glyph_ids": [
+      85,
+      68
+     ],
+     "glyph_names": [
+      "r",
+      "a"
+     ],
+     "cluster_bytes": [
+      6,
+      7
+     ]
+    },
+    {
+     "texto": "ção ",
+     "glyph_ids": [
+      169,
+      165,
+      82,
+      3
+     ],
+     "glyph_names": [
+      "ccedilla",
+      "atilde",
+      "o",
+      "space"
+     ],
+     "cluster_bytes": [
+      8,
+      10,
+      12,
+      13
+     ]
+    },
+    {
+     "texto": "não ",
+     "glyph_ids": [
+      81,
+      165,
+      82,
+      3
+     ],
+     "glyph_names": [
+      "n",
+      "atilde",
+      "o",
+      "space"
+     ],
+     "cluster_bytes": [
+      14,
+      15,
+      17,
+      18
+     ]
+    },
+    {
+     "texto": "a",
+     "glyph_ids": [
+      68
+     ],
+     "glyph_names": [
+      "a"
+     ],
+     "cluster_bytes": [
+      19
+     ]
+    },
+    {
+     "texto": "guen",
+     "glyph_ids": [
+      74,
+      88,
+      72,
+      81
+     ],
+     "glyph_names": [
+      "g",
+      "u",
+      "e",
+      "n"
+     ],
+     "cluster_bytes": [
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "texto": "ta",
+     "glyph_ids": [
+      87,
+      68
+     ],
+     "glyph_names": [
+      "t",
+      "a"
+     ],
+     "cluster_bytes": [
+      24,
+      25
+     ]
+    }
+   ],
+   "canvas": [
+    1306,
+    360
+   ],
+   "frames": 45,
+   "fps": "30/1",
+   "mp4": "frames/stagger_frase_silaba.mp4",
+   "mp4_sha256": "c9d664fa5aba1c9316fdcd7bd2d2ee8e209675db9266ad6bd959bc4aebcd9e09",
+   "mp4_bytes": 49327,
+   "ffmpeg_rc": 0,
+   "hash_alfa_controle": "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+   "hash_alfa_frame_final": "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+   "repouso_final_igual_controle": true,
+   "diff_frame_final_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hashes_alfa_frames": [
+    "3de618dcae8ea74c0b1b28a52f64d543acd90185e6fc42c0dde326f3480fdce7",
+    "e1c10497eafff2691a57486a3cc601f000bebab01b1542f898d099359a85c61d",
+    "a3043b94047586532b1ca7ba42e0ae9cfd1a253b355bd1eb7a6f37e6e4acff7b",
+    "4e8ba73863ccfa7a62c4561922a2b02c9b4c45f7389fad57ef13d12e2f9caa24",
+    "90cbf0d47510ab1b188eceeda1a10690b59c9cc5347efb4397493ecd4e3f1a31",
+    "2540c0c4ac777f1472d77d541ca1a4b3b7d9a64ede6fdac370267bc689ec3b5d",
+    "251db7c26591057218c665bac665878bcd18fe4b8318208fba534291af52c698",
+    "d6cf732ae583559c524a62082020fbb3738bed1c1e30c86626b6b5a1869db0cc",
+    "9a8af0132b048fdd0c8a21532d111b40516e80071c7c31e069ce09bf0febca2c",
+    "18f25fb5159cf68a28fcf865cc0e19e7ef2452ba1f5a0ff089026960756f3e1e",
+    "85cdb7c65cbe4555842f1ec093d3df421d690cbbbb6cc3c4c03558100590ef03",
+    "7dbc1ab6c8831c55a36b3534dd0a580477eaaaa571fb1b96edd764a875e1ac46",
+    "6e54189f761d651fb56b65bebbb016b2c21eed2b762d34cd2ef9ff7629bd38e5",
+    "17c5032b282aa8a8904e943dc9b71a7432455d98ca57f9b88ed926819a5f8b12",
+    "25c484e6f020e1225ae16d3d9b6ee866792004b8989e950468901fd1a2246ff7",
+    "7987bd23a25770e8bfcc51660e3ebfe23f502148d1ef1621518bd1084e820c0b",
+    "f48dd7d9fa1f994e9d37ab6db03019c343a3af9dd702f66c82df79fe4489bb8b",
+    "132fae44176d32758f8489b998db0a10608f48ec5c5e68e25c9d157a952f94d3",
+    "35ca0d893877c29776aa3205a49aa571b35d13eb00167d3a2182081a75e744ea",
+    "5023fc6ceafa6f9f8ab4a407709775e028a8b5e4bf55f623cbeffac4899ef92d",
+    "35dcfd9301178eb6d555bac667e6a94c68f17cb343122e6cc44b728930e25f01",
+    "f0d24185d54df1c5f99054de466c1f9fcd25ea8f2e708f447ffe1c245cc4bfe4",
+    "9c4fb3977ece6fe7ff7a90a089d4ee5af2dfe8434b1310627de290b76ec43b79",
+    "73602011795a8664d81efc3045ad5512134f585ec8ec56515c0ea9a5e9faf7bc",
+    "ac1306dbe583d5f2b5a64557a0895a7a27814429ab8e61003c84ea13ab209ca3",
+    "4f95051bb8d4857848586227430bea4be3aef3cfd5ee0b0dc8d4e0157385996d",
+    "62ddc149295888726ea215d930442166eecba37766e31e45d71dac0128645389",
+    "1ea343ee11dbbea5dd6f5a0ee68d1efc75691a25ba2eea0a2c7a1945a777e73b",
+    "3606a3db717215e58648eac4be41129ef5d859216c6c8895cc787f5bb85c8724",
+    "49f6a7cf0ffda6d25e74f3f2ea03c04bd2fde3ecb5c0d82130ec302ef605aa07",
+    "64622fedfb9dc1a84874e8c446750ce6ab734cae74ef9784cb8dfd09b57fd8e4",
+    "09cd528f3bb32aa56516ea0ce2d4dae69f86428eb9ae68b3144e75167ba12fff",
+    "171d076793fb386152e139d27005db35a988b93367bb7480c3ad5b5747f314d9",
+    "f34457e3ff59c5554715a1bcf272f965707cd2f8b2d23f38c3d6ec91e72e9cb7",
+    "1eaef0d2e08940e36eaacf29b5d231572a2805657488005e5fa0fb9a91db84e7",
+    "0a918ce5b20a1841e323acf0e534e859d7d067b6357b7e098dccc52b4ef849fc",
+    "e1539963621d76b651674f4fadfd32d742b5cd9afc72e193d317272caac8e34a",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d"
+   ],
+   "deslocamentos_frame_10": [
+    {
+     "unidade": "meu ",
+     "dy_px": 14,
+     "alpha": 0.7966
+    },
+    {
+     "unidade": "co",
+     "dy_px": 22,
+     "alpha": 0.6882
+    },
+    {
+     "unidade": "ra",
+     "dy_px": 32,
+     "alpha": 0.5469
+    },
+    {
+     "unidade": "ção ",
+     "dy_px": 44,
+     "alpha": 0.3682
+    },
+    {
+     "unidade": "não ",
+     "dy_px": 60,
+     "alpha": 0.1478
+    },
+    {
+     "unidade": "a",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "guen",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "ta",
+     "dy_px": 70,
+     "alpha": 0.0
+    }
+   ],
+   "deslocamentos_frame_final": [
+    {
+     "unidade": "meu ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "co",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "ra",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "ção ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "não ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "a",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "guen",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "ta",
+     "dy_px": 0,
+     "alpha": 1.0
+    }
+   ]
+  },
+  {
+   "modo": "frase_palavra",
+   "texto": "meu coração não aguenta",
+   "fonte": "Noto Sans Regular",
+   "unidades": [
+    {
+     "texto": "meu ",
+     "glyph_ids": [
+      80,
+      72,
+      88,
+      3
+     ],
+     "glyph_names": [
+      "m",
+      "e",
+      "u",
+      "space"
+     ],
+     "cluster_bytes": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "texto": "coração ",
+     "glyph_ids": [
+      70,
+      82,
+      85,
+      68,
+      169,
+      165,
+      82,
+      3
+     ],
+     "glyph_names": [
+      "c",
+      "o",
+      "r",
+      "a",
+      "ccedilla",
+      "atilde",
+      "o",
+      "space"
+     ],
+     "cluster_bytes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      13
+     ]
+    },
+    {
+     "texto": "não ",
+     "glyph_ids": [
+      81,
+      165,
+      82,
+      3
+     ],
+     "glyph_names": [
+      "n",
+      "atilde",
+      "o",
+      "space"
+     ],
+     "cluster_bytes": [
+      14,
+      15,
+      17,
+      18
+     ]
+    },
+    {
+     "texto": "aguenta",
+     "glyph_ids": [
+      68,
+      74,
+      88,
+      72,
+      81,
+      87,
+      68
+     ],
+     "glyph_names": [
+      "a",
+      "g",
+      "u",
+      "e",
+      "n",
+      "t",
+      "a"
+     ],
+     "cluster_bytes": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ],
+   "canvas": [
+    1306,
+    360
+   ],
+   "frames": 45,
+   "fps": "30/1",
+   "mp4": "frames/stagger_frase_palavra.mp4",
+   "mp4_sha256": "ab60cd223452349f493484e6da8890062bf4310b5ffbd7d4fc0bdfeeeec13aa8",
+   "mp4_bytes": 45131,
+   "ffmpeg_rc": 0,
+   "hash_alfa_controle": "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+   "hash_alfa_frame_final": "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+   "repouso_final_igual_controle": true,
+   "diff_frame_final_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hashes_alfa_frames": [
+    "3de618dcae8ea74c0b1b28a52f64d543acd90185e6fc42c0dde326f3480fdce7",
+    "e1c10497eafff2691a57486a3cc601f000bebab01b1542f898d099359a85c61d",
+    "a3043b94047586532b1ca7ba42e0ae9cfd1a253b355bd1eb7a6f37e6e4acff7b",
+    "3bf4f4fc751ba9410f9070912c50966a7f03ad6e4f904d32487a5145544e50c0",
+    "4d5180758f80084892d12c8ae032d37df4ebfbaef6df2227dae238b364156d1c",
+    "cc003653c85db672e0f976b7ed9e098be6d272fdfe715392980df2bc3cd7bb95",
+    "f19b4ed9fab95341421bfd29142e9d91285f25fd03cdcd181072cb468ae5a725",
+    "326a801817bf14f569250fc0440c4de5adaad943a9363586da10d7ed4eaae910",
+    "642cffeb9afc9e218d6161ef28c9c292173af8a1c7753890ea0b3e0738776d69",
+    "0cea11d3f957dfe51df76dd8f792bd0ee8f8b2163e3f5e34e55eedcd4d6f0ee5",
+    "9e2ea443ae607dcb4b2d017adec27c4fbd7e2121df176f0953fae588270a0c62",
+    "38d113f5d0b49d9a681e5df83092da7872e1a061c462c5378dc7456bfa7bf6ee",
+    "b9aa407ed0ce9ea50c58a2008b0b33dd465cbb2a401f71d0fb19d6183f7ef74c",
+    "eaf5b05aa4ba1d486d1950d96eb2e552af1d4033221bb9df7bcfb44cb5eb2154",
+    "511f42e87848497664ff70272332493ead06c64122cad80a708741fcd7b1c572",
+    "c93fbef708c43ad43b1ba0be17b6e8a8f3ab8ecaced0378adfd15095b606d0cc",
+    "31f162ac197452881f356497c42e5b51685d8a2125703807099c5bf86140af8c",
+    "5c5bc3e5c268b494fce144c86f3b499c27762948ca8d17adaa3abe63f3c490e7",
+    "f65327ab3c418456618f82285e5c0b53c6b3558c3aa3f05242f1d7681afdfbfb",
+    "1d7eacc3a9181f355d782654b897ae116b852cac7d8209777671dd0f6f4e6c1d",
+    "157f000babade8c6f2f74db16e70cf1b4f5707e4485ec36232aba2662bcd5532",
+    "84069180c7eb61234803a8fc4ff3a90484b303a01987da79dcde3de8b07f15ce",
+    "dd40ee4c1ca160b7fbd097dc99e3267a885f9b7fe8f04ef82bdfe22a5cc5c7e7",
+    "16fde5e779c60e7a7c627596eb5b7e7e1f30710d716174ec4611f7315b3373e1",
+    "9600cb51e5fadfae7dcb3a25baad4e60b976998585f87567a65428f76319b3e9",
+    "dcaeb98d92a2eee0af0ef367a5e40c508d014f3cb7dc2175b4e1c3f9eebd9ad2",
+    "f213a35d8af609c5aa926989f64bfac8c07f8696940765853d3db52850d79976",
+    "27ee299dbee656a4e55d611c1af045fb126bf480078b3dc4a10c3615487400c9",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d",
+    "0c89e66706c58e89f3c66156f7722a8aab611703abc79e387d612d12a8bf191d"
+   ],
+   "deslocamentos_frame_10": [
+    {
+     "unidade": "meu ",
+     "dy_px": 14,
+     "alpha": 0.7966
+    },
+    {
+     "unidade": "coração ",
+     "dy_px": 22,
+     "alpha": 0.6882
+    },
+    {
+     "unidade": "não ",
+     "dy_px": 32,
+     "alpha": 0.5469
+    },
+    {
+     "unidade": "aguenta",
+     "dy_px": 44,
+     "alpha": 0.3682
+    }
+   ],
+   "deslocamentos_frame_final": [
+    {
+     "unidade": "meu ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "coração ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "não ",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "aguenta",
+     "dy_px": 0,
+     "alpha": 1.0
+    }
+   ]
+  },
+  {
+   "modo": "caveat_cluster",
+   "texto": "coração",
+   "fonte": "Caveat Regular (wght default 400)",
+   "unidades": [
+    {
+     "texto": "c",
+     "glyph_ids": [
+      233
+     ],
+     "glyph_names": [
+      "c"
+     ],
+     "cluster_bytes": [
+      0
+     ]
+    },
+    {
+     "texto": "o",
+     "glyph_ids": [
+      311
+     ],
+     "glyph_names": [
+      "o"
+     ],
+     "cluster_bytes": [
+      1
+     ]
+    },
+    {
+     "texto": "r",
+     "glyph_ids": [
+      405
+     ],
+     "glyph_names": [
+      "r.ss01"
+     ],
+     "cluster_bytes": [
+      2
+     ]
+    },
+    {
+     "texto": "a",
+     "glyph_ids": [
+      388
+     ],
+     "glyph_names": [
+      "a.ss01"
+     ],
+     "cluster_bytes": [
+      3
+     ]
+    },
+    {
+     "texto": "ç",
+     "glyph_ids": [
+      236
+     ],
+     "glyph_names": [
+      "ccedilla"
+     ],
+     "cluster_bytes": [
+      4
+     ]
+    },
+    {
+     "texto": "ã",
+     "glyph_ids": [
+      229
+     ],
+     "glyph_names": [
+      "atilde"
+     ],
+     "cluster_bytes": [
+      6
+     ]
+    },
+    {
+     "texto": "o",
+     "glyph_ids": [
+      311
+     ],
+     "glyph_names": [
+      "o"
+     ],
+     "cluster_bytes": [
+      8
+     ]
+    }
+   ],
+   "canvas": [
+    900,
+    320
+   ],
+   "frames": 45,
+   "fps": "30/1",
+   "mp4": "frames/stagger_caveat_cluster.mp4",
+   "mp4_sha256": "176d3871b6eb6ba65c2c8d6b1fbd34646a3087c496d5e73e2ed50d15254668fd",
+   "mp4_bytes": 21172,
+   "ffmpeg_rc": 0,
+   "hash_alfa_controle": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "hash_alfa_frame_final": "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+   "repouso_final_igual_controle": true,
+   "diff_frame_final_vs_controle": {
+    "pixels_diferentes_gt0": 0,
+    "pixels_diferentes_gt10": 0,
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0
+   },
+   "hashes_alfa_frames": [
+    "0e89e5d755de20a0a96681c385ffcd1c64e8ae3b7d56d1c7c0c351a81cc46513",
+    "3dfa8ec7da7364a628dfa5606c8a9d15bd2363c9a83b1e96e12cd8baf0c41d3a",
+    "9c9dd31e9c37019aa50a4fdc1bb8be193d6170cf523af4773434cce77b360b2f",
+    "675eeb1b9c673253e631f81c506dce5ee19d5b8b8671077c12da5792335bc7dd",
+    "c89ed25ebc2fc5f356f7d63f35713521ea49a0a643b1f5ad0f8aa7e2cd4fa3f4",
+    "7ad844f51377fb0cde851c2e5241bc43027fb7b05c101cb86d204999bbf11fd0",
+    "81afe7c2288234b0d35b3132db24f5841a3fe962c2448ba47557ed1d7712e56b",
+    "bf06448690d4ab9152364c5e616e0ba73b10b23f82407d3bbf20e3e0bbc74c2e",
+    "b3c5532d5d51ac021bac2eb17c5eaf2ca5e113378dc2023c46de119df8993d2c",
+    "e355ee3c60f4ea4da929a0716bd02e7d9ac52ac5af8ad74777f14bf168bfd2e1",
+    "df1b59b0ee9339e84853e6041855d6ee7699c88a39025535ffd10299b0373705",
+    "a51dc6c8aa529491416b3b1819c7890f88f8a377897b2e333cc04528fe60dc48",
+    "3e679af611d257ce1bc440ee50f9231a86c11d90f09e62eae836391d1497179f",
+    "88004c31f353d3760c4d2f6cf4063ba8c1f7da39c532a6a3608d90ef26938d7b",
+    "e486de85316bd9c02f3e0c5d22e2cb4100ce682ecd3e9dec4f124c1855367b3e",
+    "53e1cb878dcd852728f71c9e00248323dafb698f5d2135b2a6a5dc5f9a002310",
+    "75abfa6a5433664492723e279f427ac4cc28b6674d25d4465d272d43fa8c1ebe",
+    "6bb6d992c9b3ac65adc70861d9127cd1af45a80000ff64d1f9b96d1ec4641d7d",
+    "690c16b2c9cf004e8644b9f3afb97df887f7e639731a972ba470f0d041ca8352",
+    "608e031fdbfc8a57b776a0344e2ec6c5c9338f94495450d0e7870297068dbe25",
+    "ee5a164800e348db71ae49116b0f9d9aa57fc31aba8b21bbd5e4302f77914998",
+    "0eba061c759420ac20d0182aab40bd5dea0d7cd8955dc6c034933d34f362b70c",
+    "5edabc2214825948f7a993de543b23a6d906b968c8344fb24c95f6bfcd398327",
+    "1d63795f9f0c0beaa7d7d8b4f7d2849dd2c37af66bbe38d94a86f73e24d18a65",
+    "2104904ee2bf981102f8ffa6a3ba21e05b4e277e07c79b0c47ec3c6be92a61ba",
+    "7fe880af6975f6876b18c781929dc77be862e1184cd5e3dde8f9472c85efeec4",
+    "83e6802ab2f7655e63fe9d0ddb90e2fc867aa0ad278d1beff227232aecff1122",
+    "9724f9fda99bbada018debb0f25bc2b6ffa534f3b510a2cdba57775366577b11",
+    "f920d68af27c85cbdd6670bdf39e294651528d92f90c1e2e1c6f6bd1333fd00e",
+    "855695752c62120fde213baa45929ebb3e3d044e741b512314651a58c10fc081",
+    "b5a1c5c3baa1dc09a5b2fa89d8f78ce55846d7cd34cf7568d4c3022daf82348d",
+    "327fbad0a931b6ddaba17dff124e431a068b22664be84ddc4bcd3be92675aa43",
+    "8c762ea5cf9bd86637f6e0f180c6f6ea610d55c52d5fc1a5f87dc3dd4b8e0030",
+    "1dbe05f99b930bc83ef3340ed319f1cb944e84122b2f732e759257cad1cca9e2",
+    "a284c1c9cfeda2472d5038acc07925a7cdb18edc688d639f35ed9c32be37ea5b",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd",
+    "478292639516b76b2159c23afea9ef49ff222f29e678e5191430e2525b0379cd"
+   ],
+   "deslocamentos_frame_10": [
+    {
+     "unidade": "c",
+     "dy_px": 14,
+     "alpha": 0.7966
+    },
+    {
+     "unidade": "o",
+     "dy_px": 22,
+     "alpha": 0.6882
+    },
+    {
+     "unidade": "r",
+     "dy_px": 32,
+     "alpha": 0.5469
+    },
+    {
+     "unidade": "a",
+     "dy_px": 44,
+     "alpha": 0.3682
+    },
+    {
+     "unidade": "ç",
+     "dy_px": 60,
+     "alpha": 0.1478
+    },
+    {
+     "unidade": "ã",
+     "dy_px": 70,
+     "alpha": 0.0
+    },
+    {
+     "unidade": "o",
+     "dy_px": 70,
+     "alpha": 0.0
+    }
+   ],
+   "deslocamentos_frame_final": [
+    {
+     "unidade": "c",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "o",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "r",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "a",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "ç",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "ã",
+     "dy_px": 0,
+     "alpha": 1.0
+    },
+    {
+     "unidade": "o",
+     "dy_px": 0,
+     "alpha": 1.0
+    }
+   ]
+  }
+ ],
+ "prova_sem_re_shaping": {
+  "shape_batch_calls_antes_animacao": 1,
+  "shape_batch_calls_depois_animacao": 1,
+  "re_shaping_na_animacao": false,
+  "bitmap_rasterizacoes_total_ate_aqui": 341,
+  "nota": "Cada texto foi shaped 1x no batch inicial; animacao so desloca (dy inteiro) e modula alfa dos bitmaps glyph-ID em cache, agrupados por cluster/silaba/palavra. Sem rotacao/escala nesta prova (translacao pura nao reamostra o bitmap)."
+ }
+}

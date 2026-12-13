@@ -1,0 +1,272 @@
+{
+ "meta": {
+  "wrapper": "/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py",
+  "helper_real": "/home/hatch/workspace/motor-validacao/experimento-2/scripts/hb_shape",
+  "helper_real_sha256": "3c6e5f4fec8df69a64b3b0c9e1bef8cb5724c0fa4f8206800c0db7fe207df723",
+  "helper_fonte_c_sha256": "81c00a76e9565dc627a981c1b7b06bb2741f90b3212ab0e4db97c1970f99461e",
+  "fonte": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+  "fonte_sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+  "fonte_bytes": 512672,
+  "fixtures": {
+   "/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_4096.ttf": {
+    "bytes": 4096,
+    "sha256": "914394f8187fe249d0b248acbce958c55dccb412b5b6cabe6302d11f18f94cef"
+   },
+   "/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_65536.ttf": {
+    "bytes": 65536,
+    "sha256": "02b43516627b31080ba35f503bc617073810acd8453cd385eb23d2845fa7c9c9"
+   },
+   "/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py": {
+    "bytes": 1322,
+    "sha256": "00afc55f8bcd00255f76d1bb2260595cf5a755136d2a0b12a8743fceeda114bb"
+   }
+  },
+  "total": 22,
+  "pass": 22,
+  "fail": 0
+ },
+ "testes": [
+  {
+   "teste": "01_entrada_valida",
+   "descricao": "entrada valida -> exit 0, JSON validado em stdout",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 0,
+   "exit_esperado": 0,
+   "stdout": "{\"id\":\"ok1\",\"font\":\"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\",\"size_px\":100,\"features\":\"-\",\"cluster_level\":0,\"direction\":\"ltr\",\"script\":\"Latn\",\"language\":\"pt\",\"scale\":6400,\"unit\":\"1/64px\",\"upem\":1000,\"has_fvar\":false,\"hb_version\":\"8.3.0\",\"ft_version\":\"2.13.2\",\"total_x_advance\":23583,\"glyphs\":[{\"visual_index\":0,\"glyph_id\":70,\"glyph_name\":\"c\",\"cluster_byte\":0,\"x_advance\":3072,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":0,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":2509,\"height\":-3558},\"outline_points\":27,\"outline_contours\":1},{\"visual_index\":1,\"glyph_id\":82,\"glyph_name\":\"o\",\"cluster_byte\":1,\"x_advance\":3872,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":3072,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":3174,\"height\":-3558},\"outline_points\":26,\"outline_contours\":2},{\"visual_index\":2,\"glyph_id\":85,\"glyph_name\":\"r\",\"cluster_byte\":2,\"x_advance\":2515,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":6944,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":544,\"y_bearing\":3494,\"width\":2003,\"height\":-3494},\"outline_points\":20,\"outline_contours\":1},{\"visual_index\":3,\"glyph_id\":68,\"glyph_name\":\"a\",\"cluster_byte\":3,\"x_advance\":3590,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":9459,\"abs_y\":0,\"unsafe_to_break\":true,\"extents\":{\"x_bearing\":294,\"y_bearing\":3488,\"width\":2778,\"height\":-3552},\"outline_points\":39,\"outline_contours\":2},{\"visual_index\":4,\"glyph_id\":169,\"glyph_name\":\"ccedilla\",\"cluster_byte\":4,\"x_advance\":3072,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":13049,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":2509,\"height\":-5030},\"outline_points\":48,\"outline_contours\":2},{\"visual_index\":5,\"glyph_id\":165,\"glyph_name\":\"atilde\",\"cluster_byte\":6,\"x_advance\":3590,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":16121,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":294,\"y_bearing\":4704,\"width\":2778,\"height\":-4768},\"outline_points\":61,\"outline_contours\":3},{\"visual_index\":6,\"glyph_id\":82,\"glyph_name\":\"o\",\"cluster_byte\":8,\"x_advance\":3872,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":19711,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":3174,\"height\":-3558},\"outline_points\":26,\"outline_contours\":2}]}\n",
+   "stderr": "",
+   "checagem": "1 linha JSON, 7 glifos, glyph_ids=[70, 82, 85, 68, 169, 165, 82], total_x_advance=23583",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "02_fonte_ausente",
+   "descricao": "fonte ausente -> exit nao-zero, erro associado",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\nmiss\t/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/fonte_inexistente.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 3,
+   "exit_esperado": 3,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"helper_reportou_erro\", \"detalhe\": \"helper devolveu error='FT_New_Face' (exit code dele e ignorado; erro nunca e sucesso)\", \"linha\": 1, \"id\": \"miss\", \"font\": \"/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/fonte_inexistente.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=helper_reportou_erro",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "03a_fonte_truncada_4096",
+   "descricao": "copia truncada 4096B -> FT falha -> rejeitada",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\ntrunc\t/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_4096.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 3,
+   "exit_esperado": 3,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"helper_reportou_erro\", \"detalhe\": \"helper devolveu error='FT_New_Face' (exit code dele e ignorado; erro nunca e sucesso)\", \"linha\": 1, \"id\": \"trunc\", \"font\": \"/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_4096.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=helper_reportou_erro",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "03b_fonte_truncada_65536_degradada",
+   "descricao": "copia truncada 65536B carrega degradada (helper exit 0, JSON completo) -> rejeitada por contorno vazio inesperado",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\ntrunc2\t/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_65536.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"contorno_vazio_inesperado\", \"detalhe\": \"glyphs[0] (glyph_id=70, fatia='c') sem contorno nem extents: fonte degradada/truncada provavel\", \"linha\": 1, \"id\": \"trunc2\", \"font\": \"/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_65536.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=contorno_vazio_inesperado",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "03c_fonte_truncada_com_pin_sha256",
+   "descricao": "mesma truncada com --font-sha256 da fonte integra -> hash divergente",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --font-sha256 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_65536.ttf=89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d  <<EOF\ntrunc3\t/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_65536.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 3,
+   "exit_esperado": 3,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"fonte_hash_divergente\", \"detalhe\": \"sha256 da fonte 02b43516627b31080ba35f503bc617073810acd8453cd385eb23d2845fa7c9c9 != pin 89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d (fonte truncada/corrompida/trocada)\", \"linha\": 1, \"id\": \"trunc3\", \"font\": \"/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/notosans_truncada_65536.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=fonte_hash_divergente",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "03d_pin_sha256_correto",
+   "descricao": "pin correto -> exit 0",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --font-sha256 /usr/share/fonts/truetype/noto/NotoSans-Regular.ttf=89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 0,
+   "exit_esperado": 0,
+   "stdout": "{\"id\":\"ok1\",\"font\":\"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\",\"size_px\":100,\"features\":\"-\",\"cluster_level\":0,\"direction\":\"ltr\",\"script\":\"Latn\",\"language\":\"pt\",\"scale\":6400,\"unit\":\"1/64px\",\"upem\":1000,\"has_fvar\":false,\"hb_version\":\"8.3.0\",\"ft_version\":\"2.13.2\",\"total_x_advance\":23583,\"glyphs\":[{\"visual_index\":0,\"glyph_id\":70,\"glyph_name\":\"c\",\"cluster_byte\":0,\"x_advance\":3072,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":0,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":2509,\"height\":-3558},\"outline_points\":27,\"outline_contours\":1},{\"visual_index\":1,\"glyph_id\":82,\"glyph_name\":\"o\",\"cluster_byte\":1,\"x_advance\":3872,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":3072,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":3174,\"height\":-3558},\"outline_points\":26,\"outline_contours\":2},{\"visual_index\":2,\"glyph_id\":85,\"glyph_name\":\"r\",\"cluster_byte\":2,\"x_advance\":2515,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":6944,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":544,\"y_bearing\":3494,\"width\":2003,\"height\":-3494},\"outline_points\":20,\"outline_contours\":1},{\"visual_index\":3,\"glyph_id\":68,\"glyph_name\":\"a\",\"cluster_byte\":3,\"x_advance\":3590,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":9459,\"abs_y\":0,\"unsafe_to_break\":true,\"extents\":{\"x_bearing\":294,\"y_bearing\":3488,\"width\":2778,\"height\":-3552},\"outline_points\":39,\"outline_contours\":2},{\"visual_index\":4,\"glyph_id\":169,\"glyph_name\":\"ccedilla\",\"cluster_byte\":4,\"x_advance\":3072,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":13049,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":2509,\"height\":-5030},\"outline_points\":48,\"outline_contours\":2},{\"visual_index\":5,\"glyph_id\":165,\"glyph_name\":\"atilde\",\"cluster_byte\":6,\"x_advance\":3590,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":16121,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":294,\"y_bearing\":4704,\"width\":2778,\"height\":-4768},\"outline_points\":61,\"outline_contours\":3},{\"visual_index\":6,\"glyph_id\":82,\"glyph_name\":\"o\",\"cluster_byte\":8,\"x_advance\":3872,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":19711,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":3174,\"height\":-3558},\"outline_points\":26,\"outline_contours\":2}]}\n",
+   "stderr": "",
+   "checagem": "1 linha JSON, 7 glifos, glyph_ids=[70, 82, 85, 68, 169, 165, 82], total_x_advance=23583",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "04_json_incompleto_simulado",
+   "descricao": "helper falso corta o JSON no meio",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"json_incompleto_ou_invalido\", \"detalhe\": \"JSON nao parseavel (Expecting value: line 1 column 1158 (char 1157)): '{\\\"id\\\":\\\"ok1\\\",\\\"font\\\":\\\"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\\\",\\\"size_px\\\":100,\\\"features\\\":\\\"-\\\",\\\"cluster_level\\\":0,\\\"direction\\\":\\\"ltr\\\",\\\"script\\\":\\\"Latn\\\",\\\"language\\\":\\\"pt\\\",\\\"scale\\\":6400,\\\"unit\\\":\\\"1/64px\\\",\\\"'\", \"linha\": 1, \"id\": \"ok1\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=json_incompleto_ou_invalido",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "05a_campo_ausente_simulado",
+   "descricao": "helper falso remove campo glyphs",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"campo_ausente\", \"detalhe\": \"campo 'glyphs' ausente no resultado\", \"linha\": 1, \"id\": \"ok1\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=campo_ausente",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "05b_campo_glifo_ausente_simulado",
+   "descricao": "helper falso remove glyphs[0].x_advance",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"campo_ausente\", \"detalhe\": \"glyphs[0].x_advance ausente\", \"linha\": 1, \"id\": \"ok1\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=campo_ausente",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "06a_glyph_zero_simulado",
+   "descricao": "helper falso zera glyphs[1].glyph_id",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"glyph_id_zero_inesperado\", \"detalhe\": \"glyphs[1] glyph_id=0 (.notdef) cluster_byte=1 fatia='o': caractere sem cobertura na fonte\", \"linha\": 1, \"id\": \"ok1\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=glyph_id_zero_inesperado",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "06b_glyph_zero_real_sem_cobertura",
+   "descricao": "texto real com U+E000 (sem cobertura na Noto Sans) -> .notdef rejeitado",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\ng0\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tAB\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"glyph_id_zero_inesperado\", \"detalhe\": \"glyphs[1] glyph_id=0 (.notdef) cluster_byte=1 fatia='\\\\ue000': caractere sem cobertura na fonte\", \"linha\": 1, \"id\": \"g0\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"AB\"}\n",
+   "checagem": "erro_tipo=glyph_id_zero_inesperado",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "07_lote_uma_ruim_entre_boas",
+   "descricao": "lote boa+ruim+boa -> exit nao-zero, nenhuma saida parcial",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\nboa1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nruim\t/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/fonte_inexistente.ttf\t100\t-\t0\tmanhã\nboa2\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\taçaí\nEOF",
+   "exit_code": 3,
+   "exit_esperado": 3,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"helper_reportou_erro\", \"detalhe\": \"helper devolveu error='FT_New_Face' (exit code dele e ignorado; erro nunca e sucesso)\", \"linha\": 2, \"id\": \"ruim\", \"font\": \"/home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/fonte_inexistente.ttf\", \"texto\": \"manhã\"}\n",
+   "checagem": "erro associado a linha 2/id=ruim; stdout vazio apesar de 2 linhas boas",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "08a_sem_saida_simulado",
+   "descricao": "helper exit 0 sem nenhuma linha",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"contagem_resultados_divergente\", \"detalhe\": \"esperado exatamente 1 resultado por entrada: 1 entrada(s), 0 linha(s) de saida; ids_saida=[]\", \"linha\": 1, \"id\": \"ok1\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=contagem_resultados_divergente",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "08b_saida_extra_simulada",
+   "descricao": "helper devolve 2 linhas p/ 1 entrada",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"contagem_resultados_divergente\", \"detalhe\": \"esperado exatamente 1 resultado por entrada: 1 entrada(s), 2 linha(s) de saida; ids_saida=['ok1', 'ok1']\", \"linha\": 1, \"id\": \"ok1\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=contagem_resultados_divergente",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "08c_id_trocado_simulado",
+   "descricao": "resultado com id de outra entrada",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 4,
+   "exit_esperado": 4,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"campo_divergente_da_entrada\", \"detalhe\": \"campo id='outro_id' != entrada 'ok1'\", \"linha\": 1, \"id\": \"ok1\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=campo_divergente_da_entrada",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "08d_stderr_com_exit0_simulado",
+   "descricao": "helper avisa em stderr e sai 0 (comportamento real p/ linha invalida)",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 3,
+   "exit_esperado": 3,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"helper_stderr_nao_vazio\", \"detalhe\": \"helper escreveu em stderr com exit 0: 'linha invalida nf=3'\"}\n",
+   "checagem": "erro_tipo=helper_stderr_nao_vazio",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "08e_helper_exit_nao_zero_simulado",
+   "descricao": "helper sai 7 mesmo com JSON valido -> rejeitado",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py --helper /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/fixtures/helper_falso.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 3,
+   "exit_esperado": 3,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"helper_exit_nao_zero\", \"detalhe\": \"helper exit=7 stderr=''\"}\n",
+   "checagem": "erro_tipo=helper_exit_nao_zero",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "08f_entrada_malformada",
+   "descricao": "TSV com campos faltando nao chega ao helper",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\nso\tdois\tcampos\nEOF",
+   "exit_code": 2,
+   "exit_esperado": 2,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"entrada_malformada\", \"detalhe\": \"linha 1: esperados 6 campos TSV, vieram 3: 'so\\\\tdois\\\\tcampos'\"}\n",
+   "checagem": "erro_tipo=entrada_malformada",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "08g_entrada_vazia",
+   "descricao": "stdin vazio nao e sucesso vacuo",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\nEOF",
+   "exit_code": 2,
+   "exit_esperado": 2,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"entrada_vazia\", \"detalhe\": \"nenhuma entrada: sucesso vacuo nao e permitido\"}\n",
+   "checagem": "erro_tipo=entrada_vazia",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "08h_id_duplicado",
+   "descricao": "ids repetidos no lote sao rejeitados",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nok1\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\tcoração\nEOF",
+   "exit_code": 2,
+   "exit_esperado": 2,
+   "stdout": "",
+   "stderr": "{\"ok\": false, \"erro_tipo\": \"id_duplicado\", \"detalhe\": \"linha 2: id 'ok1' repetido; associacao resultado<->entrada ficaria ambigua\", \"linha\": 2, \"id\": \"ok1\", \"font\": \"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\", \"texto\": \"coração\"}\n",
+   "checagem": "erro_tipo=id_duplicado",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "09a_texto_com_espaco_valido",
+   "descricao": "'a b': glifo space sem contorno e legitimo, nao pode ser rejeitado",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\nsp\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\t-\t0\ta b\nEOF",
+   "exit_code": 0,
+   "exit_esperado": 0,
+   "stdout": "{\"id\":\"sp\",\"font\":\"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\",\"size_px\":100,\"features\":\"-\",\"cluster_level\":0,\"direction\":\"ltr\",\"script\":\"Latn\",\"language\":\"pt\",\"scale\":6400,\"unit\":\"1/64px\",\"upem\":1000,\"has_fvar\":false,\"hb_version\":\"8.3.0\",\"ft_version\":\"2.13.2\",\"total_x_advance\":9190,\"glyphs\":[{\"visual_index\":0,\"glyph_id\":68,\"glyph_name\":\"a\",\"cluster_byte\":0,\"x_advance\":3590,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":0,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":294,\"y_bearing\":3488,\"width\":2778,\"height\":-3552},\"outline_points\":39,\"outline_contours\":2},{\"visual_index\":1,\"glyph_id\":3,\"glyph_name\":\"space\",\"cluster_byte\":1,\"x_advance\":1664,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":3590,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":0,\"y_bearing\":0,\"width\":0,\"height\":0},\"outline_points\":0,\"outline_contours\":0},{\"visual_index\":2,\"glyph_id\":69,\"glyph_name\":\"b\",\"cluster_byte\":2,\"x_advance\":3936,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":5254,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":544,\"y_bearing\":4864,\"width\":3040,\"height\":-4928},\"outline_points\":34,\"outline_contours\":2}]}\n",
+   "stderr": "",
+   "checagem": "glyph_ids=[68, 3, 69]",
+   "resultado": "PASS"
+  },
+  {
+   "teste": "09b_features_e_cluster_level_2",
+   "descricao": "features liga=1,kern=1 e cluster_level=2 ecoados e validados",
+   "comando": "/usr/bin/python3 /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/contrato-erro/hb_shape_seguro.py  <<EOF\nft\t/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\t100\tliga=1,kern=1\t2\tfi coração\nEOF",
+   "exit_code": 0,
+   "exit_esperado": 0,
+   "stdout": "{\"id\":\"ft\",\"font\":\"/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf\",\"size_px\":100,\"features\":\"liga=1,kern=1\",\"cluster_level\":2,\"direction\":\"ltr\",\"script\":\"Latn\",\"language\":\"pt\",\"scale\":6400,\"unit\":\"1/64px\",\"upem\":1000,\"has_fvar\":false,\"hb_version\":\"8.3.0\",\"ft_version\":\"2.13.2\",\"total_x_advance\":29100,\"glyphs\":[{\"visual_index\":0,\"glyph_id\":1967,\"glyph_name\":\"fi\",\"cluster_byte\":0,\"x_advance\":3853,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":0,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":96,\"y_bearing\":4896,\"width\":3264,\"height\":-4896},\"outline_points\":40,\"outline_contours\":3},{\"visual_index\":1,\"glyph_id\":3,\"glyph_name\":\"space\",\"cluster_byte\":2,\"x_advance\":1664,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":3853,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":0,\"y_bearing\":0,\"width\":0,\"height\":0},\"outline_points\":0,\"outline_contours\":0},{\"visual_index\":2,\"glyph_id\":70,\"glyph_name\":\"c\",\"cluster_byte\":3,\"x_advance\":3072,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":5517,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":2509,\"height\":-3558},\"outline_points\":27,\"outline_contours\":1},{\"visual_index\":3,\"glyph_id\":82,\"glyph_name\":\"o\",\"cluster_byte\":4,\"x_advance\":3872,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":8589,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":3174,\"height\":-3558},\"outline_points\":26,\"outline_contours\":2},{\"visual_index\":4,\"glyph_id\":85,\"glyph_name\":\"r\",\"cluster_byte\":5,\"x_advance\":2515,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":12461,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":544,\"y_bearing\":3494,\"width\":2003,\"height\":-3494},\"outline_points\":20,\"outline_contours\":1},{\"visual_index\":5,\"glyph_id\":68,\"glyph_name\":\"a\",\"cluster_byte\":6,\"x_advance\":3590,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":14976,\"abs_y\":0,\"unsafe_to_break\":true,\"extents\":{\"x_bearing\":294,\"y_bearing\":3488,\"width\":2778,\"height\":-3552},\"outline_points\":39,\"outline_contours\":2},{\"visual_index\":6,\"glyph_id\":169,\"glyph_name\":\"ccedilla\",\"cluster_byte\":7,\"x_advance\":3072,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":18566,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":2509,\"height\":-5030},\"outline_points\":48,\"outline_contours\":2},{\"visual_index\":7,\"glyph_id\":165,\"glyph_name\":\"atilde\",\"cluster_byte\":9,\"x_advance\":3590,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":21638,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":294,\"y_bearing\":4704,\"width\":2778,\"height\":-4768},\"outline_points\":61,\"outline_contours\":3},{\"visual_index\":8,\"glyph_id\":82,\"glyph_name\":\"o\",\"cluster_byte\":11,\"x_advance\":3872,\"y_advance\":0,\"x_offset\":0,\"y_offset\":0,\"abs_x\":25228,\"abs_y\":0,\"unsafe_to_break\":false,\"extents\":{\"x_bearing\":352,\"y_bearing\":3494,\"width\":3174,\"height\":-3558},\"outline_points\":26,\"outline_contours\":2}]}\n",
+   "stderr": "",
+   "checagem": "glyph_ids=[1967, 3, 70, 82, 85, 68, 169, 165, 82]",
+   "resultado": "PASS"
+  }
+ ]
+}

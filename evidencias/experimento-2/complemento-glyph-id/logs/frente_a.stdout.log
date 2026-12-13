@@ -1,0 +1,89 @@
+caso nove_c00 'coração' Noto Sans Regular 100 glifos 7 clusters 7 total_px 368.484375 ['c', 'o', 'r', 'a', 'ccedilla', 'atilde', 'o']
+caso nove_c00_nfd 'coração' Noto Sans Regular 100 glifos 7 clusters 7 total_px 368.484375 ['c', 'o', 'r', 'a', 'ccedilla', 'atilde', 'o']
+caso nove_c01 'manhã' Noto Sans Regular 100 glifos 5 clusters 5 total_px 329.28125 ['m', 'a', 'n', 'h', 'atilde']
+caso nove_c02 'açaí' Noto Sans Regular 100 glifos 4 clusters 4 total_px 185.984375 ['a', 'ccedilla', 'a', 'iacute']
+caso nove_c09 'saudade' Noto Sans Regular 100 glifos 7 clusters 7 total_px 401.296875 ['s', 'a', 'u', 'd', 'a', 'd', 'e']
+caso nove_c31 'filho' Noto Sans Regular 100 glifos 4 clusters 4 total_px 208.296875 ['fi', 'l', 'h', 'o']
+caso nove_c33 'ofício' Noto Sans Regular 100 glifos 6 clusters 6 total_px 255.0 ['o', 'f', 'iacute', 'c', 'i', 'o']
+caso nove_c25 'AVENIDA' Noto Sans Regular 100 glifos 7 clusters 7 total_px 420.3125 ['A', 'V', 'E', 'N', 'I', 'D', 'A']
+caso nove_c15 'meu coração não aguenta' Noto Sans Regular 100 glifos 23 clusters 23 total_px 1226.359375 ['m', 'e', 'u', 'space', 'c', 'o', 'r', 'a', 'ccedilla', 'atilde', 'o', 'space', 'n', 'atilde', 'o', 'space', 'a', 'g', 'u', 'e', 'n', 't', 'a']
+caso liga_ffi 'ffi' Noto Sans Regular 100 glifos 1 clusters 1 total_px 94.59375 ['f_f_i']
+caso liga_fl 'fl' Noto Sans Regular 100 glifos 1 clusters 1 total_px 60.203125 ['fl']
+caso liga_aflicao 'aflição' Noto Sans Regular 100 glifos 6 clusters 6 total_px 306.6875 ['a', 'fl', 'i', 'ccedilla', 'atilde', 'o']
+caso liga_flor 'flor' Noto Sans Regular 100 glifos 3 clusters 3 total_px 162.0 ['fl', 'o', 'r']
+caso nfd_manha 'manhã' Noto Sans Regular 100 glifos 5 clusters 5 total_px 329.28125 ['m', 'a', 'n', 'h', 'atilde']
+caso nfd_acai 'açaí' Noto Sans Regular 100 glifos 4 clusters 4 total_px 185.984375 ['a', 'ccedilla', 'a', 'iacute']
+caso cobertura_nfc 'ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ' Noto Sans Regular 100 glifos 15 clusters 15 total_px 864.390625 ['Aacute', 'Eacute', 'Icircumflex', 'Otilde', 'Udieresis', 'space', 'Ccedilla', 'Atilde', 'Otilde', 'space', 'Agrave', 'Egrave', 'Igrave', 'Ograve', 'Ugrave']
+caso cobertura_nfd 'ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ' Noto Sans Regular 100 glifos 15 clusters 15 total_px 864.390625 ['Aacute', 'Eacute', 'Icircumflex', 'Otilde', 'Udieresis', 'space', 'Ccedilla', 'Atilde', 'Otilde', 'space', 'Agrave', 'Egrave', 'Igrave', 'Ograve', 'Ugrave']
+caso marca_dupla 'á̃' Noto Sans Regular 100 glifos 2 clusters 1 total_px 56.09375 ['aacute', 'tildecomb']
+caso marca_pos_ligadura 'fí' Noto Sans Regular 100 glifos 2 clusters 2 total_px 60.203125 ['f', 'iacute']
+caso marca_maiuscula 'Ã' Noto Sans Regular 100 glifos 1 clusters 1 total_px 63.90625 ['Atilde']
+caso marca_linguica 'lingüiça' Noto Sans Regular 100 glifos 8 clusters 8 total_px 366.578125 ['l', 'i', 'n', 'g', 'udieresis', 'i', 'ccedilla', 'a']
+caso kern_AV 'AV' Noto Sans Regular 100 glifos 2 clusters 2 total_px 119.90625 ['A', 'V']
+caso kern_To 'To' Noto Sans Regular 100 glifos 2 clusters 2 total_px 109.09375 ['T', 'o']
+caso kern_Va 'Va' Noto Sans Regular 100 glifos 2 clusters 2 total_px 114.09375 ['V', 'a']
+caso kern_Yo 'Yo' Noto Sans Regular 100 glifos 2 clusters 2 total_px 112.09375 ['Y', 'o']
+caso kern_rponto 'r.' Noto Sans Regular 100 glifos 2 clusters 2 total_px 52.09375 ['r', 'period']
+caso kern_To_circ 'Tô' Noto Sans Regular 100 glifos 2 clusters 2 total_px 109.09375 ['T', 'ocircumflex']
+caso kern_Tom 'Tom' Noto Sans Regular 100 glifos 3 clusters 3 total_px 202.59375 ['T', 'o', 'm']
+caso kern_Valsa 'Valsa' Noto Sans Regular 100 glifos 5 clusters 5 total_px 243.890625 ['V', 'a', 'l', 's', 'a']
+caso frase_longa 'meu coração não aguenta a manhã de açúcar e café você também vai voltar' Noto Sans Regular 100 glifos 71 clusters 71 total_px 3568.296875 ['m', 'e', 'u', 'space', 'c', 'o', 'r', 'a', 'ccedilla', 'atilde', 'o', 'space', 'n', 'atilde', 'o', 'space', 'a', 'g', 'u', 'e', 'n', 't', 'a', 'space', 'a', 'space', 'm', 'a', 'n', 'h', 'atilde', 'space', 'd', 'e', 'space', 'a', 'ccedilla', 'uacute', 'c', 'a', 'r', 'space', 'e', 'space', 'c', 'a', 'f', 'eacute', 'space', 'v', 'o', 'c', 'ecircumflex', 'space', 't', 'a', 'm', 'b', 'eacute', 'm', 'space', 'v', 'a', 'i', 'space', 'v', 'o', 'l', 't', 'a', 'r']
+caso frase_manha 'a manhã de açúcar e café' Noto Sans Regular 100 glifos 24 clusters 24 total_px 1195.875 ['a', 'space', 'm', 'a', 'n', 'h', 'atilde', 'space', 'd', 'e', 'space', 'a', 'ccedilla', 'uacute', 'c', 'a', 'r', 'space', 'e', 'space', 'c', 'a', 'f', 'eacute']
+caso frase_voltar 'você também vai voltar' Noto Sans Regular 100 glifos 22 clusters 22 total_px 1094.0625 ['v', 'o', 'c', 'ecircumflex', 'space', 't', 'a', 'm', 'b', 'eacute', 'm', 'space', 'v', 'a', 'i', 'space', 'v', 'o', 'l', 't', 'a', 'r']
+caso caveat_coracao 'coração' Caveat Regular (wght default 400) 140 glifos 7 clusters 7 total_px 365.984375 ['c', 'o', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o']
+caso caveat_coracao_aflicao 'coração aflição' Caveat Regular (wght default 400) 140 glifos 14 clusters 14 total_px 706.90625 ['c', 'o', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o', 'space', 'a.ss01', 'f_l', 'i.ss02', 'ccedilla', 'atilde', 'o']
+caso caveat_ligaduras 'aflição fi ffi fl' Caveat Regular (wght default 400) 140 glifos 12 clusters 12 total_px 633.953125 ['a', 'f_l', 'i.ss01', 'ccedilla', 'atilde', 'o', 'space', 'f_i', 'space', 'f_f_i', 'space', 'f_l']
+caso caveat_coracao_nfd 'coração' Caveat Regular (wght default 400) 140 glifos 7 clusters 7 total_px 365.984375 ['c', 'o', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o']
+nove_c00 agrupado diff 0 tile diff 0 C diff 0 RAQM diff 2456 maxRAQM 186 inteiro diff 1690 RAQMvsInteiro 2216 hintInteiroVsRAQM 0
+nove_c00_nfd agrupado diff 0 tile diff 0 C diff 0 RAQM diff 2456 maxRAQM 186 inteiro diff 1690 RAQMvsInteiro 2216 hintInteiroVsRAQM 0
+nove_c01 agrupado diff 0 tile diff 0 C diff 0 RAQM diff 1961 maxRAQM 255 inteiro diff 1600 RAQMvsInteiro 1374 hintInteiroVsRAQM 0
+nove_c02 agrupado diff 0 tile diff 0 C diff 0 RAQM diff 1292 maxRAQM 183 inteiro diff 854 RAQMvsInteiro 1084 hintInteiroVsRAQM 0
+nove_c09 agrupado diff 0 tile diff 0 C diff 0 RAQM diff 2477 maxRAQM 255 inteiro diff 1889 RAQMvsInteiro 2050 hintInteiroVsRAQM 0
+nove_c31 agrupado diff 0 tile diff 0 C diff 0 RAQM diff 907 maxRAQM 255 inteiro diff 517 RAQMvsInteiro 726 hintInteiroVsRAQM 0
+nove_c33 agrupado diff 0 tile diff 0 C diff 0 RAQM diff 1677 maxRAQM 195 inteiro diff 1234 RAQMvsInteiro 1258 hintInteiroVsRAQM 0
+nove_c25 agrupado diff 0 tile diff 0 C diff 0 RAQM diff 3137 maxRAQM 211 inteiro diff 2368 RAQMvsInteiro 1993 hintInteiroVsRAQM 0
+nove_c15 agrupado diff 0 tile diff 0 C diff 0 RAQM diff 7485 maxRAQM 202 inteiro diff 6620 RAQMvsInteiro 5762 hintInteiroVsRAQM 0
+liga_ffi agrupado diff 0 tile diff 0 C diff 0 RAQM diff 363 maxRAQM 128 inteiro diff 0 RAQMvsInteiro 363 hintInteiroVsRAQM 0
+liga_fl agrupado diff 0 tile diff 0 C diff 0 RAQM diff 162 maxRAQM 255 inteiro diff 0 RAQMvsInteiro 162 hintInteiroVsRAQM 0
+liga_aflicao agrupado diff 0 tile diff 0 C diff 0 RAQM diff 2220 maxRAQM 255 inteiro diff 1684 RAQMvsInteiro 1715 hintInteiroVsRAQM 0
+liga_flor agrupado diff 0 tile diff 0 C diff 0 RAQM diff 732 maxRAQM 255 inteiro diff 551 RAQMvsInteiro 619 hintInteiroVsRAQM 0
+nfd_manha agrupado diff 0 tile diff 0 C diff 0 RAQM diff 1961 maxRAQM 255 inteiro diff 1600 RAQMvsInteiro 1374 hintInteiroVsRAQM 0
+nfd_acai agrupado diff 0 tile diff 0 C diff 0 RAQM diff 1292 maxRAQM 183 inteiro diff 854 RAQMvsInteiro 1084 hintInteiroVsRAQM 0
+cobertura_nfc agrupado diff 0 tile diff 0 C diff 0 RAQM diff 6858 maxRAQM 255 inteiro diff 5402 RAQMvsInteiro 5299 hintInteiroVsRAQM 0
+cobertura_nfd agrupado diff 0 tile diff 0 C diff 0 RAQM diff 6858 maxRAQM 255 inteiro diff 5402 RAQMvsInteiro 5299 hintInteiroVsRAQM 0
+marca_dupla agrupado diff 0 tile diff 0 C diff 0 RAQM diff 542 maxRAQM 172 inteiro diff 108 RAQMvsInteiro 545 hintInteiroVsRAQM 0
+marca_pos_ligadura agrupado diff 0 tile diff 0 C diff 0 RAQM diff 353 maxRAQM 164 inteiro diff 174 RAQMvsInteiro 236 hintInteiroVsRAQM 0
+marca_maiuscula agrupado diff 0 tile diff 0 C diff 0 RAQM diff 525 maxRAQM 205 inteiro diff 0 RAQMvsInteiro 525 hintInteiroVsRAQM 0
+marca_linguica agrupado diff 0 tile diff 0 C diff 0 RAQM diff 2604 maxRAQM 255 inteiro diff 2429 RAQMvsInteiro 1605 hintInteiroVsRAQM 0
+kern_AV agrupado diff 0 tile diff 0 C diff 0 RAQM diff 747 maxRAQM 151 inteiro diff 357 RAQMvsInteiro 749 hintInteiroVsRAQM 0
+kern_To agrupado diff 0 tile diff 0 C diff 0 RAQM diff 556 maxRAQM 167 inteiro diff 401 RAQMvsInteiro 494 hintInteiroVsRAQM 0
+kern_Va agrupado diff 0 tile diff 0 C diff 0 RAQM diff 703 maxRAQM 151 inteiro diff 0 RAQMvsInteiro 703 hintInteiroVsRAQM 0
+kern_Yo agrupado diff 0 tile diff 0 C diff 0 RAQM diff 693 maxRAQM 164 inteiro diff 401 RAQMvsInteiro 631 hintInteiroVsRAQM 0
+kern_rponto agrupado diff 0 tile diff 0 C diff 0 RAQM diff 173 maxRAQM 235 inteiro diff 53 RAQMvsInteiro 172 hintInteiroVsRAQM 0
+kern_To_circ agrupado diff 0 tile diff 0 C diff 0 RAQM diff 689 maxRAQM 167 inteiro diff 517 RAQMvsInteiro 621 hintInteiroVsRAQM 0
+kern_Tom agrupado diff 0 tile diff 0 C diff 0 RAQM diff 1031 maxRAQM 167 inteiro diff 844 RAQMvsInteiro 759 hintInteiroVsRAQM 0
+kern_Valsa agrupado diff 0 tile diff 0 C diff 0 RAQM diff 1576 maxRAQM 255 inteiro diff 822 RAQMvsInteiro 1343 hintInteiroVsRAQM 0
+frase_longa agrupado diff 0 tile diff 0 C diff 0 RAQM diff 21501 maxRAQM 255 inteiro diff 19348 RAQMvsInteiro 16205 hintInteiroVsRAQM 0
+frase_manha agrupado diff 0 tile diff 0 C diff 0 RAQM diff 7355 maxRAQM 255 inteiro diff 6316 RAQMvsInteiro 5463 hintInteiroVsRAQM 0
+frase_voltar agrupado diff 0 tile diff 0 C diff 0 RAQM diff 6768 maxRAQM 255 inteiro diff 5985 RAQMvsInteiro 4980 hintInteiroVsRAQM 0
+caveat_coracao agrupado diff 0 tile diff 0 C diff 0 RAQM diff 2344 maxRAQM 121 inteiro diff 2344 RAQMvsInteiro 0 hintInteiroVsRAQM 0
+caveat_coracao_aflicao agrupado diff 0 tile diff 0 C diff 0 RAQM diff 4287 maxRAQM 124 inteiro diff 4287 RAQMvsInteiro 0 hintInteiroVsRAQM 0
+caveat_ligaduras agrupado diff 0 tile diff 0 C diff 0 RAQM diff 4399 maxRAQM 124 inteiro diff 4399 RAQMvsInteiro 0 hintInteiroVsRAQM 0
+caveat_coracao_nfd agrupado diff 0 tile diff 0 C diff 0 RAQM diff 2344 maxRAQM 121 inteiro diff 2344 RAQMvsInteiro 0 hintInteiroVsRAQM 0
+caveat vs E11 hb_var subpixel {'pixels_diferentes_gt0': 2344, 'pixels_diferentes_gt10': 1877, 'max_abs_diff': 121, 'mean_abs_diff': 0.355319} inteiro {'pixels_diferentes_gt0': 0, 'pixels_diferentes_gt10': 0, 'max_abs_diff': 0, 'mean_abs_diff': 0.0}
+probe nove_c00 {'nohint_subpixel': 2456, 'nohint_inteiro': 2216, 'hint_subpixel': 1656, 'hint_inteiro': 0}
+probe nove_c25 {'nohint_subpixel': 3137, 'nohint_inteiro': 1993, 'hint_subpixel': 2361, 'hint_inteiro': 0}
+probe nove_c31 {'nohint_subpixel': 907, 'nohint_inteiro': 726, 'hint_subpixel': 519, 'hint_inteiro': 0}
+probe marca_dupla {'nohint_subpixel': 542, 'nohint_inteiro': 545, 'hint_subpixel': 105, 'hint_inteiro': 0}
+probe caveat_coracao {'nohint_subpixel': 2344, 'nohint_inteiro': 0, 'hint_subpixel': 2344, 'hint_inteiro': 0}
+anim frase_cluster unidades 23 mp4 2ee4fa46be6b repouso=controle True
+anim frase_silaba unidades 8 mp4 c9d664fa5aba repouso=controle True
+anim frase_palavra unidades 4 mp4 ab60cd223452 repouso=controle True
+anim caveat_cluster unidades 7 mp4 176d3871b6eb repouso=controle True
+E8 universo 76 itens (esperado 76)
+E8 codepoint 56 -> 56 / 76 grapheme 36 -> 36 / 76
+E8 novos codepoint []
+E8 novos grapheme []
+prancha /home/hatch/workspace/motor-validacao/experimento-2/complemento-glyph-id/frames/prancha_repouso_glyphid.png 4380a4b63de4
+manifest arquivos 245 contadores {'shape_batch_calls': 4, 'shape_rows': 1611, 'bitmaps_batch_calls': 118, 'bitmap_rasterizacoes': 502, 'render_batch_calls': 1}
+{"casos": 36, "agrupado_exato": true, "tile_exato": 36, "e8": {"codepoint": [56, 56], "grapheme": [36, 36]}, "anim_repouso": [true, true, true, true], "contadores": {"shape_batch_calls": 4, "shape_rows": 1611, "bitmaps_batch_calls": 118, "bitmap_rasterizacoes": 502, "render_batch_calls": 1}}
