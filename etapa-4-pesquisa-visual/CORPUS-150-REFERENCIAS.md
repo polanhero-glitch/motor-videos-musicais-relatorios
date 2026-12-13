@@ -1,6 +1,6 @@
-# Corpus de 150 referências — Muse (Etapa 4)
+# Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lotes 1 (M001–M010) e 2 (M011–M020) aprovados com ressalvas; Lote 3 (M021–M030) completo, aguardando auditoria; Lote 4 não iniciado.**
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M030 aprovadas com ressalvas; próximo lote M031–M050.** Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -156,3 +156,53 @@ Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lotes 1 (M001–M01
 | M150 | — | — | PENDENTE | — |
 
 M001 é o piloto aprovado reaproveitado sem refazer (relatórios originais em `piloto-M001/` inalterados). M002–M010 analisadas em 2026-12-13 pelo protocolo frame a frame (passagem integral muted em display virtual, inventário medido de todos os frames, contato 1 fps + densas, Style/Technique/Princípio por referência).
+| M151 | — | — | PENDENTE | — |
+| M152 | — | — | PENDENTE | — |
+| M153 | — | — | PENDENTE | — |
+| M154 | — | — | PENDENTE | — |
+| M155 | — | — | PENDENTE | — |
+| M156 | — | — | PENDENTE | — |
+| M157 | — | — | PENDENTE | — |
+| M158 | — | — | PENDENTE | — |
+| M159 | — | — | PENDENTE | — |
+| M160 | — | — | PENDENTE | — |
+| M161 | — | — | PENDENTE | — |
+| M162 | — | — | PENDENTE | — |
+| M163 | — | — | PENDENTE | — |
+| M164 | — | — | PENDENTE | — |
+| M165 | — | — | PENDENTE | — |
+| M166 | — | — | PENDENTE | — |
+| M167 | — | — | PENDENTE | — |
+| M168 | — | — | PENDENTE | — |
+| M169 | — | — | PENDENTE | — |
+| M170 | — | — | PENDENTE | — |
+| M171 | — | — | PENDENTE | — |
+| M172 | — | — | PENDENTE | — |
+| M173 | — | — | PENDENTE | — |
+| M174 | — | — | PENDENTE | — |
+| M175 | — | — | PENDENTE | — |
+| M176 | — | — | PENDENTE | — |
+| M177 | — | — | PENDENTE | — |
+| M178 | — | — | PENDENTE | — |
+| M179 | — | — | PENDENTE | — |
+| M180 | — | — | PENDENTE | — |
+| M181 | — | — | PENDENTE | — |
+| M182 | — | — | PENDENTE | — |
+| M183 | — | — | PENDENTE | — |
+| M184 | — | — | PENDENTE | — |
+| M185 | — | — | PENDENTE | — |
+| M186 | — | — | PENDENTE | — |
+| M187 | — | — | PENDENTE | — |
+| M188 | — | — | PENDENTE | — |
+| M189 | — | — | PENDENTE | — |
+| M190 | — | — | PENDENTE | — |
+| M191 | — | — | PENDENTE | — |
+| M192 | — | — | PENDENTE | — |
+| M193 | — | — | PENDENTE | — |
+| M194 | — | — | PENDENTE | — |
+| M195 | — | — | PENDENTE | — |
+| M196 | — | — | PENDENTE | — |
+| M197 | — | — | PENDENTE | — |
+| M198 | — | — | PENDENTE | — |
+| M199 | — | — | PENDENTE | — |
+| M200 | — | — | PENDENTE | — |
