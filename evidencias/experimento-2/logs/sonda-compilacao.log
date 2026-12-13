@@ -1,0 +1,43 @@
+$ gcc scripts/sonda-compilacao.c -o scripts/sonda $(pkg-config --cflags --libs harfbuzz freetype2 pango cairo)
+[compilou e linkou]
+$ ./scripts/sonda /usr/share/fonts/truetype/noto/NotoSans-Regular.ttf "coração fi AV Tô"
+harfbuzz 8.3.0
+freetype 2.13.2
+pango 1.52.1
+cairo 1.18.0
+face Noto Sans Regular glyphs=3317 var=0
+shape 'coração fi AV Tô' -> 15 glyphs
+ gid=70 cluster=0 adv=48.00 off=(0.00,0.00)
+ gid=82 cluster=1 adv=60.50 off=(0.00,0.00)
+ gid=85 cluster=2 adv=39.30 off=(0.00,0.00)
+ gid=68 cluster=3 adv=56.09 off=(0.00,0.00)
+ gid=169 cluster=4 adv=48.00 off=(0.00,0.00)
+ gid=165 cluster=6 adv=56.09 off=(0.00,0.00)
+ gid=82 cluster=8 adv=60.50 off=(0.00,0.00)
+ gid=3 cluster=9 adv=26.00 off=(0.00,0.00)
+ gid=1967 cluster=10 adv=60.20 off=(0.00,0.00)
+ gid=3 cluster=12 adv=26.00 off=(0.00,0.00)
+ gid=36 cluster=13 adv=59.91 off=(0.00,0.00)
+ gid=57 cluster=14 adv=60.00 off=(0.00,0.00)
+ gid=3 cluster=15 adv=26.00 off=(0.00,0.00)
+ gid=55 cluster=16 adv=48.59 off=(0.00,0.00)
+ gid=182 cluster=17 adv=60.50 off=(0.00,0.00)
+$ ./scripts/sonda Montserrat[wght].ttf "coração"
+harfbuzz 8.3.0
+freetype 2.13.2
+pango 1.52.1
+cairo 1.18.0
+face Montserrat Thin glyphs=2747 var=1
+axis Weight min=100 def=100 max=900
+shape 'coração' -> 7 glyphs
+ gid=634 cluster=0 adv=53.50 off=(0.00,0.00)
+ gid=807 cluster=1 adv=61.00 off=(0.00,0.00)
+ gid=857 cluster=2 adv=34.80 off=(0.00,0.00)
+ gid=588 cluster=3 adv=57.41 off=(0.00,0.00)
+ gid=638 cluster=4 adv=54.50 off=(0.00,0.00)
+ gid=620 cluster=6 adv=57.41 off=(0.00,0.00)
+ gid=807 cluster=8 adv=61.00 off=(0.00,0.00)
+$ python3 Pillow RAQM layout_engine
+raqm True 0.10.1
+getlength coracao 368.484375
+getlength fi 60.203125 f+i 60.203125

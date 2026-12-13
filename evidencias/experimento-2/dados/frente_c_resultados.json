@@ -1,0 +1,1194 @@
+{
+ "metodo": "unidades sobre posicoes shaped HarfBuzz 100px; mascara FreeType/Pillow RAQM por substring de cluster/silaba na posicao absoluta; composicao uniao(max); desvio afim em torno de pivot explicito; identidade sem reamostragem",
+ "fonte": "Noto Sans Regular 100px (pranchas) / escalada declarada nas sequencias e cenas",
+ "repouso": [
+  {
+   "id": "c00",
+   "texto": "coração",
+   "codepoints": [
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+00E7",
+    "U+00E3",
+    "U+006F"
+   ],
+   "modo_unidade": "silaba",
+   "unidades": [
+    {
+     "texto": "co",
+     "abs_x_px": 0.0,
+     "advance_px": 108.5,
+     "glifos": [
+      "c",
+      "o"
+     ],
+     "pivot_px": [
+      94.25,
+      136.34
+     ]
+    },
+    {
+     "texto": "ra",
+     "abs_x_px": 108.5,
+     "advance_px": 95.391,
+     "glifos": [
+      "r",
+      "a"
+     ],
+     "pivot_px": [
+      196.2,
+      136.34
+     ]
+    },
+    {
+     "texto": "ção",
+     "abs_x_px": 203.890625,
+     "advance_px": 164.594,
+     "glifos": [
+      "ccedilla",
+      "atilde",
+      "o"
+     ],
+     "pivot_px": [
+      326.19,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+    "hash_alfa_controle": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 13121,
+    "meio": 2190
+   },
+   "stagger_cluster_extra": {
+    "unidades_cluster": 7,
+    "diff_meio_vs_controle_px": 11648
+   }
+  },
+  {
+   "id": "c00_nfd",
+   "texto": "coração",
+   "codepoints": [
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+0063",
+    "U+0327",
+    "U+0061",
+    "U+0303",
+    "U+006F"
+   ],
+   "modo_unidade": "cluster",
+   "unidades": [
+    {
+     "texto": "c",
+     "abs_x_px": 0.0,
+     "advance_px": 48.0,
+     "glifos": [
+      "c"
+     ],
+     "pivot_px": [
+      64.0,
+      136.34
+     ]
+    },
+    {
+     "texto": "o",
+     "abs_x_px": 48.0,
+     "advance_px": 60.5,
+     "glifos": [
+      "o"
+     ],
+     "pivot_px": [
+      118.25,
+      136.34
+     ]
+    },
+    {
+     "texto": "r",
+     "abs_x_px": 108.5,
+     "advance_px": 39.297,
+     "glifos": [
+      "r"
+     ],
+     "pivot_px": [
+      168.15,
+      136.34
+     ]
+    },
+    {
+     "texto": "a",
+     "abs_x_px": 147.796875,
+     "advance_px": 56.094,
+     "glifos": [
+      "a"
+     ],
+     "pivot_px": [
+      215.84,
+      136.34
+     ]
+    },
+    {
+     "texto": "ç",
+     "abs_x_px": 203.890625,
+     "advance_px": 48.0,
+     "glifos": [
+      "ccedilla"
+     ],
+     "pivot_px": [
+      267.89,
+      136.34
+     ]
+    },
+    {
+     "texto": "ã",
+     "abs_x_px": 251.890625,
+     "advance_px": 56.094,
+     "glifos": [
+      "atilde"
+     ],
+     "pivot_px": [
+      319.94,
+      136.34
+     ]
+    },
+    {
+     "texto": "o",
+     "abs_x_px": 307.984375,
+     "advance_px": 60.5,
+     "glifos": [
+      "o"
+     ],
+     "pivot_px": [
+      378.23,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+    "hash_alfa_controle": "83ad125bb4be02a7a05b23c165d52753f94ad4325093d1acffefc6693ca1d4af",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 12158,
+    "meio": 7684
+   },
+   "stagger_cluster_extra": null
+  },
+  {
+   "id": "c01",
+   "texto": "manhã",
+   "codepoints": [
+    "U+006D",
+    "U+0061",
+    "U+006E",
+    "U+0068",
+    "U+00E3"
+   ],
+   "modo_unidade": "silaba",
+   "unidades": [
+    {
+     "texto": "ma",
+     "abs_x_px": 0.0,
+     "advance_px": 149.594,
+     "glifos": [
+      "m",
+      "a"
+     ],
+     "pivot_px": [
+      114.8,
+      136.34
+     ]
+    },
+    {
+     "texto": "nhã",
+     "abs_x_px": 149.59375,
+     "advance_px": 179.688,
+     "glifos": [
+      "n",
+      "h",
+      "atilde"
+     ],
+     "pivot_px": [
+      279.44,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "2b3a34ac8ba3431c19d5f06161705c21f5a5f7d00d0b4f4d9be78fde102e0a97",
+    "hash_alfa_controle": "2b3a34ac8ba3431c19d5f06161705c21f5a5f7d00d0b4f4d9be78fde102e0a97",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 11435,
+    "meio": 957
+   },
+   "stagger_cluster_extra": {
+    "unidades_cluster": 5,
+    "diff_meio_vs_controle_px": 8466
+   }
+  },
+  {
+   "id": "c02",
+   "texto": "açaí",
+   "codepoints": [
+    "U+0061",
+    "U+00E7",
+    "U+0061",
+    "U+00ED"
+   ],
+   "modo_unidade": "silaba",
+   "unidades": [
+    {
+     "texto": "a",
+     "abs_x_px": 0.0,
+     "advance_px": 56.094,
+     "glifos": [
+      "a"
+     ],
+     "pivot_px": [
+      68.05,
+      136.34
+     ]
+    },
+    {
+     "texto": "ça",
+     "abs_x_px": 56.09375,
+     "advance_px": 104.094,
+     "glifos": [
+      "ccedilla",
+      "a"
+     ],
+     "pivot_px": [
+      148.14,
+      136.34
+     ]
+    },
+    {
+     "texto": "í",
+     "abs_x_px": 160.1875,
+     "advance_px": 25.797,
+     "glifos": [
+      "iacute"
+     ],
+     "pivot_px": [
+      213.09,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "e11aa696b4898d65d4fc89f604698d53aef63fbb1e08436daa98933f01d75e7c",
+    "hash_alfa_controle": "e11aa696b4898d65d4fc89f604698d53aef63fbb1e08436daa98933f01d75e7c",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 6982,
+    "meio": 865
+   },
+   "stagger_cluster_extra": {
+    "unidades_cluster": 4,
+    "diff_meio_vs_controle_px": 4963
+   }
+  },
+  {
+   "id": "c09",
+   "texto": "saudade",
+   "codepoints": [
+    "U+0073",
+    "U+0061",
+    "U+0075",
+    "U+0064",
+    "U+0061",
+    "U+0064",
+    "U+0065"
+   ],
+   "modo_unidade": "silaba",
+   "unidades": [
+    {
+     "texto": "sau",
+     "abs_x_px": 0.0,
+     "advance_px": 165.797,
+     "glifos": [
+      "s",
+      "a",
+      "u"
+     ],
+     "pivot_px": [
+      122.9,
+      136.34
+     ]
+    },
+    {
+     "texto": "da",
+     "abs_x_px": 165.796875,
+     "advance_px": 117.594,
+     "glifos": [
+      "d",
+      "a"
+     ],
+     "pivot_px": [
+      264.59,
+      136.34
+     ]
+    },
+    {
+     "texto": "de",
+     "abs_x_px": 283.390625,
+     "advance_px": 117.906,
+     "glifos": [
+      "d",
+      "e"
+     ],
+     "pivot_px": [
+      382.34,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "1f0b07cf78e6ece0883e94696f51e90feb5d2e9460c575a7771bcedb7e887ebe",
+    "hash_alfa_controle": "1f0b07cf78e6ece0883e94696f51e90feb5d2e9460c575a7771bcedb7e887ebe",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 14711,
+    "meio": 1669
+   },
+   "stagger_cluster_extra": {
+    "unidades_cluster": 7,
+    "diff_meio_vs_controle_px": 12755
+   }
+  },
+  {
+   "id": "c31",
+   "texto": "filho",
+   "codepoints": [
+    "U+0066",
+    "U+0069",
+    "U+006C",
+    "U+0068",
+    "U+006F"
+   ],
+   "modo_unidade": "silaba",
+   "unidades": [
+    {
+     "texto": "fi",
+     "abs_x_px": 0.0,
+     "advance_px": 60.203,
+     "glifos": [
+      "fi"
+     ],
+     "pivot_px": [
+      70.1,
+      136.34
+     ]
+    },
+    {
+     "texto": "lho",
+     "abs_x_px": 60.203125,
+     "advance_px": 148.094,
+     "glifos": [
+      "l",
+      "h",
+      "o"
+     ],
+     "pivot_px": [
+      174.25,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "ab071a87327eabd7ff19800060ff3362da618b2229ece2ddd2e6cfc68fb10562",
+    "hash_alfa_controle": "ab071a87327eabd7ff19800060ff3362da618b2229ece2ddd2e6cfc68fb10562",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 7541,
+    "meio": 590
+   },
+   "stagger_cluster_extra": {
+    "unidades_cluster": 4,
+    "diff_meio_vs_controle_px": 5310
+   }
+  },
+  {
+   "id": "c33",
+   "texto": "ofício",
+   "codepoints": [
+    "U+006F",
+    "U+0066",
+    "U+00ED",
+    "U+0063",
+    "U+0069",
+    "U+006F"
+   ],
+   "modo_unidade": "silaba",
+   "unidades": [
+    {
+     "texto": "o",
+     "abs_x_px": 0.0,
+     "advance_px": 60.5,
+     "glifos": [
+      "o"
+     ],
+     "pivot_px": [
+      70.25,
+      136.34
+     ]
+    },
+    {
+     "texto": "fí",
+     "abs_x_px": 60.5,
+     "advance_px": 60.203,
+     "glifos": [
+      "f",
+      "iacute"
+     ],
+     "pivot_px": [
+      130.6,
+      136.34
+     ]
+    },
+    {
+     "texto": "cio",
+     "abs_x_px": 120.703125,
+     "advance_px": 134.297,
+     "glifos": [
+      "c",
+      "i",
+      "o"
+     ],
+     "pivot_px": [
+      227.85,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "49907d1a1553cda1a9cc66deeb8c8513f83f535c3d0fd7ebbdad5d069cdd2203",
+    "hash_alfa_controle": "49907d1a1553cda1a9cc66deeb8c8513f83f535c3d0fd7ebbdad5d069cdd2203",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 8865,
+    "meio": 1319
+   },
+   "stagger_cluster_extra": {
+    "unidades_cluster": 6,
+    "diff_meio_vs_controle_px": 7160
+   }
+  },
+  {
+   "id": "c25",
+   "texto": "AVENIDA",
+   "codepoints": [
+    "U+0041",
+    "U+0056",
+    "U+0045",
+    "U+004E",
+    "U+0049",
+    "U+0044",
+    "U+0041"
+   ],
+   "modo_unidade": "cluster",
+   "unidades": [
+    {
+     "texto": "A",
+     "abs_x_px": 0.0,
+     "advance_px": 59.906,
+     "glifos": [
+      "A"
+     ],
+     "pivot_px": [
+      69.95,
+      136.34
+     ]
+    },
+    {
+     "texto": "V",
+     "abs_x_px": 59.90625,
+     "advance_px": 60.0,
+     "glifos": [
+      "V"
+     ],
+     "pivot_px": [
+      129.91,
+      136.34
+     ]
+    },
+    {
+     "texto": "E",
+     "abs_x_px": 119.90625,
+     "advance_px": 55.594,
+     "glifos": [
+      "E"
+     ],
+     "pivot_px": [
+      187.7,
+      136.34
+     ]
+    },
+    {
+     "texto": "N",
+     "abs_x_px": 175.5,
+     "advance_px": 76.0,
+     "glifos": [
+      "N"
+     ],
+     "pivot_px": [
+      253.5,
+      136.34
+     ]
+    },
+    {
+     "texto": "I",
+     "abs_x_px": 251.5,
+     "advance_px": 33.906,
+     "glifos": [
+      "I"
+     ],
+     "pivot_px": [
+      308.45,
+      136.34
+     ]
+    },
+    {
+     "texto": "D",
+     "abs_x_px": 285.40625,
+     "advance_px": 71.0,
+     "glifos": [
+      "D"
+     ],
+     "pivot_px": [
+      360.91,
+      136.34
+     ]
+    },
+    {
+     "texto": "A",
+     "abs_x_px": 356.40625,
+     "advance_px": 63.906,
+     "glifos": [
+      "A"
+     ],
+     "pivot_px": [
+      428.36,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "420a3ead0e4dc196a9ee106635bb3472b4af08410d156f337da466916acd1f49",
+    "hash_alfa_controle": "420a3ead0e4dc196a9ee106635bb3472b4af08410d156f337da466916acd1f49",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 15213,
+    "meio": 7987
+   },
+   "stagger_cluster_extra": null
+  },
+  {
+   "id": "c15",
+   "texto": "meu coração não aguenta",
+   "codepoints": [
+    "U+006D",
+    "U+0065",
+    "U+0075",
+    "U+0020",
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0061",
+    "U+00E7",
+    "U+00E3",
+    "U+006F",
+    "U+0020",
+    "U+006E",
+    "U+00E3",
+    "U+006F",
+    "U+0020",
+    "U+0061",
+    "U+0067",
+    "U+0075",
+    "U+0065",
+    "U+006E",
+    "U+0074",
+    "U+0061"
+   ],
+   "modo_unidade": "palavra",
+   "unidades": [
+    {
+     "texto": "meu ",
+     "abs_x_px": 0.0,
+     "advance_px": 237.703,
+     "glifos": [
+      "m",
+      "e",
+      "u",
+      "space"
+     ],
+     "pivot_px": [
+      158.85,
+      136.34
+     ]
+    },
+    {
+     "texto": "coração ",
+     "abs_x_px": 237.703125,
+     "advance_px": 394.484,
+     "glifos": [
+      "c",
+      "o",
+      "r",
+      "a",
+      "ccedilla",
+      "atilde",
+      "o",
+      "space"
+     ],
+     "pivot_px": [
+      474.95,
+      136.34
+     ]
+    },
+    {
+     "texto": "não ",
+     "abs_x_px": 632.1875,
+     "advance_px": 204.391,
+     "glifos": [
+      "n",
+      "atilde",
+      "o",
+      "space"
+     ],
+     "pivot_px": [
+      774.38,
+      136.34
+     ]
+    },
+    {
+     "texto": "aguenta",
+     "abs_x_px": 836.578125,
+     "advance_px": 389.781,
+     "glifos": [
+      "a",
+      "g",
+      "u",
+      "e",
+      "n",
+      "t",
+      "a"
+     ],
+     "pivot_px": [
+      1071.47,
+      136.34
+     ]
+    }
+   ],
+   "notas": [],
+   "repouso_final_vs_controle": {
+    "pixels_diferentes_gt10": 0,
+    "pixels_diferentes_gt0": 0,
+    "max_abs_diff": 0,
+    "hash_alfa_repouso": "b49a7852ecb537035900fa671b574be27b6a621f2f4e194f9cd82f36bfa28421",
+    "hash_alfa_controle": "b49a7852ecb537035900fa671b574be27b6a621f2f4e194f9cd82f36bfa28421",
+    "identico": true
+   },
+   "intermediarios_diferem": {
+    "entrada": 42445,
+    "meio": 10397
+   },
+   "stagger_cluster_extra": {
+    "unidades_cluster": 23,
+    "diff_meio_vs_controle_px": 28489
+   }
+  }
+ ],
+ "repouso_todos_identicos": true,
+ "sequencias": [
+  {
+   "modo": "silaba",
+   "arquivo": "sequencias/frase_stagger_silaba.mp4",
+   "repeticao": "sequencias/frase_stagger_silaba_repeticao.mp4",
+   "resolucao": [
+    1080,
+    1920
+   ],
+   "fps": "30/1",
+   "frames": 60,
+   "duracao_s": 2.0,
+   "codec": "h264",
+   "sha256": "bbadf1d7056abc645ce07bb67a12d6523c1019810d69f4be08d2958af70c30be",
+   "sha256_repeticao": "bbadf1d7056abc645ce07bb67a12d6523c1019810d69f4be08d2958af70c30be",
+   "arquivos_identicos": true,
+   "hashes_frames_fonte_identicos_2x": true,
+   "framemd5_decodificados_identicos_2x": true,
+   "n_framemd5": 60,
+   "hash_frame_repouso_fonte": "09fd1cbce808f10b05d4419b64f1068779d1e80cd87f622984d6ea3b1afbc9b4",
+   "tempo_geracao_frames_s": 11.86,
+   "ms_por_frame_1080x1920": 197.6,
+   "unidades": [
+    "meu ",
+    "co",
+    "ra",
+    "ção ",
+    "não ",
+    "a",
+    "guen",
+    "ta"
+   ],
+   "ffmpeg_rc": [
+    0,
+    0
+   ]
+  },
+  {
+   "modo": "glifo_cluster",
+   "arquivo": "sequencias/frase_stagger_glifo_cluster.mp4",
+   "repeticao": "sequencias/frase_stagger_glifo_cluster_repeticao.mp4",
+   "resolucao": [
+    1080,
+    1920
+   ],
+   "fps": "30/1",
+   "frames": 60,
+   "duracao_s": 2.0,
+   "codec": "h264",
+   "sha256": "7e7528c65d194027f9b99566df940db8ac6724c78883b762b1a454a3a62a288b",
+   "sha256_repeticao": "7e7528c65d194027f9b99566df940db8ac6724c78883b762b1a454a3a62a288b",
+   "arquivos_identicos": true,
+   "hashes_frames_fonte_identicos_2x": true,
+   "framemd5_decodificados_identicos_2x": true,
+   "n_framemd5": 60,
+   "hash_frame_repouso_fonte": "f769ac0b785e2e9a1cc59af2f461a4716b971d77a1f2f74cfeee6425cfcf96cb",
+   "tempo_geracao_frames_s": 13.89,
+   "ms_por_frame_1080x1920": 231.4,
+   "unidades": [
+    "m",
+    "e",
+    "u",
+    " ",
+    "c",
+    "o",
+    "r",
+    "a",
+    "ç",
+    "ã",
+    "o",
+    " ",
+    "n",
+    "ã",
+    "o",
+    " ",
+    "a",
+    "g",
+    "u",
+    "e",
+    "n",
+    "t",
+    "a"
+   ],
+   "ffmpeg_rc": [
+    0,
+    0
+   ]
+  }
+ ],
+ "contraformas_repouso": [
+  {
+   "texto": "a",
+   "tipo": "letra",
+   "furos": 1,
+   "areas_furos_px": [
+    1996
+   ],
+   "componentes_fg": 1,
+   "area_mascara_px": 5759.6
+  },
+  {
+   "texto": "e",
+   "tipo": "letra",
+   "furos": 1,
+   "areas_furos_px": [
+    1603
+   ],
+   "componentes_fg": 1,
+   "area_mascara_px": 5875.5
+  },
+  {
+   "texto": "o",
+   "tipo": "letra",
+   "furos": 1,
+   "areas_furos_px": [
+    5156
+   ],
+   "componentes_fg": 1,
+   "area_mascara_px": 5710.9
+  },
+  {
+   "texto": "ç",
+   "tipo": "letra",
+   "furos": 0,
+   "areas_furos_px": [],
+   "componentes_fg": 1,
+   "area_mascara_px": 5059.7
+  },
+  {
+   "texto": "ã",
+   "tipo": "letra",
+   "furos": 1,
+   "areas_furos_px": [
+    1996
+   ],
+   "componentes_fg": 2,
+   "area_mascara_px": 7097.8
+  },
+  {
+   "texto": "s",
+   "tipo": "letra",
+   "furos": 0,
+   "areas_furos_px": [],
+   "componentes_fg": 1,
+   "area_mascara_px": 4559.7
+  },
+  {
+   "texto": "coração",
+   "tipo": "palavra",
+   "furos": 4,
+   "areas_furos_px": [
+    1996,
+    1996,
+    5156,
+    5156
+   ],
+   "componentes_fg": 8,
+   "area_mascara_px": 36414.2
+  },
+  {
+   "texto": "saudade",
+   "tipo": "palavra",
+   "furos": 5,
+   "areas_furos_px": [
+    1603,
+    1996,
+    1996,
+    4942,
+    4942
+   ],
+   "componentes_fg": 7,
+   "area_mascara_px": 41849.5
+  },
+  {
+   "texto": "açaí",
+   "tipo": "palavra",
+   "furos": 2,
+   "areas_furos_px": [
+    1996,
+    1996
+   ],
+   "componentes_fg": 5,
+   "area_mascara_px": 19583.4
+  },
+  {
+   "texto": "ofício",
+   "tipo": "palavra",
+   "furos": 2,
+   "areas_furos_px": [
+    5156,
+    5156
+   ],
+   "componentes_fg": 8,
+   "area_mascara_px": 25516.2
+  }
+ ],
+ "regra_preenchimento": "mascara alfa de cobertura FreeType (antialiasing); furos contados sobre binarizacao alfa>128 por componentes do fundo que nao tocam a borda (scipy.ndimage.label, conectividade 4). Contornos TrueType usam regra nonzero; a cobertura rasterizada ja a aplica.",
+ "mascara_transformacoes_coracao": [
+  {
+   "transformacao": "escala_0.5",
+   "area_antes": 36414.2,
+   "area_depois": 9105.7,
+   "furos_antes": 4,
+   "furos_depois": 4,
+   "furos_preservados": true,
+   "areas_furos_px": [
+    500,
+    500,
+    1287,
+    1287
+   ],
+   "componentes_fg": 8
+  },
+  {
+   "transformacao": "escala_2.0",
+   "area_antes": 36414.2,
+   "area_depois": 145688.2,
+   "furos_antes": 4,
+   "furos_depois": 4,
+   "furos_preservados": true,
+   "areas_furos_px": [
+    8013,
+    8013,
+    20617,
+    20617
+   ],
+   "componentes_fg": 8
+  },
+  {
+   "transformacao": "rotacao_15",
+   "area_antes": 36414.2,
+   "area_depois": 36394.4,
+   "furos_antes": 4,
+   "furos_depois": 4,
+   "furos_preservados": true,
+   "areas_furos_px": [
+    2002,
+    2002,
+    5149,
+    5150
+   ],
+   "componentes_fg": 8
+  },
+  {
+   "transformacao": "rotacao_45",
+   "area_antes": 36414.2,
+   "area_depois": 36391.2,
+   "furos_antes": 4,
+   "furos_depois": 4,
+   "furos_preservados": true,
+   "areas_furos_px": [
+    1999,
+    2004,
+    5155,
+    5158
+   ],
+   "componentes_fg": 8
+  },
+  {
+   "transformacao": "perspectiva",
+   "area_antes": 36414.2,
+   "area_depois": 21278.3,
+   "furos_antes": 4,
+   "furos_depois": 4,
+   "furos_preservados": true,
+   "areas_furos_px": [
+    1142,
+    1175,
+    2916,
+    3087
+   ],
+   "componentes_fg": 8
+  },
+  {
+   "transformacao": "skew_0.35",
+   "area_antes": 36414.2,
+   "area_depois": 36400.0,
+   "furos_antes": 4,
+   "furos_depois": 4,
+   "furos_preservados": true,
+   "areas_furos_px": [
+    2001,
+    2001,
+    5153,
+    5153
+   ],
+   "componentes_fg": 8
+  },
+  {
+   "transformacao": "displacement_amp6",
+   "area_antes": 36414.2,
+   "area_depois": 36431.3,
+   "furos_antes": 4,
+   "furos_depois": 4,
+   "furos_preservados": true,
+   "areas_furos_px": [
+    1980,
+    2031,
+    5141,
+    5145
+   ],
+   "componentes_fg": 8
+  },
+  {
+   "transformacao": "displacement_amp14",
+   "area_antes": 36414.2,
+   "area_depois": 36617.6,
+   "furos_antes": 4,
+   "furos_depois": 4,
+   "furos_preservados": true,
+   "areas_furos_px": [
+    1902,
+    2156,
+    5096,
+    5145
+   ],
+   "componentes_fg": 8
+  },
+  {
+   "transformacao": "elastico_amp22_escalaY0.62",
+   "area_antes": 36414.2,
+   "area_depois": 22274.3,
+   "furos_antes": 4,
+   "furos_depois": 5,
+   "furos_preservados": false,
+   "areas_furos_px": [
+    1,
+    1167,
+    1459,
+    3118,
+    3126
+   ],
+   "componentes_fg": 8
+  }
+ ],
+ "preenchimento": {
+  "textura": "sintetica gerada por codigo (gradiente+ruido seed42), asset de teste declarado",
+  "video": "frames sinteticos declarados com marca de indice; frame exibido = frame pedido por construcao e cor media registrada",
+  "video_frames": [
+   {
+    "frame_pedido": 0,
+    "marca_barras": 1,
+    "cor_media_dentro_mascara": [
+     132.4,
+     116.0,
+     200.0
+    ]
+   },
+   {
+    "frame_pedido": 1,
+    "marca_barras": 2,
+    "cor_media_dentro_mascara": [
+     139.3,
+     125.5,
+     140.0
+    ]
+   },
+   {
+    "frame_pedido": 2,
+    "marca_barras": 3,
+    "cor_media_dentro_mascara": [
+     132.9,
+     134.3,
+     80.0
+    ]
+   }
+  ]
+ },
+ "profundidade_oclusao": {
+  "arquivo": "mascaras/prancha_perspectiva_oclusao_sombra.png",
+  "escopo": "E9/E10: perspectiva de palavra, sombra desfocada, oclusao por objeto opaco, profundidade por escala/alfa. E11 (fonte display/manuscrita): NAO executado - nenhuma fonte display licenciada no ambiente; nao inventado."
+ },
+ "cenas": {
+  "cena1": {
+   "arquivo": "cenas/cena1_tipografia_complexa_1080x1920.png",
+   "sha256": "bd6d2962e534176beebb5ab5510ca2deb7d81994220b11551b149b40f5641026",
+   "resolucao": [
+    1080,
+    1920
+   ],
+   "comprova": "acentos PT, ligaduras, kerning, NFD, contraformas e cobertura maiuscula coexistem em 1080x1920 num unico caminho (HarfBuzz+FreeType via Pillow RAQM)",
+   "defeitos": "composicao estatica de linhas (sem quebra automatica provada aqui); fonte unica Noto Sans; sem fonte variavel/display (E6/E11 pendentes de outra frente/licenca)"
+  },
+  "cena2": {
+   "stills": [
+    "cenas/cena2_t0.20.png",
+    "cenas/cena2_t0.75.png",
+    "cenas/cena2_t1.70.png",
+    "cenas/cena2_t2.60.png"
+   ],
+   "sequencia": "sequencias/cena2_musical_onset_simulado.mp4",
+   "sha256": "d8cca8d245a83f4ef7e0a024422db5ff3a37394e0bc0c2b09a4b943bc615588b",
+   "resolucao": [
+    1080,
+    1920
+   ],
+   "fps": "30/1",
+   "frames": 90,
+   "ffmpeg_rc": 0,
+   "onsets_simulados_declarados": {
+    "meu": 0.0,
+    "coração": 0.45,
+    "não": 1.05,
+    "aguenta": 1.5
+   },
+   "envelope": "sintetico declarado (pulso de escala pos-onset)",
+   "comprova": "layout shaped sustenta entrada palavra a palavra com stagger, destaque de tonica e repouso final sem empurrar palavras assentadas (posicoes de origem fixas)",
+   "defeitos": "onset/envelope sao dado simulado, nao sincronia musical real (frente de sincronia); pulso de escala pode invadir vizinha se amplitude crescer - aqui 10% sem colisao visivel"
+  }
+ },
+ "custos": {
+  "operacoes": {
+   "render_frase_palavras_1300x300": {
+    "ms_medio": 30.022,
+    "ms_min": 29.245,
+    "reps": 5
+   },
+   "render_frase_clusters_1300x300": {
+    "ms_medio": 55.952,
+    "ms_min": 55.695,
+    "reps": 5
+   },
+   "displacement_1000x400": {
+    "ms_medio": 21.566,
+    "ms_min": 20.983,
+    "reps": 5
+   },
+   "perspectiva_1000x400": {
+    "ms_medio": 6.06,
+    "ms_min": 5.975,
+    "reps": 5
+   }
+  },
+  "sequencias_ms_por_frame": {
+   "silaba": 197.6,
+   "glifo_cluster": 231.4
+  },
+  "maxrss_kb": 1845956,
+  "resolucoes": "pranchas 100px fonte; sequencias/cenas 1080x1920 30fps",
+  "nota": "medicao nesta VM (CPU compartilhada), sem limiar de aprovacao; Pillow por unidade re-renderiza substring a cada frame (sem cache de tile) - custo e do harness, nao teto do motor"
+ },
+ "legibilidade_qualitativa": "pranchas em tamanho final 1080x1920 (cenas/sequencias) e ampliacao de borda 4x nearest; repouso identico ao controle; sem alegacao de aprovacao formal L3 (limiar nao definido)"
+}

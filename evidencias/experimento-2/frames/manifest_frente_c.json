@@ -1,0 +1,137 @@
+[
+ {
+  "file": "frames/prancha_repouso_c00_nfd_cluster.png",
+  "sha256": "c7074398d840e109725d77ec1155877452627e1b2b7c92afbd3ba4d8ed8a81ae",
+  "bytes": 65329
+ },
+ {
+  "file": "frames/prancha_repouso_c00_silaba.png",
+  "sha256": "3a38f3f138e5b44fcd95febfa021beb080f1a3e59a8b7af3d7451e9611fc9d25",
+  "bytes": 68122
+ },
+ {
+  "file": "frames/prancha_repouso_c01_silaba.png",
+  "sha256": "eaba28b6a046168c6902e623814737aee42abbfa46f9142b41a114bdb5965430",
+  "bytes": 53854
+ },
+ {
+  "file": "frames/prancha_repouso_c02_silaba.png",
+  "sha256": "254c16d5869e2c52e3e52f555304f5c36ed7d5fd58246717d84e759fdc7afc9f",
+  "bytes": 44159
+ },
+ {
+  "file": "frames/prancha_repouso_c09_silaba.png",
+  "sha256": "1629edd88160689a3c98bdde36777fb0af47a8eb752d6992adf74558f9065868",
+  "bytes": 70295
+ },
+ {
+  "file": "frames/prancha_repouso_c15_palavra.png",
+  "sha256": "9d7fc05ba877018cd7ec3de6f3a8f2c172a92e9be4f7a16e8093d1a73fee4fde",
+  "bytes": 152720
+ },
+ {
+  "file": "frames/prancha_repouso_c25_cluster.png",
+  "sha256": "4ece34ce4a4b9f99dd73adf2293c25a93ef5a48267d62d9de88f07c74adb68af",
+  "bytes": 68677
+ },
+ {
+  "file": "frames/prancha_repouso_c31_silaba.png",
+  "sha256": "58ccdda09f877d268e8109bfd8f5b8e882688f6b909de9a3cdf1f27cc92f31bf",
+  "bytes": 40635
+ },
+ {
+  "file": "frames/prancha_repouso_c33_silaba.png",
+  "sha256": "0108b6cbf5334f9713990828a904f005bcd6eb43e11a68bd6814160721209252",
+  "bytes": 49873
+ },
+ {
+  "file": "mascaras/ampliacao_borda_a_4x_nearest.png",
+  "sha256": "4c92cd2f6e5110e1bbb5e89f4771cf9571d70e53fce8d407abd391a715a4ce8f",
+  "bytes": 10891
+ },
+ {
+  "file": "mascaras/prancha_mascaras_coracao.png",
+  "sha256": "5a99ed3fe206ae769615917e27fdd4f81ce8c4ddc9dd4aa102d58c788c63b62a",
+  "bytes": 184909
+ },
+ {
+  "file": "mascaras/prancha_perspectiva_oclusao_sombra.png",
+  "sha256": "e48b788977d337662c9be8df08d67cf8abb60d3540246578aecb3e0b06e3215c",
+  "bytes": 109088
+ },
+ {
+  "file": "mascaras/preenchimento_textura_coracao.png",
+  "sha256": "c767bbcea1b211ad22e1c0300a812bf4192791a855f00288dab15a6d10c983a8",
+  "bytes": 107797
+ },
+ {
+  "file": "mascaras/preenchimento_video_frame0.png",
+  "sha256": "c02e1bc39a661924365d7b6367e51e7ae55309d2ef0298ae02ff3225f491bd3d",
+  "bytes": 25589
+ },
+ {
+  "file": "mascaras/preenchimento_video_frame1.png",
+  "sha256": "959298f6d50f45cc6deb2213433a764a2b3df93f0cfbe75a9c8cf9983f5654d3",
+  "bytes": 26293
+ },
+ {
+  "file": "mascaras/preenchimento_video_frame2.png",
+  "sha256": "c852c4c42c8a822ec447f8dddcb08d41808df7866dba23dca5280fff5c0ac256",
+  "bytes": 26424
+ },
+ {
+  "file": "mascaras/textura_sintetica_declarada.png",
+  "sha256": "e6f8312a0bded7aea6f8823569a67f85a6d1abb350c2af40595280844837795a",
+  "bytes": 929520
+ },
+ {
+  "file": "cenas/cena1_tipografia_complexa_1080x1920.png",
+  "sha256": "bd6d2962e534176beebb5ab5510ca2deb7d81994220b11551b149b40f5641026",
+  "bytes": 116679
+ },
+ {
+  "file": "cenas/cena2_t0.20.png",
+  "sha256": "314caa24c1ae5c32640f6c051227dcdfef8d3b335b9c57a21eeb77265765ba01",
+  "bytes": 34210
+ },
+ {
+  "file": "cenas/cena2_t0.75.png",
+  "sha256": "5b4ee077a655ed18d501a06cf6ca1ea42aecfb110e5466d37b7d876ba91f2577",
+  "bytes": 45351
+ },
+ {
+  "file": "cenas/cena2_t1.70.png",
+  "sha256": "2d4c0ad189e6800a37de179c8c5fd0d406ceaba01819f1f4a6de4a754240e6bf",
+  "bytes": 61962
+ },
+ {
+  "file": "cenas/cena2_t2.60.png",
+  "sha256": "ead62dcdc1e0b446eb86115aa70732cec287c9a21af3be17a3211f10ec26d039",
+  "bytes": 55581
+ },
+ {
+  "file": "sequencias/cena2_musical_onset_simulado.mp4",
+  "sha256": "d8cca8d245a83f4ef7e0a024422db5ff3a37394e0bc0c2b09a4b943bc615588b",
+  "bytes": 118065
+ },
+ {
+  "file": "sequencias/frase_stagger_glifo_cluster.mp4",
+  "sha256": "7e7528c65d194027f9b99566df940db8ac6724c78883b762b1a454a3a62a288b",
+  "bytes": 52583
+ },
+ {
+  "file": "sequencias/frase_stagger_glifo_cluster_repeticao.mp4",
+  "sha256": "7e7528c65d194027f9b99566df940db8ac6724c78883b762b1a454a3a62a288b",
+  "bytes": 52583
+ },
+ {
+  "file": "sequencias/frase_stagger_silaba.mp4",
+  "sha256": "bbadf1d7056abc645ce07bb67a12d6523c1019810d69f4be08d2958af70c30be",
+  "bytes": 77135
+ },
+ {
+  "file": "sequencias/frase_stagger_silaba_repeticao.mp4",
+  "sha256": "bbadf1d7056abc645ce07bb67a12d6523c1019810d69f4be08d2958af70c30be",
+  "bytes": 77135
+ }
+]

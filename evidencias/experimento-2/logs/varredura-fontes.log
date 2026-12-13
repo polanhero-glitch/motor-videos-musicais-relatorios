@@ -1,0 +1,59 @@
+raizes: ['/home/hatch/workspace', '/usr/share/fonts', '/usr/local/share/fonts', '/home/hatch/.fonts', '/home/hatch/.local/share/fonts']
+total arquivos de fonte: 2074
+por formato: {'\x00\x01\x00\x00': 2018, 'wOF2': 46, 'wOFF': 6, 'ttcf': 4}
+variaveis (fvar): 55
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/ballet/Ballet[opsz].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/bodonimoda/BodoniModa-Italic[opsz,wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/bodonimoda/BodoniModa[opsz,wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/cinzel/Cinzel[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/cormorantgaramond/CormorantGaramond-Italic[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/cormorantgaramond/CormorantGaramond[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/ebgaramond/EBGaramond-Italic[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/ebgaramond/EBGaramond[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/librecaslontext/LibreCaslonText-Italic[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/librecaslontext/LibreCaslonText[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat-Italic[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/nunito/Nunito-Italic[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/nunito/Nunito[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/oswald/Oswald[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/playfairdisplay/PlayfairDisplay-Italic[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/playfairdisplay/PlayfairDisplay[wght].ttf
+/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/sansitaswashed/SansitaSwashed[wght].ttf
+/home/hatch/workspace/rea/node_modules/@vitest/istanbul-lib-report/dist/reports/html/assets/readex-pro.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-italic-cyrillic-ext.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-italic-cyrillic.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-italic-greek-ext.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-italic-greek.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-italic-latin-ext.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-italic-latin.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-italic-vietnamese.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-roman-cyrillic-ext.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-roman-cyrillic.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-roman-greek-ext.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-roman-greek.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-roman-latin-ext.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-roman-latin.woff2
+/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-roman-vietnamese.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/Inter.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoEmoji-VariableFont_wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansArabic-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansArmenian-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansBengali-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansGeorgian-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansGurmukhi-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansKannada-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansKhmer-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansMalayalam-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansSymbols-VariableFont_wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansTamil-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansTelugu-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/tools/blender/blender-4.5.17-linux-x64/4.5/datafiles/fonts/NotoSansThai-VariableFont_wdth,wght.woff2
+/home/hatch/workspace/vila-vice-versa/extraido/Vila da garoa/editor/fontes/Baloo2.ttf
+/home/hatch/workspace/vila-vice-versa/extraido/Vila da garoa/editor/fontes/Nunito.ttf
+/home/hatch/workspace/vulto-clone/upstream-aliasmode/web/fonts/inter-latin-ext.woff2
+/home/hatch/workspace/vulto-clone/upstream-aliasmode/web/fonts/inter-latin.woff2

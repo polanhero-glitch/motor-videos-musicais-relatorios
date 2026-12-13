@@ -1,0 +1,4208 @@
+{
+ "sequencias": {
+  "mont_reflow": {
+   "nome": "variavel_montserrat_wght_reflow",
+   "frames": 60,
+   "fps": 30,
+   "mp4": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow.mp4",
+   "mp4_sha256": "a188c3a0a16c535b0776c98bcbba74aadebb33c8761ab813ff1d6c05e7aeb67a",
+   "ffprobe": {
+    "width": 760,
+    "height": 260,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_read_frames": "60"
+   },
+   "prancha": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_variavel_montserrat_wght_reflow.png",
+   "prancha_sha256": "8b4eb8a6edb8acba0119db6c50e0610a06895840bb5906425706fd1ce5136bf8",
+   "custo_wall_ms_por_frame": {
+    "media": 5.77,
+    "mediana": 4.08,
+    "max": 32.14,
+    "nota": "inclui spawn do helper por frame"
+   },
+   "custo_interno_ms_por_frame_media": 2.137,
+   "largura_inicial_px": 373.6719,
+   "largura_final_px": 439.0938,
+   "detalhe_frames": [
+    {
+     "frame": 0,
+     "t": 0.0,
+     "coords": "wght=100.0",
+     "coords_por_glifo": "-",
+     "total_px": 373.6719,
+     "ink_bbox_px": [
+      47,
+      80,
+      406,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_000.png",
+     "png_sha256": "1cab1610a6f6d49e4def23351f18254bd0da81d75514ab37541cab3c595fa96d",
+     "wall_ms": 9.543,
+     "interno_ms": 7.227
+    },
+    {
+     "frame": 1,
+     "t": 0.0169,
+     "coords": "wght=113.6",
+     "coords_por_glifo": "-",
+     "total_px": 374.5156,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_001.png",
+     "png_sha256": "ba080cffa4b95cd80a878aaba6d6dedfbb0a27aaee5cf23c1d14aa28da15ca89",
+     "wall_ms": 4.208,
+     "interno_ms": 1.559
+    },
+    {
+     "frame": 2,
+     "t": 0.0339,
+     "coords": "wght=127.1",
+     "coords_por_glifo": "-",
+     "total_px": 374.6406,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_002.png",
+     "png_sha256": "8972d0c349e31f90960c5fed70e1c96abe8963f960155ed29d56a176a7df3410",
+     "wall_ms": 4.496,
+     "interno_ms": 1.592
+    },
+    {
+     "frame": 3,
+     "t": 0.0508,
+     "coords": "wght=140.7",
+     "coords_por_glifo": "-",
+     "total_px": 375.4844,
+     "ink_bbox_px": [
+      47,
+      80,
+      409,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_003.png",
+     "png_sha256": "d2c5975e4baeea3da811051cc44a22ef10ddac47d88e33fdbe5e2f1c3387aa39",
+     "wall_ms": 3.623,
+     "interno_ms": 1.386
+    },
+    {
+     "frame": 4,
+     "t": 0.0678,
+     "coords": "wght=154.2",
+     "coords_por_glifo": "-",
+     "total_px": 375.8438,
+     "ink_bbox_px": [
+      47,
+      80,
+      409,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_004.png",
+     "png_sha256": "913f19eca3eebd2c8b65d480d29b55df3bc028c2b1b9e98932240a307d7e6266",
+     "wall_ms": 3.586,
+     "interno_ms": 1.376
+    },
+    {
+     "frame": 5,
+     "t": 0.0847,
+     "coords": "wght=167.8",
+     "coords_por_glifo": "-",
+     "total_px": 376.4375,
+     "ink_bbox_px": [
+      47,
+      80,
+      410,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_005.png",
+     "png_sha256": "f2e7696ae1b58fc6e8c8b30674ca28b11977bddec2f62cd2111bba3740e23809",
+     "wall_ms": 3.973,
+     "interno_ms": 1.452
+    },
+    {
+     "frame": 6,
+     "t": 0.1017,
+     "coords": "wght=181.4",
+     "coords_por_glifo": "-",
+     "total_px": 377.0312,
+     "ink_bbox_px": [
+      47,
+      80,
+      410,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_006.png",
+     "png_sha256": "eab87e5de2156e6c11f76bd8b1d7e7ebcb67683d39eaa136201952d4587da1ff",
+     "wall_ms": 4.091,
+     "interno_ms": 1.517
+    },
+    {
+     "frame": 7,
+     "t": 0.1186,
+     "coords": "wght=194.9",
+     "coords_por_glifo": "-",
+     "total_px": 377.6406,
+     "ink_bbox_px": [
+      47,
+      80,
+      411,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_007.png",
+     "png_sha256": "66c71e601507a4c8d1c806325a31f63927bcc434576dfeaaf4deee8b12f7fca2",
+     "wall_ms": 32.139,
+     "interno_ms": 1.617
+    },
+    {
+     "frame": 8,
+     "t": 0.1356,
+     "coords": "wght=208.5",
+     "coords_por_glifo": "-",
+     "total_px": 377.9844,
+     "ink_bbox_px": [
+      47,
+      80,
+      411,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_008.png",
+     "png_sha256": "ba63b1f36785f5c17cd4628f56bf72801b4a926c7f7523e0c52133b7d799c762",
+     "wall_ms": 3.961,
+     "interno_ms": 1.482
+    },
+    {
+     "frame": 9,
+     "t": 0.1525,
+     "coords": "wght=222.0",
+     "coords_por_glifo": "-",
+     "total_px": 378.9688,
+     "ink_bbox_px": [
+      47,
+      80,
+      412,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_009.png",
+     "png_sha256": "fa14a46ff90c6211f6b538f6445edd36d93e6d0604ac7f9cfa0063a89fb78998",
+     "wall_ms": 3.987,
+     "interno_ms": 1.401
+    },
+    {
+     "frame": 10,
+     "t": 0.1695,
+     "coords": "wght=235.6",
+     "coords_por_glifo": "-",
+     "total_px": 379.6719,
+     "ink_bbox_px": [
+      47,
+      80,
+      413,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_010.png",
+     "png_sha256": "b33c1821b942bedf30398eb5e4b88924b950f55ceecb83c9388c29772d1bc40b",
+     "wall_ms": 5.162,
+     "interno_ms": 1.698
+    },
+    {
+     "frame": 11,
+     "t": 0.1864,
+     "coords": "wght=249.2",
+     "coords_por_glifo": "-",
+     "total_px": 380.3906,
+     "ink_bbox_px": [
+      47,
+      80,
+      413,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_011.png",
+     "png_sha256": "58c9908408fb780be455df09c7e81630382feb45ffac5658b6dbb5766220dd4d",
+     "wall_ms": 4.633,
+     "interno_ms": 1.655
+    },
+    {
+     "frame": 12,
+     "t": 0.2034,
+     "coords": "wght=262.7",
+     "coords_por_glifo": "-",
+     "total_px": 380.9844,
+     "ink_bbox_px": [
+      47,
+      80,
+      415,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_012.png",
+     "png_sha256": "5d4662bc44b59d9ad932c3bf16229da13512be68d8929ff14cb2286e48399619",
+     "wall_ms": 3.93,
+     "interno_ms": 1.462
+    },
+    {
+     "frame": 13,
+     "t": 0.2203,
+     "coords": "wght=276.3",
+     "coords_por_glifo": "-",
+     "total_px": 381.8594,
+     "ink_bbox_px": [
+      47,
+      80,
+      416,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_013.png",
+     "png_sha256": "5af86f3fff926efc38651b6e1066c92dd19c5d41e610b8379e56bc0ba028b0ed",
+     "wall_ms": 4.221,
+     "interno_ms": 1.511
+    },
+    {
+     "frame": 14,
+     "t": 0.2373,
+     "coords": "wght=289.8",
+     "coords_por_glifo": "-",
+     "total_px": 382.5312,
+     "ink_bbox_px": [
+      47,
+      80,
+      416,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_014.png",
+     "png_sha256": "6fc1f649a3fa90705ae1b89e8b6dea7ed036241185f551126346695dd850bd91",
+     "wall_ms": 3.699,
+     "interno_ms": 1.41
+    },
+    {
+     "frame": 15,
+     "t": 0.2542,
+     "coords": "wght=303.4",
+     "coords_por_glifo": "-",
+     "total_px": 383.5156,
+     "ink_bbox_px": [
+      47,
+      80,
+      417,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_015.png",
+     "png_sha256": "e57d452932350e2103543778b4692784d2346449990eda3262ba02dedd2ffde0",
+     "wall_ms": 3.853,
+     "interno_ms": 1.472
+    },
+    {
+     "frame": 16,
+     "t": 0.2712,
+     "coords": "wght=316.9",
+     "coords_por_glifo": "-",
+     "total_px": 384.125,
+     "ink_bbox_px": [
+      47,
+      80,
+      418,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_016.png",
+     "png_sha256": "da3247b47e030cff7361111c4805fbceff22ded8c91e8f37d33ecf2c0248267d",
+     "wall_ms": 3.608,
+     "interno_ms": 1.411
+    },
+    {
+     "frame": 17,
+     "t": 0.2881,
+     "coords": "wght=330.5",
+     "coords_por_glifo": "-",
+     "total_px": 385.0938,
+     "ink_bbox_px": [
+      46,
+      80,
+      418,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_017.png",
+     "png_sha256": "edf6a8f24213b5a1ea752792e488a5f9404d34eb0e4b02d3655bcc1872072634",
+     "wall_ms": 3.482,
+     "interno_ms": 1.365
+    },
+    {
+     "frame": 18,
+     "t": 0.3051,
+     "coords": "wght=344.1",
+     "coords_por_glifo": "-",
+     "total_px": 386.0312,
+     "ink_bbox_px": [
+      46,
+      80,
+      420,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_018.png",
+     "png_sha256": "2e4b545092df9641ed782702ad1c9cefab832f8dbb6b4b7e0bd3911e6d1a194c",
+     "wall_ms": 3.566,
+     "interno_ms": 1.394
+    },
+    {
+     "frame": 19,
+     "t": 0.322,
+     "coords": "wght=357.6",
+     "coords_por_glifo": "-",
+     "total_px": 386.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      421,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_019.png",
+     "png_sha256": "c89bdebd9490412849e056d4f46e5b4cb489a4e1f52a1fa6a61021361ea6f556",
+     "wall_ms": 4.205,
+     "interno_ms": 1.497
+    },
+    {
+     "frame": 20,
+     "t": 0.339,
+     "coords": "wght=371.2",
+     "coords_por_glifo": "-",
+     "total_px": 387.7344,
+     "ink_bbox_px": [
+      46,
+      80,
+      422,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_020.png",
+     "png_sha256": "ebf709563e4d7d7f403b7e7f06fb29391922175439c7459004b0b9f2118ead0e",
+     "wall_ms": 3.781,
+     "interno_ms": 1.474
+    },
+    {
+     "frame": 21,
+     "t": 0.3559,
+     "coords": "wght=384.7",
+     "coords_por_glifo": "-",
+     "total_px": 388.6875,
+     "ink_bbox_px": [
+      46,
+      80,
+      423,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_021.png",
+     "png_sha256": "85533ec0173949791d2c7edc41798e2446f7607ec28e639b7ce2ce60e7fed623",
+     "wall_ms": 3.941,
+     "interno_ms": 1.487
+    },
+    {
+     "frame": 22,
+     "t": 0.3729,
+     "coords": "wght=398.3",
+     "coords_por_glifo": "-",
+     "total_px": 389.5,
+     "ink_bbox_px": [
+      46,
+      80,
+      423,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_022.png",
+     "png_sha256": "327e2b82040cf24f871487e4ed1d7264209e67deb56def7d2f5abbc17b5fb453",
+     "wall_ms": 3.709,
+     "interno_ms": 1.476
+    },
+    {
+     "frame": 23,
+     "t": 0.3898,
+     "coords": "wght=411.9",
+     "coords_por_glifo": "-",
+     "total_px": 390.6094,
+     "ink_bbox_px": [
+      46,
+      80,
+      424,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_023.png",
+     "png_sha256": "d848d4519fe064fe84d5fb7bba7f1664211f2a1f14ea89f931bb28d64e950632",
+     "wall_ms": 3.707,
+     "interno_ms": 1.451
+    },
+    {
+     "frame": 24,
+     "t": 0.4068,
+     "coords": "wght=425.4",
+     "coords_por_glifo": "-",
+     "total_px": 391.8125,
+     "ink_bbox_px": [
+      46,
+      80,
+      426,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_024.png",
+     "png_sha256": "f9cad4fd50e8bc99b14749e2d9ee750db1fed4b96c518c9f2a47bfb6b014f90e",
+     "wall_ms": 31.3,
+     "interno_ms": 1.607
+    },
+    {
+     "frame": 25,
+     "t": 0.4237,
+     "coords": "wght=439.0",
+     "coords_por_glifo": "-",
+     "total_px": 392.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      427,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_025.png",
+     "png_sha256": "4fabc8ca2ecaf765b3c391e705e961d041785c34eb774971b7d6af7352f7bfdb",
+     "wall_ms": 4.408,
+     "interno_ms": 1.651
+    },
+    {
+     "frame": 26,
+     "t": 0.4407,
+     "coords": "wght=452.5",
+     "coords_por_glifo": "-",
+     "total_px": 393.7188,
+     "ink_bbox_px": [
+      46,
+      80,
+      428,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_026.png",
+     "png_sha256": "8b57d3f68fb695ad4a71dce4fc987af82a904a721a637a35eef74d32b388bf9c",
+     "wall_ms": 4.517,
+     "interno_ms": 1.579
+    },
+    {
+     "frame": 27,
+     "t": 0.4576,
+     "coords": "wght=466.1",
+     "coords_por_glifo": "-",
+     "total_px": 394.9219,
+     "ink_bbox_px": [
+      46,
+      79,
+      429,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_027.png",
+     "png_sha256": "6b94b92115878d2be8b8908b6e870e5062c6e754bc53214533b961b41e1d102b",
+     "wall_ms": 3.778,
+     "interno_ms": 1.423
+    },
+    {
+     "frame": 28,
+     "t": 0.4746,
+     "coords": "wght=479.7",
+     "coords_por_glifo": "-",
+     "total_px": 395.8594,
+     "ink_bbox_px": [
+      46,
+      79,
+      430,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_028.png",
+     "png_sha256": "32fbebf7c53e9daac094cf491236d4bbeaa0f5ba81fa0ce2b206039b9eb13027",
+     "wall_ms": 4.036,
+     "interno_ms": 1.497
+    },
+    {
+     "frame": 29,
+     "t": 0.4915,
+     "coords": "wght=493.2",
+     "coords_por_glifo": "-",
+     "total_px": 396.9531,
+     "ink_bbox_px": [
+      46,
+      79,
+      432,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_029.png",
+     "png_sha256": "91b556d3f6611d6d734a2698422604d3bfdc94e3c37091e99f474aec399d0872",
+     "wall_ms": 3.876,
+     "interno_ms": 1.506
+    },
+    {
+     "frame": 30,
+     "t": 0.5085,
+     "coords": "wght=506.8",
+     "coords_por_glifo": "-",
+     "total_px": 398.0469,
+     "ink_bbox_px": [
+      45,
+      79,
+      433,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_030.png",
+     "png_sha256": "0b0c4494afe396bbb2f04ce6ba784fefbed3526f5eae9c98ebc5f5af396fa36f",
+     "wall_ms": 3.709,
+     "interno_ms": 1.43
+    },
+    {
+     "frame": 31,
+     "t": 0.5254,
+     "coords": "wght=520.3",
+     "coords_por_glifo": "-",
+     "total_px": 399.1094,
+     "ink_bbox_px": [
+      45,
+      78,
+      434,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_031.png",
+     "png_sha256": "5e38fbf2e6f7a5270f1c848c516ea3f1435f7a1575e6e177041cb55c534d0196",
+     "wall_ms": 4.216,
+     "interno_ms": 1.975
+    },
+    {
+     "frame": 32,
+     "t": 0.5424,
+     "coords": "wght=533.9",
+     "coords_por_glifo": "-",
+     "total_px": 400.7031,
+     "ink_bbox_px": [
+      45,
+      78,
+      435,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_032.png",
+     "png_sha256": "92503cfa1701a78cd2a0bc9a766a44b6d8a01b779de170b53706b4cb3980fe63",
+     "wall_ms": 3.72,
+     "interno_ms": 1.477
+    },
+    {
+     "frame": 33,
+     "t": 0.5593,
+     "coords": "wght=547.5",
+     "coords_por_glifo": "-",
+     "total_px": 401.875,
+     "ink_bbox_px": [
+      45,
+      78,
+      436,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_033.png",
+     "png_sha256": "008440386a21b60842ad74dbad11d86922dc5685380e67e1520e46dbd46f5c42",
+     "wall_ms": 7.696,
+     "interno_ms": 1.655
+    },
+    {
+     "frame": 34,
+     "t": 0.5763,
+     "coords": "wght=561.0",
+     "coords_por_glifo": "-",
+     "total_px": 402.875,
+     "ink_bbox_px": [
+      45,
+      78,
+      438,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_034.png",
+     "png_sha256": "26748f8a69ca64590a68ba001ad7d07c241282fbd235ee2d4a8a8c3f50216b0c",
+     "wall_ms": 4.447,
+     "interno_ms": 1.816
+    },
+    {
+     "frame": 35,
+     "t": 0.5932,
+     "coords": "wght=574.6",
+     "coords_por_glifo": "-",
+     "total_px": 404.3594,
+     "ink_bbox_px": [
+      45,
+      77,
+      439,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_035.png",
+     "png_sha256": "1e993cbffced03c3fb258190e4ecc023f322840f24308f9f8e2a7173cb93ac58",
+     "wall_ms": 4.317,
+     "interno_ms": 1.674
+    },
+    {
+     "frame": 36,
+     "t": 0.6102,
+     "coords": "wght=588.1",
+     "coords_por_glifo": "-",
+     "total_px": 405.7188,
+     "ink_bbox_px": [
+      45,
+      77,
+      440,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_036.png",
+     "png_sha256": "013419f164fbae39e82c96567a36d284a0ba263b54b0402d00b084887d98ceca",
+     "wall_ms": 4.077,
+     "interno_ms": 1.495
+    },
+    {
+     "frame": 37,
+     "t": 0.6271,
+     "coords": "wght=601.7",
+     "coords_por_glifo": "-",
+     "total_px": 406.8438,
+     "ink_bbox_px": [
+      45,
+      77,
+      441,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_037.png",
+     "png_sha256": "c6d3795706de4377369f09ccdbf3d92ecb464b4fba5e9546ee565d252719eccb",
+     "wall_ms": 3.748,
+     "interno_ms": 1.458
+    },
+    {
+     "frame": 38,
+     "t": 0.6441,
+     "coords": "wght=615.3",
+     "coords_por_glifo": "-",
+     "total_px": 408.0625,
+     "ink_bbox_px": [
+      45,
+      77,
+      444,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_038.png",
+     "png_sha256": "0368f748c00a8588a86df92ab3afcbbe24df1c7d74c4648746b374264dddc85e",
+     "wall_ms": 3.918,
+     "interno_ms": 1.514
+    },
+    {
+     "frame": 39,
+     "t": 0.661,
+     "coords": "wght=628.8",
+     "coords_por_glifo": "-",
+     "total_px": 409.7031,
+     "ink_bbox_px": [
+      45,
+      76,
+      445,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_039.png",
+     "png_sha256": "25d204eeeab5d83b047dacadafa18d4e6a461c8057b0fc7ccd0bcead699c5a56",
+     "wall_ms": 4.397,
+     "interno_ms": 1.664
+    },
+    {
+     "frame": 40,
+     "t": 0.678,
+     "coords": "wght=642.4",
+     "coords_por_glifo": "-",
+     "total_px": 410.7969,
+     "ink_bbox_px": [
+      44,
+      76,
+      446,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_040.png",
+     "png_sha256": "c5e7f814fd7d99edb3f00a25745cd17c67cef1bb21d215d9b909cc7f951b58ee",
+     "wall_ms": 4.604,
+     "interno_ms": 1.729
+    },
+    {
+     "frame": 41,
+     "t": 0.6949,
+     "coords": "wght=655.9",
+     "coords_por_glifo": "-",
+     "total_px": 412.2812,
+     "ink_bbox_px": [
+      44,
+      76,
+      447,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_041.png",
+     "png_sha256": "60da365a1a8e8ca4a04a089100c891af89d25826568af2ebcae7b33665c99a41",
+     "wall_ms": 4.531,
+     "interno_ms": 1.608
+    },
+    {
+     "frame": 42,
+     "t": 0.7119,
+     "coords": "wght=669.5",
+     "coords_por_glifo": "-",
+     "total_px": 413.6719,
+     "ink_bbox_px": [
+      44,
+      76,
+      449,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_042.png",
+     "png_sha256": "b719cea2f1944b40604f787cea103842661d43a01ee43dc6c88f7c96a22d6fd8",
+     "wall_ms": 4.076,
+     "interno_ms": 1.532
+    },
+    {
+     "frame": 43,
+     "t": 0.7288,
+     "coords": "wght=683.1",
+     "coords_por_glifo": "-",
+     "total_px": 415.0,
+     "ink_bbox_px": [
+      44,
+      75,
+      451,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_043.png",
+     "png_sha256": "615c314ed0faaa4aabae033a9279a71f691448f7d8017abec11dfa58873acf6a",
+     "wall_ms": 3.814,
+     "interno_ms": 1.511
+    },
+    {
+     "frame": 44,
+     "t": 0.7458,
+     "coords": "wght=696.6",
+     "coords_por_glifo": "-",
+     "total_px": 416.1406,
+     "ink_bbox_px": [
+      44,
+      75,
+      452,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_044.png",
+     "png_sha256": "5d22bc91049d7bec503ee6521cb43b994e5713e795a1e94c595e012b67275a0b",
+     "wall_ms": 3.712,
+     "interno_ms": 1.467
+    },
+    {
+     "frame": 45,
+     "t": 0.7627,
+     "coords": "wght=710.2",
+     "coords_por_glifo": "-",
+     "total_px": 417.8594,
+     "ink_bbox_px": [
+      44,
+      75,
+      453,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_045.png",
+     "png_sha256": "5391736d59c77aabfcbb77a16bd1c23d7e4f669d6e80fbe20aaffdbf5339b665",
+     "wall_ms": 3.666,
+     "interno_ms": 1.46
+    },
+    {
+     "frame": 46,
+     "t": 0.7797,
+     "coords": "wght=723.7",
+     "coords_por_glifo": "-",
+     "total_px": 419.25,
+     "ink_bbox_px": [
+      44,
+      75,
+      455,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_046.png",
+     "png_sha256": "25fc6de302eec3a907f516ea88cee45d6bdfd5fffefefddc5ddc40bf7c0dff53",
+     "wall_ms": 26.487,
+     "interno_ms": 23.928
+    },
+    {
+     "frame": 47,
+     "t": 0.7966,
+     "coords": "wght=737.3",
+     "coords_por_glifo": "-",
+     "total_px": 420.7031,
+     "ink_bbox_px": [
+      44,
+      74,
+      457,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_047.png",
+     "png_sha256": "527ef799a1e24ec3e8498d0ce49b0fb205dd3585952728567636288e1a1223c1",
+     "wall_ms": 4.523,
+     "interno_ms": 1.656
+    },
+    {
+     "frame": 48,
+     "t": 0.8136,
+     "coords": "wght=750.8",
+     "coords_por_glifo": "-",
+     "total_px": 422.0938,
+     "ink_bbox_px": [
+      44,
+      74,
+      458,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_048.png",
+     "png_sha256": "6c08b2ca0d4dd190d648923e4cba8751317f550ffbc6e5dbafa2b264e9f5146f",
+     "wall_ms": 3.884,
+     "interno_ms": 1.533
+    },
+    {
+     "frame": 49,
+     "t": 0.8305,
+     "coords": "wght=764.4",
+     "coords_por_glifo": "-",
+     "total_px": 423.7969,
+     "ink_bbox_px": [
+      43,
+      74,
+      459,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_049.png",
+     "png_sha256": "c9bb6de8ad9782edbe5e427f64cb5d3a14e7da58f786d1e669fbc70b6050efaa",
+     "wall_ms": 3.77,
+     "interno_ms": 1.488
+    },
+    {
+     "frame": 50,
+     "t": 0.8475,
+     "coords": "wght=778.0",
+     "coords_por_glifo": "-",
+     "total_px": 425.0781,
+     "ink_bbox_px": [
+      43,
+      74,
+      461,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_050.png",
+     "png_sha256": "be13b487e8c049e7623dbc967afde2b68f1cded14da62d7cbb8e1a4c76c45246",
+     "wall_ms": 3.947,
+     "interno_ms": 1.697
+    },
+    {
+     "frame": 51,
+     "t": 0.8644,
+     "coords": "wght=791.5",
+     "coords_por_glifo": "-",
+     "total_px": 426.6562,
+     "ink_bbox_px": [
+      43,
+      73,
+      463,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_051.png",
+     "png_sha256": "7c446cd8f73f04b96940423c887da170de7c7957bc52b7bef8a6a418fd1255d3",
+     "wall_ms": 4.201,
+     "interno_ms": 1.877
+    },
+    {
+     "frame": 52,
+     "t": 0.8814,
+     "coords": "wght=805.1",
+     "coords_por_glifo": "-",
+     "total_px": 428.1875,
+     "ink_bbox_px": [
+      43,
+      73,
+      464,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_052.png",
+     "png_sha256": "0be5781ba382181208b583eae25a2a88116d1d4baad48d5c78c2833b1816650d",
+     "wall_ms": 10.597,
+     "interno_ms": 3.588
+    },
+    {
+     "frame": 53,
+     "t": 0.8983,
+     "coords": "wght=818.6",
+     "coords_por_glifo": "-",
+     "total_px": 429.625,
+     "ink_bbox_px": [
+      43,
+      73,
+      466,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_053.png",
+     "png_sha256": "7dff28b209205dc9ff4f9f06ded75184ff3cd58399962128a19f6a3f5a69a2d7",
+     "wall_ms": 9.911,
+     "interno_ms": 5.53
+    },
+    {
+     "frame": 54,
+     "t": 0.9153,
+     "coords": "wght=832.2",
+     "coords_por_glifo": "-",
+     "total_px": 431.1719,
+     "ink_bbox_px": [
+      43,
+      72,
+      468,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_054.png",
+     "png_sha256": "6a9a8f9edec05f102dcb9375c9f979ffea2caa94ac37de0bcc0915a186c6ba6a",
+     "wall_ms": 7.197,
+     "interno_ms": 1.913
+    },
+    {
+     "frame": 55,
+     "t": 0.9322,
+     "coords": "wght=845.8",
+     "coords_por_glifo": "-",
+     "total_px": 432.8594,
+     "ink_bbox_px": [
+      43,
+      72,
+      469,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_055.png",
+     "png_sha256": "1f0777aff57fa327da5da3b622ca63e2a606854b845dc1aab1aadf8a443d2470",
+     "wall_ms": 4.697,
+     "interno_ms": 1.88
+    },
+    {
+     "frame": 56,
+     "t": 0.9492,
+     "coords": "wght=859.3",
+     "coords_por_glifo": "-",
+     "total_px": 434.25,
+     "ink_bbox_px": [
+      43,
+      72,
+      470,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_056.png",
+     "png_sha256": "dcaf53a1a7a26075bed64853b68e338bafd53ec66f4be789f944845177b023ea",
+     "wall_ms": 4.445,
+     "interno_ms": 1.686
+    },
+    {
+     "frame": 57,
+     "t": 0.9661,
+     "coords": "wght=872.9",
+     "coords_por_glifo": "-",
+     "total_px": 435.9531,
+     "ink_bbox_px": [
+      43,
+      72,
+      473,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_057.png",
+     "png_sha256": "0d4ef7ced19805c71312e93ac3bad3142cd20e593530e62c56149b157bf94ea8",
+     "wall_ms": 4.172,
+     "interno_ms": 1.672
+    },
+    {
+     "frame": 58,
+     "t": 0.9831,
+     "coords": "wght=886.4",
+     "coords_por_glifo": "-",
+     "total_px": 437.2344,
+     "ink_bbox_px": [
+      42,
+      71,
+      474,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_058.png",
+     "png_sha256": "5d40a2158b798f7a61fe29f1cdbc39bf9deaf4bb5eb715d7bb805a02b67d877a",
+     "wall_ms": 4.342,
+     "interno_ms": 1.845
+    },
+    {
+     "frame": 59,
+     "t": 1.0,
+     "coords": "wght=900.0",
+     "coords_por_glifo": "-",
+     "total_px": 439.0938,
+     "ink_bbox_px": [
+      42,
+      71,
+      476,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow/frame_059.png",
+     "png_sha256": "b665807aa1a063b6ca2fb21132e75bbc67f4704f0e7d00db014b716b9258cb48",
+     "wall_ms": 4.171,
+     "interno_ms": 1.856
+    }
+   ]
+  },
+  "mont_fixo": {
+   "nome": "variavel_montserrat_wght_fixo",
+   "frames": 60,
+   "fps": 30,
+   "mp4": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo.mp4",
+   "mp4_sha256": "22875f0d732a57d79564133a1b53937c49007ca21581ca11d9727a23384c5723",
+   "ffprobe": {
+    "width": 760,
+    "height": 260,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_read_frames": "60"
+   },
+   "prancha": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_variavel_montserrat_wght_fixo.png",
+   "prancha_sha256": "73909e690855cb37481b0ca9fb21c4e303833d690ac496294b1952ae00cd550e",
+   "custo_wall_ms_por_frame": {
+    "media": 6.04,
+    "mediana": 4.85,
+    "max": 32.4,
+    "nota": "inclui spawn do helper por frame"
+   },
+   "custo_interno_ms_por_frame_media": 2.601,
+   "largura_inicial_px": 373.6719,
+   "largura_final_px": 439.0938,
+   "detalhe_frames": [
+    {
+     "frame": 0,
+     "t": 0.0,
+     "coords": "wght=100.0",
+     "coords_por_glifo": "-",
+     "total_px": 373.6719,
+     "ink_bbox_px": [
+      47,
+      80,
+      406,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_000.png",
+     "png_sha256": "1cab1610a6f6d49e4def23351f18254bd0da81d75514ab37541cab3c595fa96d",
+     "wall_ms": 4.52,
+     "interno_ms": 1.663
+    },
+    {
+     "frame": 1,
+     "t": 0.0169,
+     "coords": "wght=113.6",
+     "coords_por_glifo": "-",
+     "total_px": 374.5156,
+     "ink_bbox_px": [
+      47,
+      80,
+      406,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_001.png",
+     "png_sha256": "9bcf5a8954aabfc16b62ca81ef2ba43602df46f255dd2c4db1cc5cd93b7a06c7",
+     "wall_ms": 4.066,
+     "interno_ms": 1.525
+    },
+    {
+     "frame": 2,
+     "t": 0.0339,
+     "coords": "wght=127.1",
+     "coords_por_glifo": "-",
+     "total_px": 374.6406,
+     "ink_bbox_px": [
+      47,
+      80,
+      406,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_002.png",
+     "png_sha256": "312417f21238383092a49abbd285c99bbadbebc09b4feeccae83f6b69bc9f58c",
+     "wall_ms": 3.743,
+     "interno_ms": 1.453
+    },
+    {
+     "frame": 3,
+     "t": 0.0508,
+     "coords": "wght=140.7",
+     "coords_por_glifo": "-",
+     "total_px": 375.4844,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_003.png",
+     "png_sha256": "9b6188671ca413570662eae9d9f3d9176284181ca036c16b5916c57d3c959d2c",
+     "wall_ms": 4.091,
+     "interno_ms": 1.643
+    },
+    {
+     "frame": 4,
+     "t": 0.0678,
+     "coords": "wght=154.2",
+     "coords_por_glifo": "-",
+     "total_px": 375.8438,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_004.png",
+     "png_sha256": "e3cdd7defdfabb70f189d88526fabeb60fc37534766456683788d47f47ec6322",
+     "wall_ms": 4.075,
+     "interno_ms": 1.535
+    },
+    {
+     "frame": 5,
+     "t": 0.0847,
+     "coords": "wght=167.8",
+     "coords_por_glifo": "-",
+     "total_px": 376.4375,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_005.png",
+     "png_sha256": "8f896f3cb7878130c13e26f80b4e2f3176a5769b62eacc21c095286d6d430576",
+     "wall_ms": 4.425,
+     "interno_ms": 1.59
+    },
+    {
+     "frame": 6,
+     "t": 0.1017,
+     "coords": "wght=181.4",
+     "coords_por_glifo": "-",
+     "total_px": 377.0312,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_006.png",
+     "png_sha256": "b72a9538fc72a2e8a2b3f57525590738d0ade42f3dd59b8a4a0fdb3b537400ab",
+     "wall_ms": 3.961,
+     "interno_ms": 1.481
+    },
+    {
+     "frame": 7,
+     "t": 0.1186,
+     "coords": "wght=194.9",
+     "coords_por_glifo": "-",
+     "total_px": 377.6406,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_007.png",
+     "png_sha256": "a31bfd24eed92113e5104ff88c2d6281b3c82420f9f3b05d27d8d4caee0291e9",
+     "wall_ms": 3.951,
+     "interno_ms": 1.585
+    },
+    {
+     "frame": 8,
+     "t": 0.1356,
+     "coords": "wght=208.5",
+     "coords_por_glifo": "-",
+     "total_px": 377.9844,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_008.png",
+     "png_sha256": "4846f680cbc713e347fd1d93cfb088110a716ed9d14fdf3fbccc879ac73a7be3",
+     "wall_ms": 4.345,
+     "interno_ms": 1.562
+    },
+    {
+     "frame": 9,
+     "t": 0.1525,
+     "coords": "wght=222.0",
+     "coords_por_glifo": "-",
+     "total_px": 378.9688,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_009.png",
+     "png_sha256": "dd8f093ec0c1d84846d7f784a1aefefb1c277a9227fd580697a3dff893e28d06",
+     "wall_ms": 4.176,
+     "interno_ms": 1.54
+    },
+    {
+     "frame": 10,
+     "t": 0.1695,
+     "coords": "wght=235.6",
+     "coords_por_glifo": "-",
+     "total_px": 379.6719,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_010.png",
+     "png_sha256": "e9d97acbc0990eb219d1a092fe06f38bd2e6fc292528b1c80869f99f1d5a6e03",
+     "wall_ms": 4.847,
+     "interno_ms": 1.832
+    },
+    {
+     "frame": 11,
+     "t": 0.1864,
+     "coords": "wght=249.2",
+     "coords_por_glifo": "-",
+     "total_px": 380.3906,
+     "ink_bbox_px": [
+      47,
+      80,
+      407,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_011.png",
+     "png_sha256": "73b23c5b3887368320b8775366560c91ca0108660d6f01d9c78999a2e0a8b4ba",
+     "wall_ms": 4.342,
+     "interno_ms": 1.54
+    },
+    {
+     "frame": 12,
+     "t": 0.2034,
+     "coords": "wght=262.7",
+     "coords_por_glifo": "-",
+     "total_px": 380.9844,
+     "ink_bbox_px": [
+      47,
+      80,
+      408,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_012.png",
+     "png_sha256": "857fc2da587cc35741ffbb26d7d29b9193e4ea30b78656d6cc958a443200ef3d",
+     "wall_ms": 4.067,
+     "interno_ms": 1.601
+    },
+    {
+     "frame": 13,
+     "t": 0.2203,
+     "coords": "wght=276.3",
+     "coords_por_glifo": "-",
+     "total_px": 381.8594,
+     "ink_bbox_px": [
+      47,
+      80,
+      408,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_013.png",
+     "png_sha256": "86db8f03dbd1faa6887650e3f37db7a8c15fad02f04923c5127a20180269ad5a",
+     "wall_ms": 3.778,
+     "interno_ms": 1.446
+    },
+    {
+     "frame": 14,
+     "t": 0.2373,
+     "coords": "wght=289.8",
+     "coords_por_glifo": "-",
+     "total_px": 382.5312,
+     "ink_bbox_px": [
+      47,
+      80,
+      408,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_014.png",
+     "png_sha256": "4a8cf7073ae675396dd66ea2afe70c23e4501b845fb75007141ea832ab3ee1d3",
+     "wall_ms": 3.96,
+     "interno_ms": 1.549
+    },
+    {
+     "frame": 15,
+     "t": 0.2542,
+     "coords": "wght=303.4",
+     "coords_por_glifo": "-",
+     "total_px": 383.5156,
+     "ink_bbox_px": [
+      47,
+      80,
+      408,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_015.png",
+     "png_sha256": "8c5e662fbc07eb85324fcbfec1b483afe0ad6ce37c4a0761412b1c89e06f2d88",
+     "wall_ms": 30.293,
+     "interno_ms": 1.507
+    },
+    {
+     "frame": 16,
+     "t": 0.2712,
+     "coords": "wght=316.9",
+     "coords_por_glifo": "-",
+     "total_px": 384.125,
+     "ink_bbox_px": [
+      47,
+      80,
+      408,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_016.png",
+     "png_sha256": "e95029a6f1b072d0deb9da0538d186552df7470dc492dc21b987a26f87f37b7d",
+     "wall_ms": 4.161,
+     "interno_ms": 1.524
+    },
+    {
+     "frame": 17,
+     "t": 0.2881,
+     "coords": "wght=330.5",
+     "coords_por_glifo": "-",
+     "total_px": 385.0938,
+     "ink_bbox_px": [
+      46,
+      80,
+      408,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_017.png",
+     "png_sha256": "1d0bd4ab9b9c346e2c75b487aa8a7626670c299c1480d3d6ae644cd2968381e3",
+     "wall_ms": 3.896,
+     "interno_ms": 1.432
+    },
+    {
+     "frame": 18,
+     "t": 0.3051,
+     "coords": "wght=344.1",
+     "coords_por_glifo": "-",
+     "total_px": 386.0312,
+     "ink_bbox_px": [
+      46,
+      80,
+      409,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_018.png",
+     "png_sha256": "ed21b4c08e127bfa2c9576360391a23e494ccd2a9205395079b5b9b5cd8ad610",
+     "wall_ms": 3.939,
+     "interno_ms": 1.533
+    },
+    {
+     "frame": 19,
+     "t": 0.322,
+     "coords": "wght=357.6",
+     "coords_por_glifo": "-",
+     "total_px": 386.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      409,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_019.png",
+     "png_sha256": "033cb409d6b53fc6e56b57de4de9ecf9ff040dc2d0e7da400ed850eee0eb5b5f",
+     "wall_ms": 3.662,
+     "interno_ms": 1.474
+    },
+    {
+     "frame": 20,
+     "t": 0.339,
+     "coords": "wght=371.2",
+     "coords_por_glifo": "-",
+     "total_px": 387.7344,
+     "ink_bbox_px": [
+      46,
+      80,
+      409,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_020.png",
+     "png_sha256": "3857e09930036e0afbe5234a207e9faef5f4ab56beda528c32f923a3e35ab00b",
+     "wall_ms": 4.11,
+     "interno_ms": 1.513
+    },
+    {
+     "frame": 21,
+     "t": 0.3559,
+     "coords": "wght=384.7",
+     "coords_por_glifo": "-",
+     "total_px": 388.6875,
+     "ink_bbox_px": [
+      46,
+      80,
+      409,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_021.png",
+     "png_sha256": "95ea94737d83174db2545067be722d12b515d53bc980e00cac1bd814d8fa1ab7",
+     "wall_ms": 6.207,
+     "interno_ms": 2.426
+    },
+    {
+     "frame": 22,
+     "t": 0.3729,
+     "coords": "wght=398.3",
+     "coords_por_glifo": "-",
+     "total_px": 389.5,
+     "ink_bbox_px": [
+      46,
+      80,
+      409,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_022.png",
+     "png_sha256": "c09594962a4c623e178452dca637b0f2e413c9e90c39daba2ead34b49896922e",
+     "wall_ms": 15.212,
+     "interno_ms": 11.027
+    },
+    {
+     "frame": 23,
+     "t": 0.3898,
+     "coords": "wght=411.9",
+     "coords_por_glifo": "-",
+     "total_px": 390.6094,
+     "ink_bbox_px": [
+      46,
+      80,
+      409,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_023.png",
+     "png_sha256": "75d24c1477f2d9a31fc4abde9a2b158f649ad830846bc662d99b333732e7b155",
+     "wall_ms": 7.489,
+     "interno_ms": 2.296
+    },
+    {
+     "frame": 24,
+     "t": 0.4068,
+     "coords": "wght=425.4",
+     "coords_por_glifo": "-",
+     "total_px": 391.8125,
+     "ink_bbox_px": [
+      46,
+      80,
+      410,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_024.png",
+     "png_sha256": "fc56b740b2c803cbfc401fa8c526c5e0dd465cff72e1903d255bd11d5ceb073f",
+     "wall_ms": 7.3,
+     "interno_ms": 2.504
+    },
+    {
+     "frame": 25,
+     "t": 0.4237,
+     "coords": "wght=439.0",
+     "coords_por_glifo": "-",
+     "total_px": 392.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      410,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_025.png",
+     "png_sha256": "a17d788029af5d4ecbff8682331a75e1eb26ea76f2d2b3512968a2d45014a24a",
+     "wall_ms": 9.764,
+     "interno_ms": 4.745
+    },
+    {
+     "frame": 26,
+     "t": 0.4407,
+     "coords": "wght=452.5",
+     "coords_por_glifo": "-",
+     "total_px": 393.7188,
+     "ink_bbox_px": [
+      46,
+      80,
+      410,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_026.png",
+     "png_sha256": "618e49982b29bf7a2c0215fd78a930920ea80e7aa31be4560017fbe16f2e7540",
+     "wall_ms": 10.304,
+     "interno_ms": 4.507
+    },
+    {
+     "frame": 27,
+     "t": 0.4576,
+     "coords": "wght=466.1",
+     "coords_por_glifo": "-",
+     "total_px": 394.9219,
+     "ink_bbox_px": [
+      46,
+      79,
+      410,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_027.png",
+     "png_sha256": "915dc57a99321673813daee35e338ff32a29041cecfde41b9b6687318a44b2f6",
+     "wall_ms": 5.12,
+     "interno_ms": 2.512
+    },
+    {
+     "frame": 28,
+     "t": 0.4746,
+     "coords": "wght=479.7",
+     "coords_por_glifo": "-",
+     "total_px": 395.8594,
+     "ink_bbox_px": [
+      46,
+      79,
+      410,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_028.png",
+     "png_sha256": "0c6b859dcd2ce2acfd608f629befd00679b7cc843f93ab5cb5a9c8402bf929e5",
+     "wall_ms": 4.293,
+     "interno_ms": 1.539
+    },
+    {
+     "frame": 29,
+     "t": 0.4915,
+     "coords": "wght=493.2",
+     "coords_por_glifo": "-",
+     "total_px": 396.9531,
+     "ink_bbox_px": [
+      46,
+      79,
+      411,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_029.png",
+     "png_sha256": "d1ca9fc45d7aa4ca60e2283e63fa21ecc289910f4c39a4cae2868bd06ef8d533",
+     "wall_ms": 4.553,
+     "interno_ms": 1.994
+    },
+    {
+     "frame": 30,
+     "t": 0.5085,
+     "coords": "wght=506.8",
+     "coords_por_glifo": "-",
+     "total_px": 398.0469,
+     "ink_bbox_px": [
+      45,
+      79,
+      411,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_030.png",
+     "png_sha256": "32558108b12c413bcc266ff7defe6bc0adc6ca16ea181a0b8421b25b5ed1602f",
+     "wall_ms": 4.892,
+     "interno_ms": 1.809
+    },
+    {
+     "frame": 31,
+     "t": 0.5254,
+     "coords": "wght=520.3",
+     "coords_por_glifo": "-",
+     "total_px": 399.1094,
+     "ink_bbox_px": [
+      45,
+      78,
+      411,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_031.png",
+     "png_sha256": "4b39a5493ece9061db2360949be3368c45ff652b9cafda1190ac95d64f83dafd",
+     "wall_ms": 5.097,
+     "interno_ms": 1.821
+    },
+    {
+     "frame": 32,
+     "t": 0.5424,
+     "coords": "wght=533.9",
+     "coords_por_glifo": "-",
+     "total_px": 400.7031,
+     "ink_bbox_px": [
+      45,
+      78,
+      411,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_032.png",
+     "png_sha256": "3e4e0ccec1f9cb1983900b7f3e4c83afb99fba996baba084a54546cf866725ac",
+     "wall_ms": 5.372,
+     "interno_ms": 2.213
+    },
+    {
+     "frame": 33,
+     "t": 0.5593,
+     "coords": "wght=547.5",
+     "coords_por_glifo": "-",
+     "total_px": 401.875,
+     "ink_bbox_px": [
+      45,
+      78,
+      411,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_033.png",
+     "png_sha256": "d58caa02d50e6d6d60f1c9f84ae525e44226dee4e11aa159165b52083cd67dbd",
+     "wall_ms": 5.739,
+     "interno_ms": 2.523
+    },
+    {
+     "frame": 34,
+     "t": 0.5763,
+     "coords": "wght=561.0",
+     "coords_por_glifo": "-",
+     "total_px": 402.875,
+     "ink_bbox_px": [
+      45,
+      78,
+      412,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_034.png",
+     "png_sha256": "3b360f5273f5856f6858bce069721d111c7a92be13793baa9e4641394ac4d833",
+     "wall_ms": 5.42,
+     "interno_ms": 2.464
+    },
+    {
+     "frame": 35,
+     "t": 0.5932,
+     "coords": "wght=574.6",
+     "coords_por_glifo": "-",
+     "total_px": 404.3594,
+     "ink_bbox_px": [
+      45,
+      77,
+      412,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_035.png",
+     "png_sha256": "89d5fc5e475f1378abb4fc8e6bf6bac47bfeb8ee243f285ba6b4357c0d124182",
+     "wall_ms": 5.574,
+     "interno_ms": 2.367
+    },
+    {
+     "frame": 36,
+     "t": 0.6102,
+     "coords": "wght=588.1",
+     "coords_por_glifo": "-",
+     "total_px": 405.7188,
+     "ink_bbox_px": [
+      45,
+      77,
+      412,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_036.png",
+     "png_sha256": "3c183e715daea8e0b803103dd2bf217ca7191f063100d79bebc6c6a4d7fac333",
+     "wall_ms": 5.31,
+     "interno_ms": 2.267
+    },
+    {
+     "frame": 37,
+     "t": 0.6271,
+     "coords": "wght=601.7",
+     "coords_por_glifo": "-",
+     "total_px": 406.8438,
+     "ink_bbox_px": [
+      45,
+      77,
+      412,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_037.png",
+     "png_sha256": "3fdd26d5534635adc23eacbbe4caff89fa07726f94008088537d79ecd1f1e03a",
+     "wall_ms": 6.416,
+     "interno_ms": 2.402
+    },
+    {
+     "frame": 38,
+     "t": 0.6441,
+     "coords": "wght=615.3",
+     "coords_por_glifo": "-",
+     "total_px": 408.0625,
+     "ink_bbox_px": [
+      45,
+      77,
+      413,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_038.png",
+     "png_sha256": "cd6e29db4adc3cc4c438ffc61f0cac6d6b679db34e509865f637468a0ef60160",
+     "wall_ms": 5.243,
+     "interno_ms": 2.029
+    },
+    {
+     "frame": 39,
+     "t": 0.661,
+     "coords": "wght=628.8",
+     "coords_por_glifo": "-",
+     "total_px": 409.7031,
+     "ink_bbox_px": [
+      45,
+      76,
+      413,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_039.png",
+     "png_sha256": "1e4fac291b86657967d3c75e63d72660e5a606f78de641b24fccdb0ef60a5997",
+     "wall_ms": 5.183,
+     "interno_ms": 2.07
+    },
+    {
+     "frame": 40,
+     "t": 0.678,
+     "coords": "wght=642.4",
+     "coords_por_glifo": "-",
+     "total_px": 410.7969,
+     "ink_bbox_px": [
+      44,
+      76,
+      413,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_040.png",
+     "png_sha256": "c1f76de86a6e76ffe50c39a26b0d0a193b2c5570fa34137af4623018554bdfe7",
+     "wall_ms": 5.152,
+     "interno_ms": 2.074
+    },
+    {
+     "frame": 41,
+     "t": 0.6949,
+     "coords": "wght=655.9",
+     "coords_por_glifo": "-",
+     "total_px": 412.2812,
+     "ink_bbox_px": [
+      44,
+      76,
+      413,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_041.png",
+     "png_sha256": "8c1fd7216804f1ff37de203245e4a9dc4de415404345f8bf45be97e329e5e10b",
+     "wall_ms": 5.062,
+     "interno_ms": 2.012
+    },
+    {
+     "frame": 42,
+     "t": 0.7119,
+     "coords": "wght=669.5",
+     "coords_por_glifo": "-",
+     "total_px": 413.6719,
+     "ink_bbox_px": [
+      44,
+      76,
+      414,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_042.png",
+     "png_sha256": "bb2765aade7cc328235198755b777aad82a86f5e0b1c2db1b20e2ee6a8b883c7",
+     "wall_ms": 4.816,
+     "interno_ms": 2.113
+    },
+    {
+     "frame": 43,
+     "t": 0.7288,
+     "coords": "wght=683.1",
+     "coords_por_glifo": "-",
+     "total_px": 415.0,
+     "ink_bbox_px": [
+      44,
+      75,
+      414,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_043.png",
+     "png_sha256": "77ac0062f73c134aaf5be8532e6b51647beae46e9e4493d70c9d9c5ea4803bdf",
+     "wall_ms": 5.228,
+     "interno_ms": 2.314
+    },
+    {
+     "frame": 44,
+     "t": 0.7458,
+     "coords": "wght=696.6",
+     "coords_por_glifo": "-",
+     "total_px": 416.1406,
+     "ink_bbox_px": [
+      44,
+      75,
+      414,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_044.png",
+     "png_sha256": "c37a680ce03ec03071cb6e934b466f02d703e1356239ffa07fff17cdf5a7ec50",
+     "wall_ms": 5.135,
+     "interno_ms": 2.241
+    },
+    {
+     "frame": 45,
+     "t": 0.7627,
+     "coords": "wght=710.2",
+     "coords_por_glifo": "-",
+     "total_px": 417.8594,
+     "ink_bbox_px": [
+      44,
+      75,
+      414,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_045.png",
+     "png_sha256": "7b43fc94f6f3af7cfd8956ee8ddf89462ecae08b878547cd7a6a8c67591408ea",
+     "wall_ms": 6.037,
+     "interno_ms": 2.114
+    },
+    {
+     "frame": 46,
+     "t": 0.7797,
+     "coords": "wght=723.7",
+     "coords_por_glifo": "-",
+     "total_px": 419.25,
+     "ink_bbox_px": [
+      44,
+      75,
+      415,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_046.png",
+     "png_sha256": "d46ae83a615f4cdf70489ceb34c51ff3ab0fd1f5b56e1db3cd814fb4e8247db9",
+     "wall_ms": 4.785,
+     "interno_ms": 1.759
+    },
+    {
+     "frame": 47,
+     "t": 0.7966,
+     "coords": "wght=737.3",
+     "coords_por_glifo": "-",
+     "total_px": 420.7031,
+     "ink_bbox_px": [
+      44,
+      74,
+      415,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_047.png",
+     "png_sha256": "1e93d9f3c77c562cc927d39ddffd81d9004d0016409e38728ca8a8e8355d58be",
+     "wall_ms": 4.381,
+     "interno_ms": 1.689
+    },
+    {
+     "frame": 48,
+     "t": 0.8136,
+     "coords": "wght=750.8",
+     "coords_por_glifo": "-",
+     "total_px": 422.0938,
+     "ink_bbox_px": [
+      44,
+      74,
+      415,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_048.png",
+     "png_sha256": "670ad2e79f81c56e20bd70af793ecbab60a79630d61136cce7602b59b65a4dfa",
+     "wall_ms": 4.928,
+     "interno_ms": 1.902
+    },
+    {
+     "frame": 49,
+     "t": 0.8305,
+     "coords": "wght=764.4",
+     "coords_por_glifo": "-",
+     "total_px": 423.7969,
+     "ink_bbox_px": [
+      43,
+      74,
+      415,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_049.png",
+     "png_sha256": "66ffd717e1cbe948b15d4baf129176efb6bbae76e64526e8a402022345d5fea3",
+     "wall_ms": 32.402,
+     "interno_ms": 29.268
+    },
+    {
+     "frame": 50,
+     "t": 0.8475,
+     "coords": "wght=778.0",
+     "coords_por_glifo": "-",
+     "total_px": 425.0781,
+     "ink_bbox_px": [
+      43,
+      74,
+      416,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_050.png",
+     "png_sha256": "c7fb471885bf79aa5ef9b960a6aa30f1b96a737c8d06efe0c6f261922f823fb3",
+     "wall_ms": 4.554,
+     "interno_ms": 2.041
+    },
+    {
+     "frame": 51,
+     "t": 0.8644,
+     "coords": "wght=791.5",
+     "coords_por_glifo": "-",
+     "total_px": 426.6562,
+     "ink_bbox_px": [
+      43,
+      73,
+      416,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_051.png",
+     "png_sha256": "29be028a01eb268d3450da2b31e78f4bccab0004f1908c09faea6a55fdd37d89",
+     "wall_ms": 3.975,
+     "interno_ms": 1.636
+    },
+    {
+     "frame": 52,
+     "t": 0.8814,
+     "coords": "wght=805.1",
+     "coords_por_glifo": "-",
+     "total_px": 428.1875,
+     "ink_bbox_px": [
+      43,
+      73,
+      416,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_052.png",
+     "png_sha256": "4b7301229943701e6b316bb16684b3c2771b6942c6d4e969a20c976736da732b",
+     "wall_ms": 4.89,
+     "interno_ms": 2.116
+    },
+    {
+     "frame": 53,
+     "t": 0.8983,
+     "coords": "wght=818.6",
+     "coords_por_glifo": "-",
+     "total_px": 429.625,
+     "ink_bbox_px": [
+      43,
+      73,
+      417,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_053.png",
+     "png_sha256": "1402c7270e195c07698bb33fbf9acc16df875be0a2053a918f57a781715828e7",
+     "wall_ms": 4.843,
+     "interno_ms": 2.156
+    },
+    {
+     "frame": 54,
+     "t": 0.9153,
+     "coords": "wght=832.2",
+     "coords_por_glifo": "-",
+     "total_px": 431.1719,
+     "ink_bbox_px": [
+      43,
+      72,
+      417,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_054.png",
+     "png_sha256": "de04e2bd8546231f72c8b9907c67805b9dc1ea37900784709c5aeb817bf1c905",
+     "wall_ms": 5.128,
+     "interno_ms": 2.155
+    },
+    {
+     "frame": 55,
+     "t": 0.9322,
+     "coords": "wght=845.8",
+     "coords_por_glifo": "-",
+     "total_px": 432.8594,
+     "ink_bbox_px": [
+      43,
+      72,
+      417,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_055.png",
+     "png_sha256": "1e1e257ddd493d96cf4b789870aa5291b023c3fa9cadfd647551cf3720b4c2d3",
+     "wall_ms": 4.754,
+     "interno_ms": 2.064
+    },
+    {
+     "frame": 56,
+     "t": 0.9492,
+     "coords": "wght=859.3",
+     "coords_por_glifo": "-",
+     "total_px": 434.25,
+     "ink_bbox_px": [
+      43,
+      72,
+      417,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_056.png",
+     "png_sha256": "1fdc9b6e95bd1ae18940b30a53e08753d0593e7d15f633bc9926978d5029c158",
+     "wall_ms": 4.429,
+     "interno_ms": 1.698
+    },
+    {
+     "frame": 57,
+     "t": 0.9661,
+     "coords": "wght=872.9",
+     "coords_por_glifo": "-",
+     "total_px": 435.9531,
+     "ink_bbox_px": [
+      43,
+      72,
+      418,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_057.png",
+     "png_sha256": "70e74749b221b66c551272b8857816d88b14d71712645ad8730636b48fb7abe1",
+     "wall_ms": 5.416,
+     "interno_ms": 2.667
+    },
+    {
+     "frame": 58,
+     "t": 0.9831,
+     "coords": "wght=886.4",
+     "coords_por_glifo": "-",
+     "total_px": 437.2344,
+     "ink_bbox_px": [
+      42,
+      71,
+      418,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_058.png",
+     "png_sha256": "db3769aedfb747a60c90931786307a3726045069b7103056d19a35d6de3875b7",
+     "wall_ms": 4.692,
+     "interno_ms": 2.064
+    },
+    {
+     "frame": 59,
+     "t": 1.0,
+     "coords": "wght=900.0",
+     "coords_por_glifo": "-",
+     "total_px": 439.0938,
+     "ink_bbox_px": [
+      42,
+      71,
+      418,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo/frame_059.png",
+     "png_sha256": "297d7b763911cde7d643f0023a4aec516d7958dfd36b3836015dae2676242b50",
+     "wall_ms": 5.132,
+     "interno_ms": 1.917
+    }
+   ]
+  },
+  "frau_reflow": {
+   "nome": "variavel_fraunces_multieixo_reflow",
+   "frames": 60,
+   "fps": 30,
+   "mp4": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow.mp4",
+   "mp4_sha256": "4d2eb9f1fe79a5a0b1338084e6a61fdc06939d230c5d4abe2b984c5cb9b0543f",
+   "ffprobe": {
+    "width": 760,
+    "height": 260,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_read_frames": "60"
+   },
+   "prancha": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_variavel_fraunces_multieixo_reflow.png",
+   "prancha_sha256": "289228f545f785431624e09a53e6fdbff9a9ccb87eac97348691fdb6e3850822",
+   "custo_wall_ms_por_frame": {
+    "media": 6.48,
+    "mediana": 4.3,
+    "max": 34.56,
+    "nota": "inclui spawn do helper por frame"
+   },
+   "custo_interno_ms_por_frame_media": 2.647,
+   "largura_inicial_px": 348.9219,
+   "largura_final_px": 354.8281,
+   "detalhe_frames": [
+    {
+     "frame": 0,
+     "t": 0.0,
+     "coords": "opsz=9.0,wght=100.0,SOFT=0.0,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 348.9219,
+     "ink_bbox_px": [
+      48,
+      82,
+      382,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_000.png",
+     "png_sha256": "74bebfa31f1bc103587cd7cd24e90cbea564a227b51da99881b43dc49ce2065c",
+     "wall_ms": 4.307,
+     "interno_ms": 1.48
+    },
+    {
+     "frame": 1,
+     "t": 0.0169,
+     "coords": "opsz=11.3,wght=113.6,SOFT=1.7,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 348.9062,
+     "ink_bbox_px": [
+      47,
+      82,
+      382,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_001.png",
+     "png_sha256": "f26f2816a942555ec415967b3ccd2e068da0d3f289c5782f00935628de6fb645",
+     "wall_ms": 3.708,
+     "interno_ms": 1.379
+    },
+    {
+     "frame": 2,
+     "t": 0.0339,
+     "coords": "opsz=13.6,wght=127.1,SOFT=3.4,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 348.8281,
+     "ink_bbox_px": [
+      47,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_002.png",
+     "png_sha256": "c4c9614035e2d8ef803218652608192b568ce4ff0f278fac5a9fa91a0619cbc1",
+     "wall_ms": 3.512,
+     "interno_ms": 1.35
+    },
+    {
+     "frame": 3,
+     "t": 0.0508,
+     "coords": "opsz=15.9,wght=140.7,SOFT=5.1,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 348.8906,
+     "ink_bbox_px": [
+      47,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_003.png",
+     "png_sha256": "0d29c01aa161293f6bc47ce8439f810a51182a6e88c21d831b720242473821cb",
+     "wall_ms": 4.576,
+     "interno_ms": 2.008
+    },
+    {
+     "frame": 4,
+     "t": 0.0678,
+     "coords": "opsz=18.2,wght=154.2,SOFT=6.8,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 348.9531,
+     "ink_bbox_px": [
+      47,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_004.png",
+     "png_sha256": "02c1c0cc7ff094f60b3b7012245f6b9571bd9f4ba575eb49d2ba872d5eda4f0d",
+     "wall_ms": 4.028,
+     "interno_ms": 1.417
+    },
+    {
+     "frame": 5,
+     "t": 0.0847,
+     "coords": "opsz=20.4,wght=167.8,SOFT=8.5,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.0625,
+     "ink_bbox_px": [
+      47,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_005.png",
+     "png_sha256": "5e55f1eee2515fc39f9d60f1f6abc09196ab15c4c7ff6722a04fcb146534da80",
+     "wall_ms": 3.584,
+     "interno_ms": 1.374
+    },
+    {
+     "frame": 6,
+     "t": 0.1017,
+     "coords": "opsz=22.7,wght=181.4,SOFT=10.2,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.0,
+     "ink_bbox_px": [
+      47,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_006.png",
+     "png_sha256": "caf749d5994d541dfdf89a006cadd05d640df379d078c064c3796105228761c5",
+     "wall_ms": 3.628,
+     "interno_ms": 1.386
+    },
+    {
+     "frame": 7,
+     "t": 0.1186,
+     "coords": "opsz=25.0,wght=194.9,SOFT=11.9,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.1875,
+     "ink_bbox_px": [
+      47,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_007.png",
+     "png_sha256": "46b409aa3af0e17e6487917ea9aa9e0a408fdc181c0b76bf737defbabd9bcd8f",
+     "wall_ms": 3.516,
+     "interno_ms": 1.365
+    },
+    {
+     "frame": 8,
+     "t": 0.1356,
+     "coords": "opsz=27.3,wght=208.5,SOFT=13.6,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.1406,
+     "ink_bbox_px": [
+      47,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_008.png",
+     "png_sha256": "31d86f72bd45937327554844e2b51606cc0859335cd13dd1f9f069605f39186d",
+     "wall_ms": 5.371,
+     "interno_ms": 2.356
+    },
+    {
+     "frame": 9,
+     "t": 0.1525,
+     "coords": "opsz=29.6,wght=222.0,SOFT=15.3,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.1875,
+     "ink_bbox_px": [
+      47,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_009.png",
+     "png_sha256": "5dffc49fd433603642b905723eff319b0ee11f5737761ee86bd5528eea84b999",
+     "wall_ms": 4.483,
+     "interno_ms": 1.853
+    },
+    {
+     "frame": 10,
+     "t": 0.1695,
+     "coords": "opsz=31.9,wght=235.6,SOFT=16.9,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.1875,
+     "ink_bbox_px": [
+      46,
+      82,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_010.png",
+     "png_sha256": "ca94e0b226ff01530d779eb3aa817593f5bf9ab0ea5b9e7e54dfa7c63cf4ea5c",
+     "wall_ms": 4.942,
+     "interno_ms": 1.928
+    },
+    {
+     "frame": 11,
+     "t": 0.1864,
+     "coords": "opsz=34.2,wght=249.2,SOFT=18.6,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.25,
+     "ink_bbox_px": [
+      46,
+      82,
+      384,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_011.png",
+     "png_sha256": "df18cc558dded3de88af79a847df5bd1caf72c12a071b4059a25e5857e027181",
+     "wall_ms": 4.323,
+     "interno_ms": 1.761
+    },
+    {
+     "frame": 12,
+     "t": 0.2034,
+     "coords": "opsz=36.5,wght=262.7,SOFT=20.3,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.375,
+     "ink_bbox_px": [
+      46,
+      82,
+      384,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_012.png",
+     "png_sha256": "7a2ae28b8bf748e53cc7421ab55554ab9c2c549b9d4bec4e6c8d8232f1e9588a",
+     "wall_ms": 4.053,
+     "interno_ms": 1.462
+    },
+    {
+     "frame": 13,
+     "t": 0.2203,
+     "coords": "opsz=38.7,wght=276.3,SOFT=22.0,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.4375,
+     "ink_bbox_px": [
+      46,
+      82,
+      384,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_013.png",
+     "png_sha256": "61a6ff2c879644db33d651d1f800191df3a2680ac44e28f8bc34e0f99550e896",
+     "wall_ms": 3.712,
+     "interno_ms": 1.344
+    },
+    {
+     "frame": 14,
+     "t": 0.2373,
+     "coords": "opsz=41.0,wght=289.8,SOFT=23.7,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.5625,
+     "ink_bbox_px": [
+      46,
+      82,
+      384,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_014.png",
+     "png_sha256": "3d694b08e5bb0ca5c01e555ba26780918cf50abc60ca6c3e61167d5109261b1e",
+     "wall_ms": 3.89,
+     "interno_ms": 1.388
+    },
+    {
+     "frame": 15,
+     "t": 0.2542,
+     "coords": "opsz=43.3,wght=303.4,SOFT=25.4,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.9688,
+     "ink_bbox_px": [
+      46,
+      82,
+      384,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_015.png",
+     "png_sha256": "7a0e24f143870ba35b30f6b492168a8555f4b9fb29db34077f291f1a308e7ed7",
+     "wall_ms": 25.54,
+     "interno_ms": 1.624
+    },
+    {
+     "frame": 16,
+     "t": 0.2712,
+     "coords": "opsz=45.6,wght=316.9,SOFT=27.1,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 351.1875,
+     "ink_bbox_px": [
+      46,
+      82,
+      386,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_016.png",
+     "png_sha256": "9f561717119090e73f83b99ffaed37e7096e4128ddde33eab7e999e7cddff925",
+     "wall_ms": 4.527,
+     "interno_ms": 2.063
+    },
+    {
+     "frame": 17,
+     "t": 0.2881,
+     "coords": "opsz=47.9,wght=330.5,SOFT=28.8,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 351.9531,
+     "ink_bbox_px": [
+      46,
+      82,
+      386,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_017.png",
+     "png_sha256": "deead5f4cf217688cf95493bfca748ae8d0bdd00ae7ab59a48acef4e26302bb1",
+     "wall_ms": 4.157,
+     "interno_ms": 1.817
+    },
+    {
+     "frame": 18,
+     "t": 0.3051,
+     "coords": "opsz=50.2,wght=344.1,SOFT=30.5,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 352.0781,
+     "ink_bbox_px": [
+      45,
+      81,
+      387,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_018.png",
+     "png_sha256": "4f10861c35b27d15c2760e0ff24a9ac658f3272581ac4204dc3ed1cc73da4b8c",
+     "wall_ms": 4.129,
+     "interno_ms": 1.829
+    },
+    {
+     "frame": 19,
+     "t": 0.322,
+     "coords": "opsz=52.5,wght=357.6,SOFT=32.2,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 352.2656,
+     "ink_bbox_px": [
+      45,
+      81,
+      387,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_019.png",
+     "png_sha256": "740ed49744cdbeefc696a87ba89032b1648b6c5a6335a00de379587c97924eef",
+     "wall_ms": 4.596,
+     "interno_ms": 1.675
+    },
+    {
+     "frame": 20,
+     "t": 0.339,
+     "coords": "opsz=54.8,wght=371.2,SOFT=33.9,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 352.2969,
+     "ink_bbox_px": [
+      45,
+      81,
+      387,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_020.png",
+     "png_sha256": "c2f0f2a685596efcee75323f9dd78868c547cb4e3afa0a8ea4b1eee59c7337f2",
+     "wall_ms": 4.515,
+     "interno_ms": 1.715
+    },
+    {
+     "frame": 21,
+     "t": 0.3559,
+     "coords": "opsz=57.1,wght=384.7,SOFT=35.6,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 352.5469,
+     "ink_bbox_px": [
+      45,
+      81,
+      387,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_021.png",
+     "png_sha256": "fa96e59a5679f424a07c904ca50f599a1fd86f1c3124c21f10dbacefbfcb070c",
+     "wall_ms": 4.413,
+     "interno_ms": 1.65
+    },
+    {
+     "frame": 22,
+     "t": 0.3729,
+     "coords": "opsz=59.3,wght=398.3,SOFT=37.3,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 352.9219,
+     "ink_bbox_px": [
+      45,
+      81,
+      388,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_022.png",
+     "png_sha256": "fb06fb989275ae2f8168eacfa260bd299cb1fb90795c2d7d3e80c4c03f0a288b",
+     "wall_ms": 4.64,
+     "interno_ms": 1.7
+    },
+    {
+     "frame": 23,
+     "t": 0.3898,
+     "coords": "opsz=61.6,wght=411.9,SOFT=39.0,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 352.125,
+     "ink_bbox_px": [
+      45,
+      81,
+      387,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_023.png",
+     "png_sha256": "5d6202d881c6107693d9797b6e07ce816a0c0823db528f19cbc10f71e6cfdbb8",
+     "wall_ms": 3.784,
+     "interno_ms": 1.401
+    },
+    {
+     "frame": 24,
+     "t": 0.4068,
+     "coords": "opsz=63.9,wght=425.4,SOFT=40.7,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 351.2812,
+     "ink_bbox_px": [
+      44,
+      81,
+      386,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_024.png",
+     "png_sha256": "9be454c5c38a41d9b92dda34e5462c8b680ea2df30e12bd6bf9bdc3b4d6ad370",
+     "wall_ms": 4.154,
+     "interno_ms": 1.414
+    },
+    {
+     "frame": 25,
+     "t": 0.4237,
+     "coords": "opsz=66.2,wght=439.0,SOFT=42.4,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 350.5312,
+     "ink_bbox_px": [
+      44,
+      81,
+      386,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_025.png",
+     "png_sha256": "f812dc13fb5d24424c386f096282c30d2018a8fa92e7457b514f65aeba220425",
+     "wall_ms": 4.696,
+     "interno_ms": 1.935
+    },
+    {
+     "frame": 26,
+     "t": 0.4407,
+     "coords": "opsz=68.5,wght=452.5,SOFT=44.1,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 349.8125,
+     "ink_bbox_px": [
+      44,
+      81,
+      385,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_026.png",
+     "png_sha256": "4a5222c643e68c12a95a0b818774ddefa94a8c9385994b029e0578975e3c1b66",
+     "wall_ms": 34.558,
+     "interno_ms": 31.745
+    },
+    {
+     "frame": 27,
+     "t": 0.4576,
+     "coords": "opsz=70.8,wght=466.1,SOFT=45.8,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 348.9531,
+     "ink_bbox_px": [
+      44,
+      81,
+      385,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_027.png",
+     "png_sha256": "2e015c50247689ae6e864a5712c7ec93e82facdc041851c6c8d0fff2c9f29bf0",
+     "wall_ms": 4.378,
+     "interno_ms": 1.564
+    },
+    {
+     "frame": 28,
+     "t": 0.4746,
+     "coords": "opsz=73.1,wght=479.7,SOFT=47.5,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 346.5469,
+     "ink_bbox_px": [
+      44,
+      81,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_028.png",
+     "png_sha256": "f79f66d7d5116b8c7aac78970143bf4c8316bc8a48e7505af36a5fedcb629f71",
+     "wall_ms": 4.501,
+     "interno_ms": 2.041
+    },
+    {
+     "frame": 29,
+     "t": 0.4915,
+     "coords": "opsz=75.4,wght=493.2,SOFT=49.2,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 342.3594,
+     "ink_bbox_px": [
+      44,
+      81,
+      378,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_029.png",
+     "png_sha256": "024b6ff9eef9bb2a1c5aa3d92d31946b68c25c11178ffcb5c035dcaa53b82208",
+     "wall_ms": 3.801,
+     "interno_ms": 1.414
+    },
+    {
+     "frame": 30,
+     "t": 0.5085,
+     "coords": "opsz=77.6,wght=506.8,SOFT=50.8,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 338.5156,
+     "ink_bbox_px": [
+      43,
+      81,
+      375,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_030.png",
+     "png_sha256": "b9fc0c8f89dae45ad97b9335f1eabbdd6d10dddb12868be711f6d4738dc66ad2",
+     "wall_ms": 4.2,
+     "interno_ms": 1.527
+    },
+    {
+     "frame": 31,
+     "t": 0.5254,
+     "coords": "opsz=79.9,wght=520.3,SOFT=52.5,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 334.0781,
+     "ink_bbox_px": [
+      43,
+      81,
+      370,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_031.png",
+     "png_sha256": "9a560816cb83d794f3f7d8f728a9d2f88f345c5d0bb183a20c44591fad62855d",
+     "wall_ms": 5.245,
+     "interno_ms": 2.387
+    },
+    {
+     "frame": 32,
+     "t": 0.5424,
+     "coords": "opsz=82.2,wght=533.9,SOFT=54.2,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 329.625,
+     "ink_bbox_px": [
+      43,
+      81,
+      366,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_032.png",
+     "png_sha256": "daad34eac3feaca02b966e2607cfa227f8c6a490ccba3f7525768da71077d078",
+     "wall_ms": 3.827,
+     "interno_ms": 1.457
+    },
+    {
+     "frame": 33,
+     "t": 0.5593,
+     "coords": "opsz=84.5,wght=547.5,SOFT=55.9,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 325.3125,
+     "ink_bbox_px": [
+      43,
+      81,
+      362,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_033.png",
+     "png_sha256": "00639dd89a0a01613d8675f0183eba7be0a9333dbe618507713b6ecdef148d07",
+     "wall_ms": 3.865,
+     "interno_ms": 1.439
+    },
+    {
+     "frame": 34,
+     "t": 0.5763,
+     "coords": "opsz=86.8,wght=561.0,SOFT=57.6,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 322.5469,
+     "ink_bbox_px": [
+      43,
+      81,
+      359,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_034.png",
+     "png_sha256": "7416a90684e71c75725186bb0f650041b1a6948427ee26928226bb4395db45b7",
+     "wall_ms": 4.225,
+     "interno_ms": 1.526
+    },
+    {
+     "frame": 35,
+     "t": 0.5932,
+     "coords": "opsz=89.1,wght=574.6,SOFT=59.3,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 323.1562,
+     "ink_bbox_px": [
+      43,
+      81,
+      360,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_035.png",
+     "png_sha256": "24745dfcc93212e0039e25dafc0fd4f14fe52701588b114910e2875a742c5741",
+     "wall_ms": 3.71,
+     "interno_ms": 1.399
+    },
+    {
+     "frame": 36,
+     "t": 0.6102,
+     "coords": "opsz=91.4,wght=588.1,SOFT=61.0,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 323.7812,
+     "ink_bbox_px": [
+      43,
+      80,
+      360,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_036.png",
+     "png_sha256": "c27e41183f963d541a985e45925525393ddd84a72e96c8cd7d22a80af51906cb",
+     "wall_ms": 4.695,
+     "interno_ms": 1.482
+    },
+    {
+     "frame": 37,
+     "t": 0.6271,
+     "coords": "opsz=93.7,wght=601.7,SOFT=62.7,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 324.4219,
+     "ink_bbox_px": [
+      42,
+      80,
+      361,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_037.png",
+     "png_sha256": "c3ed5a16c374117ad89794e3b2a5c4cd860f517387a135b12d4e881269cc5d6d",
+     "wall_ms": 3.851,
+     "interno_ms": 1.48
+    },
+    {
+     "frame": 38,
+     "t": 0.6441,
+     "coords": "opsz=95.9,wght=615.3,SOFT=64.4,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 326.1094,
+     "ink_bbox_px": [
+      42,
+      80,
+      363,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_038.png",
+     "png_sha256": "4422200c5439eeb2f94147fd4a2f2b7f88f37a61e8723cb9cf003059eadfb6fd",
+     "wall_ms": 3.852,
+     "interno_ms": 1.477
+    },
+    {
+     "frame": 39,
+     "t": 0.661,
+     "coords": "opsz=98.2,wght=628.8,SOFT=66.1,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 327.7656,
+     "ink_bbox_px": [
+      42,
+      80,
+      365,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_039.png",
+     "png_sha256": "a176453a27012695fe2f1baea0a44c3e09bae0fb8001d56150a7c423b1122f85",
+     "wall_ms": 3.995,
+     "interno_ms": 1.47
+    },
+    {
+     "frame": 40,
+     "t": 0.678,
+     "coords": "opsz=100.5,wght=642.4,SOFT=67.8,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 329.4844,
+     "ink_bbox_px": [
+      42,
+      80,
+      367,
+      194
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_040.png",
+     "png_sha256": "adb6193d4b0d5cb7bef90fb87b94af6e419ca2fcda385dd5e9da4d4a5b57413f",
+     "wall_ms": 34.178,
+     "interno_ms": 31.347
+    },
+    {
+     "frame": 41,
+     "t": 0.6949,
+     "coords": "opsz=102.8,wght=655.9,SOFT=69.5,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 331.3281,
+     "ink_bbox_px": [
+      42,
+      80,
+      368,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_041.png",
+     "png_sha256": "2e4a740989893e1a21f9dd420c7ed089429dee95bd992ff87075ecee5252d971",
+     "wall_ms": 5.739,
+     "interno_ms": 1.95
+    },
+    {
+     "frame": 42,
+     "t": 0.7119,
+     "coords": "opsz=105.1,wght=669.5,SOFT=71.2,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 333.3594,
+     "ink_bbox_px": [
+      42,
+      80,
+      370,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_042.png",
+     "png_sha256": "96b3ba851a34cc4d19b50e3b9105b6b65649e56212c8c24b22d1609fa86f96b7",
+     "wall_ms": 4.163,
+     "interno_ms": 1.566
+    },
+    {
+     "frame": 43,
+     "t": 0.7288,
+     "coords": "opsz=107.4,wght=683.1,SOFT=72.9,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 335.2812,
+     "ink_bbox_px": [
+      42,
+      80,
+      373,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_043.png",
+     "png_sha256": "a25cb5133432250d841faa3097630094cfd10a6c4fbdd8ad48e0286afe792de5",
+     "wall_ms": 3.917,
+     "interno_ms": 1.482
+    },
+    {
+     "frame": 44,
+     "t": 0.7458,
+     "coords": "opsz=109.7,wght=696.6,SOFT=74.6,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 337.3594,
+     "ink_bbox_px": [
+      42,
+      80,
+      375,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_044.png",
+     "png_sha256": "b22b9cd53ba5d0e500be8f92f5146101a602738ebf6b4b08a5ce508ff86e9ef1",
+     "wall_ms": 3.856,
+     "interno_ms": 1.438
+    },
+    {
+     "frame": 45,
+     "t": 0.7627,
+     "coords": "opsz=112.0,wght=710.2,SOFT=76.3,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 338.5312,
+     "ink_bbox_px": [
+      42,
+      80,
+      376,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_045.png",
+     "png_sha256": "7c0be79040f3bc9ae5a036d6d0701d538e93809776b0391bbe0fc9b6e57508de",
+     "wall_ms": 29.021,
+     "interno_ms": 1.452
+    },
+    {
+     "frame": 46,
+     "t": 0.7797,
+     "coords": "opsz=114.3,wght=723.7,SOFT=78.0,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 339.5625,
+     "ink_bbox_px": [
+      42,
+      80,
+      377,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_046.png",
+     "png_sha256": "aff46eacb903305ff162b71302941ae8b3391cf4bf1e53c007a6e14e56e45cb7",
+     "wall_ms": 3.64,
+     "interno_ms": 1.417
+    },
+    {
+     "frame": 47,
+     "t": 0.7966,
+     "coords": "opsz=116.5,wght=737.3,SOFT=79.7,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 340.5,
+     "ink_bbox_px": [
+      42,
+      80,
+      378,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_047.png",
+     "png_sha256": "ff932702f86abcd000507afc318110a61219abbded45dbfabf7f0d9759aed1ca",
+     "wall_ms": 3.97,
+     "interno_ms": 1.447
+    },
+    {
+     "frame": 48,
+     "t": 0.8136,
+     "coords": "opsz=118.8,wght=750.8,SOFT=81.4,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 341.7656,
+     "ink_bbox_px": [
+      42,
+      79,
+      379,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_048.png",
+     "png_sha256": "496fa3cce7d1503d5a7cb759eddab0579c64c6a2592dbe27c4014f4c8e2f8180",
+     "wall_ms": 4.282,
+     "interno_ms": 1.794
+    },
+    {
+     "frame": 49,
+     "t": 0.8305,
+     "coords": "opsz=121.1,wght=764.4,SOFT=83.1,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 342.9531,
+     "ink_bbox_px": [
+      42,
+      79,
+      380,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_049.png",
+     "png_sha256": "437e73f8ce45827e228b2997813351920ece884028dd5b0e7e43c75e4e2995d8",
+     "wall_ms": 3.962,
+     "interno_ms": 1.453
+    },
+    {
+     "frame": 50,
+     "t": 0.8475,
+     "coords": "opsz=123.4,wght=778.0,SOFT=84.7,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 344.2344,
+     "ink_bbox_px": [
+      42,
+      79,
+      381,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_050.png",
+     "png_sha256": "c70a77a9acb795d10f903f40ec853b2c6d3ded59fb2a17fbb962bfb3a4f45f9b",
+     "wall_ms": 4.61,
+     "interno_ms": 1.554
+    },
+    {
+     "frame": 51,
+     "t": 0.8644,
+     "coords": "opsz=125.7,wght=791.5,SOFT=86.4,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 345.3438,
+     "ink_bbox_px": [
+      42,
+      79,
+      383,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_051.png",
+     "png_sha256": "3d5c6653be27498f0b1f3580bb16ff3c7a33540c3d2acb435af50ba1e3f2f4d0",
+     "wall_ms": 4.815,
+     "interno_ms": 1.863
+    },
+    {
+     "frame": 52,
+     "t": 0.8814,
+     "coords": "opsz=128.0,wght=805.1,SOFT=88.1,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 346.5156,
+     "ink_bbox_px": [
+      42,
+      79,
+      384,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_052.png",
+     "png_sha256": "78f6185ab90a14b94cda3855e885570f240909a4368d54a0df2367142da9a385",
+     "wall_ms": 4.867,
+     "interno_ms": 1.739
+    },
+    {
+     "frame": 53,
+     "t": 0.8983,
+     "coords": "opsz=130.3,wght=818.6,SOFT=89.8,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 347.7344,
+     "ink_bbox_px": [
+      41,
+      79,
+      385,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_053.png",
+     "png_sha256": "096dedf290f7217eb1edc94c8bb9b26ee33a908b88e9cf43987d0bb2f742eec5",
+     "wall_ms": 4.605,
+     "interno_ms": 1.712
+    },
+    {
+     "frame": 54,
+     "t": 0.9153,
+     "coords": "opsz=132.6,wght=832.2,SOFT=91.5,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 348.9062,
+     "ink_bbox_px": [
+      41,
+      79,
+      387,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_054.png",
+     "png_sha256": "d48327eff281cd1108fb0d5f3907e98fe0d454d0c32e21c9f77ce74f756f8104",
+     "wall_ms": 4.287,
+     "interno_ms": 1.815
+    },
+    {
+     "frame": 55,
+     "t": 0.9322,
+     "coords": "opsz=134.8,wght=845.8,SOFT=93.2,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 350.0938,
+     "ink_bbox_px": [
+      41,
+      79,
+      388,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_055.png",
+     "png_sha256": "2b71fd6c269ee505e7b443bcc5f2ab18329ce4903122006252095e09fb763ce9",
+     "wall_ms": 30.273,
+     "interno_ms": 1.98
+    },
+    {
+     "frame": 56,
+     "t": 0.9492,
+     "coords": "opsz=137.1,wght=859.3,SOFT=94.9,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 351.2188,
+     "ink_bbox_px": [
+      41,
+      79,
+      389,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_056.png",
+     "png_sha256": "17215eab7a48dd2b108d31c0ab552045355d872afe6b33a4cffb79b06f2c2e40",
+     "wall_ms": 4.643,
+     "interno_ms": 1.628
+    },
+    {
+     "frame": 57,
+     "t": 0.9661,
+     "coords": "opsz=139.4,wght=872.9,SOFT=96.6,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 352.5781,
+     "ink_bbox_px": [
+      41,
+      79,
+      390,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_057.png",
+     "png_sha256": "74cf26970bb265fa37b7c3a3b11f01544e8de6191c958d24d30ed5ddcd62426e",
+     "wall_ms": 4.792,
+     "interno_ms": 1.779
+    },
+    {
+     "frame": 58,
+     "t": 0.9831,
+     "coords": "opsz=141.7,wght=886.4,SOFT=98.3,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 353.5781,
+     "ink_bbox_px": [
+      41,
+      79,
+      391,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_058.png",
+     "png_sha256": "139168be8ab0d939e81f2324583035c45402d68bd8e64681ce36d859f13b8339",
+     "wall_ms": 5.185,
+     "interno_ms": 2.372
+    },
+    {
+     "frame": 59,
+     "t": 1.0,
+     "coords": "opsz=144.0,wght=900.0,SOFT=100.0,WONK=1",
+     "coords_por_glifo": "-",
+     "total_px": 354.8281,
+     "ink_bbox_px": [
+      41,
+      79,
+      392,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow/frame_059.png",
+     "png_sha256": "b49132bcf47c8cf02ccea8205f212d043927b1a85afcfc1ad44f9b7ae340dba6",
+     "wall_ms": 4.591,
+     "interno_ms": 1.976
+    }
+   ]
+  },
+  "mont_por_glifo": {
+   "nome": "variavel_montserrat_wght_por_glifo",
+   "frames": 60,
+   "fps": 30,
+   "mp4": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo.mp4",
+   "mp4_sha256": "5260d5b1221d6d7c63550b876a49853b331127bfe8a682febf9098444b709cb4",
+   "ffprobe": {
+    "width": 760,
+    "height": 260,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_read_frames": "60"
+   },
+   "prancha": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_variavel_montserrat_wght_por_glifo.png",
+   "prancha_sha256": "33b86ebca7e82b76d48a1bac5b4ac39750f7eca794892ce7900f9a8298a4618e",
+   "custo_wall_ms_por_frame": {
+    "media": 6.56,
+    "mediana": 4.39,
+    "max": 31.18,
+    "nota": "inclui spawn do helper por frame"
+   },
+   "custo_interno_ms_por_frame_media": 3.039,
+   "largura_inicial_px": 389.75,
+   "largura_final_px": 389.75,
+   "detalhe_frames": [
+    {
+     "frame": 0,
+     "t": 0.0,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=100.0;wght=100.0;wght=100.0;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_000.png",
+     "png_sha256": "5301caebda2e1663d599c50c8e8b0fde2e35651cf8b571e7d6dca8005014998f",
+     "wall_ms": 4.714,
+     "interno_ms": 1.636
+    },
+    {
+     "frame": 1,
+     "t": 0.0169,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=119.7;wght=100.0;wght=100.0;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_001.png",
+     "png_sha256": "c4988dcc0414e1a13bd5e05a4b3f88c13ffb3af9da465859284a8b1c8099a64a",
+     "wall_ms": 4.202,
+     "interno_ms": 1.616
+    },
+    {
+     "frame": 2,
+     "t": 0.0339,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=139.3;wght=100.0;wght=100.0;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_002.png",
+     "png_sha256": "5f50886f83f4d392d616c6359ba4ef654f1da25595d6d2e030bf9d08c6b00caf",
+     "wall_ms": 5.181,
+     "interno_ms": 1.943
+    },
+    {
+     "frame": 3,
+     "t": 0.0508,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=159.0;wght=100.0;wght=100.0;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_003.png",
+     "png_sha256": "a55410a48eb67d4e1e8d61948593cb1b88db9f3e8d7dbbc757b8cbd89619eac6",
+     "wall_ms": 4.101,
+     "interno_ms": 1.535
+    },
+    {
+     "frame": 4,
+     "t": 0.0678,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=178.6;wght=118.6;wght=100.0;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_004.png",
+     "png_sha256": "7d03d78026a1ab2835305c8b39365fa392ccce1de23590ed43ff1c9e00e0c61f",
+     "wall_ms": 4.241,
+     "interno_ms": 1.564
+    },
+    {
+     "frame": 5,
+     "t": 0.0847,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=198.3;wght=138.3;wght=100.0;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_005.png",
+     "png_sha256": "db8b7e1b4fbfa4a5ddff0b1449f2781cea0dbbc5fc3feb44f386a387535291d3",
+     "wall_ms": 4.161,
+     "interno_ms": 1.538
+    },
+    {
+     "frame": 6,
+     "t": 0.1017,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=218.0;wght=158.0;wght=100.0;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_006.png",
+     "png_sha256": "d536b1c889b3750943f24f318a892aac238cd64b22525b8d0f9aab707919a43c",
+     "wall_ms": 4.75,
+     "interno_ms": 1.82
+    },
+    {
+     "frame": 7,
+     "t": 0.1186,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=237.6;wght=177.6;wght=117.6;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_007.png",
+     "png_sha256": "a0c742f7c94646688cb39121d5eb18ae45b2ae9584aa2adf9776b17132b6e7c1",
+     "wall_ms": 4.204,
+     "interno_ms": 1.585
+    },
+    {
+     "frame": 8,
+     "t": 0.1356,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=257.3;wght=197.3;wght=137.3;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_008.png",
+     "png_sha256": "a9c0d2fe9b3306e1c5c9acece20fc3acbc2d0f5cb7fdce7c384906905e4b47fc",
+     "wall_ms": 4.121,
+     "interno_ms": 1.544
+    },
+    {
+     "frame": 9,
+     "t": 0.1525,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=276.9;wght=216.9;wght=156.9;wght=100.0;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_009.png",
+     "png_sha256": "c58dd504da4cca302570dd5bb19cae6a156ac76afb17832d06d50c8e7ac6ff9d",
+     "wall_ms": 4.288,
+     "interno_ms": 1.537
+    },
+    {
+     "frame": 10,
+     "t": 0.1695,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=296.6;wght=236.6;wght=176.6;wght=116.6;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_010.png",
+     "png_sha256": "106be9aa901496c3cd1ba498a8a1fc76862ebf7e06b44358f770933ac772e4d1",
+     "wall_ms": 4.482,
+     "interno_ms": 1.73
+    },
+    {
+     "frame": 11,
+     "t": 0.1864,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=316.3;wght=256.3;wght=196.3;wght=136.3;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      47,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_011.png",
+     "png_sha256": "f111d0b3ec54a6331cd213a2878437f3e1f61011ea83b37f8aace73aa5fbfc70",
+     "wall_ms": 5.064,
+     "interno_ms": 1.702
+    },
+    {
+     "frame": 12,
+     "t": 0.2034,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=335.9;wght=275.9;wght=215.9;wght=155.9;wght=100.0;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_012.png",
+     "png_sha256": "5b8b1a90030c05a64d04e3040151733f781f0fb4dfdc243ada67557ed6f90d72",
+     "wall_ms": 28.403,
+     "interno_ms": 1.885
+    },
+    {
+     "frame": 13,
+     "t": 0.2203,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=355.6;wght=295.6;wght=235.6;wght=175.6;wght=115.6;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_013.png",
+     "png_sha256": "38242b69bc952d297597c9560dd00ec6acca043c5b7654aaab022672f617b47c",
+     "wall_ms": 4.446,
+     "interno_ms": 1.639
+    },
+    {
+     "frame": 14,
+     "t": 0.2373,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=375.3;wght=315.3;wght=255.3;wght=195.3;wght=135.3;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_014.png",
+     "png_sha256": "8a6bd67cd5e4a7d83d3aa7eab5163596654c909fec5fc5d35acaf5aa9c7ae26c",
+     "wall_ms": 4.374,
+     "interno_ms": 1.596
+    },
+    {
+     "frame": 15,
+     "t": 0.2542,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=394.9;wght=334.9;wght=274.9;wght=214.9;wght=154.9;wght=100.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_015.png",
+     "png_sha256": "5804a4fa3f4c6efd628243782493d36099a6851539f28a3f79bd6e96be134c55",
+     "wall_ms": 4.11,
+     "interno_ms": 1.53
+    },
+    {
+     "frame": 16,
+     "t": 0.2712,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=414.6;wght=354.6;wght=294.6;wght=234.6;wght=174.6;wght=114.6",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_016.png",
+     "png_sha256": "f12c49c4cf4cfd9d09f5dc44a5c8240050e29702a8e7b1df79aea30226d4a567",
+     "wall_ms": 4.075,
+     "interno_ms": 1.528
+    },
+    {
+     "frame": 17,
+     "t": 0.2881,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=434.2;wght=374.2;wght=314.2;wght=254.2;wght=194.2;wght=134.2",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      421,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_017.png",
+     "png_sha256": "6559d902776e31a58d0ff5668d62a2975e16a74033195f54f73a28bbd1d09082",
+     "wall_ms": 4.405,
+     "interno_ms": 1.694
+    },
+    {
+     "frame": 18,
+     "t": 0.3051,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=453.9;wght=393.9;wght=333.9;wght=273.9;wght=213.9;wght=153.9",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      422,
+      195
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_018.png",
+     "png_sha256": "861ec9f6330082fc926a93570efffb2b32f2d63d16f1de050876a9ccf6b6dfb8",
+     "wall_ms": 4.487,
+     "interno_ms": 1.684
+    },
+    {
+     "frame": 19,
+     "t": 0.322,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=473.6;wght=413.6;wght=353.6;wght=293.6;wght=233.6;wght=173.6",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      422,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_019.png",
+     "png_sha256": "43394a06cedcb13a5a76d191393432a27fb9d22d9a7df439d312b1ed399ae203",
+     "wall_ms": 4.846,
+     "interno_ms": 1.589
+    },
+    {
+     "frame": 20,
+     "t": 0.339,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=493.2;wght=433.2;wght=373.2;wght=313.2;wght=253.2;wght=193.2",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      46,
+      80,
+      422,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_020.png",
+     "png_sha256": "677619e99342b872af042be56f79218d7bc46d07ef655e4896419fa794722769",
+     "wall_ms": 4.1,
+     "interno_ms": 1.572
+    },
+    {
+     "frame": 21,
+     "t": 0.3559,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=512.9;wght=452.9;wght=392.9;wght=332.9;wght=272.9;wght=212.9",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      45,
+      80,
+      422,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_021.png",
+     "png_sha256": "efebffe994d623e7d70eb3769e09ff41bc5e04e2eeb2fa9aa293cb3506b58f6c",
+     "wall_ms": 4.066,
+     "interno_ms": 1.563
+    },
+    {
+     "frame": 22,
+     "t": 0.3729,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=532.5;wght=472.5;wght=412.5;wght=352.5;wght=292.5;wght=232.5",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      45,
+      80,
+      422,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_022.png",
+     "png_sha256": "9885a341635c0255425b3c8ce94b8bd2df6601753298931487aa126aaa558ad7",
+     "wall_ms": 3.911,
+     "interno_ms": 1.54
+    },
+    {
+     "frame": 23,
+     "t": 0.3898,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=552.2;wght=492.2;wght=432.2;wght=372.2;wght=312.2;wght=252.2",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      45,
+      80,
+      422,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_023.png",
+     "png_sha256": "1ca0d629dd77867d4f37d2c3c72b938a16dbbd161e5a74dc0c28583c05a465ca",
+     "wall_ms": 4.463,
+     "interno_ms": 1.668
+    },
+    {
+     "frame": 24,
+     "t": 0.4068,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=571.9;wght=511.9;wght=451.9;wght=391.9;wght=331.9;wght=271.9",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      45,
+      80,
+      423,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_024.png",
+     "png_sha256": "7269316cb461f63f6ba7ddb93391733bd6e4d9182d2836707f297e85e169fc42",
+     "wall_ms": 4.563,
+     "interno_ms": 1.877
+    },
+    {
+     "frame": 25,
+     "t": 0.4237,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=591.5;wght=531.5;wght=471.5;wght=411.5;wght=351.5;wght=291.5",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      45,
+      79,
+      423,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_025.png",
+     "png_sha256": "d0637722c3fe33226bd83f2830d2a9c2553a5a05b8fdb821ae12ce9ec326f1bd",
+     "wall_ms": 4.688,
+     "interno_ms": 1.752
+    },
+    {
+     "frame": 26,
+     "t": 0.4407,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=611.2;wght=551.2;wght=491.2;wght=431.2;wght=371.2;wght=311.2",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      45,
+      79,
+      423,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_026.png",
+     "png_sha256": "360eec06b2131a2dc58765a6b26a7269f9d586dd94d7fd9577f95765cdafc447",
+     "wall_ms": 4.37,
+     "interno_ms": 1.666
+    },
+    {
+     "frame": 27,
+     "t": 0.4576,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=630.8;wght=570.8;wght=510.8;wght=450.8;wght=390.8;wght=330.8",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      45,
+      78,
+      423,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_027.png",
+     "png_sha256": "968064e3185aff2b8bd06c1a470885290115d6b17ffb441874c1b80054f4e801",
+     "wall_ms": 4.582,
+     "interno_ms": 1.716
+    },
+    {
+     "frame": 28,
+     "t": 0.4746,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=650.5;wght=590.5;wght=530.5;wght=470.5;wght=410.5;wght=350.5",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      44,
+      78,
+      424,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_028.png",
+     "png_sha256": "351d631261b7a6b594fe19f90eeae0cd36692323763544afd52ec59b3e17118e",
+     "wall_ms": 30.557,
+     "interno_ms": 27.877
+    },
+    {
+     "frame": 29,
+     "t": 0.4915,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=670.2;wght=610.2;wght=550.2;wght=490.2;wght=430.2;wght=370.2",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      44,
+      78,
+      424,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_029.png",
+     "png_sha256": "9702156c331e6977012336794a94965ee5108c284cf943067f4248362d5b6555",
+     "wall_ms": 4.167,
+     "interno_ms": 1.669
+    },
+    {
+     "frame": 30,
+     "t": 0.5085,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=689.8;wght=629.8;wght=569.8;wght=509.8;wght=449.8;wght=389.8",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      44,
+      77,
+      424,
+      196
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_030.png",
+     "png_sha256": "80ec83e717b5dc5db87dddfea7b9c558d04b7146a86a0405d9af4f6d07cae692",
+     "wall_ms": 3.976,
+     "interno_ms": 1.6
+    },
+    {
+     "frame": 31,
+     "t": 0.5254,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=709.5;wght=649.5;wght=589.5;wght=529.5;wght=469.5;wght=409.5",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      44,
+      77,
+      424,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_031.png",
+     "png_sha256": "9697e7bcca5177b85cdeed140ce3904f58f42470e7d97e1bc45099f83342b3a6",
+     "wall_ms": 3.828,
+     "interno_ms": 1.529
+    },
+    {
+     "frame": 32,
+     "t": 0.5424,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=729.2;wght=669.2;wght=609.2;wght=549.2;wght=489.2;wght=429.2",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      44,
+      77,
+      425,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_032.png",
+     "png_sha256": "11a4d2d4d0360e99de2e987e30257f53174012f7d30e984fc9adc2f0b3036708",
+     "wall_ms": 4.847,
+     "interno_ms": 2.115
+    },
+    {
+     "frame": 33,
+     "t": 0.5593,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=748.8;wght=688.8;wght=628.8;wght=568.8;wght=508.8;wght=448.8",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      44,
+      76,
+      425,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_033.png",
+     "png_sha256": "1d7dc36516a2600ffc1d64a1a028fef7483ba61b7ba0252866795f1129654b6b",
+     "wall_ms": 3.776,
+     "interno_ms": 1.524
+    },
+    {
+     "frame": 34,
+     "t": 0.5763,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=768.5;wght=708.5;wght=648.5;wght=588.5;wght=528.5;wght=468.5",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      43,
+      76,
+      425,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_034.png",
+     "png_sha256": "43a7c32ae75dc4dcf13938909507b44760fc70dced1ff201694c039d1341cd9f",
+     "wall_ms": 4.092,
+     "interno_ms": 1.652
+    },
+    {
+     "frame": 35,
+     "t": 0.5932,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=788.1;wght=728.1;wght=668.1;wght=608.1;wght=548.1;wght=488.1",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      43,
+      76,
+      425,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_035.png",
+     "png_sha256": "fbd611247a1a830d26c69615af7e6458b55d3d41d76711d5febf475c48aa573c",
+     "wall_ms": 4.707,
+     "interno_ms": 1.999
+    },
+    {
+     "frame": 36,
+     "t": 0.6102,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=807.8;wght=747.8;wght=687.8;wght=627.8;wght=567.8;wght=507.8",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      43,
+      75,
+      426,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_036.png",
+     "png_sha256": "6e4107ef7f2b6b25c5d33ad3b19bfaa6a5e7f0086a3e2c40f5f086a4bf26689d",
+     "wall_ms": 4.405,
+     "interno_ms": 1.961
+    },
+    {
+     "frame": 37,
+     "t": 0.6271,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=827.5;wght=767.5;wght=707.5;wght=647.5;wght=587.5;wght=527.5",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      43,
+      75,
+      426,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_037.png",
+     "png_sha256": "34b84dca872820fecad297e336f45d4243169ef03978b4f763fc669fa6ec9fa2",
+     "wall_ms": 3.987,
+     "interno_ms": 1.566
+    },
+    {
+     "frame": 38,
+     "t": 0.6441,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=847.1;wght=787.1;wght=727.1;wght=667.1;wght=607.1;wght=547.1",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      43,
+      75,
+      426,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_038.png",
+     "png_sha256": "378f8926777aa844219a2d6d3438c8572dcebfd211f8adc2cc8144799883c9e5",
+     "wall_ms": 3.962,
+     "interno_ms": 1.611
+    },
+    {
+     "frame": 39,
+     "t": 0.661,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=866.8;wght=806.8;wght=746.8;wght=686.8;wght=626.8;wght=566.8",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      43,
+      74,
+      427,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_039.png",
+     "png_sha256": "12eb288f919cfc89ef690bc398f0b83e3d7ba5c55849fee54fe2324e7b24b10d",
+     "wall_ms": 30.601,
+     "interno_ms": 27.954
+    },
+    {
+     "frame": 40,
+     "t": 0.678,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=886.4;wght=826.4;wght=766.4;wght=706.4;wght=646.4;wght=586.4",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      74,
+      427,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_040.png",
+     "png_sha256": "d4f5795f619b1087acf6df1fa80c5c6032dab31cfe2372072465d61ef696a060",
+     "wall_ms": 6.041,
+     "interno_ms": 2.215
+    },
+    {
+     "frame": 41,
+     "t": 0.6949,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=846.1;wght=786.1;wght=726.1;wght=666.1;wght=606.1",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      73,
+      427,
+      197
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_041.png",
+     "png_sha256": "bc1b456db08197e39e6355d8de778bb2cc80f3e752c1208cd468662bab1be199",
+     "wall_ms": 5.428,
+     "interno_ms": 2.235
+    },
+    {
+     "frame": 42,
+     "t": 0.7119,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=865.8;wght=805.8;wght=745.8;wght=685.8;wght=625.8",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      73,
+      428,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_042.png",
+     "png_sha256": "00cffafb654adc07615ec46e99e3da2df088abf4b698ab2f8ac7d3e89d5fec6e",
+     "wall_ms": 6.283,
+     "interno_ms": 2.313
+    },
+    {
+     "frame": 43,
+     "t": 0.7288,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=885.4;wght=825.4;wght=765.4;wght=705.4;wght=645.4",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      73,
+      428,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_043.png",
+     "png_sha256": "395340105a44d4e6ee7b61e3926c4ff63afb65780c9ec59da1d6bef9421fdc5d",
+     "wall_ms": 4.468,
+     "interno_ms": 1.672
+    },
+    {
+     "frame": 44,
+     "t": 0.7458,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=845.1;wght=785.1;wght=725.1;wght=665.1",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      72,
+      429,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_044.png",
+     "png_sha256": "66a25178c85d849c6b02d38525640c0ec4484a4fb7063f2a6df9df5ea95e36d4",
+     "wall_ms": 29.17,
+     "interno_ms": 1.845
+    },
+    {
+     "frame": 45,
+     "t": 0.7627,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=864.7;wght=804.7;wght=744.7;wght=684.7",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      72,
+      429,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_045.png",
+     "png_sha256": "5afe9282764e1cbdfe29c77faef0195753b760b5d1ead3159bc30e440e2496e6",
+     "wall_ms": 4.717,
+     "interno_ms": 1.74
+    },
+    {
+     "frame": 46,
+     "t": 0.7797,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=884.4;wght=824.4;wght=764.4;wght=704.4",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      429,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_046.png",
+     "png_sha256": "b6d9dad29a01bf2a6eaf75b3c58f7cee59fea01bdcbca8b3d09a6effd975a889",
+     "wall_ms": 4.299,
+     "interno_ms": 1.746
+    },
+    {
+     "frame": 47,
+     "t": 0.7966,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=844.1;wght=784.1;wght=724.1",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      430,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_047.png",
+     "png_sha256": "4e47e6da3b99b9abe289973bdd0888fb0a769bdb96a423c76726177e0a6d293d",
+     "wall_ms": 4.113,
+     "interno_ms": 1.691
+    },
+    {
+     "frame": 48,
+     "t": 0.8136,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=863.7;wght=803.7;wght=743.7",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      430,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_048.png",
+     "png_sha256": "afbab5becc4c16d22abf8b003cc23fde3c7b60ebbe0d87d8e5dd92f63ce8e175",
+     "wall_ms": 4.149,
+     "interno_ms": 1.643
+    },
+    {
+     "frame": 49,
+     "t": 0.8305,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=883.4;wght=823.4;wght=763.4",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      430,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_049.png",
+     "png_sha256": "403ea34731650128737cbeca90fe463aabcd4286302d5724b0f996bc809778ff",
+     "wall_ms": 31.182,
+     "interno_ms": 28.725
+    },
+    {
+     "frame": 50,
+     "t": 0.8475,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=843.1;wght=783.1",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      431,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_050.png",
+     "png_sha256": "592737e3daae31ea468acfebc5f65a7e6ff092b0bc83e504bf9d452e5e3cfafb",
+     "wall_ms": 4.044,
+     "interno_ms": 1.604
+    },
+    {
+     "frame": 51,
+     "t": 0.8644,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=862.7;wght=802.7",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      431,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_051.png",
+     "png_sha256": "96b87d8819f225d0490f3a21ed4674b3864aaf573932d410525787f3878cdd55",
+     "wall_ms": 3.942,
+     "interno_ms": 1.678
+    },
+    {
+     "frame": 52,
+     "t": 0.8814,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=882.4;wght=822.4",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      432,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_052.png",
+     "png_sha256": "5a486b0b7e312db5b257870d5ee63737e62cb57801d96a9b3db1c05e71a0f04e",
+     "wall_ms": 3.808,
+     "interno_ms": 1.545
+    },
+    {
+     "frame": 53,
+     "t": 0.8983,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=842.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      432,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_053.png",
+     "png_sha256": "8692cb0f2703b1282574effd23821a465a138c6472a96a0f0319f0bf5a264800",
+     "wall_ms": 3.873,
+     "interno_ms": 1.539
+    },
+    {
+     "frame": 54,
+     "t": 0.9153,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=861.7",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      433,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_054.png",
+     "png_sha256": "cfaae80698192745c9747a5b58cb5d39cc087e8c84fd7cab1b2940b922499892",
+     "wall_ms": 3.712,
+     "interno_ms": 1.482
+    },
+    {
+     "frame": 55,
+     "t": 0.9322,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=881.4",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      433,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_055.png",
+     "png_sha256": "2fef07ab29d4e45546df8c8e59e9ac537f15d4714a02e9bb386ff426f7dfa158",
+     "wall_ms": 5.782,
+     "interno_ms": 2.391
+    },
+    {
+     "frame": 56,
+     "t": 0.9492,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      433,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_056.png",
+     "png_sha256": "8094044935577d49c83e21a9d599a6ccf0c7a6fe9503e5afe6a517fe85fa8804",
+     "wall_ms": 4.464,
+     "interno_ms": 1.668
+    },
+    {
+     "frame": 57,
+     "t": 0.9661,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      433,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_057.png",
+     "png_sha256": "8094044935577d49c83e21a9d599a6ccf0c7a6fe9503e5afe6a517fe85fa8804",
+     "wall_ms": 4.708,
+     "interno_ms": 1.777
+    },
+    {
+     "frame": 58,
+     "t": 0.9831,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      433,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_058.png",
+     "png_sha256": "8094044935577d49c83e21a9d599a6ccf0c7a6fe9503e5afe6a517fe85fa8804",
+     "wall_ms": 4.302,
+     "interno_ms": 1.617
+    },
+    {
+     "frame": 59,
+     "t": 1.0,
+     "coords": "wght=400",
+     "coords_por_glifo": "wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0;wght=900.0",
+     "total_px": 389.75,
+     "ink_bbox_px": [
+      42,
+      71,
+      433,
+      198
+     ],
+     "png": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo/frame_059.png",
+     "png_sha256": "8094044935577d49c83e21a9d599a6ccf0c7a6fe9503e5afe6a517fe85fa8804",
+     "wall_ms": 4.585,
+     "interno_ms": 1.88
+    }
+   ]
+  }
+ },
+ "determinismo": {
+  "mont_reflow": {
+   "frames_iguais": 60,
+   "frames_total": 60,
+   "mp4_original_sha256": "a188c3a0a16c535b0776c98bcbba74aadebb33c8761ab813ff1d6c05e7aeb67a",
+   "mp4_repeat_sha256": "a188c3a0a16c535b0776c98bcbba74aadebb33c8761ab813ff1d6c05e7aeb67a",
+   "mp4_identico": true
+  },
+  "mont_por_glifo": {
+   "frames_iguais": 60,
+   "frames_total": 60,
+   "mp4_original_sha256": "5260d5b1221d6d7c63550b876a49853b331127bfe8a682febf9098444b709cb4",
+   "mp4_repeat_sha256": "5260d5b1221d6d7c63550b876a49853b331127bfe8a682febf9098444b709cb4",
+   "mp4_identico": true
+  }
+ }
+}

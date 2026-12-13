@@ -1,0 +1,783 @@
+{
+ "criterio": "E7 fonte ausente/atrasada detectada, bloqueia/avisa, nenhuma substituicao silenciosa, arquivo/versao/licenca registrados",
+ "gate": "existencia + SHA-256 vs inventario/fontes.json + nome interno vs pedido + licenca confirmada + shaping HB sem .notdef + Pillow carrega; falha => BLOQUEADO antes do render, sem fallback",
+ "casos": {
+  "inexistente": {
+   "pedido_familia": "Caveat",
+   "arquivo": "/home/hatch/workspace/motor-validacao/experimento-2/controles/e7_fonte_inexistente.ttf",
+   "texto": "coração",
+   "decisao": "BLOQUEADO",
+   "motivos": [
+    "arquivo ausente no momento do gate (ausente/atrasada): render nao inicia, sem fallback"
+   ],
+   "rota_hb_crua": {
+    "registro": {
+     "id": "miss",
+     "error": "FT_New_Face"
+    },
+    "exit_code_helper": 0,
+    "nota": "helper HB emite {\"error\":\"FT_New_Face\"} mas exit 0: quem nao checa o registro segue em silencio"
+   },
+   "rota_pillow_crua": {
+    "ok": false,
+    "erro_tipo": "OSError",
+    "erro": "cannot open resource"
+   }
+  },
+  "corrompida_truncada_4k": {
+   "pedido_familia": "Caveat",
+   "arquivo": "/home/hatch/workspace/motor-validacao/experimento-2/controles/e7_caveat_truncada_4096.ttf",
+   "texto": "coração",
+   "bytes": 4096,
+   "sha256": "4f73eac62bc32cba3c267e2825405a06e37a785504cda3eaa7f7725ec667c11a",
+   "sha256_esperado_inventario": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+   "fonttools": {
+    "ok": false,
+    "erro_tipo": "AssertionError",
+    "erro": ""
+   },
+   "licenca_evidencia": [
+    "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/OFL.txt",
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+   ],
+   "licenca_confirmada": true,
+   "hb_exit_code": 0,
+   "hb": {
+    "id": "gate",
+    "error": "FT_New_Face"
+   },
+   "pillow": {
+    "ok": false,
+    "erro_tipo": "OSError",
+    "erro": "locations (loca) table missing"
+   },
+   "decisao": "BLOQUEADO",
+   "motivos": [
+    "SHA-256 difere do inventario (arquivo trocado/corrompido/truncado)",
+    "fontTools nao parseia: AssertionError",
+    "HarfBuzz/FreeType recusou a fonte: FT_New_Face",
+    "Pillow recusou: OSError: locations (loca) table missing"
+   ],
+   "rota_hb_crua": {
+    "registro_resumo": {
+     "error": "FT_New_Face",
+     "total_x_advance": null,
+     "has_fvar": null
+    },
+    "exit_code_helper": 0
+   },
+   "rota_pillow_crua": {
+    "ok": false,
+    "erro_tipo": "OSError",
+    "erro": "locations (loca) table missing"
+   },
+   "origem": "copia dos primeiros 4096 de 403648 bytes de Caveat[wght].ttf, gerada nesta pasta"
+  },
+  "corrompida_truncada_64k": {
+   "pedido_familia": "Caveat",
+   "arquivo": "/home/hatch/workspace/motor-validacao/experimento-2/controles/e7_caveat_truncada_65536.ttf",
+   "texto": "coração",
+   "bytes": 65536,
+   "sha256": "48ae6912b7c0f9878db0c5ee37686a7ca13d0615ec981cf8a68ff0f4cfd0203a",
+   "sha256_esperado_inventario": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+   "fonttools": {
+    "ok": false,
+    "erro_tipo": "AssertionError",
+    "erro": ""
+   },
+   "licenca_evidencia": [
+    "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/OFL.txt",
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+   ],
+   "licenca_confirmada": true,
+   "hb_exit_code": 0,
+   "hb": {
+    "total_x_advance_1_64px": 23746,
+    "glifos": 7,
+    "notdef": 0,
+    "glyph_names": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   "pillow": {
+    "ok": true,
+    "getname": [
+     null,
+     null
+    ],
+    "getlength_px": 371.03125,
+    "getbbox": [
+     0,
+     135,
+     371,
+     135
+    ]
+   },
+   "decisao": "BLOQUEADO",
+   "motivos": [
+    "SHA-256 difere do inventario (arquivo trocado/corrompido/truncado)",
+    "fontTools nao parseia: AssertionError"
+   ],
+   "rota_hb_crua": {
+    "registro_resumo": {
+     "error": null,
+     "total_x_advance": 23746,
+     "has_fvar": false
+    },
+    "exit_code_helper": 0
+   },
+   "rota_pillow_crua": {
+    "ok": true,
+    "getname": [
+     null,
+     null
+    ],
+    "getlength_px": 371.03125,
+    "getbbox": [
+     0,
+     135,
+     371,
+     135
+    ]
+   },
+   "origem": "copia dos primeiros 65536 de 403648 bytes de Caveat[wght].ttf, gerada nesta pasta"
+  },
+  "sem_cobertura_symbols2": {
+   "pedido_familia": "Noto Sans Symbols2",
+   "arquivo": "/usr/share/fonts/truetype/noto/NotoSansSymbols2-Regular.ttf",
+   "texto": "coração",
+   "bytes": 656852,
+   "sha256": "876598db5f1e3bef2bc77c4d94c5b0d5d2c1620be4878a06f18fb5434e331688",
+   "sha256_esperado_inventario": "876598db5f1e3bef2bc77c4d94c5b0d5d2c1620be4878a06f18fb5434e331688",
+   "fonttools": {
+    "ok": true,
+    "familia": "Noto Sans Symbols2",
+    "full": "Noto Sans Symbols2 Regular",
+    "versao": "Version 2.003",
+    "cmap_n": 2655,
+    "cmap_texto": {
+     "a": false,
+     "c": false,
+     "o": false,
+     "r": false,
+     "ã": false,
+     "ç": false
+    }
+   },
+   "hb_exit_code": 0,
+   "hb": {
+    "total_x_advance_1_64px": 37632,
+    "glifos": 7,
+    "notdef": 7,
+    "glyph_names": [
+     ".notdef",
+     ".notdef",
+     ".notdef",
+     ".notdef",
+     ".notdef",
+     ".notdef",
+     ".notdef"
+    ]
+   },
+   "pillow": {
+    "ok": true,
+    "getname": [
+     "Noto Sans Symbols2",
+     "Regular"
+    ],
+    "getlength_px": 588.0,
+    "getbbox": [
+     0,
+     50,
+     588,
+     150
+    ]
+   },
+   "decisao": "BLOQUEADO",
+   "motivos": [
+    "7/7 glifos .notdef no shaping de 'coração' (sem cobertura PT)"
+   ],
+   "licenca_no_inventario": {
+    "candidata": false,
+    "evidencia": "so no inventario_completo_resumo, sem registro de licenca"
+   },
+   "rota_hb_crua": {
+    "glyph_ids": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total_x_advance_1_64px": 37632
+   },
+   "rota_pillow_crua": {
+    "ok": true,
+    "getname": [
+     "Noto Sans Symbols2",
+     "Regular"
+    ],
+    "getlength_px": 588.0,
+    "getbbox": [
+     0,
+     50,
+     588,
+     150
+    ]
+   },
+   "nota": "Pillow carrega e mede sem erro (.notdef silencioso); so o gate (cmap/shaping glyph_id=0) bloqueia"
+  },
+  "sem_cobertura_inter_cyrillic_subset": {
+   "pedido_familia": "Inter Variable",
+   "arquivo": "/home/hatch/workspace/rea/node_modules/vitepress/dist/client/theme-default/fonts/inter-roman-cyrillic.woff2",
+   "texto": "coração",
+   "bytes": 29164,
+   "sha256": "d888610b6342164a592e59a4ce91a3755126a6ca2ee4e0d75c8e915eebaeed68",
+   "sha256_esperado_inventario": "d888610b6342164a592e59a4ce91a3755126a6ca2ee4e0d75c8e915eebaeed68",
+   "fonttools": {
+    "ok": true,
+    "familia": "Inter Variable",
+    "full": "Inter Variable",
+    "versao": "Version 4.000;git-a52131595",
+    "cmap_n": 102,
+    "cmap_texto": {
+     "a": false,
+     "c": false,
+     "o": false,
+     "r": false,
+     "ã": false,
+     "ç": false
+    }
+   },
+   "hb_exit_code": 0,
+   "hb": {
+    "total_x_advance_1_64px": 41160,
+    "glifos": 7,
+    "notdef": 7,
+    "glyph_names": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   "pillow": {
+    "ok": true,
+    "getname": [
+     "Inter Variable",
+     "Regular"
+    ],
+    "getlength_px": 643.125,
+    "getbbox": [
+     0,
+     136,
+     643,
+     136
+    ]
+   },
+   "decisao": "BLOQUEADO",
+   "motivos": [
+    "7/7 glifos .notdef no shaping de 'coração' (sem cobertura PT)"
+   ],
+   "licenca_no_inventario": {
+    "candidata": true,
+    "evidencia": "licença não confirmada (sem arquivo de licença vizinho, sem name ID13, sem copyright de pacote localizado)"
+   },
+   "rota_hb_crua": {
+    "glyph_ids": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total_x_advance_1_64px": 41160
+   },
+   "rota_pillow_crua": {
+    "ok": true,
+    "getname": [
+     "Inter Variable",
+     "Regular"
+    ],
+    "getlength_px": 643.125,
+    "getbbox": [
+     0,
+     136,
+     643,
+     136
+    ]
+   },
+   "nota": "Pillow carrega e mede sem erro (.notdef silencioso); so o gate (cmap/shaping glyph_id=0) bloqueia"
+  },
+  "atrasada": {
+   "antes_da_chegada": {
+    "pedido_familia": "Caveat",
+    "arquivo": "/home/hatch/workspace/motor-validacao/experimento-2/controles/e7_fonte_atrasada.ttf",
+    "texto": "coração",
+    "decisao": "BLOQUEADO",
+    "motivos": [
+     "arquivo ausente no momento do gate (ausente/atrasada): render nao inicia, sem fallback"
+    ]
+   },
+   "apos_chegada_revalidada": {
+    "pedido_familia": "Caveat",
+    "arquivo": "/home/hatch/workspace/motor-validacao/experimento-2/controles/e7_fonte_atrasada.ttf",
+    "texto": "coração",
+    "bytes": 403648,
+    "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+    "sha256_esperado_inventario": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+    "fonttools": {
+     "ok": true,
+     "familia": "Caveat",
+     "full": "Caveat Regular",
+     "versao": "Version 2.000",
+     "cmap_n": 753,
+     "cmap_texto": {
+      "a": true,
+      "c": true,
+      "o": true,
+      "r": true,
+      "ã": true,
+      "ç": true
+     }
+    },
+    "licenca_evidencia": [
+     "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/OFL.txt",
+     "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+    ],
+    "licenca_confirmada": true,
+    "hb_exit_code": 0,
+    "hb": {
+     "total_x_advance_1_64px": 23423,
+     "glifos": 7,
+     "notdef": 0,
+     "glyph_names": [
+      "c",
+      "o",
+      "r.ss01",
+      "a.ss01",
+      "ccedilla",
+      "atilde",
+      "o"
+     ]
+    },
+    "pillow": {
+     "ok": true,
+     "getname": [
+      "Caveat",
+      "Regular"
+     ],
+     "getlength_px": 365.984375,
+     "getbbox": [
+      0,
+      59,
+      373,
+      161
+     ]
+    },
+    "decisao": "APROVADO",
+    "motivos": []
+   },
+   "nota": "symlink temporario nesta pasta simulando chegada tardia, removido apos o teste; enquanto ausente, bloqueio (nao espera com fallback)"
+  }
+ },
+ "nuance_cmap_vs_shaping": {
+  "fonte": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/abrilfatface/AbrilFatface-Regular.ttf",
+  "faltantes_cmap_inventario": [
+   "U+0301 '́'",
+   "U+0302 '̂'",
+   "U+0303 '̃'",
+   "U+0308 '̈'",
+   "U+0327 '̧'"
+  ],
+  "nfd_glyph_names": [
+   "c",
+   "o",
+   "r",
+   "a",
+   "ccedilla",
+   "atilde",
+   "o"
+  ],
+  "nfc_glyph_names": [
+   "c",
+   "o",
+   "r",
+   "a",
+   "ccedilla",
+   "atilde",
+   "o"
+  ],
+  "conclusao": "cmap cru reprovaria NFD a toa (ccmp compoe c+U+0327/a+U+0303); cobertura decisiva = .notdef apos shaping, cmap = aviso"
+ },
+ "substituicao_silenciosa_fontconfig": {
+  "comando": "fc-match -f '%{family}|%{file}|%{style}' <pedido>",
+  "casos": [
+   {
+    "pedido": "Caveat",
+    "fc_match_exit": 0,
+    "fc_match_stderr": "",
+    "familia_devolvida": "Noto Sans",
+    "arquivo_devolvido": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+    "estilo": "Regular",
+    "pillow_cru_no_arquivo_devolvido": {
+     "ok": true,
+     "getname": [
+      "Noto Sans",
+      "Regular"
+     ],
+     "getlength_px": 515.921875,
+     "getbbox": [
+      0,
+      46,
+      516,
+      184
+     ]
+    },
+    "gate": {
+     "decisao": "BLOQUEADO",
+     "motivos": [
+      "nome interno 'Noto Sans' != familia pedida 'Caveat' (substituicao silenciosa detectada)"
+     ]
+    }
+   },
+   {
+    "pedido": "Pacifico",
+    "fc_match_exit": 0,
+    "fc_match_stderr": "",
+    "familia_devolvida": "Noto Sans",
+    "arquivo_devolvido": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+    "estilo": "Regular",
+    "pillow_cru_no_arquivo_devolvido": {
+     "ok": true,
+     "getname": [
+      "Noto Sans",
+      "Regular"
+     ],
+     "getlength_px": 515.921875,
+     "getbbox": [
+      0,
+      46,
+      516,
+      184
+     ]
+    },
+    "gate": {
+     "decisao": "BLOQUEADO",
+     "motivos": [
+      "nome interno 'Noto Sans' != familia pedida 'Pacifico' (substituicao silenciosa detectada)"
+     ]
+    }
+   },
+   {
+    "pedido": "FonteInexistenteXYZ123",
+    "fc_match_exit": 0,
+    "fc_match_stderr": "",
+    "familia_devolvida": "Noto Sans",
+    "arquivo_devolvido": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+    "estilo": "Regular",
+    "pillow_cru_no_arquivo_devolvido": {
+     "ok": true,
+     "getname": [
+      "Noto Sans",
+      "Regular"
+     ],
+     "getlength_px": 515.921875,
+     "getbbox": [
+      0,
+      46,
+      516,
+      184
+     ]
+    },
+    "gate": {
+     "decisao": "BLOQUEADO",
+     "motivos": [
+      "nome interno 'Noto Sans' != familia pedida 'FonteInexistenteXYZ123' (substituicao silenciosa detectada)"
+     ]
+    }
+   },
+   {
+    "pedido": "Noto Sans",
+    "fc_match_exit": 0,
+    "fc_match_stderr": "",
+    "familia_devolvida": "Noto Sans",
+    "arquivo_devolvido": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+    "estilo": "Regular",
+    "pillow_cru_no_arquivo_devolvido": {
+     "ok": true,
+     "getname": [
+      "Noto Sans",
+      "Regular"
+     ],
+     "getlength_px": 515.921875,
+     "getbbox": [
+      0,
+      46,
+      516,
+      184
+     ]
+    },
+    "gate": {
+     "decisao": "APROVADO",
+     "motivos": []
+    }
+   }
+  ],
+  "conclusao": "fontconfig devolve Noto Sans p/ Caveat/Pacifico/inexistente com exit 0 e sem aviso; Pillow desenha a errada sem erro; gate detecta nome interno != pedido e bloqueia. Controle Noto Sans aprova."
+ },
+ "verificacao_fontes_b_c_d_e": [
+  {
+   "frente": "B noto_sans",
+   "arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "sha256_real": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+   "sha256_inventario": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+   "sha_confere": true,
+   "bytes_real": 512672,
+   "bytes_inventario": 512672,
+   "nome_interno": {
+    "familia": "Noto Sans",
+    "subfamilia": "Regular",
+    "full": "Noto Sans Regular",
+    "postscript": "NotoSans-Regular",
+    "versao_name": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+    "copyright": "Copyright 2015 Google LLC. All Rights Reserved.",
+    "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+    "url_licenca_name14": "http://scripts.sil.org/OFL"
+   },
+   "licenca_confirmada": true,
+   "licenca_evidencia": [
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing ",
+    "copyright do pacote: /usr/share/doc/fonts-noto-core/copyright"
+   ],
+   "arquivos_licenca_vizinhos_existem": {}
+  },
+  {
+   "frente": "B noto_serif",
+   "arquivo": "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf",
+   "sha256_real": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f",
+   "sha256_inventario": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f",
+   "sha_confere": true,
+   "bytes_real": 588876,
+   "bytes_inventario": 588876,
+   "nome_interno": {
+    "familia": "Noto Serif",
+    "subfamilia": "Regular",
+    "full": "Noto Serif Regular",
+    "postscript": "NotoSerif-Regular",
+    "versao_name": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+    "copyright": "Copyright 2015 Google LLC. All Rights Reserved.",
+    "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+    "url_licenca_name14": "http://scripts.sil.org/OFL"
+   },
+   "licenca_confirmada": true,
+   "licenca_evidencia": [
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing ",
+    "copyright do pacote: /usr/share/doc/fonts-noto-core/copyright"
+   ],
+   "arquivos_licenca_vizinhos_existem": {}
+  },
+  {
+   "frente": "B dejavu_sans",
+   "arquivo": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+   "sha256_real": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+   "sha256_inventario": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+   "sha_confere": true,
+   "bytes_real": 759720,
+   "bytes_inventario": 759720,
+   "nome_interno": {
+    "familia": "DejaVu Sans",
+    "subfamilia": "Book",
+    "full": "DejaVu Sans",
+    "postscript": "DejaVuSans",
+    "versao_name": "Version 2.37",
+    "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain\n",
+    "licenca_name13": "Fonts are (c) Bitstream (see below). DejaVu changes are in public domain. Glyphs imported from Arev fonts are (c) Tavmjung Bah (see below)\n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \n\nArev Fonts Copyright\n------------------------------\n\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the fonts accompanying this license (\"Fonts\") and\nassociated documentation files (the \"Font Software\"), to reproduce\nand distribute the modifications to the Bitstream Vera Font Software,\nincluding without limitation the rights to use, copy, merge, publish,\ndistribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright and trademark notices and this permission notice\nshall be included in all copies of one or more of the Font Software\ntypefaces.\n\nThe Font Software may be modified, altered, or added to, and in\nparticular the designs of glyphs or characters in the Fonts may be\nmodified and additional glyphs or characters may be added to the\nFonts, only if the fonts are renamed to names not containing either\nthe words \"Tavmjong Bah\" or the word \"Arev\".\n\nThis License becomes null and void to the extent applicable to Fonts\nor Font Software that has been modified and is distributed under the \n\"Tavmjong Bah Arev\" names.\n\nThe Font Software may be sold as part of a larger software package but\nno copy of one or more of the Font Software typefaces may be sold by\nitself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL\nTAVMJONG BAH BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\nExcept as contained in this notice, the name of Tavmjong Bah shall not\nbe used in advertising or otherwise to promote the sale, use or other\ndealings in this Font Software without prior written authorization\nfrom Tavmjong Bah. For further information, contact: tavmjong @ free\n. fr.",
+    "url_licenca_name14": "http://dejavu.sourceforge.net/wiki/index.php/License"
+   },
+   "licenca_confirmada": true,
+   "licenca_evidencia": [
+    "name ID13: Fonts are (c) Bitstream (see below). DejaVu changes are in public domain. Glyphs imported from Arev fonts are (c) Tavmjung Bah (see below)\n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitst",
+    "copyright do pacote: /usr/share/doc/fonts-dejavu-core/copyright"
+   ],
+   "arquivos_licenca_vizinhos_existem": {}
+  },
+  {
+   "frente": "B liberation_sans",
+   "arquivo": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+   "sha256_real": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+   "sha256_inventario": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+   "sha_confere": true,
+   "bytes_real": 410820,
+   "bytes_inventario": 410820,
+   "nome_interno": {
+    "familia": "Liberation Sans",
+    "subfamilia": "Regular",
+    "full": "Liberation Sans",
+    "postscript": "LiberationSans",
+    "versao_name": "Version 2.1.5",
+    "copyright": "Digitized data copyright (c) 2010 Google Corporation. \nCopyright (c) 2012 Red Hat, Inc.",
+    "licenca_name13": "Licensed under the SIL Open Font License, Version 1.1",
+    "url_licenca_name14": "http://scripts.sil.org/OFL"
+   },
+   "licenca_confirmada": true,
+   "licenca_evidencia": [
+    "name ID13: Licensed under the SIL Open Font License, Version 1.1",
+    "copyright do pacote: /usr/share/doc/fonts-liberation/copyright"
+   ],
+   "arquivos_licenca_vizinhos_existem": {}
+  },
+  {
+   "frente": "C noto_sans_bold",
+   "arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+   "sha256_real": "e83493c945848ecd4a9ad0f6d19164541a0d3e23a9c952304a00a46e00272ac5",
+   "sha256_inventario": "e83493c945848ecd4a9ad0f6d19164541a0d3e23a9c952304a00a46e00272ac5",
+   "sha_confere": true,
+   "bytes_real": 515752,
+   "bytes_inventario": 515752,
+   "nome_interno": {
+    "familia": "Noto Sans",
+    "subfamilia": "Bold",
+    "full": "Noto Sans Bold",
+    "postscript": "NotoSans-Bold",
+    "versao_name": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+    "copyright": "Copyright 2015 Google LLC. All Rights Reserved.",
+    "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+    "url_licenca_name14": "http://scripts.sil.org/OFL"
+   },
+   "licenca_confirmada": true,
+   "licenca_evidencia": [
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing ",
+    "copyright do pacote: /usr/share/doc/fonts-noto-core/copyright"
+   ],
+   "arquivos_licenca_vizinhos_existem": {}
+  },
+  {
+   "frente": "D montserrat_wght",
+   "arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat[wght].ttf",
+   "sha256_real": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+   "sha256_inventario": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+   "sha_confere": true,
+   "bytes_real": 744936,
+   "bytes_inventario": 744936,
+   "nome_interno": {
+    "familia": "Montserrat Thin",
+    "subfamilia": "Regular",
+    "full": "Montserrat Thin",
+    "postscript": "Montserrat-Thin",
+    "versao_name": "Version 9.000",
+    "copyright": "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)",
+    "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "url_licenca_name14": "https://openfontlicense.org"
+   },
+   "licenca_confirmada": true,
+   "licenca_evidencia": [
+    "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/OFL.txt",
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+   ],
+   "arquivos_licenca_vizinhos_existem": {
+    "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/OFL.txt": true
+   }
+  },
+  {
+   "frente": "D fraunces",
+   "arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+   "sha256_real": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+   "sha256_inventario": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+   "sha_confere": true,
+   "bytes_real": 360440,
+   "bytes_inventario": 360440,
+   "nome_interno": {
+    "familia": "Fraunces",
+    "subfamilia": "Regular",
+    "full": "Fraunces 9pt Black",
+    "postscript": "Fraunces-9ptBlack",
+    "versao_name": "Version 1.000;[b76b70a41]",
+    "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+    "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+    "url_licenca_name14": "https://scripts.sil.org/OFL"
+   },
+   "licenca_confirmada": true,
+   "licenca_evidencia": [
+    "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/OFL.txt",
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+   ],
+   "arquivos_licenca_vizinhos_existem": {
+    "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/OFL.txt": true
+   }
+  },
+  {
+   "frente": "E caveat_wght",
+   "arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+   "sha256_real": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+   "sha256_inventario": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+   "sha_confere": true,
+   "bytes_real": 403648,
+   "bytes_inventario": 403648,
+   "nome_interno": {
+    "familia": "Caveat",
+    "subfamilia": "Regular",
+    "full": "Caveat Regular",
+    "postscript": "Caveat-Regular",
+    "versao_name": "Version 2.000",
+    "copyright": "Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
+    "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "url_licenca_name14": "http://scripts.sil.org/OFL"
+   },
+   "licenca_confirmada": true,
+   "licenca_evidencia": [
+    "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/OFL.txt",
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+   ],
+   "arquivos_licenca_vizinhos_existem": {
+    "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/OFL.txt": true
+   }
+  }
+ ],
+ "dados_fontes_frente_b_confere": {
+  "noto_sans": {
+   "path": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+   "sha_dados": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+   "sha_real": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+   "confere": true
+  },
+  "noto_serif": {
+   "path": "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf",
+   "sha_dados": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f",
+   "sha_real": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f",
+   "confere": true
+  },
+  "dejavu_sans": {
+   "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+   "sha_dados": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+   "sha_real": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+   "confere": true
+  },
+  "liberation_sans": {
+   "path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+   "sha_dados": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+   "sha_real": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+   "confere": true
+  }
+ },
+ "veredito": "PASS",
+ "achados_rotas_cruas": [
+  "HB/FreeType: fonte ausente/truncada 4k => {\"error\":\"FT_New_Face\"} mas helper exit 0 (precisa checar registro)",
+  "HB/Pillow: truncada 64k carrega degradada em silencio (Pillow getname=(None,None), has_fvar=false); so SHA+nome do gate pega",
+  "Pillow: sem cobertura carrega e mede .notdef sem erro; substituida via fc-match desenha sem erro",
+  "fontconfig: troca familia em silencio (exit 0, sem stderr)"
+ ]
+}

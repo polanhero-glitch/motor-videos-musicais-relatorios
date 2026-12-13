@@ -1,0 +1,245 @@
+[
+ {
+  "text": "coração",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_00_clusters_abs.png",
+  "sha256": "ac53d176ffa8403a3c454671043353a5d9826a2d8bb3e8a45be6cda99ed7ca54",
+  "size": [
+   408,
+   220
+  ]
+ },
+ {
+  "text": "coração",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_00_string_inteira.png",
+  "sha256": "ac53d176ffa8403a3c454671043353a5d9826a2d8bb3e8a45be6cda99ed7ca54",
+  "size": [
+   408,
+   220
+  ]
+ },
+ {
+  "text": "coração",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 89760
+ },
+ {
+  "text": "manhã",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_01_clusters_abs.png",
+  "sha256": "0cb3ead7663acdc9670a1beff7fe40a3c59376feefa1fa4c41146da8c6cd2565",
+  "size": [
+   369,
+   220
+  ]
+ },
+ {
+  "text": "manhã",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_01_string_inteira.png",
+  "sha256": "0cb3ead7663acdc9670a1beff7fe40a3c59376feefa1fa4c41146da8c6cd2565",
+  "size": [
+   369,
+   220
+  ]
+ },
+ {
+  "text": "manhã",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 81180
+ },
+ {
+  "text": "açaí",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_02_clusters_abs.png",
+  "sha256": "504faf9644bb750b3122cb857e22496fd946035d618908604ff9615b071ca7f2",
+  "size": [
+   225,
+   220
+  ]
+ },
+ {
+  "text": "açaí",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_02_string_inteira.png",
+  "sha256": "504faf9644bb750b3122cb857e22496fd946035d618908604ff9615b071ca7f2",
+  "size": [
+   225,
+   220
+  ]
+ },
+ {
+  "text": "açaí",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 49500
+ },
+ {
+  "text": "saudade",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_03_clusters_abs.png",
+  "sha256": "99736827d97648b380f4d8f9fa59eea448a098e2c385ac3f158b6f0338690c61",
+  "size": [
+   441,
+   220
+  ]
+ },
+ {
+  "text": "saudade",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_03_string_inteira.png",
+  "sha256": "99736827d97648b380f4d8f9fa59eea448a098e2c385ac3f158b6f0338690c61",
+  "size": [
+   441,
+   220
+  ]
+ },
+ {
+  "text": "saudade",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 97020
+ },
+ {
+  "text": "filho",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_04_clusters_abs.png",
+  "sha256": "5582aa6cc31cdc4200843f03f96d6cda8897353dafebff1fd15130184cfe0935",
+  "size": [
+   248,
+   220
+  ]
+ },
+ {
+  "text": "filho",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_04_string_inteira.png",
+  "sha256": "5582aa6cc31cdc4200843f03f96d6cda8897353dafebff1fd15130184cfe0935",
+  "size": [
+   248,
+   220
+  ]
+ },
+ {
+  "text": "filho",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 54560
+ },
+ {
+  "text": "ofício",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_05_clusters_abs.png",
+  "sha256": "f299c6d74587f11a79e444f07ca363d907a3497a862fb6d4fa84c8609f2fb914",
+  "size": [
+   295,
+   220
+  ]
+ },
+ {
+  "text": "ofício",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_05_string_inteira.png",
+  "sha256": "f299c6d74587f11a79e444f07ca363d907a3497a862fb6d4fa84c8609f2fb914",
+  "size": [
+   295,
+   220
+  ]
+ },
+ {
+  "text": "ofício",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 64900
+ },
+ {
+  "text": "AVENIDA",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_06_clusters_abs.png",
+  "sha256": "0fbe35e873f139d2cd6134e49bdd0802c3dd521ff749958e706936bb3437d242",
+  "size": [
+   460,
+   220
+  ]
+ },
+ {
+  "text": "AVENIDA",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_06_string_inteira.png",
+  "sha256": "0fbe35e873f139d2cd6134e49bdd0802c3dd521ff749958e706936bb3437d242",
+  "size": [
+   460,
+   220
+  ]
+ },
+ {
+  "text": "AVENIDA",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 101200
+ },
+ {
+  "text": "meu coração não aguenta",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_07_clusters_abs.png",
+  "sha256": "e504c00b63cddcde8ce62924df4d00adf5431566f3ff898599796d65f08b2871",
+  "size": [
+   1266,
+   220
+  ]
+ },
+ {
+  "text": "meu coração não aguenta",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_07_string_inteira.png",
+  "sha256": "e504c00b63cddcde8ce62924df4d00adf5431566f3ff898599796d65f08b2871",
+  "size": [
+   1266,
+   220
+  ]
+ },
+ {
+  "text": "meu coração não aguenta",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 278520
+ },
+ {
+  "text": "coração",
+  "mode": "clusters_abs",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_08_clusters_abs.png",
+  "sha256": "ac53d176ffa8403a3c454671043353a5d9826a2d8bb3e8a45be6cda99ed7ca54",
+  "size": [
+   408,
+   220
+  ]
+ },
+ {
+  "text": "coração",
+  "mode": "string_inteira",
+  "file": "/home/hatch/workspace/motor-validacao/experimento-2/frames/repouso_08_string_inteira.png",
+  "sha256": "ac53d176ffa8403a3c454671043353a5d9826a2d8bb3e8a45be6cda99ed7ca54",
+  "size": [
+   408,
+   220
+  ]
+ },
+ {
+  "text": "coração",
+  "mode": "diff_clusters_vs_string",
+  "mean_abs_diff": 0.0,
+  "pixels_differing": 0,
+  "total_pixels": 89760
+ }
+]

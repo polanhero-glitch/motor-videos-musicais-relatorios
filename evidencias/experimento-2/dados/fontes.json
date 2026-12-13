@@ -1,0 +1,126 @@
+{
+ "noto_sans": {
+  "path": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+  "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+  "bytes": 512672,
+  "name": "Noto Sans Regular",
+  "version": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+  "upem": 1000,
+  "has_fvar": false,
+  "gsub_features": [
+   "aalt",
+   "c2sc",
+   "case",
+   "ccmp",
+   "dnom",
+   "frac",
+   "liga",
+   "lnum",
+   "locl",
+   "numr",
+   "onum",
+   "ordn",
+   "pnum",
+   "rtlm",
+   "salt",
+   "smcp",
+   "ss03",
+   "ss04",
+   "subs",
+   "sups",
+   "tnum",
+   "zero"
+  ],
+  "gpos_features": [
+   "kern",
+   "mark",
+   "mkmk"
+  ]
+ },
+ "noto_serif": {
+  "path": "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf",
+  "sha256": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f",
+  "bytes": 588876,
+  "name": "Noto Serif Regular",
+  "version": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+  "upem": 1000,
+  "has_fvar": false,
+  "gsub_features": [
+   "aalt",
+   "c2sc",
+   "case",
+   "ccmp",
+   "dnom",
+   "frac",
+   "liga",
+   "lnum",
+   "locl",
+   "mgrk",
+   "numr",
+   "onum",
+   "ordn",
+   "pnum",
+   "rtlm",
+   "smcp",
+   "ss03",
+   "subs",
+   "sups",
+   "tnum",
+   "zero"
+  ],
+  "gpos_features": [
+   "kern",
+   "mark",
+   "mkmk"
+  ]
+ },
+ "dejavu_sans": {
+  "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+  "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+  "bytes": 759720,
+  "name": "DejaVu Sans",
+  "version": "Version 2.37",
+  "upem": 2048,
+  "has_fvar": false,
+  "gsub_features": [
+   " RQD",
+   "aalt",
+   "case",
+   "ccmp",
+   "dlig",
+   "fina",
+   "hlig",
+   "init",
+   "liga",
+   "locl",
+   "medi",
+   "rlig",
+   "salt"
+  ],
+  "gpos_features": [
+   "kern",
+   "mark",
+   "mkmk"
+  ]
+ },
+ "liberation_sans": {
+  "path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+  "bytes": 410820,
+  "name": "Liberation Sans",
+  "version": "Version 2.1.5",
+  "upem": 2048,
+  "has_fvar": false,
+  "gsub_features": [
+   "ccmp",
+   "dlig",
+   "subs",
+   "sups"
+  ],
+  "gpos_features": [
+   "kern",
+   "mark",
+   "mkmk"
+  ]
+ }
+}

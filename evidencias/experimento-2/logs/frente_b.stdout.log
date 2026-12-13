@@ -1,0 +1,36 @@
+{
+ "corpus_items": 76,
+ "hb_rows": 456,
+ "feat_rows": 320,
+ "pillow_rows": 608,
+ "pango_rows": 368,
+ "timing": {
+  "harfbuzz_batch_s": 0.07446916200001397,
+  "harfbuzz_rows": 456,
+  "harfbuzz_features_s": 0.037082733999994844,
+  "naive_batch_s": 0.1356779470000049,
+  "pango_batch_s": 0.044761913000002096,
+  "determinism": [
+   {
+    "trial": 0,
+    "sha256": "6625609980fed5ba52eb2e81c426cbfa0e526d548a4d9e337125efe6f0d7209a",
+    "time_s": 0.013186055999995006,
+    "rows": 76
+   },
+   {
+    "trial": 1,
+    "sha256": "6625609980fed5ba52eb2e81c426cbfa0e526d548a4d9e337125efe6f0d7209a",
+    "time_s": 0.01283311699998535,
+    "rows": 76
+   },
+   {
+    "trial": 2,
+    "sha256": "6625609980fed5ba52eb2e81c426cbfa0e526d548a4d9e337125efe6f0d7209a",
+    "time_s": 0.013294318999982124,
+    "rows": 76
+   }
+  ],
+  "maxrss_kb_self": 56276,
+  "maxrss_kb_children": 55764
+ }
+}

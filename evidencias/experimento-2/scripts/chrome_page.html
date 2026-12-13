@@ -1,0 +1,28 @@
+<!doctype html><meta charset=utf-8><body><pre id=out></pre><script>
+const items=[{"id": "c00", "text": "coração"}, {"id": "c01", "text": "manhã"}, {"id": "c02", "text": "açaí"}, {"id": "c03", "text": "açúcar"}, {"id": "c04", "text": "ônibus"}, {"id": "c05", "text": "avô"}, {"id": "c06", "text": "avó"}, {"id": "c07", "text": "pãozinho"}, {"id": "c08", "text": "história"}, {"id": "c09", "text": "saudade"}, {"id": "c10", "text": "você"}, {"id": "c11", "text": "também"}, {"id": "c12", "text": "órfão"}, {"id": "c13", "text": "índice"}, {"id": "c14", "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ"}, {"id": "c15", "text": "meu coração não aguenta"}, {"id": "c16", "text": "a manhã de açúcar e café"}, {"id": "c17", "text": "você também vai voltar"}, {"id": "c18", "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar"}, {"id": "c19", "text": "AV"}, {"id": "c20", "text": "To"}, {"id": "c21", "text": "Va"}, {"id": "c22", "text": "Yo"}, {"id": "c23", "text": "r."}, {"id": "c24", "text": "Tô"}, {"id": "c25", "text": "AVENIDA"}, {"id": "c26", "text": "Tom"}, {"id": "c27", "text": "Valsa"}, {"id": "c28", "text": "fi"}, {"id": "c29", "text": "fl"}, {"id": "c30", "text": "ffi"}, {"id": "c31", "text": "filho"}, {"id": "c32", "text": "flor"}, {"id": "c33", "text": "ofício"}, {"id": "c34", "text": "aflição"}, {"id": "c35", "text": "rua"}, {"id": "c36", "text": "chuva"}, {"id": "c37", "text": "quero"}, {"id": "c38", "text": "água"}, {"id": "c39", "text": "a e s o ç ã"}, {"id": "c40", "text": "d'água"}, {"id": "c41", "text": "— coração!"}, {"id": "c42", "text": "coração…"}, {"id": "c43", "text": "“coração” (saudade) coração-saudade"}, {"id": "c44", "text": "lingüiça"}, {"id": "c45", "text": "Ã"}, {"id": "c46", "text": "á̃"}, {"id": "c47", "text": "fí"}, {"id": "c00_nfd", "text": "coração"}, {"id": "c01_nfd", "text": "manhã"}, {"id": "c02_nfd", "text": "açaí"}, {"id": "c03_nfd", "text": "açúcar"}, {"id": "c04_nfd", "text": "ônibus"}, {"id": "c05_nfd", "text": "avô"}, {"id": "c06_nfd", "text": "avó"}, {"id": "c07_nfd", "text": "pãozinho"}, {"id": "c08_nfd", "text": "história"}, {"id": "c10_nfd", "text": "você"}, {"id": "c11_nfd", "text": "também"}, {"id": "c12_nfd", "text": "órfão"}, {"id": "c13_nfd", "text": "índice"}, {"id": "c14_nfd", "text": "ÁÉÎÕÜ ÇÃÕ ÀÈÌÒÙ"}, {"id": "c15_nfd", "text": "meu coração não aguenta"}, {"id": "c16_nfd", "text": "a manhã de açúcar e café"}, {"id": "c17_nfd", "text": "você também vai voltar"}, {"id": "c18_nfd", "text": "meu coração não aguenta a manhã de açúcar e café você também vai voltar"}, {"id": "c24_nfd", "text": "Tô"}, {"id": "c33_nfd", "text": "ofício"}, {"id": "c34_nfd", "text": "aflição"}, {"id": "c38_nfd", "text": "água"}, {"id": "c39_nfd", "text": "a e s o ç ã"}, {"id": "c40_nfd", "text": "d'água"}, {"id": "c41_nfd", "text": "— coração!"}, {"id": "c42_nfd", "text": "coração…"}, {"id": "c43_nfd", "text": "“coração” (saudade) coração-saudade"}, {"id": "c44_nfd", "text": "lingüiça"}];
+const res=[];
+for(const fam of ["'Noto Sans'","'Noto Serif'","'DejaVu Sans'","'Liberation Sans'"]){
+ const cv=document.createElement('canvas');const ctx=cv.getContext('2d');
+ ctx.font="100px "+fam;
+ for(const it of items){
+  const m=ctx.measureText(it.text);
+  const span=document.createElement('span');
+  span.style.cssText="font:100px "+fam+";white-space:pre;position:absolute;left:0;top:0";
+  span.textContent=it.text;document.body.appendChild(span);
+  const r=span.getBoundingClientRect();
+  // Range por codepoint (controle do que DOM expoe: rects, nao glifos/clusters)
+  const range=document.createRange();const node=span.firstChild;const rects=[];
+  for(let i=0;i<it.text.length;i++){range.setStart(node,i);range.setEnd(node,i+1);
+    const rr=range.getBoundingClientRect();rects.push({i,x:rr.x,width:rr.width});}
+  span.remove();
+  res.push({item:it.id,text:it.text,font_family:fam,size_px:100,
+    canvas_measureText:{width:m.width,actualBoundingBoxLeft:m.actualBoundingBoxLeft,
+      actualBoundingBoxRight:m.actualBoundingBoxRight,actualBoundingBoxAscent:m.actualBoundingBoxAscent,
+      actualBoundingBoxDescent:m.actualBoundingBoxDescent,fontBoundingBoxAscent:m.fontBoundingBoxAscent,
+      fontBoundingBoxDescent:m.fontBoundingBoxDescent},
+    dom_span_width:r.width,dom_range_rects_per_codeunit:rects,
+    exposes_glyph_id:false,exposes_cluster:false,exposes_offsets:false,
+    limitation:"Canvas measureText e DOM Range nao expoem glyph id/cluster/offset; Range por code unit parte ligadura/marca combinante"});
+ }}
+document.getElementById('out').textContent=JSON.stringify({ua:navigator.userAgent,rows:res});
+</script>

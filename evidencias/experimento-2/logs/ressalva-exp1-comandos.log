@@ -1,0 +1,29 @@
+$ ls -l ../experimento-1/cpu/video/*.mp4; sha256sum ../experimento-1/cpu/video/*.mp4; stat -c "%s %n" ../experimento-1/cpu/video/*.mp4
+-rw-rw---- 1 root root 150602 Dec 13 06:19 ../experimento-1/cpu/video/s_pngfiles.mp4
+-rw-rw---- 1 root root 150602 Dec 13 06:19 ../experimento-1/cpu/video/s_pngfiles_mem.mp4
+-rw-rw---- 1 root root 150602 Dec 13 06:19 ../experimento-1/cpu/video/s_pngfiles_repeat.mp4
+-rw-rw---- 1 root root 150602 Dec 13 06:18 ../experimento-1/cpu/video/s_pngpipe.mp4
+-rw-rw---- 1 root root 150602 Dec 13 06:18 ../experimento-1/cpu/video/s_rawpipe.mp4
+ffa98e0351967dbf841e34c46706fcea9b75461f75701638a5b720396c3ac016  ../experimento-1/cpu/video/s_pngfiles.mp4
+ffa98e0351967dbf841e34c46706fcea9b75461f75701638a5b720396c3ac016  ../experimento-1/cpu/video/s_pngfiles_mem.mp4
+ffa98e0351967dbf841e34c46706fcea9b75461f75701638a5b720396c3ac016  ../experimento-1/cpu/video/s_pngfiles_repeat.mp4
+ffa98e0351967dbf841e34c46706fcea9b75461f75701638a5b720396c3ac016  ../experimento-1/cpu/video/s_pngpipe.mp4
+ffa98e0351967dbf841e34c46706fcea9b75461f75701638a5b720396c3ac016  ../experimento-1/cpu/video/s_rawpipe.mp4
+150602 ../experimento-1/cpu/video/s_pngfiles.mp4
+150602 ../experimento-1/cpu/video/s_pngfiles_mem.mp4
+150602 ../experimento-1/cpu/video/s_pngfiles_repeat.mp4
+150602 ../experimento-1/cpu/video/s_pngpipe.mp4
+150602 ../experimento-1/cpu/video/s_rawpipe.mp4
+$ grep -rn "150.583|150583|150.602|150602" ../experimento-1/ (md/json/txt)
+../experimento-1/cpu/logs/ffprobe_s_rawpipe.json:37:        "size": "150602"
+../experimento-1/cpu/logs/ffprobe_s_pngpipe.json:37:        "size": "150602"
+../experimento-1/cpu/logs/ffprobe_s_pngfiles.json:37:        "size": "150602"
+../experimento-1/cpu/logs/ffprobe_s_pngfiles_repeat.json:37:        "size": "150602"
+../experimento-1/cpu/medicoes/ffmpeg_integracao.json:58:    "bytes": 150602,
+../experimento-1/cpu/medicoes/ffmpeg_integracao.json:113:    "bytes": 150602,
+../experimento-1/cpu/medicoes/ffmpeg_integracao.json:166:    "bytes": 150602,
+../experimento-1/cpu/medicoes/ffmpeg_integracao.json:219:    "bytes": 150602,
+../experimento-1/cpu/RESUMO-CPU.md:91:| (a) pipe rawvideo RGB24 | 11,7 s (produção+pipe 10,1 s, bloqueado pelo encoder; desenho puro medido = 0,011 s/frame) | 150.583 B | ffa98e03… |
+../experimento-1/cpu/RESUMO-CPU.md:92:| (b) pipe PNG (image2pipe) | 8,8 s (alimentação 1,1 s) | 150.583 B | ffa98e03… (idêntico) |
+../experimento-1/cpu/RESUMO-CPU.md:93:| (c) PNGs em disco | 8,7 s | 150.583 B | ffa98e03… (idêntico) |
+../experimento-1/cpu/RESUMO-CPU.md:94:| (c) repetido idêntico | 10,1 s | 150.583 B | ffa98e03… (idêntico) |

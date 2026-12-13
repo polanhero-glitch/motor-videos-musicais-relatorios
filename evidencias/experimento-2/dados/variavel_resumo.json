@@ -1,0 +1,2512 @@
+{
+ "rvrn_fraunces_opsz_filho": [
+  {
+   "opsz": 9,
+   "glifos": [
+    "fi",
+    "l",
+    "h.alt",
+    "o"
+   ]
+  },
+  {
+   "opsz": 18,
+   "glifos": [
+    "fi",
+    "l",
+    "h.alt",
+    "o"
+   ]
+  },
+  {
+   "opsz": 20,
+   "glifos": [
+    "fi",
+    "l",
+    "h.alt",
+    "o"
+   ]
+  },
+  {
+   "opsz": 21,
+   "glifos": [
+    "fi",
+    "l",
+    "h.alt",
+    "o"
+   ]
+  },
+  {
+   "opsz": 22,
+   "glifos": [
+    "fi",
+    "l",
+    "h",
+    "o"
+   ]
+  },
+  {
+   "opsz": 24,
+   "glifos": [
+    "fi",
+    "l",
+    "h",
+    "o"
+   ]
+  },
+  {
+   "opsz": 36,
+   "glifos": [
+    "fi",
+    "l",
+    "h",
+    "o"
+   ]
+  },
+  {
+   "opsz": 72,
+   "glifos": [
+    "fi",
+    "l",
+    "h",
+    "o"
+   ]
+  },
+  {
+   "opsz": 144,
+   "glifos": [
+    "fi",
+    "l",
+    "h",
+    "o"
+   ]
+  }
+ ],
+ "fontes_escolhidas": {
+  "montserrat": {
+   "caminho": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat[wght].ttf",
+   "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+   "bytes": 744936,
+   "nome_interno": {
+    "familia": "Montserrat Thin",
+    "subfamilia": "Regular",
+    "full": "Montserrat Thin",
+    "postscript": "Montserrat-Thin",
+    "versao_name": "Version 9.000",
+    "copyright": "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)",
+    "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "url_licenca_name14": "https://openfontlicense.org"
+   },
+   "tabelas": [
+    "GDEF",
+    "GPOS",
+    "GSUB",
+    "GlyphOrder",
+    "HVAR",
+    "MVAR",
+    "OS/2",
+    "STAT",
+    "avar",
+    "cmap",
+    "cvar",
+    "cvt ",
+    "fpgm",
+    "fvar",
+    "gasp",
+    "glyf",
+    "gvar",
+    "head",
+    "hhea",
+    "hmtx",
+    "loca",
+    "maxp",
+    "name",
+    "post",
+    "prep"
+   ],
+   "HVAR": true,
+   "gvar": true,
+   "cobertura_corpus": {
+    "total_codepoints_corpus_sem_espaco": 60,
+    "presentes": 60,
+    "faltantes": []
+   },
+   "features": {
+    "GSUB": [
+     "aalt",
+     "c2sc",
+     "case",
+     "ccmp",
+     "dlig",
+     "dnom",
+     "frac",
+     "liga",
+     "lnum",
+     "locl",
+     "numr",
+     "onum",
+     "ordn",
+     "pnum",
+     "rvrn",
+     "sinf",
+     "smcp",
+     "ss01",
+     "subs",
+     "sups",
+     "tnum"
+    ],
+    "GPOS": [
+     "kern",
+     "mark",
+     "mkmk"
+    ]
+   },
+   "glifos_ligadura_nomeados": {
+    "fi": true,
+    "fl": true,
+    "ffi": false,
+    "f_i": false,
+    "f_l": false,
+    "f_f_i": false
+   },
+   "licenca_evidencia": [
+    "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/OFL.txt",
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+   ],
+   "arquivos_licenca_vizinhos": [
+    "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/OFL.txt"
+   ],
+   "eixos_inventario": [
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 100.0,
+     "max": 900.0,
+     "nome": "Weight"
+    }
+   ],
+   "info_hb_ft": {
+    "font": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat[wght].ttf",
+    "family": "Montserrat",
+    "style": "Thin",
+    "upem": 1000,
+    "num_glyphs": 2747,
+    "has_multiple_masters": true,
+    "eixos_ft": [
+     {
+      "tag": "wght",
+      "nome": "Weight",
+      "min": 100.0,
+      "default": 100.0,
+      "max": 900.0
+     }
+    ],
+    "instancias_nomeadas_ft": 9,
+    "has_fvar_hb": true,
+    "ft_coords_readback": {
+     "wght": 100.0
+    },
+    "hb_coords_design_readback": [],
+    "hb_coords_normalized_readback": [],
+    "hb_version": "8.3.0",
+    "ft_version": "2.13.2"
+   }
+  },
+  "fraunces": {
+   "caminho": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+   "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+   "bytes": 360440,
+   "nome_interno": {
+    "familia": "Fraunces",
+    "subfamilia": "Regular",
+    "full": "Fraunces 9pt Black",
+    "postscript": "Fraunces-9ptBlack",
+    "versao_name": "Version 1.000;[b76b70a41]",
+    "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+    "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+    "url_licenca_name14": "https://scripts.sil.org/OFL"
+   },
+   "tabelas": [
+    "DSIG",
+    "GDEF",
+    "GPOS",
+    "GSUB",
+    "GlyphOrder",
+    "HVAR",
+    "OS/2",
+    "STAT",
+    "avar",
+    "cmap",
+    "fvar",
+    "gasp",
+    "glyf",
+    "gvar",
+    "head",
+    "hhea",
+    "hmtx",
+    "loca",
+    "maxp",
+    "name",
+    "post",
+    "prep"
+   ],
+   "HVAR": true,
+   "gvar": true,
+   "cobertura_corpus": {
+    "total_codepoints_corpus_sem_espaco": 60,
+    "presentes": 60,
+    "faltantes": []
+   },
+   "features": {
+    "GSUB": [
+     "case",
+     "liga",
+     "rvrn",
+     "ss01"
+    ],
+    "GPOS": [
+     "kern"
+    ]
+   },
+   "glifos_ligadura_nomeados": {
+    "fi": true,
+    "fl": true,
+    "ffi": false,
+    "f_i": false,
+    "f_l": false,
+    "f_f_i": true
+   },
+   "licenca_evidencia": [
+    "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/OFL.txt",
+    "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+   ],
+   "arquivos_licenca_vizinhos": [
+    "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/OFL.txt"
+   ],
+   "eixos_inventario": [
+    {
+     "tag": "opsz",
+     "min": 9.0,
+     "default": 9.0,
+     "max": 144.0,
+     "nome": "Optical Size"
+    },
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 900.0,
+     "max": 900.0,
+     "nome": "Weight"
+    },
+    {
+     "tag": "SOFT",
+     "min": 0.0,
+     "default": 0.0,
+     "max": 100.0,
+     "nome": "Softness"
+    },
+    {
+     "tag": "WONK",
+     "min": 0.0,
+     "default": 1.0,
+     "max": 1.0,
+     "nome": "Wonky"
+    }
+   ],
+   "info_hb_ft": {
+    "font": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+    "family": "Fraunces",
+    "style": "Black",
+    "upem": 2000,
+    "num_glyphs": 698,
+    "has_multiple_masters": true,
+    "eixos_ft": [
+     {
+      "tag": "opsz",
+      "nome": "OpticalSize",
+      "min": 9.0,
+      "default": 9.0,
+      "max": 144.0
+     },
+     {
+      "tag": "wght",
+      "nome": "Weight",
+      "min": 100.0,
+      "default": 900.0,
+      "max": 900.0
+     },
+     {
+      "tag": "SOFT",
+      "nome": "SOFT",
+      "min": 0.0,
+      "default": 0.0,
+      "max": 100.0
+     },
+     {
+      "tag": "WONK",
+      "nome": "WONK",
+      "min": 0.0,
+      "default": 1.0,
+      "max": 1.0
+     }
+    ],
+    "instancias_nomeadas_ft": 6,
+    "has_fvar_hb": true,
+    "ft_coords_readback": {
+     "opsz": 9.0,
+     "wght": 900.0,
+     "SOFT": 0.0,
+     "WONK": 1.0
+    },
+    "hb_coords_design_readback": [],
+    "hb_coords_normalized_readback": [],
+    "hb_version": "8.3.0",
+    "ft_version": "2.13.2"
+   }
+  }
+ },
+ "probe_acoplamento_hb_ft": [
+  {
+   "font": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat[wght].ttf",
+   "ordem": "ft_hb",
+   "coords_hb_pedidas": "wght=900",
+   "coords_ft_pedidas": "wght=100",
+   "ft_coords_readback": {
+    "wght": 100.0
+   },
+   "hb_coords_design_readback": [
+    900.0
+   ],
+   "hb_coords_normalized_readback": [
+    16384
+   ]
+  },
+  {
+   "font": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat[wght].ttf",
+   "ordem": "hb_ft",
+   "coords_hb_pedidas": "wght=900",
+   "coords_ft_pedidas": "wght=100",
+   "ft_coords_readback": {
+    "wght": 100.0
+   },
+   "hb_coords_design_readback": [
+    900.0
+   ],
+   "hb_coords_normalized_readback": [
+    16384
+   ]
+  }
+ ],
+ "coerencia": {
+  "marcas_sem_precomposta_nfd": {
+   "mont|wght=100": [
+    {
+     "glyph": "a",
+     "cluster": 0,
+     "x_adv": 3674,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "uni0327",
+     "cluster": 0,
+     "x_adv": 0,
+     "x_off": -3783,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 3,
+     "x_adv": 1600,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 4,
+     "x_adv": 3904,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "uni0327",
+     "cluster": 4,
+     "x_adv": 0,
+     "x_off": -3872,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 7,
+     "x_adv": 1600,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 8,
+     "x_adv": 3674,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "acutecomb",
+     "cluster": 8,
+     "x_adv": 0,
+     "x_off": -3847,
+     "y_off": 749
+    },
+    {
+     "glyph": "space",
+     "cluster": 13,
+     "x_adv": 1600,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "uni0229",
+     "cluster": 14,
+     "x_adv": 3757,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ],
+   "mont|wght=900": [
+    {
+     "glyph": "a",
+     "cluster": 0,
+     "x_adv": 4090,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "uni0327",
+     "cluster": 0,
+     "x_adv": 0,
+     "x_off": -4103,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 3,
+     "x_adv": 1920,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 4,
+     "x_adv": 4339,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "uni0327",
+     "cluster": 4,
+     "x_adv": 0,
+     "x_off": -4109,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 7,
+     "x_adv": 1920,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 8,
+     "x_adv": 4090,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "acutecomb",
+     "cluster": 8,
+     "x_adv": 0,
+     "x_off": -3956,
+     "y_off": 1299
+    },
+    {
+     "glyph": "space",
+     "cluster": 13,
+     "x_adv": 1920,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "uni0229",
+     "cluster": 14,
+     "x_adv": 4179,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ],
+   "frau|wght=100": [
+    {
+     "glyph": "a",
+     "cluster": 0,
+     "x_adv": 3242,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 0,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 3,
+     "x_adv": 1536,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 4,
+     "x_adv": 3587,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 4,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 7,
+     "x_adv": 1536,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 8,
+     "x_adv": 3242,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "acutecmb",
+     "cluster": 8,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 13,
+     "x_adv": 1536,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "e",
+     "cluster": 14,
+     "x_adv": 3194,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 14,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ],
+   "frau|opsz=9,wght=900,SOFT=0,WONK=1": [
+    {
+     "glyph": "a",
+     "cluster": 0,
+     "x_adv": 3850,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 0,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 3,
+     "x_adv": 1312,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 4,
+     "x_adv": 3990,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 4,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 7,
+     "x_adv": 1312,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 8,
+     "x_adv": 3850,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "acutecmb",
+     "cluster": 8,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 13,
+     "x_adv": 1312,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "e",
+     "cluster": 14,
+     "x_adv": 3584,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 14,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ],
+   "frau|opsz=144,wght=900,SOFT=100,WONK=1": [
+    {
+     "glyph": "a",
+     "cluster": 0,
+     "x_adv": 3242,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 0,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 3,
+     "x_adv": 1104,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 4,
+     "x_adv": 3350,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 4,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 7,
+     "x_adv": 1104,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 8,
+     "x_adv": 3242,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "acutecmb",
+     "cluster": 8,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "space",
+     "cluster": 13,
+     "x_adv": 1104,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "e",
+     "cluster": 14,
+     "x_adv": 3059,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "cedillacmb",
+     "cluster": 14,
+     "x_adv": 0,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ]
+  },
+  "wonk_soft_vs_default": {
+   "WONK=0": {
+    "total_default_px": 677.5469,
+    "total_px": 677.5469,
+    "glifos_checksum_mudou": []
+   },
+   "SOFT=50": {
+    "total_default_px": 677.5469,
+    "total_px": 677.7969,
+    "glifos_checksum_mudou": [
+     "c",
+     "o",
+     "r",
+     "a",
+     "ccedilla",
+     "atilde",
+     "o",
+     "fi",
+     "l",
+     "h.alt",
+     "o"
+    ]
+   },
+   "SOFT=100": {
+    "total_default_px": 677.5469,
+    "total_px": 678.0469,
+    "glifos_checksum_mudou": [
+     "c",
+     "o",
+     "r",
+     "a",
+     "ccedilla",
+     "atilde",
+     "o",
+     "fi",
+     "l",
+     "h.alt",
+     "o"
+    ]
+   }
+  },
+  "hb_h_advance_vs_ft_scaled_1_64px": {
+   "n": 1901,
+   "max_abs": 0,
+   "media_abs": 0
+  },
+  "hb_x_advance_menos_ft_scaled (kern/mark GPOS)": {
+   "n": 1901,
+   "min": -1984,
+   "max": 192,
+   "nao_zero": 199
+  },
+  "hb_extents_vs_ft_bbox_exata_escalado_1_64px": {
+   "n": 1594,
+   "max_abs": 53.599999999999454,
+   "media_abs": 1.886
+  },
+  "hb_extents_vs_ft_cbox_escalado_1_64px": {
+   "n": 1594,
+   "max_abs": 6.200000000000728,
+   "media_abs": 0.982
+  },
+  "marcas_nfd_coração": {
+   "mont|wght=100": [
+    {
+     "glyph": "c",
+     "cluster": 0,
+     "x_adv": 3424,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 1,
+     "x_adv": 3904,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "r",
+     "cluster": 2,
+     "x_adv": 2227,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "a",
+     "cluster": 3,
+     "x_adv": 3674,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "ccedilla",
+     "cluster": 4,
+     "x_adv": 3488,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 7,
+     "x_adv": 3674,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 10,
+     "x_adv": 3904,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ],
+   "mont|wght=900": [
+    {
+     "glyph": "c",
+     "cluster": 0,
+     "x_adv": 3904,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 1,
+     "x_adv": 4339,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "r",
+     "cluster": 2,
+     "x_adv": 2726,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "a",
+     "cluster": 3,
+     "x_adv": 4154,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "ccedilla",
+     "cluster": 4,
+     "x_adv": 3936,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 7,
+     "x_adv": 4154,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 10,
+     "x_adv": 4339,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ],
+   "frau|wght=100": [
+    {
+     "glyph": "c",
+     "cluster": 0,
+     "x_adv": 3066,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 1,
+     "x_adv": 3587,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "r",
+     "cluster": 2,
+     "x_adv": 2560,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "a",
+     "cluster": 3,
+     "x_adv": 3242,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "ccedilla",
+     "cluster": 4,
+     "x_adv": 3066,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 7,
+     "x_adv": 3242,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 10,
+     "x_adv": 3587,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ],
+   "frau|opsz=9,wght=900,SOFT=0,WONK=1": [
+    {
+     "glyph": "c",
+     "cluster": 0,
+     "x_adv": 3568,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 1,
+     "x_adv": 3990,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "r",
+     "cluster": 2,
+     "x_adv": 3424,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "a",
+     "cluster": 3,
+     "x_adv": 3850,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "ccedilla",
+     "cluster": 4,
+     "x_adv": 3568,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "atilde",
+     "cluster": 7,
+     "x_adv": 3850,
+     "x_off": 0,
+     "y_off": 0
+    },
+    {
+     "glyph": "o",
+     "cluster": 10,
+     "x_adv": 3990,
+     "x_off": 0,
+     "y_off": 0
+    }
+   ]
+  },
+  "ligaduras_por_coordenada": {
+   "mont|-|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f",
+    "fi",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "mont|wght=100|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f",
+    "fi",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "mont|wght=300|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f",
+    "fi",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "mont|wght=400|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f",
+    "fi",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "mont|wght=700|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f",
+    "fi",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "mont|wght=900|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f",
+    "fi",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|-|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|opsz=9,wght=900,SOFT=0,WONK=1|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|wght=100|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|wght=400|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|opsz=72|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|opsz=144|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|opsz=144,wght=400|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|SOFT=50|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|SOFT=100|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|WONK=0|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|opsz=9,wght=100,SOFT=0,WONK=0|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|opsz=144,wght=900,SOFT=100,WONK=1|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ],
+   "frau|opsz=72,wght=400,SOFT=50,WONK=0|ligaduras": [
+    "fi",
+    "space",
+    "fl",
+    "space",
+    "f_f_i",
+    "space",
+    "fi",
+    "l",
+    "h.alt",
+    "o",
+    "space",
+    "fl",
+    "o",
+    "r",
+    "space",
+    "o",
+    "f",
+    "iacute",
+    "c",
+    "i",
+    "o"
+   ]
+  },
+  "efeito_eixo_afliação": {
+   "mont|-|afliação_nfc": {
+    "total_px": 311.4062,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "9e4f3ca9",
+     "9273fa6a",
+     "c6a9c2f6",
+     "274eb9fc",
+     "3492b0e4",
+     "7df6a10f"
+    ],
+    "advances_px": [
+     57.41,
+     56.09,
+     25.0,
+     54.5,
+     57.41,
+     61.0
+    ]
+   },
+   "mont|wght=100|afliação_nfc": {
+    "total_px": 311.4062,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "9e4f3ca9",
+     "9273fa6a",
+     "c6a9c2f6",
+     "274eb9fc",
+     "3492b0e4",
+     "7df6a10f"
+    ],
+    "advances_px": [
+     57.41,
+     56.09,
+     25.0,
+     54.5,
+     57.41,
+     61.0
+    ]
+   },
+   "mont|wght=300|afliação_nfc": {
+    "total_px": 319.0938,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "3af990b0",
+     "28b029d6",
+     "4fba426e",
+     "234f7184",
+     "ffa5d227",
+     "e7fba849"
+    ],
+    "advances_px": [
+     58.3,
+     58.91,
+     26.09,
+     55.5,
+     58.3,
+     62.0
+    ]
+   },
+   "mont|wght=400|afliação_nfc": {
+    "total_px": 324.8125,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "9a7bd02e",
+     "5dc2fd57",
+     "78ca9467",
+     "e708f72e",
+     "66f8a5ac",
+     "4da54597"
+    ],
+    "advances_px": [
+     59.0,
+     60.91,
+     26.91,
+     56.3,
+     59.0,
+     62.7
+    ]
+   },
+   "mont|wght=700|afliação_nfc": {
+    "total_px": 347.1875,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "88248533",
+     "01dce211",
+     "f6091159",
+     "a84b6b8c",
+     "632a32f8",
+     "3b402dea"
+    ],
+    "advances_px": [
+     61.7,
+     68.7,
+     30.09,
+     59.09,
+     62.09,
+     65.5
+    ]
+   },
+   "mont|wght=900|afliação_nfc": {
+    "total_px": 365.9062,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "a4e1026a",
+     "39eb1306",
+     "541f1ae4",
+     "938cb395",
+     "347a2384",
+     "260a1e16"
+    ],
+    "advances_px": [
+     63.91,
+     75.2,
+     32.59,
+     61.5,
+     64.91,
+     67.8
+    ]
+   },
+   "frau|-|afliação_nfc": {
+    "total_px": 354.5156,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "31ccf32d",
+     "be829425",
+     "6ac8b855",
+     "244abb76",
+     "a13fc4e4",
+     "8a850339"
+    ],
+    "advances_px": [
+     60.16,
+     80.91,
+     35.2,
+     55.75,
+     60.16,
+     62.34
+    ]
+   },
+   "frau|opsz=9,wght=900,SOFT=0,WONK=1|afliação_nfc": {
+    "total_px": 354.5156,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "31ccf32d",
+     "be829425",
+     "6ac8b855",
+     "244abb76",
+     "a13fc4e4",
+     "8a850339"
+    ],
+    "advances_px": [
+     60.16,
+     80.91,
+     35.2,
+     55.75,
+     60.16,
+     62.34
+    ]
+   },
+   "frau|wght=100|afliação_nfc": {
+    "total_px": 290.7656,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "67be1064",
+     "d9aef54d",
+     "9ed4ea93",
+     "1cd93db5",
+     "d382b247",
+     "7c17974e"
+    ],
+    "advances_px": [
+     50.66,
+     58.5,
+     27.0,
+     47.91,
+     50.66,
+     56.05
+    ]
+   },
+   "frau|wght=400|afliação_nfc": {
+    "total_px": 316.25,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "ac8aa1eb",
+     "95881b2c",
+     "3e7daa6f",
+     "e16d3eaf",
+     "0c7ffcdb",
+     "69958adb"
+    ],
+    "advances_px": [
+     54.45,
+     67.45,
+     30.3,
+     51.05,
+     54.45,
+     58.55
+    ]
+   },
+   "frau|opsz=72|afliação_nfc": {
+    "total_px": 322.4219,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "99a713ae",
+     "54ab889d",
+     "41c0ae99",
+     "cde783de",
+     "909a2d8d",
+     "3396d3b0"
+    ],
+    "advances_px": [
+     55.41,
+     71.34,
+     31.66,
+     50.91,
+     55.41,
+     57.7
+    ]
+   },
+   "frau|opsz=144|afliação_nfc": {
+    "total_px": 285.75,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "a67dd76e",
+     "78906b9d",
+     "5e311d45",
+     "fa72addb",
+     "3c6505a3",
+     "fce302c7"
+    ],
+    "advances_px": [
+     50.0,
+     60.41,
+     27.59,
+     45.34,
+     50.0,
+     52.41
+    ]
+   },
+   "frau|opsz=144,wght=400|afliação_nfc": {
+    "total_px": 245.4062,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "e45fa3fe",
+     "2fa18bdb",
+     "542f1a72",
+     "5c618727",
+     "76f326a4",
+     "b07d777e"
+    ],
+    "advances_px": [
+     43.2,
+     48.25,
+     22.09,
+     40.25,
+     43.2,
+     48.41
+    ]
+   },
+   "frau|SOFT=50|afliação_nfc": {
+    "total_px": 355.0156,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "5dfa9b39",
+     "72b669dc",
+     "c3bb1aa8",
+     "38d0e5a5",
+     "aa0548cf",
+     "2a3b0a7e"
+    ],
+    "advances_px": [
+     60.16,
+     81.41,
+     35.2,
+     55.75,
+     60.16,
+     62.34
+    ]
+   },
+   "frau|SOFT=100|afliação_nfc": {
+    "total_px": 355.5156,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "8d1ee3b4",
+     "4ed31903",
+     "16e18a9a",
+     "2e8c05e0",
+     "917f0b26",
+     "425d1829"
+    ],
+    "advances_px": [
+     60.16,
+     81.91,
+     35.2,
+     55.75,
+     60.16,
+     62.34
+    ]
+   },
+   "frau|WONK=0|afliação_nfc": {
+    "total_px": 354.5156,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "31ccf32d",
+     "be829425",
+     "6ac8b855",
+     "244abb76",
+     "a13fc4e4",
+     "8a850339"
+    ],
+    "advances_px": [
+     60.16,
+     80.91,
+     35.2,
+     55.75,
+     60.16,
+     62.34
+    ]
+   },
+   "frau|opsz=9,wght=100,SOFT=0,WONK=0|afliação_nfc": {
+    "total_px": 290.7656,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "67be1064",
+     "d9aef54d",
+     "9ed4ea93",
+     "1cd93db5",
+     "d382b247",
+     "7c17974e"
+    ],
+    "advances_px": [
+     50.66,
+     58.5,
+     27.0,
+     47.91,
+     50.66,
+     56.05
+    ]
+   },
+   "frau|opsz=144,wght=900,SOFT=100,WONK=1|afliação_nfc": {
+    "total_px": 295.7031,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "c5a350d8",
+     "a154297d",
+     "b219d135",
+     "0994f5ad",
+     "f30a6b5f",
+     "2c8f4e3c"
+    ],
+    "advances_px": [
+     50.66,
+     66.75,
+     28.8,
+     46.5,
+     50.66,
+     52.34
+    ]
+   },
+   "frau|opsz=72,wght=400,SOFT=50,WONK=0|afliação_nfc": {
+    "total_px": 285.8438,
+    "glifos": [
+     "a",
+     "fl",
+     "i",
+     "ccedilla",
+     "atilde",
+     "o"
+    ],
+    "checksums": [
+     "c10c37e8",
+     "5248047a",
+     "720b8394",
+     "37249750",
+     "17e1c613",
+     "1508b96f"
+    ],
+    "advances_px": [
+     49.55,
+     59.55,
+     26.95,
+     46.45,
+     49.55,
+     53.8
+    ]
+   }
+  },
+  "glifos_sem_efeito_wght_frase": {
+   "mont": [
+    "space"
+   ],
+   "frau": [
+    "space"
+   ]
+  },
+  "ot_vs_ft_funcs": [
+   {
+    "caso_ot": "mont|wght=100|ot|afliação_nfc",
+    "total_ot_px": 311.4062,
+    "total_ft_px": 311.4062,
+    "dif_total_1_64px": 0,
+    "mesmos_glifos": true
+   },
+   {
+    "caso_ot": "mont|wght=100|ot|coração_nfd",
+    "total_ot_px": 379.6094,
+    "total_ft_px": 379.6094,
+    "dif_total_1_64px": 0,
+    "mesmos_glifos": true
+   },
+   {
+    "caso_ot": "mont|wght=900|ot|afliação_nfc",
+    "total_ot_px": 365.9062,
+    "total_ft_px": 365.9062,
+    "dif_total_1_64px": 0,
+    "mesmos_glifos": true
+   },
+   {
+    "caso_ot": "mont|wght=900|ot|coração_nfd",
+    "total_ot_px": 430.5,
+    "total_ft_px": 430.5,
+    "dif_total_1_64px": 0,
+    "mesmos_glifos": true
+   },
+   {
+    "caso_ot": "frau|wght=100|ot|afliação_nfc",
+    "total_ot_px": 290.7656,
+    "total_ft_px": 290.7656,
+    "dif_total_1_64px": 0,
+    "mesmos_glifos": true
+   },
+   {
+    "caso_ot": "frau|wght=100|ot|coração_nfd",
+    "total_ot_px": 349.2188,
+    "total_ft_px": 349.2188,
+    "dif_total_1_64px": 0,
+    "mesmos_glifos": true
+   },
+   {
+    "caso_ot": "frau|opsz=144,wght=900,SOFT=100,WONK=1|ot|afliação_nfc",
+    "total_ot_px": 295.7031,
+    "total_ft_px": 295.7031,
+    "dif_total_1_64px": 0,
+    "mesmos_glifos": true
+   },
+   {
+    "caso_ot": "frau|opsz=144,wght=900,SOFT=100,WONK=1|ot|coração_nfd",
+    "total_ot_px": 344.1562,
+    "total_ft_px": 344.1562,
+    "dif_total_1_64px": 0,
+    "mesmos_glifos": true
+   }
+  ]
+ },
+ "layout_fixo_vs_reflow": {
+  "mont": {
+   "texto": "coração filho",
+   "coords_default": "wght=100",
+   "largura_default_px": 613.5,
+   "gaps_default_px": [
+    9.5,
+    16.91,
+    7.5,
+    16.31,
+    11.59,
+    16.31,
+    5.41,
+    27.3,
+    21.41,
+    23.0,
+    16.3
+   ],
+   "alvos": {
+    "wght=400": {
+     "mesmos_glifos_que_default": true,
+     "largura_reflow_px": 635.4531,
+     "delta_largura_px": 21.95,
+     "fixo": {
+      "gaps_tinta_px": [
+       5.77,
+       12.83,
+       3.94,
+       12.39,
+       7.64,
+       12.39,
+       2.91,
+       26.73,
+       13.41,
+       17.91,
+       13.12
+      ],
+      "gap_min_px": 2.91,
+      "sobreposicoes": 0
+     },
+     "reflow": {
+      "gaps_tinta_px": [
+       7.67,
+       14.53,
+       5.17,
+       13.98,
+       9.44,
+       13.98,
+       4.61,
+       27.94,
+       18.22,
+       19.81,
+       13.92
+      ],
+      "gap_min_px": 4.61,
+      "sobreposicoes": 0
+     }
+    },
+    "wght=900": {
+     "mesmos_glifos_que_default": true,
+     "largura_reflow_px": 708.2969,
+     "delta_largura_px": 94.8,
+     "fixo": {
+      "gaps_tinta_px": [
+       -5.7,
+       0.3,
+       -7.11,
+       0.41,
+       -4.5,
+       0.41,
+       -4.7,
+       25.0,
+       -12.41,
+       2.41,
+       3.48
+      ],
+      "gap_min_px": -12.41,
+      "sobreposicoes": 5
+     },
+     "reflow": {
+      "gaps_tinta_px": [
+       1.8,
+       7.09,
+       0.69,
+       7.91,
+       2.5,
+       7.91,
+       2.09,
+       30.0,
+       7.7,
+       10.0,
+       7.89
+      ],
+      "gap_min_px": 0.69,
+      "sobreposicoes": 0
+     }
+    }
+   }
+  },
+  "frau": {
+   "texto": "coração filho",
+   "coords_default": "opsz=9,wght=900,SOFT=0,WONK=1",
+   "largura_default_px": 677.5469,
+   "gaps_default_px": [
+    5.3,
+    5.25,
+    3.95,
+    2.5,
+    5.55,
+    2.5,
+    2.55,
+    23.34,
+    4.61,
+    4.61,
+    4.39
+   ],
+   "alvos": {
+    "wght=100": {
+     "mesmos_glifos_que_default": true,
+     "largura_reflow_px": 575.6094,
+     "delta_largura_px": -101.94,
+     "fixo": {
+      "gaps_tinta_px": [
+       16.59,
+       16.45,
+       22.16,
+       18.66,
+       18.09,
+       18.61,
+       11.55,
+       26.34,
+       31.56,
+       16.86,
+       19.55
+      ],
+      "gap_min_px": 11.55,
+      "sobreposicoes": 0
+     },
+     "reflow": {
+      "gaps_tinta_px": [
+       8.75,
+       10.16,
+       8.66,
+       9.16,
+       10.25,
+       9.11,
+       5.25,
+       29.84,
+       8.66,
+       11.66,
+       9.3
+      ],
+      "gap_min_px": 5.25,
+      "sobreposicoes": 0
+     }
+    },
+    "opsz=144": {
+     "mesmos_glifos_que_default": false,
+     "largura_reflow_px": 551.6562,
+     "delta_largura_px": -125.89,
+     "fixo": {
+      "gaps_tinta_px": [
+       13.2,
+       12.84,
+       10.3,
+       11.95,
+       12.8,
+       12.36,
+       11.44,
+       21.3,
+       24.11,
+       9.2,
+       13.3
+      ],
+      "gap_min_px": 9.2,
+      "sobreposicoes": 0
+     },
+     "reflow": {
+      "gaps_tinta_px": [
+       2.8,
+       2.91,
+       1.59,
+       1.8,
+       2.39,
+       2.2,
+       1.5,
+       15.8,
+       2.61,
+       2.59,
+       0.66
+      ],
+      "gap_min_px": 0.66,
+      "sobreposicoes": 0
+     }
+    },
+    "opsz=144,wght=900,SOFT=100,WONK=1": {
+     "mesmos_glifos_que_default": false,
+     "largura_reflow_px": 566.8906,
+     "delta_largura_px": -110.66,
+     "fixo": {
+      "gaps_tinta_px": [
+       12.3,
+       12.89,
+       10.05,
+       10.31,
+       12.25,
+       10.31,
+       11.55,
+       21.3,
+       15.91,
+       8.25,
+       12.69
+      ],
+      "gap_min_px": 8.25,
+      "sobreposicoes": 0
+     },
+     "reflow": {
+      "gaps_tinta_px": [
+       3.05,
+       2.89,
+       1.7,
+       0.81,
+       3.0,
+       0.81,
+       1.55,
+       18.05,
+       1.8,
+       1.8,
+       1.69
+      ],
+      "gap_min_px": 0.81,
+      "sobreposicoes": 0
+     }
+    }
+   }
+  }
+ },
+ "repouso": {
+  "montserrat": {
+   "coords_default": "wght=100",
+   "sha_controle": "6133e42578a676481099ce4e0473375ec18a7d9bcb6fce2d5e967c7a62e0a656",
+   "sha_default_explicito": "6133e42578a676481099ce4e0473375ec18a7d9bcb6fce2d5e967c7a62e0a656",
+   "identico": true,
+   "pixels_diferentes": 0,
+   "total_px": 373.6719
+  },
+  "fraunces": {
+   "coords_default": "opsz=9,wght=900,SOFT=0,WONK=1",
+   "sha_controle": "6d03132697fb4f37b66cac26b7060b43f8fc9e9f9880e6a2bfaec2a399b5b9a8",
+   "sha_default_explicito": "6d03132697fb4f37b66cac26b7060b43f8fc9e9f9880e6a2bfaec2a399b5b9a8",
+   "identico": true,
+   "pixels_diferentes": 0,
+   "total_px": 425.4062
+  }
+ },
+ "prancha_extremos": {
+  "arquivo": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_extremos.png",
+  "sha256": "63bed110dedc401c12f0e8e1a897b8aaf67c284dfde80dae79d2464726cecaa2",
+  "itens": [
+   {
+    "rotulo": "Montserrat wght=100 (default=min)",
+    "coords": "wght=100",
+    "total_px": 644.375,
+    "sha": "42ed3898fa5d69520a9b9a2c9a809e9b706ef5e788b678291d820f357f01508c"
+   },
+   {
+    "rotulo": "Montserrat wght=400",
+    "coords": "wght=400",
+    "total_px": 667.9219,
+    "sha": "90b4d23f901cd8f66fc21d5114042e70465d51d2d96a0f48c7a1b278d50c2e1e"
+   },
+   {
+    "rotulo": "Montserrat wght=900 (max)",
+    "coords": "wght=900",
+    "total_px": 743.7812,
+    "sha": "7dc130ab2c646f5fad78eb575af6a37c532b4b40feee6f2260c56585dbb6b914"
+   },
+   {
+    "rotulo": "Fraunces default opsz9 wght900 SOFT0 WONK1",
+    "coords": "opsz=9,wght=900,SOFT=0,WONK=1",
+    "total_px": 706.5156,
+    "sha": "1d9443c548e315320be5f7ebb506e58e9162dc56e8869f2183955b01ac2d3374"
+   },
+   {
+    "rotulo": "Fraunces wght=100",
+    "coords": "wght=100",
+    "total_px": 597.5,
+    "sha": "bc953365c7f2a7d4a34b69b7ac4753c086510c231518723931809ae4b750745f"
+   },
+   {
+    "rotulo": "Fraunces opsz=144 wght=400",
+    "coords": "opsz=144,wght=400",
+    "total_px": 505.4375,
+    "sha": "68260ae2769caf46f908057b721043bb07ff98ee3784f0f5af400aeccea37ac5"
+   },
+   {
+    "rotulo": "Fraunces SOFT=100",
+    "coords": "SOFT=100",
+    "total_px": 706.9531,
+    "sha": "7b6cd89c5591bd78ee8289200d29b38a3fba4dc45ed73af9894d9a9ffbee3936"
+   },
+   {
+    "rotulo": "Fraunces WONK=0",
+    "coords": "WONK=0",
+    "total_px": 706.5156,
+    "sha": "1d9443c548e315320be5f7ebb506e58e9162dc56e8869f2183955b01ac2d3374"
+   },
+   {
+    "rotulo": "Fraunces all-max opsz144 wght900 SOFT100 WONK1",
+    "coords": "opsz=144,wght=900,SOFT=100,WONK=1",
+    "total_px": 591.3438,
+    "sha": "c3bdf9ceb5a619c5139b1038d859b6e185dd303c9df459113ab47ab393747e96"
+   }
+  ]
+ },
+ "sequencias": {
+  "mont_reflow": {
+   "nome": "variavel_montserrat_wght_reflow",
+   "frames": 60,
+   "fps": 30,
+   "mp4": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_reflow.mp4",
+   "mp4_sha256": "a188c3a0a16c535b0776c98bcbba74aadebb33c8761ab813ff1d6c05e7aeb67a",
+   "ffprobe": {
+    "width": 760,
+    "height": 260,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_read_frames": "60"
+   },
+   "prancha": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_variavel_montserrat_wght_reflow.png",
+   "prancha_sha256": "8b4eb8a6edb8acba0119db6c50e0610a06895840bb5906425706fd1ce5136bf8",
+   "custo_wall_ms_por_frame": {
+    "media": 5.77,
+    "mediana": 4.08,
+    "max": 32.14,
+    "nota": "inclui spawn do helper por frame"
+   },
+   "custo_interno_ms_por_frame_media": 2.137,
+   "largura_inicial_px": 373.6719,
+   "largura_final_px": 439.0938
+  },
+  "mont_fixo": {
+   "nome": "variavel_montserrat_wght_fixo",
+   "frames": 60,
+   "fps": 30,
+   "mp4": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_fixo.mp4",
+   "mp4_sha256": "22875f0d732a57d79564133a1b53937c49007ca21581ca11d9727a23384c5723",
+   "ffprobe": {
+    "width": 760,
+    "height": 260,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_read_frames": "60"
+   },
+   "prancha": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_variavel_montserrat_wght_fixo.png",
+   "prancha_sha256": "73909e690855cb37481b0ca9fb21c4e303833d690ac496294b1952ae00cd550e",
+   "custo_wall_ms_por_frame": {
+    "media": 6.04,
+    "mediana": 4.85,
+    "max": 32.4,
+    "nota": "inclui spawn do helper por frame"
+   },
+   "custo_interno_ms_por_frame_media": 2.601,
+   "largura_inicial_px": 373.6719,
+   "largura_final_px": 439.0938
+  },
+  "frau_reflow": {
+   "nome": "variavel_fraunces_multieixo_reflow",
+   "frames": 60,
+   "fps": 30,
+   "mp4": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_fraunces_multieixo_reflow.mp4",
+   "mp4_sha256": "4d2eb9f1fe79a5a0b1338084e6a61fdc06939d230c5d4abe2b984c5cb9b0543f",
+   "ffprobe": {
+    "width": 760,
+    "height": 260,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_read_frames": "60"
+   },
+   "prancha": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_variavel_fraunces_multieixo_reflow.png",
+   "prancha_sha256": "289228f545f785431624e09a53e6fdbff9a9ccb87eac97348691fdb6e3850822",
+   "custo_wall_ms_por_frame": {
+    "media": 6.48,
+    "mediana": 4.3,
+    "max": 34.56,
+    "nota": "inclui spawn do helper por frame"
+   },
+   "custo_interno_ms_por_frame_media": 2.647,
+   "largura_inicial_px": 348.9219,
+   "largura_final_px": 354.8281
+  },
+  "mont_por_glifo": {
+   "nome": "variavel_montserrat_wght_por_glifo",
+   "frames": 60,
+   "fps": 30,
+   "mp4": "/home/hatch/workspace/motor-validacao/experimento-2/sequencias/variavel_montserrat_wght_por_glifo.mp4",
+   "mp4_sha256": "5260d5b1221d6d7c63550b876a49853b331127bfe8a682febf9098444b709cb4",
+   "ffprobe": {
+    "width": 760,
+    "height": 260,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_read_frames": "60"
+   },
+   "prancha": "/home/hatch/workspace/motor-validacao/experimento-2/frames/variavel_prancha_variavel_montserrat_wght_por_glifo.png",
+   "prancha_sha256": "33b86ebca7e82b76d48a1bac5b4ac39750f7eca794892ce7900f9a8298a4618e",
+   "custo_wall_ms_por_frame": {
+    "media": 6.56,
+    "mediana": 4.39,
+    "max": 31.18,
+    "nota": "inclui spawn do helper por frame"
+   },
+   "custo_interno_ms_por_frame_media": 3.039,
+   "largura_inicial_px": 389.75,
+   "largura_final_px": 389.75
+  }
+ },
+ "determinismo": {
+  "mont_reflow": {
+   "frames_iguais": 60,
+   "frames_total": 60,
+   "mp4_original_sha256": "a188c3a0a16c535b0776c98bcbba74aadebb33c8761ab813ff1d6c05e7aeb67a",
+   "mp4_repeat_sha256": "a188c3a0a16c535b0776c98bcbba74aadebb33c8761ab813ff1d6c05e7aeb67a",
+   "mp4_identico": true
+  },
+  "mont_por_glifo": {
+   "frames_iguais": 60,
+   "frames_total": 60,
+   "mp4_original_sha256": "5260d5b1221d6d7c63550b876a49853b331127bfe8a682febf9098444b709cb4",
+   "mp4_repeat_sha256": "5260d5b1221d6d7c63550b876a49853b331127bfe8a682febf9098444b709cb4",
+   "mp4_identico": true
+  }
+ }
+}

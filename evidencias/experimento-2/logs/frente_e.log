@@ -1,0 +1,45 @@
+=== E7 falha de fonte ===
+inexistente: BLOQUEADO ['arquivo ausente no momento do gate (ausente/atrasada): render nao inicia, sem fallback']
+corrompida_truncada_4k: BLOQUEADO | HB cru: {'error': 'FT_New_Face', 'total_x_advance': None, 'has_fvar': None} | Pillow cru ok: False None
+corrompida_truncada_64k: BLOQUEADO | HB cru: {'error': None, 'total_x_advance': 23746, 'has_fvar': False} | Pillow cru ok: True [None, None]
+sem_cobertura_symbols2: BLOQUEADO ["7/7 glifos .notdef no shaping de 'coração' (sem cobertura PT)"] | Pillow cru ok: True
+sem_cobertura_inter_cyrillic_subset: BLOQUEADO ["7/7 glifos .notdef no shaping de 'coração' (sem cobertura PT)"] | Pillow cru ok: True
+nuance Abril NFD glyphs: ['c', 'o', 'r', 'a', 'ccedilla', 'atilde', 'o']
+atrasada antes: BLOQUEADO depois: APROVADO
+fc-match 'Caveat' -> 'Noto Sans' /usr/share/fonts/truetype/noto/NotoSans-Regular.ttf exit=0 gate=BLOQUEADO
+fc-match 'Pacifico' -> 'Noto Sans' /usr/share/fonts/truetype/noto/NotoSans-Regular.ttf exit=0 gate=BLOQUEADO
+fc-match 'FonteInexistenteXYZ123' -> 'Noto Sans' /usr/share/fonts/truetype/noto/NotoSans-Regular.ttf exit=0 gate=BLOQUEADO
+fc-match 'Noto Sans' -> 'Noto Sans' /usr/share/fonts/truetype/noto/NotoSans-Regular.ttf exit=0 gate=APROVADO
+B noto_sans sha_confere True licenca True Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X ""
+B noto_serif sha_confere True licenca True Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X ""
+B dejavu_sans sha_confere True licenca True Version 2.37
+B liberation_sans sha_confere True licenca True Version 2.1.5
+C noto_sans_bold sha_confere True licenca True Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X ""
+D montserrat_wght sha_confere True licenca True Version 9.000
+D fraunces sha_confere True licenca True Version 1.000;[b76b70a41]
+E caveat_wght sha_confere True licenca True Version 2.000
+E7 veredito: PASS
+prancha e7 salva
+=== E11 Caveat manuscrita ===
+Caveat gate APROVADO GSUB ['aalt', 'calt', 'case', 'dlig', 'frac', 'liga', 'locl', 'ordn', 'salt', 'ss01', 'ss02', 'subs', 'sups'] GPOS ['kern', 'mark', 'mkmk']
+feat default 706.90625 ['c', 'o', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o', 'space', 'a.ss01', 'f_l', 'i.ss02', 'ccedilla', 'atilde', 'o']
+feat calt=0 716.296875 ['c', 'o', 'r', 'a', 'ccedilla', 'atilde', 'o', 'space', 'a', 'f_l', 'i', 'ccedilla', 'atilde', 'o']
+feat liga=0 652.671875 ['a', 'f', 'l.ss01', 'i.ss01', 'ccedilla', 'atilde', 'o', 'space', 'f', 'i.ss01', 'space', 'f.ss01', 'f.ss02', 'i.ss02', 'space', 'f', 'l.ss01']
+feat dlig=1 226.515625 ['s', 't.ss01', 'space', 'c.ss02', 't']
+feat salt=1 365.421875 ['c.ss01', 'o.ss01', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o.ss01']
+feat ss01=1 365.421875 ['c.ss01', 'o.ss01', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o.ss01']
+feat ss02=1 368.5 ['c.ss02', 'o.ss02', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o.ss02']
+feat swsh=1_ausente 365.984375 ['c', 'o', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o']
+feat frac=1 257.875 ['onehalf', 'space', 'threequarters']
+feat ordn=1 248.5 ['one', 'ordmasculine', 'space', 'two', 'ordfeminine']
+feat subs=1 193.046875 ['H', 'uni2082', 'O']
+feat sups=1 92.8125 ['x', 'uni00B2']
+feat kern=0 686.15625 ['c', 'o', 'r.ss01', 'a.ss01', 'ccedilla', 'atilde', 'o', 'space', 'A', 'V', 'space', 'T.ss01', 'o.ss01']
+feat case=1 481.3125 ['C', 'O', 'R.ss01', 'A.ss01', 'Ccedilla', 'Atilde', 'O']
+palavra total px 365.984375 soma isolados 371.03125 perdas ["r: r.ss01 -> ['r']", "a: a.ss01 -> ['a']"]
+repouso glifo vs controle maxdif 0 componentes ctrl/stag/palavra 8 8 8 gaps ctrl [6.7, 9.42, 5.41, 2.14, 4.7, -0.81]
+pillow substring repouso pixels dif 1345 largura palavra/isolados 365.984375 371.03125
+prancha e11_prancha_regimes (1100, 1810)
+prancha e11_prancha_features (1100, 1810)
+E11 veredito: PASS
+manifest arquivos: 34

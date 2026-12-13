@@ -1,0 +1,756 @@
+{
+ "criterio": "E11 features prometidas aparecem na rota; gesto/conexao sobrevive ao regime de animacao ou regime muda para palavra inteira declarado",
+ "fonte_escolhida": {
+  "arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+  "sha256_real": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+  "sha256_inventario": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+  "sha_confere": true,
+  "bytes": 403648,
+  "nome_interno": {
+   "familia": "Caveat",
+   "subfamilia": "Regular",
+   "full": "Caveat Regular",
+   "postscript": "Caveat-Regular",
+   "versao_name": "Version 2.000",
+   "copyright": "Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
+   "licenca_name13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+   "url_licenca_name14": "http://scripts.sil.org/OFL"
+  },
+  "variavel": true,
+  "cobertura_faltantes": [],
+  "licenca_confirmada": true,
+  "licenca_evidencia": [
+   "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/OFL.txt",
+   "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+  ],
+  "arquivos_licenca_vizinhos": [
+   "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/OFL.txt"
+  ]
+ },
+ "gate": {
+  "pedido_familia": "Caveat",
+  "arquivo": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+  "texto": "coração",
+  "bytes": 403648,
+  "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+  "sha256_esperado_inventario": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+  "fonttools": {
+   "ok": true,
+   "familia": "Caveat",
+   "full": "Caveat Regular",
+   "versao": "Version 2.000",
+   "cmap_n": 753,
+   "cmap_texto": {
+    "a": true,
+    "c": true,
+    "o": true,
+    "r": true,
+    "ã": true,
+    "ç": true
+   }
+  },
+  "licenca_evidencia": [
+   "arquivo vizinho: /home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/OFL.txt",
+   "name ID13: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+  ],
+  "licenca_confirmada": true,
+  "hb_exit_code": 0,
+  "hb": {
+   "total_x_advance_1_64px": 23423,
+   "glifos": 7,
+   "notdef": 0,
+   "glyph_names": [
+    "c",
+    "o",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o"
+   ]
+  },
+  "pillow": {
+   "ok": true,
+   "getname": [
+    "Caveat",
+    "Regular"
+   ],
+   "getlength_px": 365.984375,
+   "getbbox": [
+    0,
+    59,
+    373,
+    161
+   ]
+  },
+  "decisao": "APROVADO",
+  "motivos": []
+ },
+ "info_hb_ft": {
+  "font": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+  "family": "Caveat",
+  "style": "Regular",
+  "upem": 1000,
+  "num_glyphs": 1034,
+  "has_multiple_masters": true,
+  "eixos_ft": [
+   {
+    "tag": "wght",
+    "nome": "Weight",
+    "min": 400.0,
+    "default": 400.0,
+    "max": 700.0
+   }
+  ],
+  "instancias_nomeadas_ft": 2,
+  "has_fvar_hb": true,
+  "ft_coords_readback": {
+   "wght": 400.0
+  },
+  "hb_coords_design_readback": [],
+  "hb_coords_normalized_readback": [],
+  "hb_version": "8.3.0",
+  "ft_version": "2.13.2"
+ },
+ "features_tabelas": {
+  "GSUB_inventario": [
+   "aalt",
+   "calt",
+   "case",
+   "dlig",
+   "frac",
+   "liga",
+   "locl",
+   "ordn",
+   "salt",
+   "ss01",
+   "ss02",
+   "subs",
+   "sups"
+  ],
+  "GPOS_inventario": [
+   "kern",
+   "mark",
+   "mkmk"
+  ],
+  "GSUB_fonttools": [
+   "aalt",
+   "calt",
+   "case",
+   "dlig",
+   "frac",
+   "liga",
+   "locl",
+   "ordn",
+   "salt",
+   "ss01",
+   "ss02",
+   "subs",
+   "sups"
+  ],
+  "GPOS_fonttools": [
+   "kern",
+   "mark",
+   "mkmk"
+  ],
+  "ausentes_nao_prometidas": [
+   "swsh",
+   "init",
+   "medi",
+   "fina",
+   "hlig",
+   "titl"
+  ]
+ },
+ "bateria_features": [
+  {
+   "caso": "default",
+   "features": "-",
+   "texto": "coração aflição",
+   "total_px": 706.90625,
+   "glyph_names": [
+    "c",
+    "o",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o",
+    "space",
+    "a.ss01",
+    "f_l",
+    "i.ss02",
+    "ccedilla",
+    "atilde",
+    "o"
+   ]
+  },
+  {
+   "caso": "calt=0",
+   "features": "calt=0",
+   "texto": "coração aflição",
+   "total_px": 716.296875,
+   "glyph_names": [
+    "c",
+    "o",
+    "r",
+    "a",
+    "ccedilla",
+    "atilde",
+    "o",
+    "space",
+    "a",
+    "f_l",
+    "i",
+    "ccedilla",
+    "atilde",
+    "o"
+   ]
+  },
+  {
+   "caso": "liga=0",
+   "features": "liga=0",
+   "texto": "aflição fi ffi fl",
+   "total_px": 652.671875,
+   "glyph_names": [
+    "a",
+    "f",
+    "l.ss01",
+    "i.ss01",
+    "ccedilla",
+    "atilde",
+    "o",
+    "space",
+    "f",
+    "i.ss01",
+    "space",
+    "f.ss01",
+    "f.ss02",
+    "i.ss02",
+    "space",
+    "f",
+    "l.ss01"
+   ]
+  },
+  {
+   "caso": "dlig=1",
+   "features": "dlig=1",
+   "texto": "st ct",
+   "total_px": 226.515625,
+   "glyph_names": [
+    "s",
+    "t.ss01",
+    "space",
+    "c.ss02",
+    "t"
+   ]
+  },
+  {
+   "caso": "salt=1",
+   "features": "salt=1",
+   "texto": "coração",
+   "total_px": 365.421875,
+   "glyph_names": [
+    "c.ss01",
+    "o.ss01",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o.ss01"
+   ]
+  },
+  {
+   "caso": "ss01=1",
+   "features": "ss01=1",
+   "texto": "coração",
+   "total_px": 365.421875,
+   "glyph_names": [
+    "c.ss01",
+    "o.ss01",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o.ss01"
+   ]
+  },
+  {
+   "caso": "ss02=1",
+   "features": "ss02=1",
+   "texto": "coração",
+   "total_px": 368.5,
+   "glyph_names": [
+    "c.ss02",
+    "o.ss02",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o.ss02"
+   ]
+  },
+  {
+   "caso": "swsh=1_ausente",
+   "features": "swsh=1",
+   "texto": "coração",
+   "total_px": 365.984375,
+   "glyph_names": [
+    "c",
+    "o",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o"
+   ]
+  },
+  {
+   "caso": "frac=1",
+   "features": "frac=1",
+   "texto": "1/2 3/4",
+   "total_px": 257.875,
+   "glyph_names": [
+    "onehalf",
+    "space",
+    "threequarters"
+   ]
+  },
+  {
+   "caso": "ordn=1",
+   "features": "ordn=1",
+   "texto": "1o 2a",
+   "total_px": 248.5,
+   "glyph_names": [
+    "one",
+    "ordmasculine",
+    "space",
+    "two",
+    "ordfeminine"
+   ]
+  },
+  {
+   "caso": "subs=1",
+   "features": "subs=1",
+   "texto": "H2O",
+   "total_px": 193.046875,
+   "glyph_names": [
+    "H",
+    "uni2082",
+    "O"
+   ]
+  },
+  {
+   "caso": "sups=1",
+   "features": "sups=1",
+   "texto": "x2",
+   "total_px": 92.8125,
+   "glyph_names": [
+    "x",
+    "uni00B2"
+   ]
+  },
+  {
+   "caso": "kern=0",
+   "features": "kern=0",
+   "texto": "coração AV To",
+   "total_px": 686.15625,
+   "glyph_names": [
+    "c",
+    "o",
+    "r.ss01",
+    "a.ss01",
+    "ccedilla",
+    "atilde",
+    "o",
+    "space",
+    "A",
+    "V",
+    "space",
+    "T.ss01",
+    "o.ss01"
+   ]
+  },
+  {
+   "caso": "case=1",
+   "features": "case=1",
+   "texto": "CORAÇÃO",
+   "total_px": 481.3125,
+   "glyph_names": [
+    "C",
+    "O",
+    "R.ss01",
+    "A.ss01",
+    "Ccedilla",
+    "Atilde",
+    "O"
+   ]
+  }
+ ],
+ "shaping_palavra": {
+  "texto": "coração",
+  "size_px": 140,
+  "total_px": 365.984375,
+  "glyphs": [
+   {
+    "visual_index": 0,
+    "glyph_id": 233,
+    "glyph_name": "c",
+    "cluster_byte": 0,
+    "x_advance": 3181,
+    "y_advance": 0,
+    "x_offset": 0,
+    "y_offset": 0,
+    "abs_x": 0,
+    "abs_y": 0,
+    "unsafe_to_break": false,
+    "extents": {
+     "x_bearing": 896,
+     "y_bearing": 3530,
+     "width": 2652,
+     "height": -3476
+    },
+    "outline_points": 77,
+    "outline_contours": 1
+   },
+   {
+    "visual_index": 1,
+    "glyph_id": 311,
+    "glyph_name": "o",
+    "cluster_byte": 1,
+    "x_advance": 3163,
+    "y_advance": 0,
+    "x_offset": 0,
+    "y_offset": 0,
+    "abs_x": 3181,
+    "abs_y": 0,
+    "unsafe_to_break": true,
+    "extents": {
+     "x_bearing": 851,
+     "y_bearing": 3378,
+     "width": 2715,
+     "height": -3244
+    },
+    "outline_points": 56,
+    "outline_contours": 2
+   },
+   {
+    "visual_index": 2,
+    "glyph_id": 405,
+    "glyph_name": "r.ss01",
+    "cluster_byte": 2,
+    "x_advance": 3226,
+    "y_advance": 0,
+    "x_offset": 0,
+    "y_offset": 0,
+    "abs_x": 6344,
+    "abs_y": 0,
+    "unsafe_to_break": true,
+    "extents": {
+     "x_bearing": 1048,
+     "y_bearing": 3244,
+     "width": 2697,
+     "height": -2975
+    },
+    "outline_points": 58,
+    "outline_contours": 1
+   },
+   {
+    "visual_index": 3,
+    "glyph_id": 388,
+    "glyph_name": "a.ss01",
+    "cluster_byte": 3,
+    "x_advance": 3593,
+    "y_advance": 0,
+    "x_offset": 0,
+    "y_offset": 0,
+    "abs_x": 9570,
+    "abs_y": 0,
+    "unsafe_to_break": true,
+    "extents": {
+     "x_bearing": 896,
+     "y_bearing": 3432,
+     "width": 3163,
+     "height": -3190
+    },
+    "outline_points": 79,
+    "outline_contours": 2
+   },
+   {
+    "visual_index": 4,
+    "glyph_id": 236,
+    "glyph_name": "ccedilla",
+    "cluster_byte": 4,
+    "x_advance": 3181,
+    "y_advance": 0,
+    "x_offset": 0,
+    "y_offset": 0,
+    "abs_x": 13163,
+    "abs_y": 0,
+    "unsafe_to_break": false,
+    "extents": {
+     "x_bearing": 672,
+     "y_bearing": 3530,
+     "width": 2876,
+     "height": -5152
+    },
+    "outline_points": 111,
+    "outline_contours": 2
+   },
+   {
+    "visual_index": 5,
+    "glyph_id": 229,
+    "glyph_name": "atilde",
+    "cluster_byte": 6,
+    "x_advance": 3916,
+    "y_advance": 0,
+    "x_offset": 0,
+    "y_offset": 0,
+    "abs_x": 16344,
+    "abs_y": 0,
+    "unsafe_to_break": false,
+    "extents": {
+     "x_bearing": 726,
+     "y_bearing": 4847,
+     "width": 4049,
+     "height": -4722
+    },
+    "outline_points": 111,
+    "outline_contours": 3
+   },
+   {
+    "visual_index": 6,
+    "glyph_id": 311,
+    "glyph_name": "o",
+    "cluster_byte": 8,
+    "x_advance": 3163,
+    "y_advance": 0,
+    "x_offset": 0,
+    "y_offset": 0,
+    "abs_x": 20260,
+    "abs_y": 0,
+    "unsafe_to_break": false,
+    "extents": {
+     "x_bearing": 851,
+     "y_bearing": 3378,
+     "width": 2715,
+     "height": -3244
+    },
+    "outline_points": 56,
+    "outline_contours": 2
+   }
+  ],
+  "nfd_glyph_names": [
+   "c",
+   "o",
+   "r.ss01",
+   "a.ss01",
+   "ccedilla",
+   "atilde",
+   "o"
+  ],
+  "nfd_total_px": 365.984375,
+  "nfd_igual_nfc_glifos": true,
+  "isolado_vs_palavra": [
+   {
+    "char": "c",
+    "glyph_names_isolado": [
+     "c"
+    ],
+    "glyph_name_na_palavra": "c",
+    "advance_isolado_px": 49.703125,
+    "advance_na_palavra_px": 49.703125,
+    "unsafe_to_break_na_palavra": false
+   },
+   {
+    "char": "o",
+    "glyph_names_isolado": [
+     "o"
+    ],
+    "glyph_name_na_palavra": "o",
+    "advance_isolado_px": 49.421875,
+    "advance_na_palavra_px": 49.421875,
+    "unsafe_to_break_na_palavra": true
+   },
+   {
+    "char": "r",
+    "glyph_names_isolado": [
+     "r"
+    ],
+    "glyph_name_na_palavra": "r.ss01",
+    "advance_isolado_px": 50.40625,
+    "advance_na_palavra_px": 50.40625,
+    "unsafe_to_break_na_palavra": true
+   },
+   {
+    "char": "a",
+    "glyph_names_isolado": [
+     "a"
+    ],
+    "glyph_name_na_palavra": "a.ss01",
+    "advance_isolado_px": 61.1875,
+    "advance_na_palavra_px": 56.140625,
+    "unsafe_to_break_na_palavra": true
+   },
+   {
+    "char": "ç",
+    "glyph_names_isolado": [
+     "ccedilla"
+    ],
+    "glyph_name_na_palavra": "ccedilla",
+    "advance_isolado_px": 49.703125,
+    "advance_na_palavra_px": 49.703125,
+    "unsafe_to_break_na_palavra": false
+   },
+   {
+    "char": "ã",
+    "glyph_names_isolado": [
+     "atilde"
+    ],
+    "glyph_name_na_palavra": "atilde",
+    "advance_isolado_px": 61.1875,
+    "advance_na_palavra_px": 61.1875,
+    "unsafe_to_break_na_palavra": false
+   },
+   {
+    "char": "o",
+    "glyph_names_isolado": [
+     "o"
+    ],
+    "glyph_name_na_palavra": "o",
+    "advance_isolado_px": 49.421875,
+    "advance_na_palavra_px": 49.421875,
+    "unsafe_to_break_na_palavra": false
+   }
+  ],
+  "perdas_re_shaping_substring": [
+   "r: r.ss01 -> ['r']",
+   "a: a.ss01 -> ['a']"
+  ],
+  "soma_advances_isolados_px": 371.03125
+ },
+ "renders": {
+  "controle_palavra_inteira": {
+   "pgm": "/home/hatch/workspace/motor-validacao/experimento-2/frames/e11_controle_palavra_inteira.pgm",
+   "pgm_sha256": "793191faac2b08bd0c9eabc3cb0cb09c65ff4ffff9d6783504a7160354f45105",
+   "total_px": 365.9844,
+   "ink_bbox_px": [
+    54,
+    134,
+    412,
+    235
+   ],
+   "componentes_tinta": 8,
+   "ink_bbox": [
+    54,
+    135,
+    411,
+    234
+   ],
+   "pixels_tinta": 7214,
+   "gaps_tinta_vizinhos_px": [
+    6.7,
+    9.42,
+    5.41,
+    2.14,
+    4.7,
+    -0.81
+   ]
+  },
+  "repouso_por_glifo_glyphid": {
+   "pgm": "/home/hatch/workspace/motor-validacao/experimento-2/frames/e11_repouso_por_glifo_glyphid.pgm",
+   "pgm_sha256": "793191faac2b08bd0c9eabc3cb0cb09c65ff4ffff9d6783504a7160354f45105",
+   "total_px": 365.9844,
+   "ink_bbox_px": [
+    54,
+    134,
+    412,
+    235
+   ],
+   "componentes_tinta": 8,
+   "ink_bbox": [
+    54,
+    135,
+    411,
+    234
+   ],
+   "pixels_tinta": 7214
+  },
+  "stagger_por_glifo_glyphid_meio": {
+   "pgm": "/home/hatch/workspace/motor-validacao/experimento-2/frames/e11_stagger_por_glifo_glyphid.pgm",
+   "pgm_sha256": "972903dddf94ade9eb40ee0b10fedc81d80a7187bfd5fcaba45a6c13467d11f3",
+   "total_px": 365.9844,
+   "ink_bbox_px": [
+    54,
+    140,
+    412,
+    286
+   ],
+   "componentes_tinta": 8,
+   "ink_bbox": [
+    54,
+    141,
+    411,
+    286
+   ],
+   "pixels_tinta": 7214,
+   "dy_px": [
+    -78,
+    -58,
+    -40,
+    -26,
+    -14,
+    -6,
+    0
+   ],
+   "gaps_tinta_vizinhos_px": [
+    6.7,
+    9.42,
+    5.41,
+    2.14,
+    4.7,
+    -0.81
+   ]
+  },
+  "palavra_inteira_deslocada": {
+   "pgm": "/home/hatch/workspace/motor-validacao/experimento-2/frames/e11_palavra_inteira_deslocada.pgm",
+   "pgm_sha256": "df7575feed5e0329c4f82851517f2c95c4a0b59f63b56c6483b9c480102f1115",
+   "total_px": 365.9844,
+   "ink_bbox_px": [
+    54,
+    180,
+    412,
+    281
+   ],
+   "componentes_tinta": 8,
+   "ink_bbox": [
+    54,
+    181,
+    411,
+    280
+   ],
+   "pixels_tinta": 7214,
+   "gaps_tinta_vizinhos_px": [
+    6.7,
+    9.42,
+    5.41,
+    2.14,
+    4.7,
+    -0.81
+   ]
+  }
+ },
+ "repouso": {
+  "por_glifo_glyphid_vs_controle_max_dif_pixel": 0,
+  "pgm_identico": true
+ },
+ "pillow_substring": {
+  "getlength_palavra_px": 365.984375,
+  "soma_getlength_isolados_px": 371.03125,
+  "repouso_substring_vs_inteira_pixels_diferentes": 1345,
+  "repouso_substring_vs_inteira_max_dif": 255,
+  "nota": "re-shaping por substring perde calt (r.ss01/a.ss01 -> r/a) e muda largura/repouso; nao e o mesmo desenho"
+ },
+ "veredito": "PASS",
+ "regime_declarado": "PALAVRA INTEIRA como unidade de animacao p/ Caveat (manuscrita): calt/liga vivem no shaping da palavra (r.ss01/a.ss01, f_l, i.ss02; unsafe_to_break em o/r/a). Stagger por glifo SO com glyph_ids+posicoes do shaping inteiro (repouso byte-identico ao controle provado), sabendo que durante o deslocamento o gesto/alinhamento manuscrita quebra (prancha linha 3). Re-shaping por substring PROIBIDO: perde calt e muda largura/repouso (linhas 5-6). swsh/init/medi/fina ausentes na fonte: nao prometidos."
+}

@@ -1,0 +1,231 @@
+$ date -Is; uname -a; cat /etc/os-release | head -5
+[exit 0]
+2026-12-13T06:39:16+00:00
+Linux htch-runtime 7.0.0-56-generic #1 SMP PREEMPT_DYNAMIC Mon Dec  7 13:13:59 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+
+$ python3 --version; which python3 gcc g++ cc clang pkg-config fc-list fc-match hb-shape hb-view otfinfo ttx google-chrome chromium chromium-browser 2>&1
+[exit 1]
+Python 3.12.3
+/usr/bin/python3
+/usr/bin/gcc
+/usr/bin/g++
+/usr/bin/cc
+/usr/local/bin/clang
+/usr/bin/pkg-config
+/usr/bin/fc-list
+/usr/bin/fc-match
+
+$ gcc --version | head -1; g++ --version | head -1; clang --version | head -1
+[exit 0]
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Ubuntu clang version 23.1.8 (++20261201074025+07d1eed783f3-1~exp1~20261201194036.104)
+
+$ pkg-config --modversion harfbuzz harfbuzz-cairo harfbuzz-gobject harfbuzz-icu harfbuzz-subset freetype2 pango pangocairo cairo fontconfig 2>&1
+[exit 0]
+8.3.0
+8.3.0
+8.3.0
+8.3.0
+8.3.0
+26.1.20
+1.52.1
+1.52.1
+1.18.0
+2.15.0
+
+$ pkg-config --cflags --libs harfbuzz freetype2 pango cairo 2>&1
+[exit 0]
+-I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/pango-1.0 -pthread -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/fribidi -I/usr/include/cairo -I/usr/include/pixman-1 -lfreetype -lpango-1.0 -lgobject-2.0 -lglib-2.0 -lharfbuzz -lcairo
+
+$ ls /usr/include/harfbuzz/hb.h /usr/include/harfbuzz/hb-ft.h /usr/include/freetype2/freetype/freetype.h /usr/include/freetype2/freetype/ftmm.h /usr/include/pango-1.0/pango/pango.h /usr/include/cairo/cairo.h 2>&1
+[exit 0]
+/usr/include/cairo/cairo.h
+/usr/include/freetype2/freetype/freetype.h
+/usr/include/freetype2/freetype/ftmm.h
+/usr/include/harfbuzz/hb-ft.h
+/usr/include/harfbuzz/hb.h
+/usr/include/pango-1.0/pango/pango.h
+
+$ grep -E 'HB_VERSION_STRING|#define HB_VERSION_' /usr/include/harfbuzz/hb-version.h 2>/dev/null; grep -E 'FREETYPE_(MAJOR|MINOR|PATCH)' /usr/include/freetype2/freetype/freetype.h | head -5
+[exit 0]
+#define HB_VERSION_H
+#define HB_VERSION_MAJOR 8
+#define HB_VERSION_MINOR 3
+#define HB_VERSION_MICRO 0
+ * HB_VERSION_STRING:
+#define HB_VERSION_STRING "8.3.0"
+#define HB_VERSION_ATLEAST(major,minor,micro) \
+   *   FREETYPE_MAJOR ::
+   *   FREETYPE_MINOR ::
+   *   FREETYPE_PATCH ::
+#define FREETYPE_MAJOR  2
+#define FREETYPE_MINOR  13
+
+$ ldconfig -p | grep -E 'libharfbuzz|libfreetype|libpango|libcairo|libfontconfig|libraqm|libfribidi' 
+[exit 0]
+	libraqm.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libraqm.so.0
+	libpangoxft-1.0.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangoxft-1.0.so.0
+	libpangoxft-1.0.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangoxft-1.0.so
+	libpangoft2-1.0.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangoft2-1.0.so.0
+	libpangoft2-1.0.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangoft2-1.0.so
+	libpangocairo-1.0.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangocairo-1.0.so.0
+	libpangocairo-1.0.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangocairo-1.0.so
+	libpango-1.0.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpango-1.0.so.0
+	libpango-1.0.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpango-1.0.so
+	libharfbuzz.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz.so.0
+	libharfbuzz.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz.so
+	libharfbuzz-subset.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-subset.so.0
+	libharfbuzz-subset.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-subset.so
+	libharfbuzz-icu.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-icu.so.0
+	libharfbuzz-icu.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-icu.so
+	libharfbuzz-gobject.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-gobject.so.0
+	libharfbuzz-gobject.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-gobject.so
+	libharfbuzz-cairo.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-cairo.so.0
+	libharfbuzz-cairo.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-cairo.so
+	libfribidi.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libfribidi.so.0
+	libfribidi.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libfribidi.so
+	libfreetype.so.6 (libc6,x86-64) => /lib/x86_64-linux-gnu/libfreetype.so.6
+	libfreetype.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libfreetype.so
+	libfontconfig.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libfontconfig.so.1
+	libfontconfig.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libfontconfig.so
+	libcairo.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo.so.2
+	libcairo.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo.so
+	libcairo-script-interpreter.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo-script-interpreter.so.2
+	libcairo-script-interpreter.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo-script-interpreter.so
+	libcairo-gobject.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo-gobject.so.2
+	libcairo-gobject.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo-gobject.so
+
+$ dpkg -l 2>/dev/null | grep -iE 'harfbuzz|freetype|pango|cairo|fontconfig|raqm' | awk '{print $2, $3}'
+[exit 0]
+fontconfig 2.15.0-1.1ubuntu2
+fontconfig-config 2.15.0-1.1ubuntu2
+gir1.2-harfbuzz-0.0:amd64 8.3.0-2build2
+gir1.2-pango-1.0:amd64 1.52.1+ds-1build1
+libcairo-gobject2:amd64 1.18.0-3build1
+libcairo-script-interpreter2:amd64 1.18.0-3build1
+libcairo2:amd64 1.18.0-3build1
+libcairo2-dev:amd64 1.18.0-3build1
+libfontconfig-dev:amd64 2.15.0-1.1ubuntu2
+libfontconfig1:amd64 2.15.0-1.1ubuntu2
+libfreetype-dev:amd64 2.13.2+dfsg-1ubuntu0.2
+libfreetype6:amd64 2.13.2+dfsg-1ubuntu0.2
+libharfbuzz-cairo0:amd64 8.3.0-2build2
+libharfbuzz-dev:amd64 8.3.0-2build2
+libharfbuzz-gobject0:amd64 8.3.0-2build2
+libharfbuzz-icu0:amd64 8.3.0-2build2
+libharfbuzz-subset0:amd64 8.3.0-2build2
+libharfbuzz0b:amd64 8.3.0-2build2
+libpango-1.0-0:amd64 1.52.1+ds-1build1
+libpango1.0-dev:amd64 1.52.1+ds-1build1
+libpangocairo-1.0-0:amd64 1.52.1+ds-1build1
+libpangoft2-1.0-0:amd64 1.52.1+ds-1build1
+libpangoxft-1.0-0:amd64 1.52.1+ds-1build1
+libpixman-1-0:amd64 0.42.2-1build1
+libpixman-1-dev:amd64 0.42.2-1build1
+libraqm0:amd64 0.10.1-1build1
+libxft-dev:amd64 2.3.6-1build1
+libxft2:amd64 2.3.6-1build1
+pango1.0-tools 1.52.1+ds-1build1
+
+$ python3 -c "import PIL; from PIL import features; print('Pillow',PIL.__version__); print({f:features.check(f) for f in ['raqm','freetype2','harfbuzz','fribidi','libjpeg_turbo']}); print('raqm',features.version('raqm'),'freetype2',features.version('freetype2'),'harfbuzz',features.version('harfbuzz'))"
+[exit 0]
+Pillow 10.2.0
+{'raqm': True, 'freetype2': True, 'harfbuzz': True, 'fribidi': True, 'libjpeg_turbo': True}
+raqm 0.10.1 freetype2 2.13.2 harfbuzz None
+
+$ python3 -c "import fontTools; print('fontTools',fontTools.version)" 2>&1; python3 -c "import uharfbuzz; print('uharfbuzz',uharfbuzz.__version__)" 2>&1; python3 -c "import gi; print('PyGObject ok')" 2>&1; python3 -c "import cairo; print('pycairo',cairo.version)" 2>&1; python3 -c "import freetype; print('freetype-py ok')" 2>&1
+[exit 1]
+fontTools 4.46.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'uharfbuzz'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'gi'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'cairo'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'freetype'
+
+$ ls -l '/home/hatch/workspace/tools/mpb-tools/browsers/chrome/linux-158.0.8127.107/chrome-linux64/chrome' 2>&1; '/home/hatch/workspace/tools/mpb-tools/browsers/chrome/linux-158.0.8127.107/chrome-linux64/chrome' --version 2>&1 | head -2
+[exit 0]
+-rwxr-xr-x 1 root nogroup 309214536 Dec  1 00:51 /home/hatch/workspace/tools/mpb-tools/browsers/chrome/linux-158.0.8127.107/chrome-linux64/chrome
+Google Chrome for Testing 158.0.8127.107
+
+$ ls ~/workspace/tools/chrome/ 2>&1; fc-list | wc -l; fc-match 'Noto Sans'; fc-match 'DejaVu Sans'
+[exit 0]
+google-chrome-stable_current_amd64.deb
+1875
+NotoSans-Regular.ttf: "Noto Sans" "Regular"
+DejaVuSans.ttf: "DejaVu Sans" "Book"
+
+$ ls /usr/lib/x86_64-linux-gnu/libharfbuzz* /usr/lib/x86_64-linux-gnu/libfreetype* /usr/lib/x86_64-linux-gnu/libpango* /usr/lib/x86_64-linux-gnu/libcairo.so* /usr/lib/x86_64-linux-gnu/libraqm* 2>&1
+[exit 0]
+/usr/lib/x86_64-linux-gnu/libcairo.so
+/usr/lib/x86_64-linux-gnu/libcairo.so.2
+/usr/lib/x86_64-linux-gnu/libcairo.so.2.11800.0
+/usr/lib/x86_64-linux-gnu/libfreetype.a
+/usr/lib/x86_64-linux-gnu/libfreetype.so
+/usr/lib/x86_64-linux-gnu/libfreetype.so.6
+/usr/lib/x86_64-linux-gnu/libfreetype.so.6.20.1
+/usr/lib/x86_64-linux-gnu/libharfbuzz-cairo.so
+/usr/lib/x86_64-linux-gnu/libharfbuzz-cairo.so.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz-cairo.so.0.60830.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz-gobject.so
+/usr/lib/x86_64-linux-gnu/libharfbuzz-gobject.so.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz-gobject.so.0.60830.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz-icu.so
+/usr/lib/x86_64-linux-gnu/libharfbuzz-icu.so.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz-icu.so.0.60830.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz-subset.so
+/usr/lib/x86_64-linux-gnu/libharfbuzz-subset.so.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz-subset.so.0.60830.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz.so
+/usr/lib/x86_64-linux-gnu/libharfbuzz.so.0
+/usr/lib/x86_64-linux-gnu/libharfbuzz.so.0.60830.0
+/usr/lib/x86_64-linux-gnu/libpango-1.0.so
+/usr/lib/x86_64-linux-gnu/libpango-1.0.so.0
+/usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.5200.1
+/usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so
+/usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0
+/usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.5200.1
+/usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so
+/usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0
+/usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.5200.1
+/usr/lib/x86_64-linux-gnu/libpangoxft-1.0.so
+/usr/lib/x86_64-linux-gnu/libpangoxft-1.0.so.0
+/usr/lib/x86_64-linux-gnu/libpangoxft-1.0.so.0.5200.1
+/usr/lib/x86_64-linux-gnu/libraqm.so.0
+/usr/lib/x86_64-linux-gnu/libraqm.so.0.10.1
+
+$ which pango-view pango-list pango-segmentation; pango-view --version 2>&1 | head -2; ls /usr/bin/hb-* /usr/bin/otfinfo 2>&1
+[exit 2]
+/usr/bin/pango-view
+/usr/bin/pango-list
+/usr/bin/pango-segmentation
+pango-view (pango) 1.52.1
+ls: cannot access '/usr/bin/hb-*': No such file or directory
+ls: cannot access '/usr/bin/otfinfo': No such file or directory
+
+$ for v in ~/workspace/tools/gatuno-venv/bin/python ~/workspace/tools/mpb-tools/venv/bin/python ~/workspace/mpb-projeto/.tools/rembgvenv/bin/python; do echo "== $v"; $v -c "import PIL; from PIL import features; print('Pillow',PIL.__version__,'raqm',features.check('raqm'),features.version('raqm'))" 2>&1 | tail -1; $v -c "import fontTools; print('fontTools',fontTools.version)" 2>&1 | tail -1; $v -c "import uharfbuzz; print('uharfbuzz ok')" 2>&1 | tail -1; done
+[exit 0]
+== /home/hatch/workspace/tools/gatuno-venv/bin/python
+ModuleNotFoundError: No module named 'PIL'
+ModuleNotFoundError: No module named 'fontTools'
+ModuleNotFoundError: No module named 'uharfbuzz'
+== /home/hatch/workspace/tools/mpb-tools/venv/bin/python
+Pillow 13.0.0 raqm True 0.11.0
+ModuleNotFoundError: No module named 'fontTools'
+ModuleNotFoundError: No module named 'uharfbuzz'
+== /home/hatch/workspace/mpb-projeto/.tools/rembgvenv/bin/python
+Pillow 13.0.0 raqm True 0.11.0
+ModuleNotFoundError: No module named 'fontTools'
+ModuleNotFoundError: No module named 'uharfbuzz'

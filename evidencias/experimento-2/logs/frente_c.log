@@ -1,0 +1,37 @@
+== 1. repouso animado vs controle ==
+c00 'coração' silaba unidades 3 diff>0 0 max 0 []
+c00_nfd 'coração' cluster unidades 7 diff>0 0 max 0 []
+c01 'manhã' silaba unidades 2 diff>0 0 max 0 []
+c02 'açaí' silaba unidades 3 diff>0 0 max 0 []
+c09 'saudade' silaba unidades 3 diff>0 0 max 0 []
+c31 'filho' silaba unidades 2 diff>0 0 max 0 []
+c33 'ofício' silaba unidades 3 diff>0 0 max 0 []
+c25 'AVENIDA' cluster unidades 7 diff>0 0 max 0 []
+c15 'meu coração não aguenta' palavra unidades 4 diff>0 0 max 0 []
+== 2. sequencias ==
+silaba bbadf1d7056a identico True frames2x True ms/frame 197.6
+glifo_cluster 7e7528c65d19 identico True frames2x True ms/frame 231.4
+== 3. mascaras ==
+letra a {'furos': 1, 'areas_furos_px': [1996], 'componentes_fg': 1, 'area_mascara_px': 5759.6}
+letra e {'furos': 1, 'areas_furos_px': [1603], 'componentes_fg': 1, 'area_mascara_px': 5875.5}
+letra o {'furos': 1, 'areas_furos_px': [5156], 'componentes_fg': 1, 'area_mascara_px': 5710.9}
+letra ç {'furos': 0, 'areas_furos_px': [], 'componentes_fg': 1, 'area_mascara_px': 5059.7}
+letra ã {'furos': 1, 'areas_furos_px': [1996], 'componentes_fg': 2, 'area_mascara_px': 7097.8}
+letra s {'furos': 0, 'areas_furos_px': [], 'componentes_fg': 1, 'area_mascara_px': 4559.7}
+palavra coração {'furos': 4, 'areas_furos_px': [1996, 1996, 5156, 5156], 'componentes_fg': 8, 'area_mascara_px': 36414.2}
+palavra saudade {'furos': 5, 'areas_furos_px': [1603, 1996, 1996, 4942, 4942], 'componentes_fg': 7, 'area_mascara_px': 41849.5}
+palavra açaí {'furos': 2, 'areas_furos_px': [1996, 1996], 'componentes_fg': 5, 'area_mascara_px': 19583.4}
+palavra ofício {'furos': 2, 'areas_furos_px': [5156, 5156], 'componentes_fg': 8, 'area_mascara_px': 25516.2}
+escala_0.5 {'transformacao': 'escala_0.5', 'area_antes': 36414.2, 'area_depois': 9105.7, 'furos_antes': 4, 'furos_depois': 4, 'furos_preservados': True, 'areas_furos_px': [500, 500, 1287, 1287], 'componentes_fg': 8}
+escala_2.0 {'transformacao': 'escala_2.0', 'area_antes': 36414.2, 'area_depois': 145688.2, 'furos_antes': 4, 'furos_depois': 4, 'furos_preservados': True, 'areas_furos_px': [8013, 8013, 20617, 20617], 'componentes_fg': 8}
+rotacao_15 {'transformacao': 'rotacao_15', 'area_antes': 36414.2, 'area_depois': 36394.4, 'furos_antes': 4, 'furos_depois': 4, 'furos_preservados': True, 'areas_furos_px': [2002, 2002, 5149, 5150], 'componentes_fg': 8}
+rotacao_45 {'transformacao': 'rotacao_45', 'area_antes': 36414.2, 'area_depois': 36391.2, 'furos_antes': 4, 'furos_depois': 4, 'furos_preservados': True, 'areas_furos_px': [1999, 2004, 5155, 5158], 'componentes_fg': 8}
+perspectiva {'transformacao': 'perspectiva', 'area_antes': 36414.2, 'area_depois': 21278.3, 'furos_antes': 4, 'furos_depois': 4, 'furos_preservados': True, 'areas_furos_px': [1142, 1175, 2916, 3087], 'componentes_fg': 8}
+skew_0.35 {'transformacao': 'skew_0.35', 'area_antes': 36414.2, 'area_depois': 36400.0, 'furos_antes': 4, 'furos_depois': 4, 'furos_preservados': True, 'areas_furos_px': [2001, 2001, 5153, 5153], 'componentes_fg': 8}
+displacement_amp6 {'transformacao': 'displacement_amp6', 'area_antes': 36414.2, 'area_depois': 36431.3, 'furos_antes': 4, 'furos_depois': 4, 'furos_preservados': True, 'areas_furos_px': [1980, 2031, 5141, 5145], 'componentes_fg': 8}
+displacement_amp14 {'transformacao': 'displacement_amp14', 'area_antes': 36414.2, 'area_depois': 36617.6, 'furos_antes': 4, 'furos_depois': 4, 'furos_preservados': True, 'areas_furos_px': [1902, 2156, 5096, 5145], 'componentes_fg': 8}
+elastico_amp22_escalaY0.62 {'transformacao': 'elastico_amp22_escalaY0.62', 'area_antes': 36414.2, 'area_depois': 22274.3, 'furos_antes': 4, 'furos_depois': 5, 'furos_preservados': False, 'areas_furos_px': [1, 1167, 1459, 3118, 3126], 'componentes_fg': 8}
+== 4. profundidade/oclusao ==
+== 5. cenas ==
+cena2 mp4 d8cca8d245a8 1080 1920
+arquivos manifest 27 repouso todos identicos True
