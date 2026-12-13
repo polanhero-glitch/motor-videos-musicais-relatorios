@@ -2,14 +2,16 @@
 
 Meta: 300 referências únicas (Muse M001–M150 em 15 lotes de 10; ChatGPT C001–C150 depois da auditoria). Sem implementar motor nem renderizar experimentos nesta etapa.
 
-**Estado atual (2026-12-13): Lote 1 (M001–M010) completo e publicado, aguardando auditoria. Lote 2 não iniciado; nenhuma implementação/experimento iniciado.**
+**Estado atual (2026-12-13): Lote 1 (M001–M010) aprovado com ressalvas; Lote 2 (M011–M020) aprovado com ressalvas; Lote 3 (M021–M030) completo e publicado, aguardando auditoria. Lote 4 não iniciado; nenhuma implementação/experimento iniciado.**
 
-- [Corpus M001–M150](CORPUS-150-REFERENCIAS.md) — M001–M010 completas, M011–M150 pendentes
-- [Aprendizado do Lote 1 + 3 briefings](APRENDIZADO-POR-LOTE/LOTE-01.md)
+- [Corpus M001–M150](CORPUS-150-REFERENCIAS.md) — M001–M030 completas, M031–M150 pendentes
+- Aprendizado por lote + 3 briefings cada: [Lote 1](APRENDIZADO-POR-LOTE/LOTE-01.md) · [Lote 2](APRENDIZADO-POR-LOTE/LOTE-02.md) · [Lote 3](APRENDIZADO-POR-LOTE/LOTE-03.md)
 - [Índice de aprendizado](INDICE-DE-APRENDIZADO.md)
 - [Protocolo operacional](PROTOCOLO-ANALISE-FRAME-A-FRAME.md) · [Plano de pastas e artefatos](PLANO-PASTAS-E-ARTEFATOS.md) · [Autoavaliação do método](AUTOAVALIACAO-METODO-PILOTO.md)
 - Piloto M001 (reaproveitado, relatórios originais inalterados): [análise](piloto-M001/ANALISE-M001.md)
 - Lote 1, análises novas: [M002](lote-01/M002/ANALISE-M002.md) · [M003](lote-01/M003/ANALISE-M003.md) · [M004](lote-01/M004/ANALISE-M004.md) · [M005](lote-01/M005/ANALISE-M005.md) · [M006](lote-01/M006/ANALISE-M006.md) · [M007](lote-01/M007/ANALISE-M007.md) · [M008](lote-01/M008/ANALISE-M008.md) · [M009](lote-01/M009/ANALISE-M009.md) · [M010](lote-01/M010/ANALISE-M010.md)
-- Bibliotecas: `BIBLIOTECA-DE-ESTILOS/` (STYLE-M001–M010) · `BIBLIOTECA-DE-TECNICAS/` (TECH-M001–M010) · `PRINCIPIOS-CRIATIVOS/` (PRINCIPIO-M001–M010)
-- Evidências binárias M002–M010: [lote-01/EVIDENCIAS-LOTE-01.md](lote-01/EVIDENCIAS-LOTE-01.md) — ZIP de 14256697 bytes, SHA-256 `12af51d9c9692a0fb32cfcb200b1d1b4ced54bac85811a7d44d893320ddff40b`, via Release `etapa4-lote-01` + artifact `etapa4-lote-01-evidencias`.
-- Limitações declaradas do lote: áudio muted sem escuta, display virtual (Xvfb), licenças não declaradas em alguns itens do archive.org, cópias 320×240 em parte das obras antigas, M006 com 7:46 (acima do ideal), trechos declarados em M002/M004. Detalhe em cada análise e na síntese do lote.
+- Lote 2, análises: [M011](lote-02/M011/ANALISE-M011.md) · [M012](lote-02/M012/ANALISE-M012.md) · [M013](lote-02/M013/ANALISE-M013.md) · [M014](lote-02/M014/ANALISE-M014.md) · [M015](lote-02/M015/ANALISE-M015.md) · [M016](lote-02/M016/ANALISE-M016.md) · [M017](lote-02/M017/ANALISE-M017.md) · [M018](lote-02/M018/ANALISE-M018.md) · [M019](lote-02/M019/ANALISE-M019.md) · [M020](lote-02/M020/ANALISE-M020.md)
+- Lote 3, análises: [M021](lote-03/M021/ANALISE-M021.md) · [M022](lote-03/M022/ANALISE-M022.md) · [M023](lote-03/M023/ANALISE-M023.md) · [M024](lote-03/M024/ANALISE-M024.md) · [M025](lote-03/M025/ANALISE-M025.md) · [M026](lote-03/M026/ANALISE-M026.md) · [M027](lote-03/M027/ANALISE-M027.md) · [M028](lote-03/M028/ANALISE-M028.md) · [M029](lote-03/M029/ANALISE-M029.md) · [M030](lote-03/M030/ANALISE-M030.md)
+- Bibliotecas: `BIBLIOTECA-DE-ESTILOS/` (STYLE-M001–M030) · `BIBLIOTECA-DE-TECNICAS/` (TECH-M001–M030) · `PRINCIPIOS-CRIATIVOS/` (PRINCIPIO-M001–M030)
+- Evidências binárias: [lote-01/EVIDENCIAS-LOTE-01.md](lote-01/EVIDENCIAS-LOTE-01.md) (47 imagens de evidência, Release `etapa4-lote-01` + artifact `etapa4-lote-01-evidencias`) · [lote-02/EVIDENCIAS-LOTE-02.md](lote-02/EVIDENCIAS-LOTE-02.md) (43 imagens, Release `etapa4-lote-02` + artifact `etapa4-lote-02-evidencias`) · [lote-03/EVIDENCIAS-LOTE-03.md](lote-03/EVIDENCIAS-LOTE-03.md) (40 imagens, ZIP de 16972133 bytes, SHA-256 `716c9db9370ebb1587dd9d31b0138cba3edddac5dc3467b2ca8e92e827ae8448`, rota Release `etapa4-lote-03` + artifact `etapa4-lote-03-evidencias`)
+- Limitações declaradas: áudio muted sem escuta em todas as passagens (sincronismo fino é hipótese; envelope/onsets são medição), display virtual (Xvfb), inventário computacional de todos os frames distinto de inspeção visual amostral densa, inventários integrais só no workspace, licenças em geral não declaradas (exceções declaradas por referência; download não é licença de reutilização), cópias derivativas de resolução modesta em parte das obras. Detalhe em cada análise e nas sínteses por lote.

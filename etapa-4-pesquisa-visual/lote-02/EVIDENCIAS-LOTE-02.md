@@ -2,7 +2,7 @@
 
 Pacote: `etapa4_lote02_evidencias.zip` — **15983137 bytes**, SHA-256 **`46958c2b7279ccc0533af2f4eee45a49f5091fefde7088954b6c52a2854fba34`**, ZIP stored (sem compressão), extração limpa conferida com `sha256sum -c` 43/43 OK. Conteúdo: `pacote-evidencias-lote-02/` com **43 imagens de evidência** (contato sheets 1 fps, folhas densas de eventos e capturas da passagem integral de M011–M020) + `README.md` (nomes/dimensões/SHA-256) + `SHA256SUMS.txt`. Obras integrais não redistribuídas.
 
-Rota de publicação (mesma das etapas anteriores): asset da Release com tag `etapa4-lote-02` → workflow `lote-02/workflow/etapa4-lote-02-artifact.yml` (destino `.github/workflows/etapa4-lote-02-artifact.yml`) valida tamanho/SHA/arquivos e publica o artifact `etapa4-lote-02-evidencias` (retenção 30 dias; a origem durável é o asset da Release).
+Rota de publicação (mesma das etapas anteriores): asset da Release com tag `etapa4-lote-02` → workflow `workflow/etapa4-lote-02-artifact.yml` (destino `../../.github/workflows/etapa4-lote-02-artifact.yml`) valida tamanho/SHA/arquivos e publica o artifact `etapa4-lote-02-evidencias` (retenção 30 dias; a origem durável é o asset da Release).
 
 | Arquivo | Dimensões | Bytes | SHA-256 |
 |---|---|---|---|

@@ -1,0 +1,3 @@
+# Nota de inventário — M029
+
+Inventário integral medido frame a frame (11.306 frames): `inventario-M029-todos-frames.csv` mantido no workspace de validação (`~/workspace/motor-validacao/etapa-4-lote3/M029/`), não publicado integralmente por tamanho. Publicado aqui: `inventario-M029-resumido.csv` (1 linha/segundo + linhas de corte detectado), `metricas-resumo-M029.json` e `audio-envelope-M029.json` (medição de envelope/onsets, sem escuta). Reprodução: baixar a obra da fonte declarada em `ANALISE-M029.md` e rodar o pipeline adaptado do Lote 1 (ffmpeg + PIL/NumPy, sem OpenCV; decode integral em 160×90 RGB, aspecto ~16:9 preservado). Evidências visuais (contato 1 fps, densas e capturas da passagem) em `~/workspace/motor-validacao/etapa-4-lote3/evidencias/M029/`.

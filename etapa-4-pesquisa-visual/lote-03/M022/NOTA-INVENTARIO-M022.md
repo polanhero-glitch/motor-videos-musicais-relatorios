@@ -1,0 +1,3 @@
+# Nota de inventário — M022
+
+Inventário integral medido frame a frame (5.223 frames): `inventario-M022-todos-frames.csv` mantido no workspace de validação (`~/workspace/motor-validacao/etapa-4-lote3/M022/`). não publicado integralmente por tamanho. Publicado aqui: `inventario-M022-resumido.csv` (1 linha/segundo + linhas de corte detectado). `metricas-resumo-M022.json` e. no workspace. `audio-envelope-M022.json` (medição de envelope/onsets. sem escuta). Reprodução: baixar a obra da fonte declarada em `ANALISE-M022.md` e rodar o pipeline adaptado do Lote 2 (ffmpeg + PIL/NumPy. sem OpenCV; decode integral em 160×88 RGB. aspecto preservado; contato 1 fps por seek em cada segundo; densas a 2 fps por seek).

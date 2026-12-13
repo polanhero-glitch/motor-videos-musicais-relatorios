@@ -1,6 +1,6 @@
 # Complemento de auditoria — piloto M001 (Etapa 4)
 
-Resposta às 4 pendências do `PARECER-CHATGPT-ETAPA-4-AUDITORIA-PILOTO-M001.md`
+Resposta às 4 pendências do `../../../PARECER-CHATGPT-ETAPA-4-AUDITORIA-PILOTO-M001.md`
 (commit a8a458a). Arquivos novos; relatórios originais não alterados.
 Os 150 estudos não foram iniciados.
 

@@ -1,6 +1,6 @@
 # Índice de aprendizado — Etapa 4
 
-Lote 1 (M001–M010) completo e aprovado com ressalvas; Lote 2 (M011–M020) completo em 2026-12-13, aguardando auditoria. Sínteses e briefings: [LOTE-01](APRENDIZADO-POR-LOTE/LOTE-01.md), [LOTE-02](APRENDIZADO-POR-LOTE/LOTE-02.md). Corpus: [CORPUS-150-REFERENCIAS.md](CORPUS-150-REFERENCIAS.md).
+Lotes 1 (M001–M010) e 2 (M011–M020) aprovados com ressalvas; Lote 3 (M021–M030) completo em 2026-12-13, aguardando auditoria. Sínteses e briefings: [LOTE-01](APRENDIZADO-POR-LOTE/LOTE-01.md), [LOTE-02](APRENDIZADO-POR-LOTE/LOTE-02.md), [LOTE-03](APRENDIZADO-POR-LOTE/LOTE-03.md). Corpus: [CORPUS-150-REFERENCIAS.md](CORPUS-150-REFERENCIAS.md).
 
 | ID | Referência | Status | Tags | Fichas |
 |---|---|---|---|---|
@@ -26,8 +26,21 @@ Lote 1 (M001–M010) completo e aprovado com ressalvas; Lote 2 (M011–M020) com
 | M019 | "Balam Pichkari", Yeh Jawaani Hai Deewani (Índia) | ANALISADA_COMPLETA | Bollywood, Holi, cor que acumula no corpo, câmera lenta, festa cromática | STYLE-M019, TECH-M019, PRINCIPIO-M019 |
 | M020 | LILI's FILM #4 — Lisa | ANALISADA_COMPLETA | dança contemporânea filmada, corpo inteiro, câmera parceira, cartela-assinatura | STYLE-M020, TECH-M020, PRINCIPIO-M020 |
 
+| M021 | Grupo Revelação — "Tá Escrito" (Ao Vivo no Morro, 2009) | ANALISADA_COMPLETA | samba, pagode, roda, arena verde, público-cenografia, gesto espelhado, zero texto | STYLE-M021, TECH-M021, PRINCIPIO-M021 |
+| M022 | Elisa Galeano e Iura de Rezende — "Pedacinhos do Céu" (2022) | ANALISADA_COMPLETA | choro, recital doméstico, plano único, crédito em camadas, intimidade | STYLE-M022, TECH-M022, PRINCIPIO-M022 |
+| M023 | Tribalistas — "Vilarejo" (ao vivo, 2018/2019) | ANALISADA_COMPLETA | MPB, telão, letra-arquitetura, palavra gigante, losango, estádio azul | STYLE-M023, TECH-M023, PRINCIPIO-M023 |
+| M024 | Emicida — "Rua Augusta" (2011) | ANALISADA_COMPLETA | rap narrativo, depoimento à câmera, personagem responde, objetos-inventário | STYLE-M024, TECH-M024, PRINCIPIO-M024 |
+| M025 | Birdo Studio — "Vinicius e Tom" Ep. 01 (2015) | ANALISADA_COMPLETA | animação brasileira, corpo elástico, fundo chapado, luz-guia, pictograma | STYLE-M025, TECH-M025, PRINCIPIO-M025 |
+| M026 | Os Dancy — "Passinho Foda: Treino de Quarta!" (2019) | ANALISADA_COMPLETA | passinho, plano único vertical, sombra longa, esforço e respiro, praça | STYLE-M026, TECH-M026, PRINCIPIO-M026 |
+| M027 | Stromae & Pomme — "Ma meilleure ennemie" (visualizer, 2024) | ANALISADA_COMPLETA | visualizer, capa pintada parada, título que recolhe, imagem única | STYLE-M027, TECH-M027, PRINCIPIO-M027 |
+| M028 | Calle 13 — "Latinoamérica" (2011) | ANALISADA_COMPLETA | documental, geografia de rostos, mural percorrido, retratos à câmera | STYLE-M028, TECH-M028, PRINCIPIO-M028 |
+| M029 | Hania Rani — "Home" ao vivo (2022) | ANALISADA_COMPLETA | piano íntimo, plano fixo, luz de um matiz, gesto como evento | STYLE-M029, TECH-M029, PRINCIPIO-M029 |
+| M030 | Etran de L'Aïr ao vivo (2023) | ANALISADA_COMPLETA | tuaregue, câmera da plateia, cor repetida, azul índigo, roda | STYLE-M030, TECH-M030, PRINCIPIO-M030 |
+
 Evidências piloto M001: contato_1fps.jpg SHA-256 fe88d006502dca3954e238d2ca8681690132f3eeff319baa462b9de7a8712b0d; contato_transicao_mao.jpg 5829e1bcd6635b423ef86deab517d903a0297e846166709e08e8e1e254a97f5f (pacote próprio anterior; obra integral não redistribuída).
 
 Evidências Lote 1 (M002–M010): pacote `etapa4_lote01_evidencias.zip` (14256697 bytes, SHA-256 `12af51d9c9692a0fb32cfcb200b1d1b4ced54bac85811a7d44d893320ddff40b`), 47 imagens de evidência (contato sheets/capturas) + README + SHA256SUMS; rota Release `etapa4-lote-01` → workflow → artifact `etapa4-lote-01-evidencias` (ver `lote-01/EVIDENCIAS-LOTE-01.md`). Obras integrais não redistribuídas.
 
 Evidências Lote 2 (M011–M020): pacote `etapa4_lote02_evidencias.zip`, 43 imagens de evidência + README + SHA256SUMS; rota Release `etapa4-lote-02` → workflow → artifact `etapa4-lote-02-evidencias` (ver `lote-02/EVIDENCIAS-LOTE-02.md`). Obras integrais não redistribuídas.
+
+Evidências Lote 3 (M021–M030): pacote `etapa4_lote03_evidencias.zip` (16972133 bytes, SHA-256 `716c9db9370ebb1587dd9d31b0138cba3edddac5dc3467b2ca8e92e827ae8448`), 40 imagens de evidência + README + SHA256SUMS; rota Release `etapa4-lote-03` → workflow → artifact `etapa4-lote-03-evidencias` (ver `lote-03/EVIDENCIAS-LOTE-03.md`). Obras integrais não redistribuídas.

@@ -1,6 +1,6 @@
 # Corpus de 150 referências — Muse (Etapa 4)
 
-Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lotes 1 (M001–M010, aprovado com ressalvas) e 2 (M011–M020) completos; Lote 2 aguardando auditoria; Lote 3 não iniciado.**
+Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lotes 1 (M001–M010) e 2 (M011–M020) aprovados com ressalvas; Lote 3 (M021–M030) completo, aguardando auditoria; Lote 4 não iniciado.**
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -24,16 +24,16 @@ Meta: M001–M150 em 15 lotes de 10. Estado em 2026-12-13: **Lotes 1 (M001–M01
 | M018 | Burna Boy — "Gbona" (Nigéria) | afrobeats / título na paisagem | ANALISADA_COMPLETA | [lote-02/M018/ANALISE-M018.md](lote-02/M018/ANALISE-M018.md) |
 | M019 | "Balam Pichkari", Yeh Jawaani Hai Deewani (Índia) | Bollywood/Holi / cor como partícula | ANALISADA_COMPLETA | [lote-02/M019/ANALISE-M019.md](lote-02/M019/ANALISE-M019.md) |
 | M020 | LILI's FILM #4 — Lisa | filme de dança atual / garagem neon | ANALISADA_COMPLETA | [lote-02/M020/ANALISE-M020.md](lote-02/M020/ANALISE-M020.md) |
-| M021 | — | — | PENDENTE | — |
-| M022 | — | — | PENDENTE | — |
-| M023 | — | — | PENDENTE | — |
-| M024 | — | — | PENDENTE | — |
-| M025 | — | — | PENDENTE | — |
-| M026 | — | — | PENDENTE | — |
-| M027 | — | — | PENDENTE | — |
-| M028 | — | — | PENDENTE | — |
-| M029 | — | — | PENDENTE | — |
-| M030 | — | — | PENDENTE | — |
+| M021 | Grupo Revelação — "Tá Escrito" (Ao Vivo no Morro, 2009) | samba/pagode, roda na arena | ANALISADA_COMPLETA | [lote-03/M021/ANALISE-M021.md](lote-03/M021/ANALISE-M021.md) |
+| M022 | Elisa Galeano e Iura de Rezende — "Pedacinhos do Céu" (2022) | choro contemporâneo, plano único | ANALISADA_COMPLETA | [lote-03/M022/ANALISE-M022.md](lote-03/M022/ANALISE-M022.md) |
+| M023 | Tribalistas — "Vilarejo" (ao vivo, 2018/2019) | MPB contemporânea, letra-arquitetura | ANALISADA_COMPLETA | [lote-03/M023/ANALISE-M023.md](lote-03/M023/ANALISE-M023.md) |
+| M024 | Emicida — "Rua Augusta" (2011) | rap brasileiro narrativo | ANALISADA_COMPLETA | [lote-03/M024/ANALISE-M024.md](lote-03/M024/ANALISE-M024.md) |
+| M025 | Birdo Studio — "Vinicius e Tom" Ep. 01 (2015) | animação brasileira autoral | ANALISADA_COMPLETA | [lote-03/M025/ANALISE-M025.md](lote-03/M025/ANALISE-M025.md) |
+| M026 | Os Dancy — "Passinho Foda: Treino de Quarta!" (2019) | dança brasileira, passinho vertical | ANALISADA_COMPLETA | [lote-03/M026/ANALISE-M026.md](lote-03/M026/ANALISE-M026.md) |
+| M027 | Stromae & Pomme — "Ma meilleure ennemie" (visualizer, 2024) | visualizer digital puro | ANALISADA_COMPLETA | [lote-03/M027/ANALISE-M027.md](lote-03/M027/ANALISE-M027.md) |
+| M028 | Calle 13 — "Latinoamérica" (2011) | latino-americana documental | ANALISADA_COMPLETA | [lote-03/M028/ANALISE-M028.md](lote-03/M028/ANALISE-M028.md) |
+| M029 | Hania Rani — "Home" ao vivo (2022) | íntima/minimalista, plano fixo | ANALISADA_COMPLETA | [lote-03/M029/ANALISE-M029.md](lote-03/M029/ANALISE-M029.md) |
+| M030 | Etran de L'Aïr ao vivo (2023) | Níger, câmera da plateia | ANALISADA_COMPLETA | [lote-03/M030/ANALISE-M030.md](lote-03/M030/ANALISE-M030.md) |
 | M031 | — | — | PENDENTE | — |
 | M032 | — | — | PENDENTE | — |
 | M033 | — | — | PENDENTE | — |

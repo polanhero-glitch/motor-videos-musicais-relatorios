@@ -1,0 +1,3 @@
+# Nota de inventário — M027
+
+Inventário integral medido frame a frame (3.552 frames): `inventario-M027-todos-frames.csv` mantido no workspace de validação (`~/workspace/motor-validacao/etapa-4-lote3/M027/`), não publicado integralmente por tamanho. Publicado aqui: `inventario-M027-resumido.csv` (1 linha/segundo + linhas de corte detectado), `metricas-resumo-M027.json` e `audio-envelope-M027.json` (medição de envelope/onsets, sem escuta). Reprodução: baixar a obra da fonte declarada em `ANALISE-M027.md` e rodar o pipeline adaptado do Lote 1 (ffmpeg + PIL/NumPy, sem OpenCV; decode integral em 160×90 RGB, aspecto ~16:9 preservado). Evidências visuais (contato 1 fps, densas e capturas da passagem) em `~/workspace/motor-validacao/etapa-4-lote3/evidencias/M027/`.

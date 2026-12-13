@@ -29,7 +29,7 @@ Blocos (observação): cartão de edição 0–10 s · cartões de autoria 10–
 Sensação: respirar com os olhos — o quadro enche e esvazia como um pulmão de papel. Gancho: a primeira inversão total (33,09 s), quando o fundo vira figura sem aviso. Momento memorável: 61,5 s, o quadrado cresce até engolir a tela e, dois segundos depois, volta a ser um quadradinho perdido no preto — escala como susto e alívio. O que a música ganha (em qualquer trilha que se ponha): um metrônomo visual que não marca só o tempo, marca a respiração entre frases. Artesanal/autoral: bordas imperfeitas, grão, formas que tremem levemente — papel recortado fotografado quadro a quadro, o oposto do vetor limpo. Princípio sem copiar: **uma única forma simples, três operações (crescer, encolher, inverter), ritmo por duração de hold**; não copiar retângulos P&B. Ideia original para edit MPB: a sílaba tônica de cada verso vira uma forma de papel recortado (círculo de sol, meia-lua, janela) que cresce até virar o fundo da cena seguinte; nos refrões, inversão de polaridade da colagem inteira por 1 frame no ataque. Por que merece espaço entre 300: é a gramática mínima do visualizer, de 1921, e continua sendo o teste de que ritmo visual não precisa de imagem reconhecível.
 
 ## Cards
-Style, Technique e princípio em `../cards/` (STYLE-M009, TECH-M009, PRINCIPIO-M009).
+Style/Technique/Princípio em `../../BIBLIOTECA-DE-ESTILOS/STYLE-M009-cinema-absoluto-papel.md`, `../../BIBLIOTECA-DE-TECNICAS/TECH-M009-hold-e-inversao.md`, `../../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M009-escala-e-respiracao.md`.
 
 ## Veredito
 Método cumprido, com ressalvas declaradas (licença não afirmada; trilha da cópia é edição de 2005, não da obra). **ANALISADA_COMPLETA.**

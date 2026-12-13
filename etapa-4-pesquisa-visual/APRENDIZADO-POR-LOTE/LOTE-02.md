@@ -42,7 +42,7 @@ O Lote 1 era majoritariamente arquivo histórico e P&B (1921–1979, com duas ex
 
 ### Trocas, descartes e limitações honestas
 
-- Registros completos: `../lote-02/REGISTRO-TROCAS-M011-M013.md`, `REGISTRO-TROCAS-M014-M016.md`, `REGISTRO-TROCAS-M017-M020.md`. Descartos principais por acesso verificável: vários clipes brasileiros atuais sem cópia com download oferecido localizado; Vimeo inacessível da VM (oferta de download não verificável); paywall não contornado; itens só com MP3 ou teasers.
+- Registros completos: `../lote-02/REGISTRO-TROCAS-M011-M013.md`, `../lote-02/REGISTRO-TROCAS-M014-M016.md`, `../lote-02/REGISTRO-TROCAS-M017-M020.md`. Descartos principais por acesso verificável: vários clipes brasileiros atuais sem cópia com download oferecido localizado; Vimeo inacessível da VM (oferta de download não verificável); paywall não contornado; itens só com MP3 ou teasers.
 - **Áudio muted em todas as passagens integrais: nenhuma escuta é alegada**, nem sincronismo fino letra×batida. Envelope/onsets são medição, não prova de correspondência musical.
 - **Inventário computacional de todos os frames ≠ inspeção visual humana de cada frame**: cobertura integral é por medição; inspeção visual é amostral densa (contato 1 fps + folhas densas + capturas). Inventários integrais permanecem no workspace; no repositório vão CSV resumido, métricas e nota de inventário por referência.
 - **Licenças**: só M016 tem licença livre declarada (CC BY-SA 3.0, música com direitos próprios). As outras nove não têm licença declarada nas fontes: obras protegidas, análise interna, não redistribuídas; download disponível não é licença de reutilização. Evidências limitadas a imagens reduzidas em escala de análise.

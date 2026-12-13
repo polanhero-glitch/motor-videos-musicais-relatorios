@@ -46,7 +46,7 @@ Blocos:
 Sensação: cabaré assombrado — graça e arrepio no mesmo gesto. Gancho: o filme começa com o músico de verdade dançando; quando o desenho começa, já sabemos de quem é aquele corpo. Momento memorável: **261 s, o rosto da morsa fantasma em close, cantando com as presas** — o músico virou monstro sem perder o swing. O que a música ganha: um corpo impossível — a voz de Calloway ganha presas, transparência e um coro de esqueletos. Artesanal/autoral: desenho à mão com invenções por segundo (flor que murcha, olhos no escuro, gato que vira fileira); nada é template. Princípio sem copiar: **o gesto do músico transplantado para um corpo desenhado** — a identidade rítmica está no movimento, não no rosto. Ideia original para edit MPB: num edit de Jorge Ben, o violão/recorte do artista em foto real "condensa" em silhueta desenhada que passa a dançar o verso, com coro de objetos da letra (chapéu, guarda-chuva fechado fora — usar violão, pandeiro, janela) multiplicando-se em fileira rítmica no refrão. Por que merece espaço entre 300: é o ancestral direto do clipe animado com o músico dentro do desenho e a prova de que rotoscopia/transparência resolvem a costura foto↔desenho que o motor vai enfrentar.
 
 ## Cards
-`../cards/` (STYLE-M006, TECH-M006, PRINCIPIO-M006).
+Style/Technique/Princípio em `../../BIBLIOTECA-DE-ESTILOS/STYLE-M006-cabare-assombrado.md`, `../../BIBLIOTECA-DE-TECNICAS/TECH-M006-condensacao-transparente.md`, `../../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M006-gesto-transplantado.md`.
 
 ## Veredito
 Método cumprido, licença declarada no item, obra integral, inventário completo, evidências e cards. **ANALISADA_COMPLETA** (duração 7:46 registrada como desvio do ideal).
