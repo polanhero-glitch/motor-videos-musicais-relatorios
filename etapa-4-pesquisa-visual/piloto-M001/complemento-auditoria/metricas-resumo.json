@@ -1,0 +1,45 @@
+{
+  "frames": 580,
+  "fps": 30,
+  "duracao_s": 19.333,
+  "diff_mediano": 8.945,
+  "changed_pct_mediano": 11.705,
+  "flow_med_px_mediano": 6.1,
+  "frames_praticamente_parados_diff_menor_0.5": [
+    0
+  ],
+  "segmentos": {
+    "INTRO": [
+      0,
+      60
+    ],
+    "RUN THE TRACK": [
+      61,
+      97
+    ],
+    "WHAT MAKES YOU THINK": [
+      98,
+      202
+    ],
+    "IM NOT IN LOVE": [
+      203,
+      305
+    ],
+    "HOW COULD YOU KNOW": [
+      306,
+      407
+    ],
+    "WHATS BEST FOR US": [
+      408,
+      507
+    ],
+    "WHY AM I HERE": [
+      508,
+      577
+    ],
+    "flash_final": [
+      578,
+      579
+    ]
+  }
+}
