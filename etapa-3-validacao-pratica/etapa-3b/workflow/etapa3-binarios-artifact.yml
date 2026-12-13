@@ -32,7 +32,7 @@ permissions:
 env:
   # PLACEHOLDER — substituir pela URL publica real do asset apos o upload.
   # Formato esperado (Release): https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/<TAG>/etapa3_binarios_para_artifact.zip
-  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/<TAG_A_DEFINIR>/etapa3_binarios_para_artifact.zip"
+  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa3-binarios/etapa3_binarios_para_artifact.zip"
   TAMANHO_ZIP_ESPERADO: "19937624"
   SHA256_ZIP_ESPERADO: "92933bba0a96993bcb2ca2e896f592c7d67ee085ff9858266ca96793febd4cf5"
 

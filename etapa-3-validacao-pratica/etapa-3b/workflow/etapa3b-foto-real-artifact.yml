@@ -1,0 +1,107 @@
+# Etapa 3B (Frente A) — publica a prova fotografica real (MP4 + foto
+# original CC BY-SA 3.0 + mascara alpha + recorte RGBA + frames
+# antes/mascara/conferencias/chaves/depois + origem/licenca + relatorio)
+# como Actions Artifact, obtendo-a da origem publica real e falhando
+# explicitamente se tamanho/hash divergirem ou algum arquivo faltar.
+#
+# Pacote proprio, separado do pacote de binarios da Etapa 3
+# (etapa3-binarios-artifact.yml). URL_ZIP abaixo e a URL final esperada:
+# o ZIP precisa ser subido como asset da Release com a tag
+# "etapa3b-foto-real" no repositorio
+# polanhero-glitch/motor-videos-musicais-relatorios, sem regravar os
+# bytes — tamanho e SHA-256 abaixo sao os valores reais, medidos
+# localmente em 2026-12-13 sobre o arquivo exato a subir:
+#   etapa3b_foto_real_para_artifact.zip
+#   12686200 bytes
+#   sha256 9fcff2e8fcf29f444b19ed7771f3a6fc7f683374329108a12460b24975b71f82
+# Se o ZIP for regenerado/regravado, tamanho e hash mudam e este arquivo
+# precisa ser atualizado junto (o workflow falha ate la — comportamento
+# desejado). Publicacao no GitHub exige aprovacao de escrita de Angelo.
+#
+# Destino ao publicar: .github/workflows/etapa3b-foto-real-artifact.yml
+# Artifact expira (retention-days abaixo); a origem duravel e o asset
+# publico da URL_ZIP, nao o Artifact.
+
+name: Prova fotografica real da Etapa 3B como Artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # URL final esperada do asset da Release (tag etapa3b-foto-real).
+  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa3b-foto-real/etapa3b_foto_real_para_artifact.zip"
+  TAMANHO_ZIP_ESPERADO: "12686200"
+  SHA256_ZIP_ESPERADO: "9fcff2e8fcf29f444b19ed7771f3a6fc7f683374329108a12460b24975b71f82"
+
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Falhar se a URL ainda for placeholder
+        run: |
+          set -euo pipefail
+          case "$URL_ZIP" in
+            *"<"*|*">"*|"")
+              echo "::error::URL_ZIP ainda e placeholder ($URL_ZIP). Suba etapa3b_foto_real_para_artifact.zip como asset da Release etapa3b-foto-real e dispare de novo."
+              exit 1
+              ;;
+          esac
+          echo "Origem publica do ZIP: $URL_ZIP"
+
+      - name: Baixar o ZIP da origem real e conferir tamanho e SHA-256 exatos
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o etapa3b_foto_real_para_artifact.zip "$URL_ZIP"
+          tamanho="$(stat -c %s etapa3b_foto_real_para_artifact.zip)"
+          echo "Tamanho obtido: $tamanho bytes (esperado: $TAMANHO_ZIP_ESPERADO)"
+          if [ "$tamanho" != "$TAMANHO_ZIP_ESPERADO" ]; then
+            echo "::error::Tamanho do ZIP divergente do esperado; nao publicando."
+            exit 1
+          fi
+          echo "$SHA256_ZIP_ESPERADO  etapa3b_foto_real_para_artifact.zip" | sha256sum -c -
+
+      - name: Extrair e conferir cada arquivo do manifest (ausencia ou divergencia = falha)
+        run: |
+          set -euo pipefail
+          unzip -q etapa3b_foto_real_para_artifact.zip
+          cd pacote-foto-real
+          for f in \
+            video/etapa3b_foto_real.mp4 \
+            assets/guitarra_di_giorgio_original.jpg \
+            assets/mascara_alpha.png \
+            assets/violao_recorte_rgba.png \
+            frames/antes_foto_original.png \
+            frames/mascara.png \
+            frames/conferencia_mascara_magenta.png \
+            frames/conferencia_recorte_xadrez.png \
+            frames/chave_t0.90_entrada.png \
+            frames/chave_t2.00_heroi.png \
+            frames/depois_t4.60_composicao.png \
+            ORIGEM-E-LICENCA.md \
+            RELATORIO-FOTO-REAL.md \
+            LEIA-ME.md \
+            SHA256SUMS.txt
+          do
+            if [ ! -f "$f" ]; then
+              echo "::error::Arquivo ausente no pacote: $f"
+              exit 1
+            fi
+            echo "$(stat -c %s "$f") bytes  $f"
+          done
+          # Manifest autocontido do pacote (todos os arquivos exceto ele proprio)
+          sha256sum -c SHA256SUMS.txt
+          # Destaque explicito do MP4 da prova fotografica
+          echo "59aa27c58890ad547368622c4274c002d9f47e951358ca5a1629817842b8360f  video/etapa3b_foto_real.mp4" | sha256sum -c -
+          test "$(stat -c %s video/etapa3b_foto_real.mp4)" = "2000541"
+
+      - name: Publicar prova fotografica e evidencias como Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa3b-foto-real-e-evidencias
+          path: pacote-foto-real/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
