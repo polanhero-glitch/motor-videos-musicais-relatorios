@@ -16,7 +16,7 @@ Não basta encontrar vídeos com muitas visualizações nem vídeos com muitos e
 - reconhecimento/alcance público verificável, quando os indicadores estiverem visíveis;
 - pertinência ao formato de edit musical curto para redes sociais.
 
-## 2. Corpus adicional: 40 referências
+## 2. Corpus adicional: 50 referências
 
 | Faixa | Categoria | Quantidade |
 |---|---|---:|
@@ -24,13 +24,13 @@ Não basta encontrar vídeos com muitas visualizações nem vídeos com muitos e
 | M226–M250 | Fan edits de artistas/músicas internacionais | 25 |
 | **Total adicional** | | **50** |
 
-### MPB e música brasileira — M201–M220
+### MPB e música brasileira — M201–M225
 
 Priorizar edits feitos por fãs sobre artistas e repertórios brasileiros, incluindo MPB clássica e contemporânea. Procurar, sem limitar-se a: Gal Costa, Caetano Veloso, Gilberto Gil, Jorge Ben Jor, Djavan, Rita Lee, Tim Maia, Elis Regina, Novos Baianos, Milton Nascimento, Marisa Monte, Chico Buarque, Cazuza, Legião Urbana e outros nomes relevantes.
 
 A seleção deve incluir variedade de linguagens e não ficar concentrada em um único artista, fandom ou tipo de montagem. Procurar especialmente edits que usem gravações de shows, entrevistas, arquivos, fotografias, videoclipes, filmes, materiais gráficos e fontes heterogêneas.
 
-### Internacionais — M221–M240
+### Internacionais — M226–M250
 
 Selecionar edits de fãs de artistas e músicas internacionais, sem restringir a gênero, idioma ou país. Buscar trabalhos com acabamento visual excepcional, inclusive os que demonstrem domínio avançado de After Effects, composição, tracking, rotoscopia, máscaras, tipografia cinética, motion blur, speed ramping, color grading, partículas, 2.5D/parallax, transições elaboradas e integração entre imagem e som.
 
@@ -74,13 +74,13 @@ Registrar timestamps de momentos-chave. Sempre separar o que foi efetivamente ob
 
 ## 5. Aprendizado persistente
 
-Para cada M201–M240, criar e vincular:
+Para cada M201–M250, criar e vincular:
 - 1 análise individual;
 - 1 Style Card;
 - 1 Technique Card;
 - 1 Creative Principle Card.
 
-As cards devem conter evidência/timestamps, aplicação possível ao motor, limitações, condições de uso e alerta de não cópia. Atualizar o índice de aprendizado e as bibliotecas cumulativas. Criar sínteses em M220 e M240 e pelo menos três briefings criativos originais ao final do bloco, combinando referências brasileiras e internacionais.
+As cards devem conter evidência/timestamps, aplicação possível ao motor, limitações, condições de uso e alerta de não cópia. Atualizar o índice de aprendizado e as bibliotecas cumulativas. Criar sínteses em M225 e M250 e pelo menos três briefings criativos originais ao final do bloco, combinando referências brasileiras e internacionais.
 
 No fim, produzir uma comparação explícita entre:
 - linguagem de fan edits de MPB;
