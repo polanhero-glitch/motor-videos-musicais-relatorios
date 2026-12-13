@@ -1,0 +1,31 @@
+{
+ "_comentario": "Etapa 3B: fontes sao assets EXTERNOS (nao versionadas junto do codigo). A raiz e resolvida nesta ordem: variavel de ambiente MOTOR_FONTES_RAIZ; senao, raiz_padrao_relativa resolvida a partir da raiz do projeto (pasta-mae de codigo/). Antes de qualquer shaping/render, codigo/cena.py:verificar_fontes() confere existencia, tamanho e SHA-256 de cada fonte e falha explicitamente se algo divergir. Reproducao exata exige estes bytes exatos; uma fonte baixada de outra versao falha no gate (proposital).",
+ "fontes": {
+  "montserrat": {
+   "arquivo_relativo": "montserrat/Montserrat[wght].ttf",
+   "bytes": 744936,
+   "licenca": "SIL Open Font License 1.1 (OFL.txt ao lado do arquivo na origem)",
+   "origem_no_workspace_de_angelo": "workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat[wght].ttf",
+   "origem_publica_declarada_no_OFL": "https://github.com/JulietaUla/Montserrat.git (Copyright 2024 The Montserrat.Git Project Authors)",
+   "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7"
+  },
+  "fraunces": {
+   "arquivo_relativo": "fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+   "bytes": 360440,
+   "licenca": "SIL Open Font License 1.1 (OFL.txt ao lado do arquivo na origem)",
+   "origem_no_workspace_de_angelo": "workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+   "origem_publica_declarada_no_OFL": "https://github.com/undercasetype/Fraunces (Copyright 2018 The Fraunces Project Authors)",
+   "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb"
+  },
+  "caveat": {
+   "arquivo_relativo": "caveat/Caveat[wght].ttf",
+   "bytes": 403648,
+   "licenca": "SIL Open Font License 1.1 (OFL.txt ao lado do arquivo na origem)",
+   "origem_no_workspace_de_angelo": "workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+   "origem_publica_declarada_no_OFL": "https://github.com/googlefonts/caveat (Copyright 2014 The Caveat Project Authors)",
+   "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+  }
+ },
+ "raiz_padrao_relativa": "fontes",
+ "variavel_ambiente_raiz": "MOTOR_FONTES_RAIZ"
+}

@@ -1,0 +1,26 @@
+{
+  "mp4": "video/etapa3b_foto_real.mp4",
+  "bytes": 2000541,
+  "sha256_mp4": "59aa27c58890ad547368622c4274c002d9f47e951358ca5a1629817842b8360f",
+  "duracao_s": 5.0,
+  "frames": 150,
+  "fps": 30,
+  "resolucao": [
+    1080,
+    1920
+  ],
+  "codec_video": "h264",
+  "audio": "AAC silencioso (declarado; prova visual)",
+  "tempo_render_s": 65.9,
+  "hashes_frames_rgb": {
+    "chave_t0.90_entrada": "53ecc86e26a743571734a6dcb2ab0b7685a096e3503e3983042bdd73c27c36bf",
+    "chave_t2.00_heroi": "e3a83683d33bc1e239b94a0dbc3469a0eb77bb1a163538d1761f7bf507c6707b",
+    "depois_t4.60_composicao": "c4cba900271eeede47575c93d8cb28a3e3c715925307215b0cd39e688c1ef1c2"
+  },
+  "determinismo_t4.60": true,
+  "shaping": {
+    "chamadas_shaping": 6,
+    "chamadas_bitmaps": 65,
+    "bitmaps_pedidos": 447
+  }
+}

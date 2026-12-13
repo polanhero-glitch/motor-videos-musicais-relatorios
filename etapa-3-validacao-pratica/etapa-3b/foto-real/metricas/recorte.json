@@ -1,0 +1,26 @@
+{
+  "foto_px": [
+    870,
+    1708
+  ],
+  "rect_grabcut": [
+    95,
+    65,
+    680,
+    1585
+  ],
+  "iteracoes": 6,
+  "opencv": "5.1.0",
+  "cobertura_alpha_gt128_pct": 28.74,
+  "bbox_recorte": [
+    128,
+    73,
+    741,
+    1642
+  ],
+  "recorte_px": [
+    613,
+    1569
+  ],
+  "componentes_removidos": 10
+}

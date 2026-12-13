@@ -1,0 +1,132 @@
+--- etapa-3/codigo/cena.py
++++ etapa-3b/codigo/cena.py
+@@ -11,7 +11,7 @@
+ Midia do arco e do preenchimento do heroi: SINTETICA, gerada por codigo
+ (declarado; nao e foto/video real).
+ """
+-import hashlib, json, math, subprocess, sys
++import hashlib, json, math, os, subprocess, sys
+ from pathlib import Path
+ import numpy as np
+ from PIL import Image, ImageFilter
+@@ -19,11 +19,70 @@
+ ROOT = Path(__file__).resolve().parent.parent
+ HELPER = ROOT / "codigo" / "glyphid_var"
+ W, H, FPS, DUR = 1080, 1920, 30, 10.0
+-FONTES = {
+-    "montserrat": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/montserrat/Montserrat[wght].ttf",
+-    "fraunces": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+-    "caveat": "/home/hatch/workspace/mpb-projeto/projeto/MPB/biblioteca/fontes/caveat/Caveat[wght].ttf",
+-}
++
++# ---------------------------------------------------------------- fontes (assets externos)
++# Etapa 3B: nenhum caminho absoluto. A raiz das fontes vem de
++# config/fontes.json: variavel de ambiente (padrao MOTOR_FONTES_RAIZ) ou,
++# sem ela, raiz_padrao_relativa resolvida a partir de ROOT (clone limpo:
++# fontes/ ao lado de codigo/ e config/). Caminhos relativos na variavel de
++# ambiente sao resolvidos a partir do diretorio de trabalho atual.
++class FonteError(RuntimeError):
++    pass
++
++def _carregar_config_fontes():
++    cfg_path = ROOT / "config" / "fontes.json"
++    if not cfg_path.is_file():
++        raise FonteError(f"config de fontes ausente: {cfg_path}")
++    cfg = json.loads(cfg_path.read_text())
++    var = cfg.get("variavel_ambiente_raiz", "MOTOR_FONTES_RAIZ")
++    raiz_env = os.environ.get(var, "").strip()
++    if raiz_env:
++        raiz = Path(raiz_env).expanduser()
++        if not raiz.is_absolute():
++            raiz = Path.cwd() / raiz
++        origem_raiz = f"variavel de ambiente {var}"
++    else:
++        raiz = ROOT / cfg.get("raiz_padrao_relativa", "fontes")
++        origem_raiz = "raiz_padrao_relativa de config/fontes.json"
++    return cfg, var, raiz.resolve(), origem_raiz
++
++_CFG_FONTES, _VAR_RAIZ_FONTES, RAIZ_FONTES, _ORIGEM_RAIZ_FONTES = _carregar_config_fontes()
++FONTES_META = _CFG_FONTES["fontes"]
++FONTES = {nome: str(RAIZ_FONTES / meta["arquivo_relativo"])
++          for nome, meta in FONTES_META.items()}
++
++_fontes_verificadas = None
++def verificar_fontes():
++    """Gate pre-render: existencia + tamanho + SHA-256 de cada fonte.
++
++    Falha explicita (FonteError) antes de qualquer shaping/render se uma
++    fonte estiver ausente ou com bytes divergentes dos declarados em
++    config/fontes.json. Resultado positivo e cacheado no processo."""
++    global _fontes_verificadas
++    if _fontes_verificadas is not None:
++        return _fontes_verificadas
++    info = {}
++    for nome, meta in FONTES_META.items():
++        caminho = Path(FONTES[nome])
++        if not caminho.is_file():
++            raise FonteError(
++                f"fonte ausente: {nome} esperado em {caminho} "
++                f"(raiz {RAIZ_FONTES}, via {_ORIGEM_RAIZ_FONTES}). "
++                f"Coloque as fontes sob a raiz mantendo as subpastas de "
++                f"config/fontes.json ou aponte {_VAR_RAIZ_FONTES} para a "
++                f"raiz existente. Ver README.md (assets externos).")
++        dados = caminho.read_bytes()
++        sha = hashlib.sha256(dados).hexdigest()
++        if len(dados) != meta["bytes"] or sha != meta["sha256"]:
++            raise FonteError(
++                f"fonte divergente: {nome} em {caminho}: "
++                f"tamanho {len(dados)} bytes (esperado {meta['bytes']}), "
++                f"sha256 {sha} (esperado {meta['sha256']}). "
++                f"Reproducao exata exige os bytes declarados em "
++                f"config/fontes.json; nao renderizando com fonte diferente.")
++        info[nome] = {"caminho": str(caminho), "bytes": len(dados), "sha256": sha}
++    _fontes_verificadas = info
++    return info
+ 
+ # ---------------------------------------------------------------- shaping seguro
+ class ShapingError(RuntimeError):
+@@ -116,6 +175,7 @@
+ def construir_runs():
+     if RUNS:
+         return RUNS
++    verificar_fontes()  # gate: nenhum shaping com fonte ausente/divergente
+     RUNS["eyebrow"] = Run("eyebrow", "montserrat", 44, "wght=700",
+                           "MANHÃ DE AÇÚCAR", baseline=212, tracking=12.0)
+     RUNS["heroi"] = Run("heroi", "fraunces", 258, "wght=650,opsz=144,SOFT=50,WONK=1",
+@@ -448,6 +508,17 @@
+     return eventos, cfg
+ 
+ if __name__ == "__main__":
++    if len(sys.argv) > 1 and sys.argv[1] == "--verificar-fontes":
++        # So o gate (sem helper/render): resolve a raiz e confere os hashes.
++        try:
++            info = verificar_fontes()
++        except FonteError as e:
++            print(f"FALHA fontes: {e}", file=sys.stderr)
++            sys.exit(1)
++        print(f"raiz das fontes: {RAIZ_FONTES} (via {_ORIGEM_RAIZ_FONTES})")
++        for nome, d in info.items():
++            print(f"OK {nome}: {d['caminho']} {d['bytes']} bytes sha256={d['sha256']}")
++        sys.exit(0)
+     eventos, cfg = carregar_config()
+     t = float(sys.argv[1]) if len(sys.argv) > 1 else 5.0
+     out = sys.argv[2] if len(sys.argv) > 2 else "/tmp/etapa3_frame.png"
+--- etapa-3/codigo/render.py
++++ etapa-3b/codigo/render.py
+@@ -15,6 +15,16 @@
+              210: "t7.00_transicao", 285: "t9.50_repouso"}
+ 
+ def main():
++    # Gate pre-render (Etapa 3B): fontes externas conferidas por tamanho e
++    # SHA-256 antes de qualquer shaping/frame; falha explicita se divergir.
++    try:
++        fontes = cena.verificar_fontes()
++    except cena.FonteError as e:
++        print(f"FALHA fontes: {e}", file=sys.stderr)
++        return 1
++    print(f"fontes verificadas (raiz {cena.RAIZ_FONTES}): "
++          + ", ".join(f"{n} sha256={d['sha256'][:12]}..." for n, d in fontes.items()),
++          flush=True)
+     eventos, cfg = cena.carregar_config()
+     runs = cena.construir_runs()
+     # dump do shaping (evidencia: glyph names, clusters, advances, origens fixas)

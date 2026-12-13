@@ -1,0 +1,97 @@
+{
+ "bg_mix_quadro_cheio": {
+  "mediana_ms": 3.194,
+  "min_ms": 3.066,
+  "reps": 15
+ },
+ "grao_overlay_quadro_cheio": {
+  "mediana_ms": 32.608,
+  "min_ms": 32.272,
+  "reps": 15
+ },
+ "vinheta_quadro_cheio": {
+  "mediana_ms": 10.117,
+  "min_ms": 9.932,
+  "reps": 15
+ },
+ "quantizacao_quadro_cheio": {
+  "mediana_ms": 12.436,
+  "min_ms": 11.889,
+  "reps": 15
+ },
+ "anel_aritmetica_excl_blur": {
+  "mediana_ms": 2.199,
+  "min_ms": 2.184,
+  "reps": 15
+ },
+ "mascara_arco_revela1": {
+  "mediana_ms": 14.236,
+  "min_ms": 13.442,
+  "reps": 15
+ },
+ "textura_arco": {
+  "mediana_ms": 157.764,
+  "min_ms": 155.05,
+  "reps": 15
+ },
+ "tamanhos": {
+  "arco_crop": [
+   828,
+   834
+  ],
+  "heroi_crop": [
+   837,
+   229
+  ]
+ },
+ "textura_heroi": {
+  "mediana_ms": 40.608,
+  "min_ms": 38.249,
+  "reps": 15
+ },
+ "displacement_heroi_amp18": {
+  "mediana_ms": 4.08,
+  "min_ms": 4.036,
+  "reps": 15
+ },
+ "blur_raio22_828x834": {
+  "mediana_ms": 14.2,
+  "min_ms": 13.995,
+  "reps": 9
+ },
+ "blur_raio22_837x229": {
+  "mediana_ms": 5.218,
+  "min_ms": 5.181,
+  "reps": 9
+ },
+ "blur_raio3_828x834": {
+  "mediana_ms": 10.459,
+  "min_ms": 10.428,
+  "reps": 9
+ },
+ "blur_raio2_837x229": {
+  "mediana_ms": 2.904,
+  "min_ms": 2.897,
+  "reps": 9
+ },
+ "shaping_heroi": {
+  "mediana_ms": 2.904,
+  "min_ms": 2.741,
+  "reps": 9
+ },
+ "shaping_frase1": {
+  "mediana_ms": 3.139,
+  "min_ms": 2.881,
+  "reps": 9
+ },
+ "bitmaps_miss_1_glifo_heroi_com_spawn": {
+  "mediana_ms": 3.494,
+  "min_ms": 3.197,
+  "reps": 9
+ },
+ "bitmaps_hit_cache_1_glifo": {
+  "mediana_ms": 0.001,
+  "min_ms": 0.001,
+  "reps": 25
+ }
+}

@@ -1,0 +1,5006 @@
+[
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 100,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 833.06,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   131,
+   1146,
+   938,
+   1339
+  ],
+  "ink_largura_px": 807,
+  "margem_esq_px": 131,
+  "margem_dir_px": 142,
+  "area_tinta_eq_px": 12829.6,
+  "gap_adjacente_min_px": 24,
+  "gap_adjacente_mediana_px": 27.0,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 36,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 29,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 26,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 28,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 100,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 717.11,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 32.22,
+  "desloc_origem_max_px": 57.98,
+  "ink_bbox": [
+   188,
+   1146,
+   892,
+   1339
+  ],
+  "ink_largura_px": 704,
+  "margem_esq_px": 188,
+  "margem_dir_px": 188,
+  "area_tinta_eq_px": 12828.4,
+  "gap_adjacente_min_px": 9,
+  "gap_adjacente_mediana_px": 10.0,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 420,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 833.06,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   129,
+   1134,
+   946,
+   1341
+  ],
+  "ink_largura_px": 817,
+  "margem_esq_px": 129,
+  "margem_dir_px": 134,
+  "area_tinta_eq_px": 36512.0,
+  "gap_adjacente_min_px": 14,
+  "gap_adjacente_mediana_px": 14.5,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 14,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 14,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 17,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 15,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 16,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 14,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 420,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 786.62,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 12.92,
+  "desloc_origem_max_px": 23.22,
+  "ink_bbox": [
+   152,
+   1134,
+   928,
+   1341
+  ],
+  "ink_largura_px": 776,
+  "margem_esq_px": 152,
+  "margem_dir_px": 152,
+  "area_tinta_eq_px": 36512.8,
+  "gap_adjacente_min_px": 6,
+  "gap_adjacente_mediana_px": 8.5,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 500,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 833.06,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   128,
+   1132,
+   948,
+   1341
+  ],
+  "ink_largura_px": 820,
+  "margem_esq_px": 128,
+  "margem_dir_px": 132,
+  "area_tinta_eq_px": 41045.6,
+  "gap_adjacente_min_px": 11,
+  "gap_adjacente_mediana_px": 13.0,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 13,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 13,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 14,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 14,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 500,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 799.94,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 9.21,
+  "desloc_origem_max_px": 16.56,
+  "ink_bbox": [
+   145,
+   1132,
+   935,
+   1341
+  ],
+  "ink_largura_px": 790,
+  "margem_esq_px": 145,
+  "margem_dir_px": 145,
+  "area_tinta_eq_px": 41045.8,
+  "gap_adjacente_min_px": 6,
+  "gap_adjacente_mediana_px": 7.5,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 650,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 833.06,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   128,
+   1127,
+   952,
+   1342
+  ],
+  "ink_largura_px": 824,
+  "margem_esq_px": 128,
+  "margem_dir_px": 128,
+  "area_tinta_eq_px": 52397.1,
+  "gap_adjacente_min_px": 5,
+  "gap_adjacente_mediana_px": 7.0,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 650,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 833.06,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   128,
+   1127,
+   952,
+   1342
+  ],
+  "ink_largura_px": 824,
+  "margem_esq_px": 128,
+  "margem_dir_px": 128,
+  "area_tinta_eq_px": 52397.1,
+  "gap_adjacente_min_px": 5,
+  "gap_adjacente_mediana_px": 7.0,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 880,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 833.06,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   126,
+   1119,
+   958,
+   1343
+  ],
+  "ink_largura_px": 832,
+  "margem_esq_px": 126,
+  "margem_dir_px": 122,
+  "area_tinta_eq_px": 68356.8,
+  "gap_adjacente_min_px": -7,
+  "gap_adjacente_mediana_px": -2.0,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 1,
+  "overlap_adjacente_eq_px": 1.47,
+  "overlap_todos_pares_eq_px": 1.47,
+  "overlap_todos_pares_px_gt0": 15,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": -7,
+    "overlap_eq_px": 1.47,
+    "overlap_px_ambas_gt0": 15,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": -6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": -5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 880,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 879.55,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 12.91,
+  "desloc_origem_max_px": 23.24,
+  "ink_bbox": [
+   103,
+   1119,
+   976,
+   1343
+  ],
+  "ink_largura_px": 873,
+  "margem_esq_px": 103,
+  "margem_dir_px": 104,
+  "area_tinta_eq_px": 68356.3,
+  "gap_adjacente_min_px": 3,
+  "gap_adjacente_mediana_px": 4.5,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 900,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 833.06,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   126,
+   1118,
+   958,
+   1343
+  ],
+  "ink_largura_px": 832,
+  "margem_esq_px": 126,
+  "margem_dir_px": 122,
+  "area_tinta_eq_px": 69501.0,
+  "gap_adjacente_min_px": -7,
+  "gap_adjacente_mediana_px": -2.0,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 1,
+  "overlap_adjacente_eq_px": 10.31,
+  "overlap_todos_pares_eq_px": 10.31,
+  "overlap_todos_pares_px_gt0": 22,
+  "overlap_todos_pares_px_gt127": 10,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": -7,
+    "overlap_eq_px": 10.31,
+    "overlap_px_ambas_gt0": 22,
+    "overlap_px_ambas_gt127": 10
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": -6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": -5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "heroi",
+  "texto": "coração",
+  "fonte": "fraunces",
+  "size_px": 258,
+  "coords_ref": "wght=650,opsz=144,SOFT=50,WONK=1",
+  "wght": 900,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 883.38,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 13.97,
+  "desloc_origem_max_px": 25.16,
+  "ink_bbox": [
+   101,
+   1118,
+   978,
+   1343
+  ],
+  "ink_largura_px": 877,
+  "margem_esq_px": 101,
+  "margem_dir_px": 102,
+  "area_tinta_eq_px": 69499.7,
+  "gap_adjacente_min_px": 3,
+  "gap_adjacente_mediana_px": 4.5,
+  "gap_entre_palavras_min_px": null,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "c|o",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 100,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 877.88,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   108,
+   1406,
+   974,
+   1466
+  ],
+  "ink_largura_px": 866,
+  "margem_esq_px": 108,
+  "margem_dir_px": 106,
+  "area_tinta_eq_px": 2640.7,
+  "gap_adjacente_min_px": 5,
+  "gap_adjacente_mediana_px": 11.0,
+  "gap_entre_palavras_min_px": 26,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 29,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 33,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 26,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 15,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 100,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 830.25,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 13.1,
+  "desloc_origem_max_px": 24.7,
+  "ink_bbox": [
+   132,
+   1406,
+   952,
+   1466
+  ],
+  "ink_largura_px": 820,
+  "margem_esq_px": 132,
+  "margem_dir_px": 128,
+  "area_tinta_eq_px": 2639.5,
+  "gap_adjacente_min_px": 4,
+  "gap_adjacente_mediana_px": 9.0,
+  "gap_entre_palavras_min_px": 22,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 26,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 26,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 14,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 350,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 877.88,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   107,
+   1405,
+   975,
+   1466
+  ],
+  "ink_largura_px": 868,
+  "margem_esq_px": 107,
+  "margem_dir_px": 105,
+  "area_tinta_eq_px": 7188.4,
+  "gap_adjacente_min_px": 4,
+  "gap_adjacente_mediana_px": 9.0,
+  "gap_entre_palavras_min_px": 24,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 27,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 29,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 13,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 350,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 848.39,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 8.1,
+  "desloc_origem_max_px": 15.24,
+  "ink_bbox": [
+   122,
+   1405,
+   962,
+   1466
+  ],
+  "ink_largura_px": 840,
+  "margem_esq_px": 122,
+  "margem_dir_px": 118,
+  "area_tinta_eq_px": 7188.6,
+  "gap_adjacente_min_px": 3,
+  "gap_adjacente_mediana_px": 8.0,
+  "gap_entre_palavras_min_px": 22,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 25,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 25,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 500,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 877.88,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   106,
+   1404,
+   976,
+   1467
+  ],
+  "ink_largura_px": 870,
+  "margem_esq_px": 106,
+  "margem_dir_px": 104,
+  "area_tinta_eq_px": 10957.3,
+  "gap_adjacente_min_px": 2,
+  "gap_adjacente_mediana_px": 7.5,
+  "gap_entre_palavras_min_px": 23,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 26,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 27,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 500,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 864.41,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 3.7,
+  "desloc_origem_max_px": 6.91,
+  "ink_bbox": [
+   113,
+   1404,
+   970,
+   1467
+  ],
+  "ink_largura_px": 857,
+  "margem_esq_px": 113,
+  "margem_dir_px": 110,
+  "area_tinta_eq_px": 10958.3,
+  "gap_adjacente_min_px": 2,
+  "gap_adjacente_mediana_px": 7.5,
+  "gap_entre_palavras_min_px": 22,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 25,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 600,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 877.88,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   106,
+   1404,
+   977,
+   1467
+  ],
+  "ink_largura_px": 871,
+  "margem_esq_px": 106,
+  "margem_dir_px": 103,
+  "area_tinta_eq_px": 13684.1,
+  "gap_adjacente_min_px": 1,
+  "gap_adjacente_mediana_px": 6.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 600,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 877.88,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   106,
+   1404,
+   977,
+   1467
+  ],
+  "ink_largura_px": 871,
+  "margem_esq_px": 106,
+  "margem_dir_px": 103,
+  "area_tinta_eq_px": 13684.1,
+  "gap_adjacente_min_px": 1,
+  "gap_adjacente_mediana_px": 6.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 820,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 877.88,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   104,
+   1402,
+   979,
+   1468
+  ],
+  "ink_largura_px": 875,
+  "margem_esq_px": 104,
+  "margem_dir_px": 101,
+  "area_tinta_eq_px": 19572.5,
+  "gap_adjacente_min_px": -2,
+  "gap_adjacente_mediana_px": 3.0,
+  "gap_entre_palavras_min_px": 19,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": -2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 19,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 19,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 820,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 912.39,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 9.62,
+  "desloc_origem_max_px": 17.43,
+  "ink_bbox": [
+   87,
+   1402,
+   995,
+   1468
+  ],
+  "ink_largura_px": 908,
+  "margem_esq_px": 87,
+  "margem_dir_px": 85,
+  "area_tinta_eq_px": 19572.0,
+  "gap_adjacente_min_px": 0,
+  "gap_adjacente_mediana_px": 4.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 900,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 877.88,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   104,
+   1402,
+   980,
+   1468
+  ],
+  "ink_largura_px": 876,
+  "margem_esq_px": 104,
+  "margem_dir_px": 100,
+  "area_tinta_eq_px": 21761.3,
+  "gap_adjacente_min_px": -3,
+  "gap_adjacente_mediana_px": 1.0,
+  "gap_entre_palavras_min_px": 17,
+  "pares_adjacentes_com_overlap_tinta": 5,
+  "overlap_adjacente_eq_px": 4.18,
+  "overlap_todos_pares_eq_px": 4.17,
+  "overlap_todos_pares_px_gt0": 23,
+  "overlap_todos_pares_px_gt127": 3,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 20,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": -2,
+    "overlap_eq_px": 0.03,
+    "overlap_px_ambas_gt0": 2,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": -3,
+    "overlap_eq_px": 1.72,
+    "overlap_px_ambas_gt0": 5,
+    "overlap_px_ambas_gt127": 2
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.95,
+    "overlap_px_ambas_gt0": 3,
+    "overlap_px_ambas_gt127": 1
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 17,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 17,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": -2,
+    "overlap_eq_px": 1.41,
+    "overlap_px_ambas_gt0": 10,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.07,
+    "overlap_px_ambas_gt0": 3,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": -2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase1",
+  "texto": "meu coração, não esquece",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 900,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 926.12,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 13.42,
+  "desloc_origem_max_px": 24.39,
+  "ink_bbox": [
+   80,
+   1402,
+   1002,
+   1468
+  ],
+  "ink_largura_px": 922,
+  "margem_esq_px": 80,
+  "margem_dir_px": 78,
+  "area_tinta_eq_px": 21762.0,
+  "gap_adjacente_min_px": -1,
+  "gap_adjacente_mediana_px": 4.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "m|e",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|u",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|c",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|o",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|r",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|a",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|atilde",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|comma",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "comma|n",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|atilde",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|o",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "o|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|s",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "s|q",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "q|u",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "u|e",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|e",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 100,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 862.84,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   112,
+   1508,
+   964,
+   1570
+  ],
+  "ink_largura_px": 852,
+  "margem_esq_px": 112,
+  "margem_dir_px": 116,
+  "area_tinta_eq_px": 2580.4,
+  "gap_adjacente_min_px": 3,
+  "gap_adjacente_mediana_px": 12.0,
+  "gap_entre_palavras_min_px": 25,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 33,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 15,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 14,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 29,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 27,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 16,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 25,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 26,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 100,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 816.28,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 12.07,
+  "desloc_origem_max_px": 23.28,
+  "ink_bbox": [
+   136,
+   1508,
+   943,
+   1570
+  ],
+  "ink_largura_px": 807,
+  "margem_esq_px": 136,
+  "margem_dir_px": 137,
+  "area_tinta_eq_px": 2582.8,
+  "gap_adjacente_min_px": -1,
+  "gap_adjacente_mediana_px": 10.0,
+  "gap_entre_palavras_min_px": 22,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 29,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 14,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 13,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 26,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 13,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 350,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 862.84,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   112,
+   1508,
+   965,
+   1570
+  ],
+  "ink_largura_px": 853,
+  "margem_esq_px": 112,
+  "margem_dir_px": 115,
+  "area_tinta_eq_px": 6985.2,
+  "gap_adjacente_min_px": 1,
+  "gap_adjacente_mediana_px": 9.0,
+  "gap_entre_palavras_min_px": 24,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 31,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 13,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 27,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 25,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 13,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 350,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 834.31,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 7.41,
+  "desloc_origem_max_px": 14.27,
+  "ink_bbox": [
+   126,
+   1508,
+   952,
+   1570
+  ],
+  "ink_largura_px": 826,
+  "margem_esq_px": 126,
+  "margem_dir_px": 128,
+  "area_tinta_eq_px": 6985.1,
+  "gap_adjacente_min_px": -1,
+  "gap_adjacente_mediana_px": 9.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 28,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 25,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 12,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 500,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 862.84,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   111,
+   1508,
+   967,
+   1571
+  ],
+  "ink_largura_px": 856,
+  "margem_esq_px": 111,
+  "margem_dir_px": 113,
+  "area_tinta_eq_px": 10638.1,
+  "gap_adjacente_min_px": 0,
+  "gap_adjacente_mediana_px": 8.0,
+  "gap_entre_palavras_min_px": 22,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 28,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 26,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 500,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 850.06,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 3.32,
+  "desloc_origem_max_px": 6.39,
+  "ink_bbox": [
+   118,
+   1508,
+   961,
+   1571
+  ],
+  "ink_largura_px": 843,
+  "margem_esq_px": 118,
+  "margem_dir_px": 119,
+  "area_tinta_eq_px": 10637.8,
+  "gap_adjacente_min_px": -1,
+  "gap_adjacente_mediana_px": 8.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 28,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 11,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 8,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 10,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 600,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 862.84,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   111,
+   1508,
+   968,
+   1571
+  ],
+  "ink_largura_px": 857,
+  "margem_esq_px": 111,
+  "margem_dir_px": 112,
+  "area_tinta_eq_px": 13279.8,
+  "gap_adjacente_min_px": -1,
+  "gap_adjacente_mediana_px": 7.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 27,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 600,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 862.84,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   111,
+   1508,
+   968,
+   1571
+  ],
+  "ink_largura_px": 857,
+  "margem_esq_px": 111,
+  "margem_dir_px": 112,
+  "area_tinta_eq_px": 13279.8,
+  "gap_adjacente_min_px": -1,
+  "gap_adjacente_mediana_px": 7.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 27,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 24,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 9,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 820,
+  "principal": false,
+  "modo": "congelado",
+  "largura_avanco_px": 862.84,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   110,
+   1506,
+   971,
+   1572
+  ],
+  "ink_largura_px": 861,
+  "margem_esq_px": 110,
+  "margem_dir_px": 109,
+  "area_tinta_eq_px": 18974.8,
+  "gap_adjacente_min_px": -4,
+  "gap_adjacente_mediana_px": 4.0,
+  "gap_entre_palavras_min_px": 18,
+  "pares_adjacentes_com_overlap_tinta": 1,
+  "overlap_adjacente_eq_px": 0.18,
+  "overlap_todos_pares_eq_px": 0.18,
+  "overlap_todos_pares_px_gt0": 2,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 22,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 18,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 18,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 19,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -4,
+    "overlap_eq_px": 0.18,
+    "overlap_px_ambas_gt0": 2,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 820,
+  "principal": false,
+  "modo": "relayout",
+  "largura_avanco_px": 894.97,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 8.32,
+  "desloc_origem_max_px": 16.06,
+  "ink_bbox": [
+   94,
+   1506,
+   986,
+   1572
+  ],
+  "ink_largura_px": 892,
+  "margem_esq_px": 94,
+  "margem_dir_px": 94,
+  "area_tinta_eq_px": 18976.0,
+  "gap_adjacente_min_px": -2,
+  "gap_adjacente_mediana_px": 5.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 25,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 7,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 6,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 900,
+  "principal": true,
+  "modo": "congelado",
+  "largura_avanco_px": 862.84,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 0.0,
+  "desloc_origem_max_px": 0.0,
+  "ink_bbox": [
+   110,
+   1506,
+   973,
+   1572
+  ],
+  "ink_largura_px": 863,
+  "margem_esq_px": 110,
+  "margem_dir_px": 107,
+  "area_tinta_eq_px": 21111.4,
+  "gap_adjacente_min_px": -5,
+  "gap_adjacente_mediana_px": 2.0,
+  "gap_entre_palavras_min_px": 17,
+  "pares_adjacentes_com_overlap_tinta": 3,
+  "overlap_adjacente_eq_px": 4.68,
+  "overlap_todos_pares_eq_px": 4.67,
+  "overlap_todos_pares_px_gt0": 19,
+  "overlap_todos_pares_px_gt127": 3,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 20,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 18,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 0.99,
+    "overlap_px_ambas_gt0": 4,
+    "overlap_px_ambas_gt127": 1
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 17,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 18,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": -1,
+    "overlap_eq_px": 1.02,
+    "overlap_px_ambas_gt0": 4,
+    "overlap_px_ambas_gt127": 1
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -5,
+    "overlap_eq_px": 2.67,
+    "overlap_px_ambas_gt0": 11,
+    "overlap_px_ambas_gt127": 1
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ },
+ {
+  "run": "frase2",
+  "texto": "a manhã de açúcar e café!",
+  "fonte": "montserrat",
+  "size_px": 64,
+  "coords_ref": "wght=600",
+  "wght": 900,
+  "principal": true,
+  "modo": "relayout",
+  "largura_avanco_px": 907.89,
+  "glyph_ids_iguais_ao_ref": true,
+  "desloc_origem_media_px": 11.68,
+  "desloc_origem_max_px": 22.52,
+  "ink_bbox": [
+   87,
+   1506,
+   993,
+   1572
+  ],
+  "ink_largura_px": 906,
+  "margem_esq_px": 87,
+  "margem_dir_px": 87,
+  "area_tinta_eq_px": 21110.7,
+  "gap_adjacente_min_px": -2,
+  "gap_adjacente_mediana_px": 4.0,
+  "gap_entre_palavras_min_px": 21,
+  "pares_adjacentes_com_overlap_tinta": 0,
+  "overlap_adjacente_eq_px": 0.0,
+  "overlap_todos_pares_eq_px": 0.0,
+  "overlap_todos_pares_px_gt0": 0,
+  "overlap_todos_pares_px_gt127": 0,
+  "pares_adjacentes": [
+   {
+    "par": "a|m",
+    "gap_tinta_px": 25,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "m|a",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|n",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "n|h",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "h|atilde",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "atilde|d",
+    "gap_tinta_px": 23,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "d|e",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|a",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|ccedilla",
+    "gap_tinta_px": 4,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "ccedilla|uacute",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "uacute|c",
+    "gap_tinta_px": 3,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 1,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|r",
+    "gap_tinta_px": 5,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "r|e",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "e|c",
+    "gap_tinta_px": 21,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "c|a",
+    "gap_tinta_px": 0,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "a|f",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "f|eacute",
+    "gap_tinta_px": -2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   },
+   {
+    "par": "eacute|exclam",
+    "gap_tinta_px": 2,
+    "overlap_eq_px": 0.0,
+    "overlap_px_ambas_gt0": 0,
+    "overlap_px_ambas_gt127": 0
+   }
+  ]
+ }
+]

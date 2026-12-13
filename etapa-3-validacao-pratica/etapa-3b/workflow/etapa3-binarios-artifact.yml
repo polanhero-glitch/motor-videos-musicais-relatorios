@@ -1,0 +1,101 @@
+# Etapa 3B — publica os binarios da Etapa 3 (MP4 + 5 PNGs-chave + WAV)
+# como Actions Artifact, obtendo-os da origem publica real e falhando
+# explicitamente se tamanho/hash divergirem ou algum arquivo faltar.
+#
+# PRONTO, EXCETO 1 PLACEHOLDER: URL_ZIP abaixo. Ele so pode ser preenchido
+# depois que o ZIP for subido como asset publico (ex.: Release) — passo web
+# do coordenador, com aprovacao de escrita de Angelo. Enquanto o placeholder
+# estiver la, o primeiro passo FALHA de proposito (nada e baixado/publicado
+# com URL inventada). Tamanho e SHA-256 do ZIP ja sao os valores reais,
+# medidos localmente em 2026-12-13 sobre o arquivo exato a subir:
+#   etapa3_binarios_para_artifact.zip
+#   19937624 bytes
+#   sha256 92933bba0a96993bcb2ca2e896f592c7d67ee085ff9858266ca96793febd4cf5
+# Se o ZIP for regenerado/regravado, tamanho e hash mudam e este arquivo
+# precisa ser atualizado junto (o workflow falha ate la — comportamento
+# desejado).
+#
+# Destino ao publicar: .github/workflows/etapa3-binarios-artifact.yml
+# (criacao pela interface web do GitHub; o conector retornou 403 para
+# criar workflow, conforme registrado na proposta da Etapa 3).
+# Artifact expira (retention-days abaixo); a origem duravel e o asset
+# publico da URL_ZIP, nao o Artifact.
+
+name: Binarios da Etapa 3 (vertical slice) como Artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # PLACEHOLDER — substituir pela URL publica real do asset apos o upload.
+  # Formato esperado (Release): https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/<TAG>/etapa3_binarios_para_artifact.zip
+  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/<TAG_A_DEFINIR>/etapa3_binarios_para_artifact.zip"
+  TAMANHO_ZIP_ESPERADO: "19937624"
+  SHA256_ZIP_ESPERADO: "92933bba0a96993bcb2ca2e896f592c7d67ee085ff9858266ca96793febd4cf5"
+
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Falhar se o placeholder da URL nao foi preenchido
+        run: |
+          set -euo pipefail
+          case "$URL_ZIP" in
+            *"<"*|*">"*|"")
+              echo "::error::URL_ZIP ainda e placeholder ($URL_ZIP). Suba etapa3_binarios_para_artifact.zip como asset publico, preencha a URL real neste workflow e dispare de novo."
+              exit 1
+              ;;
+          esac
+          echo "Origem publica do ZIP: $URL_ZIP"
+
+      - name: Baixar o ZIP da origem real e conferir tamanho e SHA-256 exatos
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o etapa3_binarios_para_artifact.zip "$URL_ZIP"
+          tamanho="$(stat -c %s etapa3_binarios_para_artifact.zip)"
+          echo "Tamanho obtido: $tamanho bytes (esperado: $TAMANHO_ZIP_ESPERADO)"
+          if [ "$tamanho" != "$TAMANHO_ZIP_ESPERADO" ]; then
+            echo "::error::Tamanho do ZIP divergente do esperado; nao publicando."
+            exit 1
+          fi
+          echo "$SHA256_ZIP_ESPERADO  etapa3_binarios_para_artifact.zip" | sha256sum -c -
+
+      - name: Extrair e conferir cada binario (ausencia ou divergencia = falha)
+        run: |
+          set -euo pipefail
+          unzip -q etapa3_binarios_para_artifact.zip
+          cd pacote-etapa3
+          for f in \
+            video/etapa3_vertical_slice.mp4 \
+            frames/chave_t0.60_arco.png \
+            frames/chave_t2.20_heroi.png \
+            frames/chave_t5.00_frase.png \
+            frames/chave_t7.00_transicao.png \
+            frames/chave_t9.50_repouso.png \
+            audio/trilha.wav \
+            SHA256SUMS.txt \
+            LEIA-ME.md
+          do
+            if [ ! -f "$f" ]; then
+              echo "::error::Arquivo ausente no pacote: $f"
+              exit 1
+            fi
+            echo "$(stat -c %s "$f") bytes  $f"
+          done
+          # Manifest autocontido do pacote (7 binarios + LEIA-ME.md)
+          sha256sum -c SHA256SUMS.txt
+          # Destaque explicito do MP4 (valor do relatorio da Etapa 3)
+          echo "8b1a9be102a27e66742b64979dd2672cc86a037e36f3e1ed78e2c3b0fceb248b  video/etapa3_vertical_slice.mp4" | sha256sum -c -
+          test "$(stat -c %s video/etapa3_vertical_slice.mp4)" = "5474610"
+
+      - name: Publicar MP4, frames-chave e WAV como Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa3-binarios-vertical-slice
+          path: pacote-etapa3/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
