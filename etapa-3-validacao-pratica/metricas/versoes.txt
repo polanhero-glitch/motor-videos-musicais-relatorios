@@ -1,0 +1,13 @@
+data: 2026-12-13T13:09:20+00:00
+Linux htch-runtime 7.0.0-56-generic #1 SMP PREEMPT_DYNAMIC Mon Dec  7 13:13:59 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+python 3.12.3
+Pillow 10.2.0
+NumPy 1.26.4
+ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers
+ffprobe version 8.1.2 Copyright (c) 2007-2026 the FFmpeg developers
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+harfbuzz 8.3.0
+freetype2 pkg-config 26.1.20 (FT 2.13.2 reportado pelo helper)
+4
+               total        used        free      shared  buff/cache   available
+Mem:            7997        6832         467          75        1071        1165

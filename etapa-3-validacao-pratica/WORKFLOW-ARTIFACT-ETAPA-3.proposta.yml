@@ -1,0 +1,57 @@
+# PROPOSTA DOCUMENTADA — NÃO EXECUTADA, NÃO PROMETIDA.
+# Workflow sugerido para publicar os binários da Etapa 3 (vertical slice)
+# como Actions Artifact, para inspeção independente do revisor.
+#
+# Por que é só proposta: ainda não existe URL pública do MP4/frames da
+# Etapa 3 (nenhum asset de Release publicado até 2026-12-13), portanto não
+# há de onde baixar os bytes. Este arquivo NÃO está em .github/workflows/
+# (o conector retorna 403 para criar workflow) e nada aqui foi executado.
+#
+# Para executar de verdade, seria preciso, nesta ordem:
+#   1. Publicar um ZIP com video/etapa3_vertical_slice.mp4, frames/*.png e
+#      audio/trilha.wav como asset público (ex.: Release), com tamanho e
+#      SHA-256 do ZIP registrados;
+#   2. Preencher URL/TAMANHO_ESPERADO/SHA256_ESPERADO abaixo com esses
+#      valores reais;
+#   3. Criar este workflow em .github/workflows/ pela interface web do
+#      GitHub (não pelo conector) e disparar a execução;
+#   4. O revisor baixa o Artifact e confere, entre outros, o MP4:
+#      etapa3_vertical_slice.mp4 — 5.474.610 bytes
+#      SHA-256 8b1a9be102a27e66742b64979dd2672cc86a037e36f3e1ed78e2c3b0fceb248b
+#
+# name: Transferência de binários da Etapa 3 (vertical slice)
+#
+# on:
+#   workflow_dispatch:
+#
+# permissions:
+#   contents: read
+#
+# jobs:
+#   publicar-artifact:
+#     runs-on: ubuntu-latest
+#     steps:
+#       - name: Baixar o ZIP e conferir tamanho e SHA-256
+#         env:
+#           URL: "<URL_PUBLICA_DO_ZIP_AINDA_INEXISTENTE>"
+#           TAMANHO_ESPERADO: "<TAMANHO_DO_ZIP_EM_BYTES>"
+#           SHA256_ESPERADO: "<SHA256_DO_ZIP>"
+#         run: |
+#           set -euo pipefail
+#           curl -fL --retry 3 -o etapa3-binarios.zip "$URL"
+#           tamanho="$(stat -c %s etapa3-binarios.zip)"
+#           echo "Tamanho obtido: $tamanho bytes (esperado: $TAMANHO_ESPERADO)"
+#           if [ "$tamanho" != "$TAMANHO_ESPERADO" ]; then
+#             echo "::error::Tamanho divergente do esperado."
+#             exit 1
+#           fi
+#           echo "$SHA256_ESPERADO  etapa3-binarios.zip" | sha256sum -c -
+#
+#       - name: Publicar como Actions Artifact
+#         uses: actions/upload-artifact@v4
+#         with:
+#           name: etapa3-binarios-vertical-slice
+#           path: etapa3-binarios.zip
+#           compression-level: 0
+#           retention-days: 30
+#           if-no-files-found: error

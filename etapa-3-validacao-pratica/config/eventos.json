@@ -1,0 +1,29 @@
+{
+ "_comentario": "EDITAVEL: override manual de sincronia. t em segundos. Gerado a partir dos onsets detectados em dados/onsets.json; editar um t aqui muda a animacao sem tocar no codigo.",
+ "arco_revela": {
+  "t": 0.015,
+  "origem": "onset_detectado"
+ },
+ "heroi_entra": {
+  "t": 1.245,
+  "origem": "onset_detectado"
+ },
+ "frase_palavras": {
+  "t": 3.755,
+  "origem": "onset_detectado",
+  "passo_palavra_s": 0.3125
+ },
+ "transicao_estado": {
+  "t": 6.265,
+  "origem": "onset_detectado",
+  "duracao_s": 1.25
+ },
+ "assinatura_entra": {
+  "t": 7.52,
+  "origem": "onset_detectado"
+ },
+ "pulso_displacement": {
+  "t": 6.265,
+  "origem": "onset_detectado"
+ }
+}

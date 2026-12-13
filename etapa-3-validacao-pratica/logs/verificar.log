@@ -1,0 +1,12 @@
+[OK ] reprodutibilidade_2_passagens: {'frames_iguais': 300, 'frames_total': 300, 'tempo_2a_passagem_s': 124.65}
+[OK ] seek_fora_de_ordem: {'frames': {285: True, 0: True, 199: True, 37: True, 150: True, 88: True, 299: True, 12: True, 240: True, 66: True}}
+[OK ] repouso_vs_controle_estatico: {'px_diferentes': 0, 'max_diff': 0}
+[OK ] clipping_margens: {'margens_px': {'repouso': {'esq': 106, 'dir': 103, 'topo': 171, 'base': 42}, 'heroi_wght880': {'esq': 126, 'dir': 122}, 'frase1_wght820': {'esq': 104, 'dir': 101}, 'frase2_wght820': {'esq': 110, 'dir': 109}}, 'min_esq_dir': [104, 101]}
+[OK ] acentos_cedilha_pontuacao: {'glyph_names': ['Atilde', 'Ccedilla', 'Uacute', 'aacute', 'atilde', 'ccedilla', 'comma', 'eacute', 'exclam', 'uacute']}
+[OK ] layout_fixo_sem_reflow: {'heroi': {'largura_shaping_px': {420: 786.625, 880: 879.546875}, 'largura_layout_fixo_px': 833.0625, 'origens_congeladas': True}, 'frase1': {'largura_shaping_px': {350: 848.390625, 820: 912.390625}, 'largura_layout_fixo_px': 877.875, 'origens_congeladas': True}}
+[OK ] efeitos_independentes: {'sombra': {'px_diferentes_ao_desligar': 287650}, 'displacement': {'px_diferentes_ao_desligar': 23996}, 'grao_blend': {'px_diferentes_ao_desligar': 1993266}, 'vinheta': {'px_diferentes_ao_desligar': 2049086}}
+[OK ] override_manual_eventos: {'px_diferentes': 106660}
+[OK ] sincronia_onsets: {'arco_revela': {'t_evento': 0.015, 'dist_onset_mais_perto_s': 0.0}, 'heroi_entra': {'t_evento': 1.245, 'dist_onset_mais_perto_s': 0.0}, 'frase_palavras': {'t_evento': 3.755, 'dist_onset_mais_perto_s': 0.0}, 'transicao_estado': {'t_evento': 6.265, 'dist_onset_mais_perto_s': 0.0}, 'assinatura_entra': {'t_evento': 7.52, 'dist_onset_mais_perto_s': 0.0}, 'pulso_displacement': {'t_evento': 6.265, 'dist_onset_mais_perto_s': 0.0}}
+[OK ] ffprobe: {'video_codec': 'h264', 'largura': 1080, 'altura': 1920, 'fps': '30/1', 'frames': '300', 'video_bitrate': '4210092', 'audio_codec': 'aac', 'audio_bitrate': '159512', 'duracao_s': 10.0, 'formato_bitrate': '4379688'}
+[OK ] framemd5: {'frames_decodificados': 300}
+FALHAS: nenhuma

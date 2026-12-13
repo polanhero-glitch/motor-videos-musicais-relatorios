@@ -1,0 +1,140 @@
+{
+ "arquivo": "audio/trilha.wav",
+ "sr": 44100,
+ "duracao_s": 10.0,
+ "bpm": 96.0,
+ "beat_s": 0.625,
+ "pico_antes_norm": 1.4069710115033764,
+ "origem": "sintese propria por codigo (NumPy), sem samples/voz/terceiros",
+ "licenca": "obra original gerada nesta etapa para a prova; uso livre pelo autor",
+ "eventos_plantados_construcao": [
+  {
+   "t": 0.0,
+   "tipo": "baixo"
+  },
+  {
+   "t": 1.25,
+   "tipo": "baixo"
+  },
+  {
+   "t": 2.5,
+   "tipo": "baixo"
+  },
+  {
+   "t": 3.75,
+   "tipo": "baixo"
+  },
+  {
+   "t": 5.0,
+   "tipo": "baixo"
+  },
+  {
+   "t": 6.25,
+   "tipo": "baixo"
+  },
+  {
+   "t": 7.5,
+   "tipo": "baixo"
+  },
+  {
+   "t": 8.75,
+   "tipo": "baixo"
+  },
+  {
+   "t": 0.0,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 0.625,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 0.625,
+   "tipo": "caixa"
+  },
+  {
+   "t": 1.25,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 1.875,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 1.875,
+   "tipo": "caixa"
+  },
+  {
+   "t": 2.5,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 3.125,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 3.125,
+   "tipo": "caixa"
+  },
+  {
+   "t": 3.75,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 4.375,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 4.375,
+   "tipo": "caixa"
+  },
+  {
+   "t": 5.0,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 5.625,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 5.625,
+   "tipo": "caixa"
+  },
+  {
+   "t": 6.25,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 6.875,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 6.875,
+   "tipo": "caixa"
+  },
+  {
+   "t": 7.5,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 8.125,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 8.125,
+   "tipo": "caixa"
+  },
+  {
+   "t": 8.75,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 9.375,
+   "tipo": "bumbo"
+  },
+  {
+   "t": 9.375,
+   "tipo": "caixa"
+  }
+ ]
+}

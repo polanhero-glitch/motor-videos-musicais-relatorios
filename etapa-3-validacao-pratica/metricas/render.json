@@ -1,0 +1,26 @@
+{
+ "frames": 300,
+ "duracao_cena_s": 10.0,
+ "fps_cena": 30,
+ "resolucao": [
+  1080,
+  1920
+ ],
+ "tempo_total_render_encode_s": 135.121,
+ "fps_medio_render": 2.441,
+ "tempo_frame_medio_ms": 409.6,
+ "tempo_frame_min_ms": 171.13,
+ "tempo_frame_max_ms": 668.06,
+ "cpu_processo_s": 125.392,
+ "pico_ram_mb": 282.6,
+ "pico_ram_filhos_mb": 581.4,
+ "espaco_temporario_bytes": 0,
+ "nota_temporario": "pipe rawvideo direto ao FFmpeg; nenhum frame intermediario em disco",
+ "shaping_stats": {
+  "chamadas_shaping": 6,
+  "chamadas_bitmaps": 165,
+  "bitmaps_pedidos": 1822
+ },
+ "mp4_bytes": 5474610,
+ "mp4_sha256": "8b1a9be102a27e66742b64979dd2672cc86a037e36f3e1ed78e2c3b0fceb248b"
+}

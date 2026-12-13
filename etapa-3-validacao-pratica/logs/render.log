@@ -1,0 +1,33 @@
+ffmpeg: ffmpeg -y -v error -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r 30 -i - -i /home/hatch/workspace/motor-validacao/etapa-3/audio/trilha.wav -map 0:v -map 1:a -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -r 30 -c:a aac -b:a 160k -ar 44100 -ac 2 -t 10.0 -movflags +faststart /home/hatch/workspace/motor-validacao/etapa-3/video/etapa3_vertical_slice.mp4
+frame 0/300 t=0.00s
+frame 60/300 t=2.00s
+frame 120/300 t=4.00s
+frame 180/300 t=6.00s
+frame 240/300 t=8.00s
+{
+ "frames": 300,
+ "duracao_cena_s": 10.0,
+ "fps_cena": 30,
+ "resolucao": [
+  1080,
+  1920
+ ],
+ "tempo_total_render_encode_s": 135.121,
+ "fps_medio_render": 2.441,
+ "tempo_frame_medio_ms": 409.6,
+ "tempo_frame_min_ms": 171.13,
+ "tempo_frame_max_ms": 668.06,
+ "cpu_processo_s": 125.392,
+ "pico_ram_mb": 282.6,
+ "pico_ram_filhos_mb": 581.4,
+ "espaco_temporario_bytes": 0,
+ "nota_temporario": "pipe rawvideo direto ao FFmpeg; nenhum frame intermediario em disco",
+ "shaping_stats": {
+  "chamadas_shaping": 6,
+  "chamadas_bitmaps": 165,
+  "bitmaps_pedidos": 1822
+ },
+ "mp4_bytes": 5474610,
+ "mp4_sha256": "8b1a9be102a27e66742b64979dd2672cc86a037e36f3e1ed78e2c3b0fceb248b"
+}
+OK /home/hatch/workspace/motor-validacao/etapa-3/video/etapa3_vertical_slice.mp4
