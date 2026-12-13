@@ -1,0 +1,48 @@
+name: Transferência de evidências do Experimento 2
+
+# Publica o pacote binário de evidências do Experimento 2 como Actions
+# Artifact, para inspeção independente do revisor. O ZIP é baixado do
+# asset público da Release Ia e conferido por tamanho e SHA-256 antes
+# do upload; qualquer divergência faz a execução falhar.
+
+on:
+  push:
+    paths:
+      - ".github/workflows/transferencia-evidencias-experimento-2.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o ZIP da Release Ia e conferir tamanho e SHA-256
+        env:
+          URL: https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/Ia/evidencias-binarias-experimento-2.zip
+          TAMANHO_ESPERADO: "7014081"
+          SHA256_ESPERADO: 82c0cbeddcc69b6bd26d2b0543b0ca5ffff89c96f7725376303ae152f9e1f527
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o evidencias-binarias-experimento-2.zip "$URL"
+          tamanho="$(stat -c %s evidencias-binarias-experimento-2.zip)"
+          echo "Tamanho obtido: $tamanho bytes (esperado: $TAMANHO_ESPERADO)"
+          if [ "$tamanho" != "$TAMANHO_ESPERADO" ]; then
+            echo "::error::Tamanho divergente do esperado."
+            exit 1
+          fi
+          echo "$SHA256_ESPERADO  evidencias-binarias-experimento-2.zip" | sha256sum -c -
+          echo "SHA-256 confere: $SHA256_ESPERADO"
+
+      # O upload-artifact sempre empacota os arquivos num ZIP externo;
+      # compression-level 0 evita recomprimir o ZIP interno, que segue
+      # byte a byte idêntico ao asset da Release.
+      - name: Publicar como Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-binarias-experimento-2
+          path: evidencias-binarias-experimento-2.zip
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
