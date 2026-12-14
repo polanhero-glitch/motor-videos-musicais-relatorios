@@ -1,0 +1,2 @@
+# Princípio — O espaço que acusa (M151)
+Origem: [M151](../lote-10/M151/ANALISE-M151.md). Evidência: M151, 48–287 s; a casa primeiro organiza quem serve e quem come, depois os mesmos cômodos são ocupados por quem servia. Por que funciona: a injustiça e a virada são lidas na geografia do quadro, sem discurso. Uso: letras de trabalho, casa, cidade e hierarquia. Aplicação original: espaço próprio do motor (bar, oficina, prédio) filmado em duas ocupações opostas, antes/depois do refrão. Subversão: no fim, o espaço volta ao normal e só um objeto denuncia que algo mudou.

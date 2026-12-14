@@ -1,0 +1,2 @@
+# Princípio — A gota vira planeta (M157)
+Evidência: M157, 14–108 s; a "gota de vida" da letra cresce até ocupar o quadro como planeta em "VOCÊ MEU SOL". Por que funciona: a metáfora da canção ganha escala física — o sentimento é pequeno na palavra e enorme na imagem. Uso: MPB de mar/rio/céu, duetos. Aplicação original: um objeto da letra mudando de escala e de reino a cada seção, letra ancorada. Subversão: no fecho o objeto volta ao tamanho original e cabe na mão. Análise: [ANALISE-M157](../lote-10/M157/ANALISE-M157.md).

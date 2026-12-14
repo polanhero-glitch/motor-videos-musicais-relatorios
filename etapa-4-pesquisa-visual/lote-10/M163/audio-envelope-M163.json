@@ -1,0 +1,29 @@
+{
+ "id": "M163",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1359,
+  "rms_p95": 0.3172,
+  "rms_max": 0.4156,
+  "silencio_pct": 0.4,
+  "n_onsets": 16
+ },
+ "onsets_s": [
+  0.1,
+  1.0,
+  1.9,
+  3.4,
+  4.3,
+  5.7,
+  6.6,
+  8.1,
+  9.0,
+  12.8,
+  13.7,
+  15.2,
+  16.1,
+  17.5,
+  17.6,
+  18.4
+ ]
+}

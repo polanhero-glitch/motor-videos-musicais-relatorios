@@ -1,0 +1,2 @@
+# Princípio — Ler é atravessar (M159)
+Evidência: M159, 0–9 s e refrões; a câmera atravessa a assinatura e cada palavra-chave nasce longe e sai do quadro. Por que funciona: o corpo do espectador faz o verbo da canção (levitar/voar) sem ver nenhum corpo. Uso: refrões de voo, fuga, dança. Aplicação original: palavra-chave em material próprio, primeiro plano ocluindo, flare como pontuação. Subversão: no verso, a câmera para e a palavra fica pequena e longe. Análise: [ANALISE-M159](../lote-10/M159/ANALISE-M159.md).

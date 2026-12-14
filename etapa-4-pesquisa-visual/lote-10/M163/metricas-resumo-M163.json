@@ -1,0 +1,123 @@
+{
+ "id": "M163",
+ "arquivo": "M163.mp4",
+ "sha256": "dcae3b3152176ad37046774dc38752c18005e70965a64d11a8575225dec5e107",
+ "duracao_s": 28.467,
+ "fps": 60.0,
+ "resolucao": "1080x1080",
+ "codec_video": "vp9",
+ "tamanho_bytes": 8519518,
+ "frames_decodificados": 1708,
+ "diff_mediano": 0.03,
+ "diff_p90": 6.97,
+ "diff_max": 43.41,
+ "frames_quase_parados": 1142,
+ "frames_diff_gt_2": 448,
+ "limiar_corte": 22.89,
+ "n_cortes": 4,
+ "cortes": [
+  {
+   "frame": 438,
+   "t": 7.3,
+   "diff": 23.13
+  },
+  {
+   "frame": 559,
+   "t": 9.317,
+   "diff": 26.56
+  },
+  {
+   "frame": 749,
+   "t": 12.483,
+   "diff": 23.1
+  },
+  {
+   "frame": 1215,
+   "t": 20.25,
+   "diff": 43.41
+  }
+ ],
+ "grupos_diff_ge_10": 14,
+ "grupos_diff_ge_18": 6,
+ "tempos_grupos_ge_10": [
+  0.2,
+  3.067,
+  5.5,
+  6.0,
+  6.4,
+  7.3,
+  7.567,
+  8.0,
+  8.25,
+  9.317,
+  12.483,
+  12.75,
+  14.883,
+  20.25
+ ],
+ "luma_medio": 169.3,
+ "sat_media_pct": 6.8,
+ "rgb_medio": [
+  173.0,
+  170.2,
+  164.8
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 0.26,
+   "luma_medio": 156.7,
+   "sat_media_pct": 7.7,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 0.58,
+   "luma_medio": 153.3,
+   "sat_media_pct": 7.3,
+   "cortes": 2
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 0.26,
+   "luma_medio": 159.0,
+   "sat_media_pct": 9.4,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 0.64,
+   "luma_medio": 170.2,
+   "sat_media_pct": 5.7,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 25,
+   "diff_mediano": 0.0,
+   "luma_medio": 192.2,
+   "sat_media_pct": 5.0,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 25,
+   "fim_s": 28.5,
+   "diff_mediano": 0.0,
+   "luma_medio": 191.2,
+   "sat_media_pct": 5.1,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.1359,
+  "rms_p95": 0.3172,
+  "rms_max": 0.4156,
+  "silencio_pct": 0.4,
+  "n_onsets": 16
+ },
+ "metodo": "ffmpeg decode integral scale 90x90 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

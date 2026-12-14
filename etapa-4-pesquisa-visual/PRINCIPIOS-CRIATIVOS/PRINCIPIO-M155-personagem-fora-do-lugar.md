@@ -1,0 +1,2 @@
+# Princípio — Personagem fora do lugar (M155)
+Origem: [M155](../lote-10/M155/ANALISE-M155.md). Evidência: M155, 9–72 s; o terno sério sentado no hotel vazio cria a pergunta que a dança responde. Por que funciona: o contraste figurino/comportamento é gancho sem texto. Uso: letras de alegria, libertação e deboche. Aplicação original: personagem próprio improvável (uniforme, roupa de festa) dançando num espaço brasileiro vazio e solene. Subversão: no fim ele volta à pose inicial como se nada tivesse acontecido.

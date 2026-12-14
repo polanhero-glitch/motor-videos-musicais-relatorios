@@ -1,0 +1,2 @@
+# Princípio — Centro imóvel, caos ao redor (M153)
+Origem: [M153](../lote-10/M153/ANALISE-M153.md). Evidência: M153, ≈108–132 s; todos brigam/congelam e só ela sustenta o olhar. Por que funciona: poder é mostrado como imobilidade, não como gesto maior. Uso: letras de afirmação, desejo e comando. Aplicação original: personagem próprio parado no centro de um espaço brasileiro movimentado, câmera lenta ou freeze ao redor. Subversão: no último refrão ela se move uma única vez e o espaço inteiro obedece.

@@ -1,0 +1,2 @@
+# Princípio — Dois corpos, nenhum cenário (M152)
+Origem: [M152](../lote-10/M152/ANALISE-M152.md). Evidência: M152, 11–195 s; sem cenário, aproximar/afastar é a história inteira. Por que funciona: o espectador lê desejo e distância na geometria dos corpos, sem legenda. Uso: canções de amor, saudade e reencontro. Aplicação original: personagens próprios num vazio de uma cor, com um único objeto de luz ou chão revelado no refrão. Subversão: no clímax o cenário acende de uma vez e revela onde eles estavam.

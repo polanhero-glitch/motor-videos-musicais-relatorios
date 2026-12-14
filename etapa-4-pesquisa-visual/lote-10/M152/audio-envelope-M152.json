@@ -1,0 +1,14 @@
+{
+ "id": "M152",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.0787,
+  "rms_p95": 0.1181,
+  "rms_max": 0.1465,
+  "silencio_pct": 6.4,
+  "n_onsets": 1
+ },
+ "onsets_s": [
+  48.8
+ ]
+}

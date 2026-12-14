@@ -1,0 +1,2 @@
+# Princípio — O contrário é a resposta (M158)
+Evidência: M158, 11–58 s; "onde queres revólver" entra miúdo e "SOU COQUEIRO" entra grande — quem deseja é pequeno, quem é, é grande. Por que funciona: a escala tipográfica encena a tese da canção sem ilustrar nada. Uso: letras em pares de oposição, listas, negações. Aplicação original: resposta sempre maior e migrando de canto, sobre véu de uma cor. Subversão: no fim, a condição cresce e engole a resposta. Análise: [ANALISE-M158](../lote-10/M158/ANALISE-M158.md).

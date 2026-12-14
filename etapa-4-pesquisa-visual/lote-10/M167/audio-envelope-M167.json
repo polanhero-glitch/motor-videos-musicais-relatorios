@@ -1,0 +1,26 @@
+{
+ "id": "M167",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.0267,
+  "rms_p95": 0.0814,
+  "rms_max": 0.2176,
+  "silencio_pct": 21.6,
+  "n_onsets": 13
+ },
+ "onsets_s": [
+  37.4,
+  151.2,
+  162.0,
+  167.0,
+  167.6,
+  168.3,
+  169.0,
+  169.6,
+  379.0,
+  389.8,
+  403.0,
+  413.8,
+  424.6
+ ]
+}

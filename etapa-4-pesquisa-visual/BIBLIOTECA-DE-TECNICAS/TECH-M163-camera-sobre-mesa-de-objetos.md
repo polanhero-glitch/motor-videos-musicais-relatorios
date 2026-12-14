@@ -1,0 +1,4 @@
+# Technique Card — Câmera sobre mesa de objetos + oclusão pelo fio (M163)
+Resultado: lyric edit de colagem legível e movimentado. Operações observáveis: padrão de bolsinhas (0–3,5 s), diagonal com blur (6–7,3 s), palavra gigante sangrando pela borda (10–12,5 s), taça inclinada (12,5–15 s), fio do telefone ocluindo "JUST ONE CALL" (15–17,5 s); diff mediano 0,03 a 60 fps com paradas sobre cada objeto; cauda vazia medida (20–28,5 s, diff 0,0). Confiança: alta no visual e no software declarado (After Effects + Photoshop); sincronia fina é hipótese sem escuta. Parâmetros: composição maior que o quadro, um objeto por verso. Riscos: recortes sem licença; cauda parada. Versão simples: pan sobre colagem; avançada: parallax e oclusão por camada. Custo: médio-alto.
+
+Análise: [ANALISE-M163](../lote-10/M163/ANALISE-M163.md)

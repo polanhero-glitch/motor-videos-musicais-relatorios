@@ -1,0 +1,2 @@
+# Princípio — Tradição na rua (M156)
+Origem: [M156](../lote-10/M156/ANALISE-M156.md). Evidência: M156, 8–156 s; capa de toureiro, penitente e cruz aparecem em posto, moto e estacionamento. Por que funciona: o sagrado/tradicional fora do lugar cria imagem memorável sem explicar. Uso: letras de raiz, fé, festa popular e identidade. Aplicação original: símbolo brasileiro próprio (procissão, festa junina, carnaval de rua) encenado num espaço urbano banal, com paleta forte. Subversão: no fim o símbolo é abandonado no chão e a rua segue normal.

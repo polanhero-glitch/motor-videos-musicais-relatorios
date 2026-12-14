@@ -1,0 +1,2 @@
+# Princípio — Dança na frente, caos atrás (M154)
+Origem: [M154](../lote-10/M154/ANALISE-M154.md). Evidência: M154, 70–164 s; o corpo dança para a câmera enquanto o fundo desmente a festa. Por que funciona: o espectador escolhe onde olhar e percebe que escolheu errado. Uso: letras de festa com verso amargo, protesto e ironia. Aplicação original: personagem próprio dançando num espaço brasileiro com uma segunda ação silenciosa atrás. Subversão: no fim a câmera abandona a dança e fica só com o fundo.

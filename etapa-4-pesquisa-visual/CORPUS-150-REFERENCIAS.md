@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-14: **M001–M130 aprovadas com ressalvas; M131–M150 completas com o M132 original PARCIAL (não contabilizado) e substituído pelo M132S ANALISADA_COMPLETA contabilizado no lugar — corpus completo segue 150 (34A/44B/43C/29D) — aguardando auditoria da substituição.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-14: **M001–M150 aprovadas com ressalvas (M132 original PARCIAL, substituído pelo M132S contabilizado no lugar); Lote 10 M151–M170 completo na composição rebalanceada 6A/4B/5C/5D, aguardando auditoria — corpus completo 170 (40A/48B/48C/34D).** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -157,26 +157,26 @@ Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2
 | M150 | Radiohead — "House of Cards" (2008, dir. James Frost) | D nuvem de pontos / rosto que dissolve | ANALISADA_COMPLETA | [lote-09/M150/ANALISE-M150.md](lote-09/M150/ANALISE-M150.md) |
 
 M001 é o piloto aprovado reaproveitado sem refazer (relatórios originais em `piloto-M001/` inalterados). M002–M010 analisadas em 2026-12-13 pelo protocolo frame a frame (passagem integral muted em display virtual, inventário medido de todos os frames, contato 1 fps + densas, Style/Technique/Princípio por referência).
-| M151 | — | — | PENDENTE | — |
-| M152 | — | — | PENDENTE | — |
-| M153 | — | — | PENDENTE | — |
-| M154 | — | — | PENDENTE | — |
-| M155 | — | — | PENDENTE | — |
-| M156 | — | — | PENDENTE | — |
-| M157 | — | — | PENDENTE | — |
-| M158 | — | — | PENDENTE | — |
-| M159 | — | — | PENDENTE | — |
-| M160 | — | — | PENDENTE | — |
-| M161 | — | — | PENDENTE | — |
-| M162 | — | — | PENDENTE | — |
-| M163 | — | — | PENDENTE | — |
-| M164 | — | — | PENDENTE | — |
-| M165 | — | — | PENDENTE | — |
-| M166 | — | — | PENDENTE | — |
-| M167 | — | — | PENDENTE | — |
-| M168 | — | — | PENDENTE | — |
-| M169 | — | — | PENDENTE | — |
-| M170 | — | — | PENDENTE | — |
+| M151 | Emicida — "Boa Esperança" (2015, dir. Katia Lund e João Wainer) | A narrativa / espaço que acusa, casa que troca de dono | ANALISADA_COMPLETA | [lote-10/M151/ANALISE-M151.md](lote-10/M151/ANALISE-M151.md) |
+| M152 | Marisa Monte — "Ainda Bem" (2011, dir. Dora Jobim) | A performance íntima P&B / dois corpos sem cenário | ANALISADA_COMPLETA | [lote-10/M152/ANALISE-M152.md](lote-10/M152/ANALISE-M152.md) |
+| M153 | Urias — "Diaba" (2019, dir. João Monteiro) | A centro imóvel / bar turquesa em caos | ANALISADA_COMPLETA | [lote-10/M153/ANALISE-M153.md](lote-10/M153/ANALISE-M153.md) |
+| M154 | Childish Gambino — "This Is America" (2018, dir. Hiro Murai) | A dança na frente, caos atrás / plano-sequência | ANALISADA_COMPLETA | [lote-10/M154/ANALISE-M154.md](lote-10/M154/ANALISE-M154.md) |
+| M155 | Fatboy Slim ft. Bootsy Collins — "Weapon of Choice" (2001, dir. Spike Jonze) | A espaço como coreografia / hotel vazio | ANALISADA_COMPLETA | [lote-10/M155/ANALISE-M155.md](lote-10/M155/ANALISE-M155.md) |
+| M156 | ROSALÍA — "MALAMENTE (Cap.1: Augurio)" (2018, dir. Nicolás Méndez) | A tradição na rua / símbolo recorrente | ANALISADA_COMPLETA | [lote-10/M156/ANALISE-M156.md](lote-10/M156/ANALISE-M156.md) |
+| M157 | Céu & Liniker — "Via Láctea" (Lyric Oficial, 2020) | B lyric brasileiro / letra bicolor, gota que vira planeta | ANALISADA_COMPLETA | [lote-10/M157/ANALISE-M157.md](lote-10/M157/ANALISE-M157.md) |
+| M158 | Caetano Veloso — "O Quereres" (Lyric Vídeo, 2017, Uns Produções) | B lyric MPB / antítese como hierarquia tipográfica | ANALISADA_COMPLETA | [lote-10/M158/ANALISE-M158.md](lote-10/M158/ANALISE-M158.md) |
+| M159 | Dua Lipa — "Levitating" (Official Lyrics Video, 2020) | B lyric / zoom que atravessa a palavra cromada | ANALISADA_COMPLETA | [lote-10/M159/ANALISE-M159.md](lote-10/M159/ANALISE-M159.md) |
+| M160 | The Chainsmokers & Coldplay — "Something Just Like This" (Official Lyric Video, 2017) | B lyric / giz, palavra-desenho em órbita | ANALISADA_COMPLETA | [lote-10/M160/ANALISE-M160.md](lote-10/M160/ANALISE-M160.md) |
+| M161 | "O Velho e a Flor" — @predossousa (fan edit MPB vertical) | C fan edit MPB 9:16 nativo / pergunta que esvazia o quadro | ANALISADA_COMPLETA | [lote-10/M161/ANALISE-M161.md](lote-10/M161/ANALISE-M161.md) |
+| M162 | "Quem Foi o Vencedor" — @nix.aedits.inperezrange (novela+funk) | C edit de novela / letra como diálogo entre dois rostos | ANALISADA_COMPLETA | [lote-10/M162/ANALISE-M162.md](lote-10/M162/ANALISE-M162.md) |
+| M163 | The Weeknd, "The Party & The After Party" — @hbrv._ | C lyric edit de colagem quadrada / objeto nomeia o verso | ANALISADA_COMPLETA | [lote-10/M163/ANALISE-M163.md](lote-10/M163/ANALISE-M163.md) |
+| M164 | Velocity K-pop — @cleas_cult_ (canvas 9:16, conteúdo ~3:4 letterboxed) | C velocity / letra sussurrada, palavra-punhal | ANALISADA_COMPLETA | [lote-10/M164/ANALISE-M164.md](lote-10/M164/ANALISE-M164.md) |
+| M165 | "Shinobu x shake it to the max" — @iamswarat (anime edit ~3:4) | C anime edit vertical / escala que aproxima | ANALISADA_COMPLETA | [lote-10/M165/ANALISE-M165.md](lote-10/M165/ANALISE-M165.md) |
+| M166 | Rosana Urbes — *Guida* (2014, BR) | D lápis/aquarela / metamorfose sem corte, cor que volta | ANALISADA_COMPLETA | [lote-10/M166/ANALISE-M166.md](lote-10/M166/ANALISE-M166.md) |
+| M167 | Tiago Minamisawa, Bruno H Castro e Guto BR — *Sangro* (2019, BR) | D página como mundo / anatomia, Bosch, flipbook | ANALISADA_COMPLETA | [lote-10/M167/ANALISE-M167.md](lote-10/M167/ANALISE-M167.md) |
+| M168 | Max Cooper — "Order From Chaos" (vídeo de Maxime Causeret, 2016) | D simulação de emergência em capítulos de sistema | ANALISADA_COMPLETA | [lote-10/M168/ANALISE-M168.md](lote-10/M168/ANALISE-M168.md) |
+| M169 | Floating Points — "Last Bloom" (vídeo de Hamill Industries, 2019) | D maquete/macro/timelapse / escala ambígua | ANALISADA_COMPLETA | [lote-10/M169/ANALISE-M169.md](lote-10/M169/ANALISE-M169.md) |
+| M170 | Robert Löbel — *Wind* (2013) | D regra única / campo de vento inclina o mundo | ANALISADA_COMPLETA | [lote-10/M170/ANALISE-M170.md](lote-10/M170/ANALISE-M170.md) |
 | M171 | — | — | PENDENTE | — |
 | M172 | — | — | PENDENTE | — |
 | M173 | — | — | PENDENTE | — |

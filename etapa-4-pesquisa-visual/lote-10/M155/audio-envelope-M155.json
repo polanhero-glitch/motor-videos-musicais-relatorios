@@ -1,0 +1,30 @@
+{
+ "id": "M155",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.0783,
+  "rms_p95": 0.1438,
+  "rms_max": 0.1933,
+  "silencio_pct": 12.5,
+  "n_onsets": 17
+ },
+ "onsets_s": [
+  55.2,
+  60.1,
+  65.0,
+  71.7,
+  76.0,
+  80.9,
+  85.8,
+  95.6,
+  126.2,
+  132.3,
+  137.2,
+  142.1,
+  154.3,
+  174.5,
+  184.9,
+  192.2,
+  203.3
+ ]
+}
