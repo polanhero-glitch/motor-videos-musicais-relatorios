@@ -112,3 +112,22 @@ Foram lidas as análises individuais V021–V050 e comparados os metadados e as 
 2. Conferir folhas 8 fps, 12 fps e crops para transições, microeventos, texto e possíveis artefatos; priorizar V022 (flash), V029/V045 (legibilidade e composição), V040 (cartões 9:16 no fecho), V046 (orientação), V047 (área vazia) e V050 (continuidade do desenho).
 3. Confrontar cada referência com fonte original, URL, autoria e metadados; registrar bloqueios de acesso, indisponibilidade ou ausência de licença sem inferir autorização.
 4. Só depois emitir parecer individual final e consolidado.
+
+
+## 10. Revisão ampliada de microeventos e crops — amostra prioritária
+
+Foram montados e examinados quatro painéis de revisão contendo as folhas 8 fps, 12 fps e crops disponíveis para os seguintes grupos: V001/V002/V007/V013/V019/V020; V024/V028/V029/V030/V031/V035; V039/V043/V044/V045/V046/V047/V050; V022/V040/V042/V048/V049. Trata-se de inspeção visual em mosaicos dos arquivos existentes, não de inspeção individual de cada pixel/arquivo em resolução nativa.
+
+Achados desta amostra:
+- **V001/V002:** crops confirmam textura/assinatura do editor e caligrafia/papel; a concentração do conteúdo e os espaços vazios que motivaram a classificação FRACO permanecem evidentes.
+- **V007/V024/V028/V031/V035/V048:** microeventos são predominantemente gestos de palco, mudanças de plano e movimento de câmera. A amostra não prova sincronismo com batida; V024/V028 mantêm a incerteza de captação vertical nativa versus recorte.
+- **V013/V039:** os detalhes confirmam leitura por painéis e balões de manhwa/horror. V039 permanece limitado pela fonte 360×640; não é referência de qualidade de imagem final.
+- **V019/V020/V029/V041/V042/V045:** os crops confirmam a natureza tipográfica; V029 e V045 continuam com concentração central/áreas vazias. V042 mostra maior riqueza geométrica (anéis, texto giratório e camadas), mas a leitura precisa ser julgada em tamanho de celular, não apenas em crop ampliado.
+- **V022:** a amostra 8/12 fps confirma inversões preto/branco abruptas e flashes frequentes; risco de fotossensibilidade é concreto e deve virar requisito de segurança para qualquer efeito equivalente.
+- **V040:** os cartões “9:16” no fecho aparecem também nas folhas de 4 fps; parecem integrados à sequência editorial, mas a confirmação final depende de confronto com o vídeo original e a passagem integral.
+- **V043/V044:** retrato/lyric e animação ilustrada têm transições e variação de cena; a proveniência vertical indeterminada de V043/V044 não se resolve pelos microeventos.
+- **V046:** a rotação de 90° permanece evidente nas folhas/crops; o conteúdo exige inclinar a cabeça. A ressalva de orientação é material e não deve ser apagada pelo fato de o arquivo ser 9:16.
+- **V047:** o céu claro e as áreas vazias continuam ocupando grande parte do quadro em trechos; a ressalva de densidade/legibilidade é pertinente.
+- **V050:** os crops mostram traço ilustrado e mudanças de desenho, mas a composição permanece esparsa em partes. A consistência quadro a quadro precisa de inspeção em sequência mais próxima, além do mosaico.
+
+Nenhuma classificação final foi alterada. A triagem visual confirma a pertinência das ressalvas já documentadas, mas não resolve fonte, licença, sincronismo, tracking ou verticalidade nativa.
