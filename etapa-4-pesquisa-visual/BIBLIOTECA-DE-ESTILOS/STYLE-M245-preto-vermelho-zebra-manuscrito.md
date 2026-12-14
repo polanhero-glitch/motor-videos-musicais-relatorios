@@ -1,0 +1,4 @@
+# Style Card — Preto/vermelho, manuscrito e zebra (M245)
+Origem: M245, “Me Desculpa Jay Z” — Baco Exu do Blues, fan edit de 777 tpg (@777.edits.gg). Preto, branco e vermelho com roxo de túnel e padrão zebra; sans pesada, manuscrito e script convivendo. Vocabulário: telefone gigante, mãos, seta desenhada. Gramática: trocar fundo e registro a cada trecho. Evitar cópia: o telefone e a zebra específicos. Combina com: rap confessional de frases curtas. Ideia MPB: aplicar o zoom-que-estoura como transição entre versos.
+
+Análise: [ANALISE-M245](../lote-17/M245/ANALISE-M245.md) · Estilo: [STYLE-M245-preto-vermelho-zebra-manuscrito](../BIBLIOTECA-DE-ESTILOS/STYLE-M245-preto-vermelho-zebra-manuscrito.md) · Técnica: [TECH-M245-zoom-estoura-quadro-transicao](../BIBLIOTECA-DE-TECNICAS/TECH-M245-zoom-estoura-quadro-transicao.md) · Princípio: [PRINCIPIO-M245-o-zoom-como-pontuacao](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M245-o-zoom-como-pontuacao.md)

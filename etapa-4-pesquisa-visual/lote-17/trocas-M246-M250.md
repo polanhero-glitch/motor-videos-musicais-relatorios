@@ -1,0 +1,30 @@
+# Trocas, descartados e buscas 9:16/tracking — M246–M250 (frente internacional, Lote 17)
+
+**Cinco fan edits internacionais fechados, editores novos no corpus, sem duplicar obra/editor de M001–M240/extras** (grep no staging): colagem vertical 9:16 nativo (M246), AMV tipográfico com palavra 3D ocluída (M247), mograph cartaz de cena (M248), mograph de interface/jornal/mapa (M249) e manga animation 2.5D (M250). Com esta frente, a contagem internacional fecha 25/25 (coordenador atualiza corpus/índice).
+
+**Vertical:** **1 forte 9:16 nativo de conteúdo nesta frente (M246, 540×960, área ativa y 0,00–1,00 em todos os instantes amostrados, sem barras)**. M247 16:9, M248 4:3, M249 1:1, M250 16:9 — nenhum letterbox inflado como vertical. Somado a M236, o bloco internacional tem 2 verticais nativos fortes medidos.
+
+**Busca ativa por 9:16 (documentada):** YouTube (ytsearch: mograph/kinetic/3D typography, AMV masking, velocity, manga animation, collage, interface/desktop, football/F1/basketball, Genshin/Honkai/Arcane/Jujutsu/Chainsaw/One Piece/Naruto, shorts verticais — ~31 consultas, listas em `~/workspace/motor-validacao/etapa-4-lote17/candidatos-intl/busca-yt-1.txt` e `busca-yt-2.txt`) rendeu sobretudo tutoriais/templates e arquivos horizontais/4:3/1:1. Busca web por Reels/TikTok de mograph/velocity/tracking rendeu tutoriais e o M246 (Instagram, 9:16 real) e candidatos TikTok quadrados/4:3 (M249 1:1, selverevo 4:3, ren 1:1) — dimensões conferidas por download/ffprobe em 19 candidatos baixados e inspecionados por contato 1 fps. Armadilha repetida: rótulo "shorts/vertical" com arquivo horizontal ou quadrado.
+
+**Tracking:** **nenhum tracking de footage fotográfico móvel novo demonstrado**. O candidato mais próximo é o pin ancorado de M249 (avatar+rótulo mantêm posição relativa ao mapa durante pan/zoom, coordenadas antes/durante/depois na análise), mas mapa e pin são camadas compostas do editor — método esclarecido como parenting/keyframe em cena composta, **não** tracker sobre footage. Buscas por tracking ("motion tracking text fan edit", "text behind subject masking", "3d camera tracker fan edit", football/skate tracking, breakdowns DaVinci/Valorant) renderam só tutoriais (CapCut/DaVinci/AE) e o gameplay chae (abaixo), sem método público de fan edit que esclareça tracker vs keyframe. **M238 segue a melhor evidência de aderência a footage móvel, método indeterminado** — declarado sem inventar. Nos demais fechados: oclusão por recorte (M247, M248), parallax de camadas (M250), câmera virtual sobre colagem/interface (M246, M249) — nenhum chamado de tracking.
+
+**Amostragem ampliada nas cinco:** passagem integral muted velocidade normal com log JSON (`ended=true` nas cinco), contato 1 fps, 4 fps 100% em folhas de 6 s com timestamp, 8 fps em 3 janelas, 12 fps em microevento e crop de detalhe — 1.077 thumbs gerados e inspecionados (M246: 154, M247: 302, M248: 179, M249: 248, M250: 194), mais capturas. Evidências em `~/workspace/motor-validacao/etapa-4-lote17/evidencias/M246/` … `M250/`. Amostras (contatos 1 fps) em `~/workspace/your_files/m241_amostras/`.
+
+## Descartados após inspeção (motivo)
+- **lyrsae — "Earrings" (Malcolm Todd, TikTok, 1:1, 80,5 s, 2,7M views)**: mograph excelente (jornal, câmera sobre quarto), mas mesma obra do EXTRA-Y04 (@y6richo) — duplicação de obra. https://www.tiktok.com/@lyrsae/video/7670997434549472533
+- **chae — Valorant "From The Start" (DaVinci Resolve, 16:9, 39,5 s)**: gameplay com tipografia escassa (intro/assinatura) e cauda preta de ~6 s; não demonstra tracking de texto melhor que M238. https://www.youtube.com/watch?v=wZjYRJWKuM8
+- **kleo — Hozier "Eat Your Young" kinetic typography (72,3 s)**: tipografia-objeto forte (balança, arma, cloche), mas trabalho escolar declarado ("School work") — adjacente, não fan edit claro; reserva. https://www.youtube.com/watch?v=bVXATN0Qh-I
+- **juxlear — "SPIRITED" mixed media (4:3, 23,1 s)**: colagem de matéria forte, mas montagem de vida pessoal sobre a faixa — adjacente ao fan edit; reserva. https://www.youtube.com/watch?v=Ew4bYMW7Ns8
+- **Revzy — AMV Typography "Night Changes" (27,7 s)**: intro de logo de ~9 s; abaixo de M247 no mesmo gênero. https://www.youtube.com/watch?v=2WUIr8r3yQI
+- **utaamv — AMV Typography "Hymn For The Weekend" (21,3 s)**: letterbox interno e tipografia esparsa. https://www.youtube.com/watch?v=hNVs4s-M9xU
+- **Parthedits — Iron Man edit (48,0 s)** e **Yeet YT — Arcane "her" (31,0 s)**: velocity/diálogo sem tipografia protagonista (legenda mínima). https://www.youtube.com/watch?v=sYOYFywcMJg · https://www.youtube.com/watch?v=bvJ2w5HEs3w
+- **ren — KATSEYE "Gameboy" typography (TikTok, 1:1, 15,3 s)**: pixel-objeto simpático, esparso ao lado dos fechados; reserva. https://www.tiktok.com/@ren.suke/video/7595986908753218824
+- **selverevo — Mbappé × Hakimi mograph (TikTok, 4:3, 22,8 s)**: colagem de futebol sem tracking demonstrado e cauda de assinatura; reserva. https://www.tiktok.com/@selverevo/video/7648411733282917652
+- **mamayut — Vagabond "Heart to Heart" (19,3 s)**: mesmo mangá de M250, execução mais fraca e cauda de logo. https://www.youtube.com/watch?v=tBu8lrbLZVo
+- **YouTubeROMAN — "Timeless" (Weeknd/Carti, 15,5 s)**: artista já no corpus (M163) e cauda de assinatura. https://www.youtube.com/watch?v=2E3YMBK9JfQ
+- **- Raiden — mograph bbno$ (13,3 s)**: metade intro de logo. https://www.youtube.com/watch?v=RmrkoP2A4pY
+- **onceuponaseb_ — "hey hi hello" mograph (Instagram, 4:3, 9,7 s, 6 curtidas)**: repost declarado do próprio autor, alcance mínimo. https://www.instagram.com/reel/DaA-hvLAQGU/
+- **frooky — "Clarity" 3D Typography** e **Risu — "Maybe This Time" AMV Typography**: download público bloqueado por checagem anti-bot do YouTube; sem contornar restrição, descartados sem inspeção. https://www.youtube.com/watch?v=nDwD8tm9r2s · https://www.youtube.com/watch?v=nt30K5suUQw
+
+## Substituições
+Nenhuma troca após o fechamento dos cinco. M250 entrou no lugar de candidatos adjacentes (kleo/juxlear) por ser fan edit inequívoco com técnica distinta (parallax 2.5D).

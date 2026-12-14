@@ -1,0 +1,4 @@
+# Technique Card — Máscara tipográfica, page-curl e camadas de UI (M243)
+Origem: M243, “Eternamente” — Gal Costa, fan edit de zTheuu. Letra funciona como janela para imagem (máscara), página vira com curl mascarado e janelas de UI empilham em z-order fixo. Não é tracking. Transferência: o motor precisa de máscara tipográfica com conteúdo interno e transição de página parametrizáveis.
+
+Análise: [ANALISE-M243](../lote-17/M243/ANALISE-M243.md) · Estilo: [STYLE-M243-desktop-antigo-anime-placa](../BIBLIOTECA-DE-ESTILOS/STYLE-M243-desktop-antigo-anime-placa.md) · Técnica: [TECH-M243-mascara-tipografica-page-curl-ui](../BIBLIOTECA-DE-TECNICAS/TECH-M243-mascara-tipografica-page-curl-ui.md) · Princípio: [PRINCIPIO-M243-a-letra-muda-de-suporte](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M243-a-letra-muda-de-suporte.md)

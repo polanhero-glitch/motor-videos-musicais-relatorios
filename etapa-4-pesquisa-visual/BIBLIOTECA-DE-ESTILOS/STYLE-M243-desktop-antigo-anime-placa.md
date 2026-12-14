@@ -1,0 +1,4 @@
+# Style Card — Desktop antigo, anime e placa tipográfica (M243)
+Origem: M243, “Eternamente” — Gal Costa, fan edit de zTheuu. Céu/grama de desktop clássico, janelas de programa, mangá dentro da janela e placa cinza com a frase. Gramática: a letra muda de suporte (placa → atrás do corpo → dentro da letra). Evitar cópia: o desktop específico e os personagens. Combina com: MPB romântica em edit de anime. Ideia MPB: tratar a interface como cenário, não como moldura.
+
+Análise: [ANALISE-M243](../lote-17/M243/ANALISE-M243.md) · Estilo: [STYLE-M243-desktop-antigo-anime-placa](../BIBLIOTECA-DE-ESTILOS/STYLE-M243-desktop-antigo-anime-placa.md) · Técnica: [TECH-M243-mascara-tipografica-page-curl-ui](../BIBLIOTECA-DE-TECNICAS/TECH-M243-mascara-tipografica-page-curl-ui.md) · Princípio: [PRINCIPIO-M243-a-letra-muda-de-suporte](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M243-a-letra-muda-de-suporte.md)

@@ -1,0 +1,4 @@
+# Technique Card — Zoom até a letra estourar o quadro como transição (M245)
+Origem: M245, “Me Desculpa Jay Z” — Baco Exu do Blues, fan edit de 777 tpg (@777.edits.gg). Escala keyframed do conjunto com blur de movimento até a tipografia sair do quadro e cortar para a cena seguinte. Não é tracking nem plano 3D. Transferência: o motor precisa de zoom de transição com curva e blur parametrizáveis.
+
+Análise: [ANALISE-M245](../lote-17/M245/ANALISE-M245.md) · Estilo: [STYLE-M245-preto-vermelho-zebra-manuscrito](../BIBLIOTECA-DE-ESTILOS/STYLE-M245-preto-vermelho-zebra-manuscrito.md) · Técnica: [TECH-M245-zoom-estoura-quadro-transicao](../BIBLIOTECA-DE-TECNICAS/TECH-M245-zoom-estoura-quadro-transicao.md) · Princípio: [PRINCIPIO-M245-o-zoom-como-pontuacao](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M245-o-zoom-como-pontuacao.md)

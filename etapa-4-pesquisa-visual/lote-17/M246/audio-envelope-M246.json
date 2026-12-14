@@ -1,0 +1,20 @@
+{
+ "id": "M246",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1437,
+  "rms_p95": 0.1958,
+  "rms_max": 0.2118,
+  "silencio_pct": 0.0,
+  "n_onsets": 7
+ },
+ "onsets_s": [
+  3.1,
+  5.7,
+  6.6,
+  7.0,
+  12.7,
+  13.1,
+  14.0
+ ]
+}

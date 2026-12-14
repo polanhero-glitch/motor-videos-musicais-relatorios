@@ -1,0 +1,4 @@
+# Technique Card — Palavra letra a letra em screen-space sobre footage móvel (M244)
+Origem: M244, “Vive” — Djavan, fan edit de SRpandaXY. Caracteres entram um a um em posição fixa enquanto o footage se move atrás; no zoom, texto e plano escalam juntos (câmera virtual). Não é tracking: não há aderência ao objeto. Transferência: o motor precisa distinguir texto solidário ao plano de texto ancorado a objeto.
+
+Análise: [ANALISE-M244](../lote-17/M244/ANALISE-M244.md) · Estilo: [STYLE-M244-azul-submerso-vinheta-crt](../BIBLIOTECA-DE-ESTILOS/STYLE-M244-azul-submerso-vinheta-crt.md) · Técnica: [TECH-M244-palavra-letra-a-letra-sobre-footage](../BIBLIOTECA-DE-TECNICAS/TECH-M244-palavra-letra-a-letra-sobre-footage.md) · Princípio: [PRINCIPIO-M244-a-palavra-unica-como-refrao](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M244-a-palavra-unica-como-refrao.md)

@@ -1,0 +1,4 @@
+# Style Card — Azul submerso com vinheta CRT (M244)
+Origem: M244, “Vive” — Djavan, fan edit de SRpandaXY. Azul estrelado/submerso, vermelho de velas e P&B de memória, tudo sob vinheta de TV antiga com scanlines. Vocabulário: silhueta, faíscas, assinatura no rodapé. Gramática: frase miúda e palavra única grande alternando. Evitar cópia: os personagens e a assinatura. Combina com: MPB romântica em edit de anime. Ideia MPB: a grade CRT como filtro de memória sobre qualquer footage.
+
+Análise: [ANALISE-M244](../lote-17/M244/ANALISE-M244.md) · Estilo: [STYLE-M244-azul-submerso-vinheta-crt](../BIBLIOTECA-DE-ESTILOS/STYLE-M244-azul-submerso-vinheta-crt.md) · Técnica: [TECH-M244-palavra-letra-a-letra-sobre-footage](../BIBLIOTECA-DE-TECNICAS/TECH-M244-palavra-letra-a-letra-sobre-footage.md) · Princípio: [PRINCIPIO-M244-a-palavra-unica-como-refrao](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M244-a-palavra-unica-como-refrao.md)

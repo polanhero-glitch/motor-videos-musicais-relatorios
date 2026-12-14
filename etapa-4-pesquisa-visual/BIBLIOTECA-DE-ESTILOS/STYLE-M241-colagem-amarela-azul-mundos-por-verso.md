@@ -1,0 +1,4 @@
+# Style Card — Colagem amarelo/azul, um mundo por verso (M241)
+Origem: M241, “Essa Moça Tá Diferente” — Chico Buarque, fan edit de Densetsu. Colagem saturada amarelo/azul/vermelho com recortes P&B e coloridos, script azul convivendo com condensada gigante e caixa alta. Vocabulário: silhueta, emoji, gato flautista, TV com astronauta. Gramática: trocar o mundo inteiro a cada verso. Evitar cópia: o gato flautista e o cartão de título. Combina com: MPB narrativa de imagens literais. Ideia MPB: literalizar o verso em cena-recorte.
+
+Análise: [ANALISE-M241](../lote-17/M241/ANALISE-M241.md) · Estilo: [STYLE-M241-colagem-amarela-azul-mundos-por-verso](../BIBLIOTECA-DE-ESTILOS/STYLE-M241-colagem-amarela-azul-mundos-por-verso.md) · Técnica: [TECH-M241-faixa-tipografica-translacao-oclusao](../BIBLIOTECA-DE-TECNICAS/TECH-M241-faixa-tipografica-translacao-oclusao.md) · Princípio: [PRINCIPIO-M241-cada-verso-um-mundo](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M241-cada-verso-um-mundo.md)

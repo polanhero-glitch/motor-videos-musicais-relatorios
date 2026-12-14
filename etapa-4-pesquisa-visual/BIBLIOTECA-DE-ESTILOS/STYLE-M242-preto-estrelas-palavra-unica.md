@@ -1,0 +1,4 @@
+# Style Card — Preto, estrelas e palavra única (M242)
+Origem: M242, “Esperar Pra Ver” — Evinha, fan edit de @halftaciturn (taci). Preto integral, branco único, estrelas de cinco pontas como ornamento fixo e três registros tipográficos (sans empilhada, serifada condensada, miúda centrada). Gramática: empilhar, depois uma palavra por vez, depois esvaziar. Evitar cópia: o arranjo das estrelas. Combina com: MPB melancólica de frase curta em vertical. Ideia MPB: usar o preto inferior como silêncio, não como banda.
+
+Análise: [ANALISE-M242](../lote-17/M242/ANALISE-M242.md) · Estilo: [STYLE-M242-preto-estrelas-palavra-unica](../BIBLIOTECA-DE-ESTILOS/STYLE-M242-preto-estrelas-palavra-unica.md) · Técnica: [TECH-M242-reveal-linha-palavra-unica-vertical](../BIBLIOTECA-DE-TECNICAS/TECH-M242-reveal-linha-palavra-unica-vertical.md) · Princípio: [PRINCIPIO-M242-o-preto-como-silencio](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M242-o-preto-como-silencio.md)

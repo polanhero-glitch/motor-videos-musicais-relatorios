@@ -1,0 +1,4 @@
+# Technique Card — Faixa tipográfica em translação com oclusão por recortes (M241)
+Origem: M241, “Essa Moça Tá Diferente” — Chico Buarque, fan edit de Densetsu. Frase condensada maior que o quadro atravessa em translação keyframed constante, passando atrás e à frente de recortes por z-order fixo; faixas menores entram com máscara de borda. Não é tracking: nenhum elemento adere a footage móvel. Transferência: o motor precisa de faixa tipográfica com velocidade, escala além do quadro e pilha de oclusão parametrizáveis.
+
+Análise: [ANALISE-M241](../lote-17/M241/ANALISE-M241.md) · Estilo: [STYLE-M241-colagem-amarela-azul-mundos-por-verso](../BIBLIOTECA-DE-ESTILOS/STYLE-M241-colagem-amarela-azul-mundos-por-verso.md) · Técnica: [TECH-M241-faixa-tipografica-translacao-oclusao](../BIBLIOTECA-DE-TECNICAS/TECH-M241-faixa-tipografica-translacao-oclusao.md) · Princípio: [PRINCIPIO-M241-cada-verso-um-mundo](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M241-cada-verso-um-mundo.md)

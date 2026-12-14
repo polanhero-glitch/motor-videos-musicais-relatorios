@@ -1,0 +1,4 @@
+# Technique Card — Reveal por linha e palavra única em canvas vertical (M242)
+Origem: M242, “Esperar Pra Ver” — Evinha, fan edit de @halftaciturn (taci). Linhas entram secas em pilha alinhada com deslocamento final; depois palavra única troca por crossfade curto entre ornamentos fixos. Não é tracking nem parallax. Transferência: o motor precisa de pilha tipográfica com alinhamento variável e troca de palavra parametrizável em 9:16.
+
+Análise: [ANALISE-M242](../lote-17/M242/ANALISE-M242.md) · Estilo: [STYLE-M242-preto-estrelas-palavra-unica](../BIBLIOTECA-DE-ESTILOS/STYLE-M242-preto-estrelas-palavra-unica.md) · Técnica: [TECH-M242-reveal-linha-palavra-unica-vertical](../BIBLIOTECA-DE-TECNICAS/TECH-M242-reveal-linha-palavra-unica-vertical.md) · Princípio: [PRINCIPIO-M242-o-preto-como-silencio](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M242-o-preto-como-silencio.md)

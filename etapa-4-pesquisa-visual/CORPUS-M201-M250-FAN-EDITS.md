@@ -2,7 +2,7 @@
 
 Bloco autorizado após aprovação do corpus M001–M200. Lotes de dez (5 brasileiros + 5 internacionais), parada para auditoria a cada lote. Os 19 extras do usuário seguem fora desta contagem. Adjacente não conta: só fan edit real com edição visual e autoria identificável ou graduada.
 
-**Contagem atual: 20/25 brasileiros + 20/25 internacionais (M201–M240; Lotes 13, 14 e 15 aprovados com ressalvas, Lote 16 aguardando auditoria).**
+**Contagem final: 25/25 brasileiros + 25/25 internacionais (M201–M250 fechado; Lotes 13–16 aprovados com ressalvas, Lote 17 final aguardando auditoria).**
 
 | ID | Referência | Origem | Formato real do conteúdo | Status | Análise |
 |---|---|---|---|---|---|
@@ -50,10 +50,21 @@ Bloco autorizado após aprovação do corpus M001–M200. Lotes de dez (5 brasil
 | M239 | “RUDE!” (Hearts2Hearts) — mosyenboy | Internacional | ~5:4 cheio | ANALISADA_COMPLETA | [lote-16/M239/ANALISE-M239.md](lote-16/M239/ANALISE-M239.md) |
 | M240 | “We Both Reached for the Gun” (Chicago) — venushoyo | Internacional | 1:1 quadrado | ANALISADA_COMPLETA | [lote-16/M240/ANALISE-M240.md](lote-16/M240/ANALISE-M240.md) |
 
-## Mapa de lacunas (após M231–M240)
+| M241 | “Essa Moça Tá Diferente” (Chico Buarque) — Densetsu | BR/MPB | ~1,76:1 cheio | ANALISADA_COMPLETA | [lote-17/M241/ANALISE-M241.md](lote-17/M241/ANALISE-M241.md) |
+| M242 | “Esperar Pra Ver” (Evinha) — @halftaciturn | BR/MPB | canvas 9:16 720×1280, área ativa ~51% | ANALISADA_COMPLETA | [lote-17/M242/ANALISE-M242.md](lote-17/M242/ANALISE-M242.md) |
+| M243 | “Eternamente” (Gal Costa) — zTheuu | BR/MPB | 4:3 cheio | ANALISADA_COMPLETA | [lote-17/M243/ANALISE-M243.md](lote-17/M243/ANALISE-M243.md) |
+| M244 | “Vive” (Djavan) — SRpandaXY | BR/MPB | ~1,39:1 cheio | ANALISADA_COMPLETA | [lote-17/M244/ANALISE-M244.md](lote-17/M244/ANALISE-M244.md) |
+| M245 | “Me Desculpa Jay Z” (Baco Exu do Blues) — 777 tpg | BR/rap | 16:9 cheio | ANALISADA_COMPLETA | [lote-17/M245/ANALISE-M245.md](lote-17/M245/ANALISE-M245.md) |
+| M246 | “Girl Like Me” (PinkPantheress) — jerimation | Internacional | 9:16 nativo 540×960 | ANALISADA_COMPLETA | [lote-17/M246/ANALISE-M246.md](lote-17/M246/ANALISE-M246.md) |
+| M247 | “drunk text” (Henry Moodie) — icatk | Internacional | 16:9 cheio | ANALISADA_COMPLETA | [lote-17/M247/ANALISE-M247.md](lote-17/M247/ANALISE-M247.md) |
+| M248 | “Killin' 'Em” (Scene) — Lucif3r | Internacional | 4:3 cheio | ANALISADA_COMPLETA | [lote-17/M248/ANALISE-M248.md](lote-17/M248/ANALISE-M248.md) |
+| M249 | “On My Way” (Alan Walker/Sabrina Carpenter/Farruko) — subz.motion | Internacional | 1:1 cheio | ANALISADA_COMPLETA | [lote-17/M249/ANALISE-M249.md](lote-17/M249/ANALISE-M249.md) |
+| M250 | Vagabond × “Young” (Vacations) — Semimetal | Internacional | 16:9 | ANALISADA_COMPLETA | [lote-17/M250/ANALISE-M250.md](lote-17/M250/ANALISE-M250.md) |
 
-- **9:16 nativo de conteúdo: 2/40 no bloco** (M231 MPB e M236 internacional, Lote 16; alvo de ≥2 fortes atingido). Vertical forte segue raro; insistir sem inflar letterbox nem baixar a régua.
+## Mapa final de lacunas (após M241–M250, bloco fechado)
+
+- **9:16 nativo de conteúdo: 3/50 no bloco** (M231 MPB, M236 e M246 internacionais; M242 é canvas 9:16 com área ativa ~51%, não forte). Vertical forte segue raro; para 1080×1920, recomposição, não crop.
 - **Amostragem ampliada funcionou:** 4 fps integral + 8/12 fps refinou a leitura de transição/máscara/parallax em 9 das 10 referências do Lote 14.
 - **MPB brasileira:** M231 é MPB vertical nativo forte; busca por MPB autoral novo esbarra em agregadores, legenda simples e duplicações.
-- **Tracking fino de footage:** aderência demonstrada em M238 (footage de jogo, coordenadas antes/durante/depois), método tracker vs keyframe não demonstrado; tracking sobre footage fotográfico segue aberto.
+- **Tracking fino de footage:** aderência demonstrada em M238 (footage de jogo, coordenadas antes/durante/depois), método tracker vs keyframe não demonstrado; tracking sobre footage fotográfico não demonstrado em 50 referências. Síntese final em [APRENDIZADO-POR-LOTE/SINTESE-FINAL-M201-M250.md](APRENDIZADO-POR-LOTE/SINTESE-FINAL-M201-M250.md).
 - **Autoria:** graduada nas 10; M218 é remake declarado. Direitos de terceiros sem licença; áudio muted, sincronismo fino não validado.

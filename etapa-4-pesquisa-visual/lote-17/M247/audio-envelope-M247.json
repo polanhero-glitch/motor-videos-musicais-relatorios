@@ -1,0 +1,26 @@
+{
+ "id": "M247",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.2729,
+  "rms_p95": 0.3517,
+  "rms_max": 0.3916,
+  "silencio_pct": 0.2,
+  "n_onsets": 13
+ },
+ "onsets_s": [
+  0.7,
+  1.1,
+  2.1,
+  5.0,
+  9.7,
+  10.6,
+  15.3,
+  19.2,
+  22.0,
+  26.7,
+  32.1,
+  32.4,
+  38.1
+ ]
+}
