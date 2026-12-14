@@ -19,7 +19,7 @@
 - Comprovado: arquivo 9:16 e área ativa medida nas 25; logs de passagem integral muted; hashes dos pacotes.
 - Aprovado: nada do lote 2 ainda; aguarda auditoria independente.
 - Reprovado/descartado: candidatos fora da régua registrados nas trocas.
-- Auditoria preliminar V001–V050: cinco artifacts de cada lote baixados; 658/658 JPGs passaram nos dez manifestos SHA-256. Contatos 1 fps de todas as 50 referências e folhas 4 fps de todas as 50 referências revisados em mosaicos. Parecer preliminar ampliado publicado; auditoria semântica/visual completa ainda pendente (inspeção ampliada das folhas 4 fps, 8/12 fps, crops, confronto com fichas e fontes originais).
+- Auditoria preliminar V001–V050: cinco artifacts de cada lote baixados; 658/658 JPGs passaram nos dez manifestos SHA-256. Contatos 1 fps de todas as 50 referências e folhas 4 fps de todas as 50 referências revisados em mosaicos. Parecer preliminar ampliado publicado; análises V001–V050 lidas e confrontadas em nível inicial com os painéis 4 fps; quatro painéis adicionais de 8/12 fps e crops prioritários revisados (V001/V002/V007/V013/V019/V020, V024/V028/V029/V030/V031/V035, V039/V043/V044/V045/V046/V047/V050, V022/V040/V042/V048/V049). Auditoria semântica/visual completa ainda pendente: inspeção ampliada individual, verificação das fontes originais, proveniência/licenças e métricas.
 - Pendente: concluir auditoria individual V001–V050; depois fechar pendências do corpus M001–M250 e emitir parecer consolidado das bibliotecas.
 
 ## Próxima ação
