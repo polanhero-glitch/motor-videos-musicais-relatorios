@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M110 aprovadas com ressalvas; M111–M130 completas e aguardando auditoria.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M130 aprovadas com ressalvas; M131–M150 completas e aguardando auditoria.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -134,26 +134,26 @@ Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2
 | M128 | Jordan Belson — Allures (1961) | D luz/projeção / orbe, flash de cor, mandalas de pontos | ANALISADA_COMPLETA | [lote-08/M128/ANALISE-M128.md](lote-08/M128/ANALISE-M128.md) |
 | M129 | Autechre — "Gantz Graf" (2002, vídeo de Alex Rutterford) | D objeto único / cromo metamorfoseando no vazio | ANALISADA_COMPLETA | [lote-08/M129/ANALISE-M129.md](lote-08/M129/ANALISE-M129.md) |
 | M130 | Hy Hirsh — Gyromorphosis (1956) | D linhas giratórias / móbile de feixes sobrepostos | ANALISADA_COMPLETA | [lote-08/M130/ANALISE-M130.md](lote-08/M130/ANALISE-M130.md) |
-| M131 | — | — | PENDENTE | — |
-| M132 | — | — | PENDENTE | — |
-| M133 | — | — | PENDENTE | — |
-| M134 | — | — | PENDENTE | — |
-| M135 | — | — | PENDENTE | — |
-| M136 | — | — | PENDENTE | — |
-| M137 | — | — | PENDENTE | — |
-| M138 | — | — | PENDENTE | — |
-| M139 | — | — | PENDENTE | — |
-| M140 | — | — | PENDENTE | — |
-| M141 | — | — | PENDENTE | — |
-| M142 | — | — | PENDENTE | — |
-| M143 | — | — | PENDENTE | — |
-| M144 | — | — | PENDENTE | — |
-| M145 | — | — | PENDENTE | — |
-| M146 | — | — | PENDENTE | — |
-| M147 | — | — | PENDENTE | — |
-| M148 | — | — | PENDENTE | — |
-| M149 | — | — | PENDENTE | — |
-| M150 | — | — | PENDENTE | — |
+| M131 | Chico Science & Nação Zumbi — "Maracatu Atômico" (1996, dir. Raul Machado) | A capítulos de matéria / manguebeat saturado | ANALISADA_COMPLETA | [lote-09/M131/ANALISE-M131.md](lote-09/M131/ANALISE-M131.md) |
+| M132 | OK Go — "This Too Shall Pass" (máquina de Rube Goldberg, 2010) | A plano-sequência / transição como causa-efeito | ANALISADA_COMPLETA | [lote-09/M132/ANALISE-M132.md](lote-09/M132/ANALISE-M132.md) |
+| M133 | BaianaSystem — "PLAYSOM" (Lyric Video, 2015) | B lyric brasileiro autoral / palavra atrás do corpo mascarado | ANALISADA_COMPLETA | [lote-09/M133/ANALISE-M133.md](lote-09/M133/ANALISE-M133.md) |
+| M134 | Emicida part. Dona Onete, Jé Santiago e Papillon — "Eminência Parda" (Lyric Video, 2019) | B lyric rap brasileiro / deformação e capítulos por voz | ANALISADA_COMPLETA | [lote-09/M134/ANALISE-M134.md](lote-09/M134/ANALISE-M134.md) |
+| M135 | Luan Santana — "Você de Mim Não Sai" (Lyric Vídeo, Som Livre, 2012) | B lyric sertanejo / frase ocluída pela floresta | ANALISADA_COMPLETA | [lote-09/M135/ANALISE-M135.md](lote-09/M135/ANALISE-M135.md) |
+| M136 | twenty one pilots — "Cancer" [Official Lyric Video, 2016] | B lyric / tracking pelo livro rosa na biblioteca | ANALISADA_COMPLETA | [lote-09/M136/ANALISE-M136.md](lote-09/M136/ANALISE-M136.md) |
+| M137 | Ari Goldwag — "Lo Nafsik Lirkod" [Lyric Video, 2018] | B lyric hebraico RTL / letra-monumento e piso em perspectiva | ANALISADA_COMPLETA | [lote-09/M137/ANALISE-M137.md](lote-09/M137/ANALISE-M137.md) |
+| M138 | "Tumi Jantei Paro Naa", Cheeni 2 (SVF Music, 2023) | B lyric bengali / caligrafia que migra e foge do rosto | ANALISADA_COMPLETA | [lote-09/M138/ANALISE-M138.md](lote-09/M138/ANALISE-M138.md) |
+| M139 | Vulfpeck feat. Joey Dosik — "LAX" (2020) | B adjacente / frase em moldura oval, corpos ocluem | ANALISADA_COMPLETA | [lote-09/M139/ANALISE-M139.md](lote-09/M139/ANALISE-M139.md) |
+| M140 | "garota de ipanema" — @predossousa (fan edit MPB vertical) | C fan edit MPB 9:16 nativo / colagem P&B câmera virtual | ANALISADA_COMPLETA | [lote-09/M140/ANALISE-M140.md](lote-09/M140/ANALISE-M140.md) |
+| M141 | "thv + jorge ben!!" — @archivthv (fan edit MPB moodboard vertical) | C fan edit MPB 9:16 nativo / moodboard sem letra | ANALISADA_COMPLETA | [lote-09/M141/ANALISE-M141.md](lote-09/M141/ANALISE-M141.md) |
+| M142 | "mas enfim estou aqui" (Erasmo Carlos) — @rafadasartes | C lyric edit MPB 9:16 nativo / cartaz serigráfico | ANALISADA_COMPLETA | [lote-09/M142/ANALISE-M142.md](lote-09/M142/ANALISE-M142.md) |
+| M143 | Liz (IVE) edit — @sydztoo | C fan edit internacional vertical 3:4 / duas velocidades | ANALISADA_COMPLETA | [lote-09/M143/ANALISE-M143.md](lote-09/M143/ANALISE-M143.md) |
+| M144 | ScorpionsUltd — "Whisper Of The Beast" (AMV, 2004) | C AMV / tipografia riscada na pele com tracking | ANALISADA_COMPLETA | [lote-09/M144/ANALISE-M144.md](lote-09/M144/ANALISE-M144.md) |
+| M145 | Kutiman — "Thru-you - 03 - I'm New" (2009) | C mashup ensemble / entradas e mosaico no clímax | ANALISADA_COMPLETA | [lote-09/M145/ANALISE-M145.md](lote-09/M145/ANALISE-M145.md) |
+| M146 | Lasse Gjertsen — "Hyperactive" (2005; upload 2006) | C sample do corpo / corte como nota | ANALISADA_COMPLETA | [lote-09/M146/ANALISE-M146.md](lote-09/M146/ANALISE-M146.md) |
+| M147 | PES — Fresh Guacamole (2012) | D stop-motion / substituição de objetos por rima | ANALISADA_COMPLETA | [lote-09/M147/ANALISE-M147.md](lote-09/M147/ANALISE-M147.md) |
+| M148 | Blu — Muto (2008) | D metamorfose pintada sobre arquitetura real | ANALISADA_COMPLETA | [lote-09/M148/ANALISE-M148.md](lote-09/M148/ANALISE-M148.md) |
+| M149 | Stan Brakhage — Mothlight (1963) | D matéria orgânica sem câmera / flicker | ANALISADA_COMPLETA | [lote-09/M149/ANALISE-M149.md](lote-09/M149/ANALISE-M149.md) |
+| M150 | Radiohead — "House of Cards" (2008, dir. James Frost) | D nuvem de pontos / rosto que dissolve | ANALISADA_COMPLETA | [lote-09/M150/ANALISE-M150.md](lote-09/M150/ANALISE-M150.md) |
 
 M001 é o piloto aprovado reaproveitado sem refazer (relatórios originais em `piloto-M001/` inalterados). M002–M010 analisadas em 2026-12-13 pelo protocolo frame a frame (passagem integral muted em display virtual, inventário medido de todos os frames, contato 1 fps + densas, Style/Technique/Princípio por referência).
 | M151 | — | — | PENDENTE | — |

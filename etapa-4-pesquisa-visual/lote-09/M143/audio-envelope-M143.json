@@ -1,0 +1,31 @@
+{
+ "id": "M143",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1237,
+  "rms_p95": 0.2338,
+  "rms_max": 0.2768,
+  "silencio_pct": 1.0,
+  "n_onsets": 18
+ },
+ "onsets_s": [
+  0.3,
+  5.1,
+  14.4,
+  15.0,
+  15.6,
+  16.9,
+  17.5,
+  19.2,
+  19.4,
+  20.5,
+  21.6,
+  22.2,
+  22.4,
+  22.9,
+  24.1,
+  24.6,
+  25.2,
+  25.4
+ ]
+}

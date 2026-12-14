@@ -1,0 +1,2 @@
+# Princípio — A fonte é a voz (M134)
+Evidência: M134 inteiro; a abertura ancestral usa escrita fina e tremida, o refrão usa condensada gigante em cartela amarela/vermelha e os versos trocam de fonte e cor a cada entrada. Por que funciona: sem mostrar rostos, o ouvinte reconhece quem canta pela letra desenhada. Uso: canção com várias vozes/participações. Aplicação original: no motor, sistema de fontes por voz com capítulo de cor fixo por participante. Subversão: no trecho em uníssono, todas as fontes se sobrepõem até virar uma só.

@@ -1,0 +1,2 @@
+# Princípio — O objeto-acento guia o olho (M136)
+Evidência: M136, 92 s em diante; entre milhares de livros P&B, só o rosa carrega a palavra e o olho o segue pelo túnel de estantes. Por que funciona: um único acento de cor vira bússola — o espectador nunca se perde, mesmo no caos. Uso: canção introspectiva com mundo denso de objetos. Aplicação original: no motor, objeto-acento único com palavra na superfície, atravessando cenário de objetos repetidos. Subversão: no clímax, o acento se multiplica e o olho perde o guia.

@@ -1,0 +1,12 @@
+{
+ "id": "M149",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.0,
+  "rms_p95": 0.0,
+  "rms_max": 0.0,
+  "silencio_pct": 100.0,
+  "n_onsets": 0
+ },
+ "onsets_s": []
+}

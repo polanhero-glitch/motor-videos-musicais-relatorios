@@ -1,0 +1,2 @@
+# Princípio — A vergonha que vira refrão-cartaz (M142)
+Evidência: M142, 2–6 s e 28–31 s; 'envergonhado' desmonta na tela e o refrão 'é preciso dar um jeito, meu amigo' vira cartaz amarelo/vermelho repetido. Por que funciona: a emoção privada ganha forma pública de cartaz — o espectador lê a própria vergonha como manchete. Uso: MPB de protesto e canções de consciência. Aplicação original: objeto-mascote sério do motor recebendo as palavras do verso, refrão como cartaz de cor trocada. Subversão: no último refrão o cartaz rasga e mostra a rua atrás.

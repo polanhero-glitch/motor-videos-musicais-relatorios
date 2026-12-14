@@ -1,0 +1,2 @@
+# Princípio — O apaixonado visto de fora (M140)
+Evidência: M140, 0–7 s; antes da letra, etiquetas nomeiam 'predo/marcin/juninho' e a cena apresenta um personagem apaixonado como fofoca visual. Por que funciona: a canção vira história de um terceiro — o espectador entra como quem ouve o boato, não como destinatário da declaração. Uso: MPB romântica, bossa, samba-canção. Aplicação original: personagem próprio do motor apresentado por etiquetas antes do refrão, letra entrando como comentário da cena. Subversão: no refrão o personagem percebe a câmera e responde.

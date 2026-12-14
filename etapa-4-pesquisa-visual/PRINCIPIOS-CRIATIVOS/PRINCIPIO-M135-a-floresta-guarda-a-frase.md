@@ -1,0 +1,2 @@
+# Princípio — A floresta guarda a frase (M135)
+Evidência: M135, 20 s em diante; a letra aparece entalhada, atrás da cerca, sobre o caminho e entre troncos, como se o lugar tivesse memorizado a canção. Por que funciona: a paisagem vira prova do sentimento — quem volta ao lugar relê a frase. Uso: canção romântica de memória/lugar. Aplicação original: no motor, ancorar frases em superfícies de um cenário desenhado/fotografado com oclusão por objetos. Subversão: na última volta, as frases somem das superfícies e o lugar fica vazio.

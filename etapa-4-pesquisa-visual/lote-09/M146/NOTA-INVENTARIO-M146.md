@@ -1,0 +1,7 @@
+# Nota de inventário — M146
+
+- Inventário computacional integral: 3169 frames decodificados e medidos (diff/luma/saturação/nitidez/RGB por frame), duração 126,76 s. Isso **não** equivale à inspeção visual humana de cada frame; a inspeção visual foi sobre a folha de contato, as 2 folhas densas e a passagem integral muted no Chrome/Xvfb (log em `log-reproducao-integral-M146.json`, player em `player-passagem-integral-M146.html`).
+- Folhas inspecionadas: contato 1 fps, densa de entrada do groove 25–43 s a 2 fps, densa de boca como partitura 83–101 s a 2 fps.
+- Arquivos nesta pasta: `ANALISE-M146.md`, `NOTA-INVENTARIO-M146.md`, `M146.mp4` (cópia analisada, não redistribuída), `inventario-M146-todos-frames.csv` (integral), `inventario-M146-resumido.csv` (resumo por segundo + cortes candidatos), `metricas-resumo-M146.json`, `audio-envelope-M146.json`, `log-reproducao-integral-M146.json`, `player-passagem-integral-M146.html`.
+- Evidências visuais (exatamente 4 JPG): `~/workspace/motor-validacao/etapa-4-lote9/evidencias/M146/` — contato, 2 densas e capturas da passagem integral. São folhas reduzidas para análise interna, não redistribuição da obra.
+- Cópia analisada: formato servido pela plataforma hoje (3.301.916 bytes, 450×360, AV1+Opus em contêiner MP4 via yt-dlp público sem login; metadados em `downloads/M146-hyperactive.info.json`). Conclusões valem para esta cópia; download público não é licença de reutilização.

@@ -1,0 +1,21 @@
+{
+ "id": "M132",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1126,
+  "rms_p95": 0.1553,
+  "rms_max": 0.2002,
+  "silencio_pct": 4.6,
+  "n_onsets": 8
+ },
+ "onsets_s": [
+  29.2,
+  50.2,
+  50.6,
+  53.2,
+  62.2,
+  62.6,
+  77.6,
+  211.5
+ ]
+}

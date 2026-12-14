@@ -1,0 +1,2 @@
+# Princípio — Esperar a virada (M143)
+Evidência: M143, 0–14 s lentos contra 15–26 s velocity; a legenda miúda segura a atenção até a explosão de cortes. Por que funciona: o contraste de velocidade vira evento — quem esperou sente recompensa, e o loop recomeça lento. Uso: edits de performance e refrões com drop. Aplicação original: apresentação calma de um personagem/cena brasileira e virada de montagem no refrão, com material próprio. Subversão: a virada nunca vem e o close final quebra a quarta parede.

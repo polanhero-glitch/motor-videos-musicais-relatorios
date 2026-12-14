@@ -1,0 +1,17 @@
+{
+ "id": "M140",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1251,
+  "rms_p95": 0.1757,
+  "rms_max": 0.2046,
+  "silencio_pct": 0.4,
+  "n_onsets": 4
+ },
+ "onsets_s": [
+  9.0,
+  12.6,
+  15.1,
+  16.8
+ ]
+}

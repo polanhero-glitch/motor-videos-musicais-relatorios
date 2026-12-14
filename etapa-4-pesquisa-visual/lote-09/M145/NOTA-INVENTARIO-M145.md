@@ -1,0 +1,7 @@
+# Nota de inventário — M145
+
+- Inventário computacional integral: 9528 frames decodificados e medidos (diff/luma/saturação/nitidez/RGB por frame), duração 381,12 s. Isso **não** equivale à inspeção visual humana de cada frame; a inspeção visual foi sobre a folha de contato, as 2 folhas densas e a passagem integral muted no Chrome/Xvfb (log em `log-reproducao-integral-M145.json`, player em `player-passagem-integral-M145.html`).
+- Folhas inspecionadas: contato 1 fps, densa de entrada vocal 108–126 s a 2 fps, densa de mosaico 200–218 s a 2 fps.
+- Arquivos nesta pasta: `ANALISE-M145.md`, `NOTA-INVENTARIO-M145.md`, `M145.mp4` (cópia analisada, não redistribuída), `inventario-M145-todos-frames.csv` (integral), `inventario-M145-resumido.csv` (resumo por segundo + cortes candidatos), `metricas-resumo-M145.json`, `audio-envelope-M145.json`, `log-reproducao-integral-M145.json`, `player-passagem-integral-M145.html`.
+- Evidências visuais (exatamente 4 JPG): `~/workspace/motor-validacao/etapa-4-lote9/evidencias/M145/` — contato, 2 densas e capturas da passagem integral. São folhas reduzidas para análise interna, não redistribuição da obra.
+- Cópia analisada: formato servido pela plataforma hoje (15.026.780 bytes, 540×360, VP9+Opus em contêiner MP4 via yt-dlp público sem login; metadados em `downloads/M145-kutiman.info.json`). Conclusões valem para esta cópia; download público não é licença de reutilização.
