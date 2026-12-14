@@ -2,7 +2,7 @@
 
 Etapa complementar e separada do corpus M001–M250 (encerrado e aprovado com ressalvas). IDs próprios V; não altera nem reabre a contagem M. Regra eliminatória: arquivo 9:16 e composição concebida para a coluna vertical, área ativa medida; horizontal em canvas, letterbox, crop e quadrado/retrato fora de 9:16 não contam.
 
-**Lote 1 V001–V025: entregue; auditoria independente em andamento (2026-12-14).** Classificação documental da Muse: 19 fortes plenos, 3 com ressalva (V013, V019, V024) e 3 fracos justificados (V001, V002, V007). Correções documentais registradas: duração V025 explicada, V019 re-medido, V020/V024 proveniência vertical indeterminada, V006/V009 atribuição incerta. Auditoria preliminar: hashes dos 326 JPGs verificados; contatos 1 fps e folhas 4 fps revisados em mosaicos. Parecer final ainda pendente.
+**Lote 1 V001–V025: entregue; auditoria independente em andamento (2026-12-14).** Relatórios de segunda passada visual: [parte 2](../../../SEGUNDA-PASSADA-VISUAL-AMPLIADA-V001-V025-PARTE2.md) · [parte 3](../../../SEGUNDA-PASSADA-VISUAL-AMPLIADA-V001-V025-PARTE3.md). Classificação documental da Muse: 19 fortes plenos, 3 com ressalva (V013, V019, V024) e 3 fracos justificados (V001, V002, V007). Correções documentais registradas: duração V025 explicada, V019 re-medido, V020/V024 proveniência vertical indeterminada, V006/V009 atribuição incerta. Auditoria preliminar: hashes dos 326 JPGs verificados; contatos 1 fps e folhas 4 fps revisados em mosaicos. Parecer final ainda pendente.
 
 | ID | Obra | Editor | Categoria | Vertical | Análise | Fichas |
 |---|---|---|---|---|---|---|
