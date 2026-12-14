@@ -16,11 +16,25 @@ A integridade criptográfica confirma que os JPGs extraídos correspondem aos ha
 
 ## 2. Inspeção visual já realizada
 
-Foram examinados visualmente os 25 contatos de 1 fps de V001–V025 e os 25 contatos de 1 fps de V026–V050. Também foram examinadas folhas representativas de amostragem 4 fps para as 25 referências de cada lote. Para V026–V050, houve ainda ampliação de contatos de V026, V027, V029, V042, V045 e V047.
+Foram examinados visualmente os 25 contatos de 1 fps de V001–V025 e os 25 contatos de 1 fps de V026–V050. Também foram montados e examinados nove painéis de revisão que cobrem as folhas 4 fps de todas as 50 referências (V001–V050), em lotes de cinco IDs. A revisão em mosaico permitiu avaliar continuidade visual geral, variedade de planos, estabilidade de composição e padrões repetitivos, mas não substitui a inspeção ampliada de cada folha individual. Para V026–V050, houve ainda ampliação de contatos de V026, V027, V029, V042, V045 e V047.
 
 A inspeção em mosaicos serve para identificar composição, linguagem visual, continuidade geral e anomalias evidentes. Ela não equivale à inspeção individual de todas as 658 imagens, à reprodução independente de todos os 50 vídeos ou à validação quadro a quadro.
 
 ## 3. Observações visuais preliminares — sem veredito
+
+### Revisão transversal das folhas 4 fps (V001–V050)
+- V001–V005: V001 mantém legibilidade baixa/densa da tipografia em estilo de código; V002 usa objetos/papéis manuscritos; V003 apresenta narrativa ilustrada em painéis; V004–V005 apresentam montagem narrativa com cenas de aparência cinematográfica. A sequência de folhas revela mudanças de cenas, mas a qualidade da narrativa e consistência dos personagens exigem conferência ampliada.
+- V006–V010: V006 é montagem de paisagem; V007 performance em palco escuro; V008 tipografia em telas de aparelhos físicos; V009 plateia/performance; V010 sequência tutorial/coreográfica. V008 demonstra integração visual com um objeto, não tracking 3D comprovado.
+- V011–V015: V011–V012 usam retratos de cinema/série em close; V013–V015 são edits de manhwa/game/anime com painéis e closes. Há forte dependência de material de terceiros; não confundir a edição com criação de assets originais.
+- V016–V020: cinética tipográfica com repetição, blocos, deformação e layouts editoriais. V016 e V019 apresentam variação de escala e repetição; V017 e V020 usam faixas tipográficas; V018 explora anéis/HUD. A inspeção em mosaico não resolve a legibilidade em reprodução real nem a proveniência de V020.
+- V021–V025: V021 é clipe/performance com planos longos; V022 visualizer generativo de alto contraste; V023 animação de dança com corpos em coluna; V024 montagem multicâmera de palco; V025 motion design de interface/waveform. A sequência visual sustenta a classificação de diversidade, mas não comprova sincronismo musical.
+- V026–V030: V026–V027 apresentam narrativa animada com cortes e cenários; V028 performance ao vivo; V029 mantém composição tipográfica centrada e áreas vazias relevantes; V030 animação de linha/desenho com progressão gráfica. A revisão reforça a necessidade de avaliar densidade e legibilidade de V029 em tela real.
+- V031–V035: V031 montagem de rap/performance; V032 duo/coreografia; V033 performance de grupo; V034 plano fixo de banda/performance com comentário textual; V035 performance ao vivo com luz e silhuetas. Em algumas folhas há quadros muito semelhantes consecutivos; verificar se são pausas intencionais, baixa variação da fonte ou repetição na extração.
+- V036–V040: V036–V039 exploram painéis de manhwa/horror com movimentos de câmera/recortes; V037 usa footage/game cinematográfico; V040 mistura cenas e elementos editoriais. O fim de V040 contém uma sequência escura com marcações “9:16”; é necessário conferir se é elemento da obra ou tela técnica/outro artefato da captura.
+- V041–V045: V041 tipografia grunge e repetição; V042 círculos concêntricos e texto rotativo, visualmente uma das referências tipográficas mais ricas; V043 lyric sobre retrato/footage; V044 animação indie ilustrada com cenários e personagens; V045 tipografia tech-house com palavra central e fundo/capa, mantendo ressalva de espaço vazio/composição.
+- V046–V050: V046 colagem com imagem girada e sobreposições; V047 visualização de stems/interface com áreas claras e espaços extensos; V048 performance de forró; V049 visualizer modular/split; V050 animação 2D frame a frame com silhuetas e painéis azuis. V046 e V047 exigem análise de orientação, densidade e legibilidade; V050 exige conferir consistência temporal do desenho.
+
+Essas observações são achados de triagem visual por mosaicos 4 fps. Não alteram por si só as classificações da Muse e não equivalem a parecer individual final.
 
 ### V001–V025
 - V001: tipografia em estilo de código, densa e de contraste reduzido; exige revisão de legibilidade em escala de tela.
