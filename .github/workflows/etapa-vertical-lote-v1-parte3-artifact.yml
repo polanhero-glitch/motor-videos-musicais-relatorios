@@ -1,0 +1,21 @@
+name: etapa-vertical-lote-v1-parte3-artifact
+on:
+  workflow_dispatch:
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar e conferir
+        run: |
+          curl -L -o parte.zip https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa-vertical-lote-v1-parte3/etapa-vertical-lote-v1-parte3-V011-V015_evidencias.zip
+          test "$(stat -c%s parte.zip)" = "9657072"
+          echo "f0f982e9f0c4d9f672ab631388450e1826de8ab0762be4eb1cefd172bb2eb249  parte.zip" | sha256sum -c -
+          mkdir -p pacote && unzip -o parte.zip -d pacote
+          test "$(find pacote -name '*.jpg' | wc -l)" = "60"
+      - name: Publicar artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa-vertical-lote-v1-parte3-evidencias
+          path: pacote/
+          compression-level: 0
+          retention-days: 30
