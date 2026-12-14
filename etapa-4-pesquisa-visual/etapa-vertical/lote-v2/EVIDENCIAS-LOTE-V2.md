@@ -1,6 +1,6 @@
 # Evidências — Lote vertical 2 (V026–V050)
 
-332 JPGs no total, em 5 pacotes menores por grupo de 5 (contato 1 fps, folhas 4 fps, janelas 8 fps, micro 12 fps, crops, capturas da passagem integral muted). Manifesto SHA256SUMS.txt dentro de cada ZIP, conferido em extração limpa. Publicação Release/workflow/artifact pela sessão web logada; runs a registrar na issue #1.
+332 JPGs no total, em 5 pacotes menores por grupo de 5 (contato 1 fps, folhas 4 fps, janelas 8 fps, micro 12 fps, crops, capturas da passagem integral muted). Manifesto SHA256SUMS.txt dentro de cada ZIP, conferido em extração limpa. Publicação em Releases/workflows/artifacts concluída; os cinco runs e seus artifacts estão registrados na issue #1.
 
 - Parte 1 (V026–V030): `etapa-vertical-lote-v2-parte1-V026-V030_evidencias.zip` — 21426667 bytes, SHA-256 `51f589e6887f6613342183f0a32114ea3b54f8b00a5bf6b867c22faf9cffc8bc`, 77 JPGs. Release `etapa-vertical-lote-v2-parte1` → artifact `etapa-vertical-lote-v2-parte1-evidencias`.
 - Parte 2 (V031–V035): `etapa-vertical-lote-v2-parte2-V031-V035_evidencias.zip` — 16393254 bytes, SHA-256 `18dc875ce2f9f4e5a56d8368515e1b89d4c4beb4e8b3634214280b08d6d93312`, 77 JPGs. Release `etapa-vertical-lote-v2-parte2` → artifact `etapa-vertical-lote-v2-parte2-evidencias`.
