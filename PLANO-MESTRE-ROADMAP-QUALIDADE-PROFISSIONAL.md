@@ -1,0 +1,439 @@
+# Plano-mestre do NIMBO — roadmap para qualidade audiovisual profissional
+
+**Versão 1.0 · 14/12/2026 · Documento central de direção, validação e governança**
+
+**Missão:** construir, por meio da Muse, um motor próprio de criação e renderização de vídeos musicais capaz de produzir peças autorais com acabamento audiovisual extremamente profissional, identidade visual, liberdade criativa, tipografia avançada, sincronização musical expressiva, composição sofisticada, efeitos combináveis, integração de foto/vídeo e renderização confiável.
+
+> Este documento é a referência central para a sequência do projeto. Não apaga relatórios históricos nem transforma hipóteses em fatos. Em caso de conflito com instruções antigas, registrar o conflito e seguir a decisão mais recente e explícita do usuário. Não executar silenciosamente uma instrução obsoleta.
+
+---
+
+# 0. Regras de continuidade e execução
+
+Antes de qualquer trabalho, a Muse deve ler este documento e os relatórios referenciados, conferir o estado real do GitHub e atualizar um registro de estado com: etapa atual, último commit, entregáveis concluídos, pendências, decisões tomadas, próximo passo e atividades proibidas.
+
+A Muse deve distinguir rigorosamente:
+- pesquisa documental;
+- especificação;
+- experimento executável;
+- protótipo descartável;
+- implementação definitiva;
+- validação de produção;
+- operação.
+
+Uma pesquisa não é um teste. Um protótipo não é o motor. Uma cena de 10 segundos não prova estabilidade em vídeos longos. Um frame bonito não prova qualidade temporal. Um pacote publicado não prova que foi baixado e inspecionado.
+
+Toda entrega deve registrar objetivo, escopo autorizado, arquivos alterados, commit SHA, comandos, logs, métricas, evidências, hashes, limitações, riscos abertos, critérios aprovados/reprovados e próximo passo. Nunca afirmar que um vídeo foi assistido, um binário foi inspecionado, um teste foi executado ou um arquivo foi publicado sem comprovação verificável.
+
+Não instalar dependências, contratar serviços, adquirir hardware, baixar ou redistribuir assets sem direitos, alterar projetos existentes, iniciar implementação definitiva ou ampliar pesquisa de referências sem autorização aplicável. O usuário não deve precisar repetir decisões já registradas.
+
+## Regra de atualização de contexto
+
+Ao final de cada etapa, atualizar no GitHub:
+- ESTADO-ATUAL-DO-PROJETO.md — etapa, entregáveis, pendências, próximo passo e bloqueios;
+- DECISOES-DO-PROJETO.md — decisões explícitas do usuário e consequências;
+- REGISTRO-DE-GATES.md — critérios, evidências e pareceres;
+- MATRIZ-REQUISITO-EVIDENCIA.md — requisito → teste → evidência → estado;
+- REGISTRO-DE-RISCOS-ATUALIZADO.md — riscos originais e novos;
+- CHANGELOG-PLANO-MESTRE.md — alterações do roadmap.
+
+Não duplicar relatórios extensos: referenciar os documentos originais. O ChatGPT deve consultar GitHub e evidências antes de recomendar a próxima etapa.
+
+---
+
+# 1. Visão do produto e definição de qualidade
+
+## 1.1 O motor que queremos
+
+Um sistema de criação audiovisual orientado a projeto, cena, timeline e composição, capaz de combinar:
+- tipografia como elemento visual e narrativo, não apenas legenda;
+- shaping correto, fontes variáveis e animação por palavra, sílaba, cluster e glifo;
+- música, voz, batida, onset, dinâmica, fraseado e eventos editáveis;
+- fotografia, vídeo, recorte, máscara, tracking, oclusão e profundidade;
+- camadas, materiais, composição, transições, câmera e efeitos;
+- efeitos independentes, combináveis e com parâmetros animáveis;
+- elementos vetoriais, raster, generativos, 2D, 2.5D e 3D quando justificado;
+- prévia e render final baseados no mesmo modelo de cena;
+- render offline determinístico, cache, pré-renderização e exportação confiável.
+
+O foco inicial em edits de MPB para TikTok orienta os primeiros casos de uso, mas não limita o motor a MPB ou a uma única estética. Não pode ser um gerador preso a templates ou presets fechados. Presets poderão existir futuramente como ponto de partida, nunca como teto criativo.
+
+## 1.2 O que significa padrão profissional
+
+Avaliar separadamente:
+1. Direção de arte: conceito, identidade, hierarquia, coerência musical e intenção.
+2. Tipografia: fontes, shaping, kerning, espaçamento, legibilidade, composição e animação.
+3. Motion design: timing, easing, antecipação, peso, continuidade, repouso e transições.
+4. Sincronização: voz, sílabas, palavras, batidas, ataques, pausas e mudanças musicais.
+5. Imagem: qualidade de footage, enquadramento, cor, textura, recortes, profundidade e integração.
+6. Efeitos: acabamento, controle, combinação, dosagem e ausência de artefatos.
+7. Montagem/narrativa: progressão, variedade, respiração, clímax e continuidade.
+8. Acabamento técnico: resolução, fps, cor, alpha, áudio, codec e ausência de flicker, clipping ou frames faltantes.
+9. Consistência: reprodutibilidade, estabilidade e correção sem quebrar cenas não relacionadas.
+10. Usabilidade criativa: capacidade de criar soluções novas sem editar código para cada detalhe.
+
+Um resultado só poderá ser chamado profissional se passar por três níveis: integridade técnica, qualidade visual e direção de arte. Métricas não substituem revisão humana. Uma falha eliminatória de tipografia ou sincronismo não pode ser escondida por uma média alta.
+
+## 1.3 Princípios inegociáveis
+
+- Liberdade criativa máxima é prioridade; velocidade não deve eliminar capacidade.
+- Hardware limitado não justifica amputar recursos. Investigar CPU, GPU, render offline, ROI, downscale seletivo, cache e pré-render.
+- Prévia e final devem compartilhar o mesmo modelo e semântica.
+- Determinismo: tempo explícito, assets resolvidos, seeds estáveis e render reproduzível.
+- Tipografia correta vem antes de efeitos decorativos.
+- Codepoint, grafema, cluster, glifo, sílaba, palavra e run são unidades distintas.
+- Música deve gerar eventos editáveis e corrigíveis, não uma caixa-preta.
+- Licenças, hashes e proveniência são obrigatórios.
+- Falha deve ser explícita; nunca substituir fonte, asset ou frame silenciosamente.
+- Toda afirmação técnica deve ser rotulada como medida, observada, inferida, hipótese, não testada ou decisão.
+
+## 1.4 Decisões de produto já documentadas
+
+O plano de validação registra VM atual como ambiente inicial, 1080×1920 a 30 fps como saída inicial, liberdade criativa acima da velocidade e possibilidade de GPU se os testes justificarem. Manter essas decisões até nova decisão explícita.
+
+---
+
+# 2. Estado existente — preservar o trabalho já feito
+
+## 2.1 Etapa 1: pesquisa e riscos
+
+A Matriz Consolidada registra 85 riscos em seis grupos, 85 testes futuros especificados e sete cenas-padrão de regressão. Achados fundamentais:
+- tipografia é critério eliminatório;
+- WebGL/WebGPU headless podem operar via SwiftShader e não equivalem a GPU física;
+- pré-render, cache, ROI e downscale seletivo são centrais para efeitos pesados;
+- a composição deve avaliar árvore de cena + grafo de efeitos + grafo de sinais;
+- sílaba cantada em português exige validação e override manual;
+- texto atrás de pessoas/objetos depende de máscara, alpha, rotoscopia ou depth;
+- determinismo, licenças e regressão visual devem existir desde o núcleo;
+- a maior lacuna original é como produzir onsets, batidas, envelope e alinhamento palavra/sílaba, com erro mensurável e custo de correção.
+
+Referência: MATRIZ-CONSOLIDADA-DE-RISCOS-E-PLANO-DE-VALIDACAO.md.
+
+## 2.2 Experimento 1 — ambiente gráfico
+
+Foi executado na VM. O relatório documenta Chrome headless, Canvas 2D, WebGL/SwiftShader, caminhos CPU e FFmpeg. Canvas 2D, Pillow/NumPy, OpenCV no venv e FFmpeg codificador/mux foram aprovados no escopo medido. WebGL procedural por pixel foi reprovado em desempenho na VM; WebGPU SwiftShader permaneceu condicional/não medido em sequência. Captura PNG/CDP foi gargalo em alguns caminhos. A execução longa de 900 frames não foi concluída sob contenção.
+
+Não extrapolar esses resultados para cenas complexas ou vídeos longos.
+
+Referência: RELATORIO-EXPERIMENTO-1-AMBIENTE-GRAFICO.md.
+
+## 2.3 Experimento 2 — tipografia
+
+O relatório documenta HarfBuzz + FreeType, glyph IDs, clusters, offsets, kerning, ligaduras, NFC/NFD, fontes variáveis, detecção de falhas e repouso/determinismo. O parecer independente aprovou a prova de viabilidade, mas apontou uma diferença importante entre shaping do run completo e novo shaping de substrings na Frente C. O adendo posterior de rasterização glyph-ID e a prova integrada da Etapa 3 devem ser avaliados em conjunto.
+
+Estado honesto:
+- shaping e estrutura tipográfica têm evidência positiva no corpus testado;
+- há prova complementar de rasterização glyph-ID;
+- não generalizar para fontes/features arbitrárias sem testes;
+- legibilidade formal L3 não está aprovada enquanto o limiar não for definido;
+- textura/vídeo real dentro da letra não foi provado pelo experimento sintético;
+- sincronismo musical real e sílaba vocal não foram provados;
+- publicação de pacote não equivale à inspeção visual independente.
+
+Referências: RELATORIO-EXPERIMENTO-2-NUCLEO-TIPOGRAFICO.md; PARECER-CHATGPT-EXPERIMENTO-2-REVISAO-INDEPENDENTE.md; ADENDO-EXPERIMENTO-2-RASTERIZACAO-GLYPH-ID.md; RELATORIO-TRANSFERENCIA-EVIDENCIAS-EXPERIMENTO-2.md.
+
+## 2.4 Etapa 3 — vertical slice existente
+
+Existe uma prova integrada de 10 segundos, 1080×1920, 30 fps, com shaping de run completo, rasterização glyph-ID, animação por palavra e cluster, fonte variável, vídeo sintético mascarado, textura preenchendo palavra, efeitos independentes, transição, áudio instrumental sintético, onsets e timeline determinística.
+
+Limites declarados: mídia sintética, áudio sem voz, duração curta, não prova escalabilidade para 40–60 segundos, e binários MP4/frames/áudio com pendência de transferência/inspeção independente. É uma prova útil, mas não é o motor completo nem substitui os Experimentos 3, 4 e 5 do plano original.
+
+Referências: etapa-3-validacao-pratica/PLANO-ETAPA-3.md; etapa-3-validacao-pratica/RELATORIO-VERTICAL-SLICE.md.
+
+## 2.5 Pesquisa visual M e V
+
+O corpus principal M001–M250 está registrado como concluído/entregue em seus lotes, com ressalvas e auditorias conforme os índices. A biblioteca vertical V001–V050 é complementar e deve permanecer separada.
+
+V001–V025 foram entregues; há 19 fortes plenos, 3 fortes com ressalva e 3 fracos justificados. Existem incertezas de proveniência/autoria/força vertical registradas. As 326 imagens foram reempacotadas em cinco pacotes verificáveis. A existência dos pacotes não prova que a inspeção visual independente foi concluída.
+
+**Decisão mais recente do usuário nesta conversa:** V026–V050 está autorizado como continuação do trabalho da Muse. A instrução antiga no GitHub que ainda o marca bloqueado está desatualizada e deve ser corrigida. Não reiniciar V001–V025, não pedir nova autorização e não iniciar outra busca de 50 vídeos após V050. A busca adicional de referências pelo ChatGPT foi cancelada.
+
+Referências: etapa-4-pesquisa-visual/README.md; etapa-4-pesquisa-visual/etapa-vertical/INDICE-V001-V050.md; etapa-4-pesquisa-visual/etapa-vertical/lote-v1/CORRECOES-AUDITORIA-V001-V025.md; etapa-4-pesquisa-visual/etapa-vertical/lote-v1/EVIDENCIAS-LOTE-V1.md.
+
+## 2.6 Não confundir
+
+- E1 não aprova arquitetura.
+- E2 não prova sincronização musical nem mídia real.
+- Vertical slice não substitui E3/E4/E5.
+- Referência visual não prova o método técnico usado.
+- Arquivo 9:16 não prova composição nativa vertical.
+- Onset não é automaticamente batida percebida.
+- Alinhamento de palavra não é alinhamento silábico cantado.
+- Um frame bonito não prova consistência temporal.
+- Pacote publicado não prova download e inspeção.
+
+---
+
+# 3. Fase imediata — concluir V026–V050 e fechar a biblioteca
+
+## 3.1 Entrega da Muse
+
+Concluir somente V026–V050, seguindo o protocolo já definido: IDs próprios, 9:16 real e composição vertical genuína, diversidade sem baixar a régua, passagem integral, distinção entre reprodução e amostragem, proveniência, direitos, resolução, fps, duração, área ativa, hashes, análises individuais, evidências e manifesto.
+
+Atualizar índice e síntese V001–V050. Não buscar V051–V100, não iniciar C001–C150 e não abrir outra pesquisa de referências. Depois de V050, parar.
+
+## 3.2 Auditoria independente
+
+Depois da entrega:
+1. conferir commits, arquivos, índices, links, releases, workflows e artifacts;
+2. baixar os pacotes disponíveis e validar tamanho e SHA-256;
+3. inspecionar visualmente as evidências relevantes;
+4. revisar todas as fichas e classificações; aprofundar inspeção nos itens fracos, com ressalva, proveniência incerta ou que sustentem capacidade crítica;
+5. verificar duplicações entre M001–M250, V001–V050 e extras do usuário;
+6. extrair princípios transferíveis sem copiar obras protegidas;
+7. registrar padrões, lacunas, contraprovas e riscos;
+8. publicar parecer por item: aprovado, aprovado com ressalvas, pendente ou reprovado.
+
+A auditoria deve declarar o que foi visto integralmente, amostrado e validado. Não alegar inspeção quadro a quadro quando houve amostragem.
+
+## 3.3 Gate de encerramento da pesquisa
+
+Fechar a pesquisa quando os índices M e V estiverem íntegros e separados, pendências tiverem parecer, referências fracas e incertezas estiverem explícitas, hashes dos pacotes tiverem sido conferidos e os princípios úteis estiverem convertidos em requisitos ou descartados com justificativa.
+
+Depois desse gate, não ampliar a biblioteca. O foco passa a ser engenharia, especificação e validação.
+
+---
+
+# 4. Fase de síntese — especificação integrada de capacidades
+
+O primeiro grande entregável depois da pesquisa será a **Especificação Integrada de Capacidades e Requisitos do Motor**. Não será uma nova busca de referências nem uma arquitetura escolhida por antecipação.
+
+## 4.1 Matriz de capacidades
+
+Criar um catálogo com ID estável por capacidade e os campos:
+- descrição do resultado para o criador;
+- caso de uso;
+- referências M/V relacionadas;
+- comportamento em repouso, entrada, desenvolvimento, clímax e saída;
+- parâmetros, limites e propriedades animáveis;
+- dependências e formatos;
+- limitações e custo esperado;
+- execução CPU/GPU/pré-render/cache/ROI;
+- critérios visuais e testes de aceitação;
+- riscos da matriz de 85;
+- estado: especificado, prototipado, validado, implementado ou em regressão.
+
+Categorias obrigatórias: tipografia; motion; áudio; composição; foto/vídeo; máscaras/tracking/oclusão; cor/luz/textura; efeitos 2D/2.5D/3D; transições/câmera; timeline/automação; render/cache/exportação; projetos/assets/licenças; ferramentas de criação; confiabilidade/testes.
+
+## 4.2 Contrato tipográfico
+
+Especificar separadamente run, glyph ID, cluster, grafema, sílaba, palavra, linha e bloco. Definir shaping único por run, rasterização coerente de glyph IDs, kerning, ligaduras, marcas combinantes, NFC/NFD, direção/script/idioma, features OpenType, fontes variáveis, coordenadas sincronizadas entre HarfBuzz e FreeType, fallback explícito, licenças, layout fixo versus reflow, animação granular, máscaras, preenchimento por mídia, deformação, clipping, legibilidade e repouso.
+
+**Gate eliminatório:** animação granular não pode quebrar shaping, features contextuais, kerning, marcas, repouso ou legibilidade. Incluir fontes variáveis e manuscritas com features contextuais, não apenas fontes simples. Não re-shapear substrings acidentalmente para simular animação por glifo.
+
+## 4.3 Contrato musical
+
+Fechar a lacuna mais importante: como gerar e corrigir BPM, beat/downbeat, onset, envelope, silêncio, seção, frase, palavra e sílaba cantada.
+
+Para cada evento registrar algoritmo/fonte, sinal de entrada, confiança, erro medido, limitações por gênero/mixagem/voz, custo, revisão humana, override e preservação de timestamps. Comparar algoritmo com anotação humana de referência. Distinguir sílaba linguística de sílaba efetivamente cantada: elisão, melisma, síncope, prolongamento, rubato e pronúncia real precisam ser representáveis.
+
+A automação sugere; o editor permite confirmar, corrigir e revisar rapidamente com waveform, loop, marcação temporal, ajuste fino e edição em lote. O sucesso não exige automação perfeita, mas correção humana eficiente.
+
+## 4.4 Contrato de composição e efeitos
+
+Avaliar modelo híbrido:
+- árvore de cena para hierarquia, transformações e z-order;
+- grafo de efeitos para processamento combinável;
+- grafo de sinais/valores para automação;
+- timeline de eventos para música e animação.
+
+Cada efeito deve definir entradas/saídas, espaço de cor, parâmetros, ordem, máscara/ROI, qualidade de preview/final, cache, determinismo, alpha/premultiplicação e testes. Cobrir blur, glow, shadow, displacement, distortion, grain, noise, blend, gradients, outlines, masks, matte, keying, color grading, particles, trails, echo, motion blur, parallax, depth, transitions e câmera. A lista não limita a evolução.
+
+## 4.5 Contrato de mídia
+
+Definir progressivamente: ingestão/decodificação; trim e transformações; máscaras manuais; chroma/luma key; tracking planar/pontos; rotoscopia assistida; matte temporal; bordas/cabelo; depth map; parallax; oclusão de texto/pessoa/objeto.
+
+Diferenciar tracking real, keyframes manuais, parenting, movimento de câmera, parallax, máscara estática, rotoscopia e profundidade estimada. Não declarar técnica com base apenas no resultado visual.
+
+---
+
+# 5. Validação técnica — completar as provas faltantes
+
+O plano original da Etapa 2 tem cinco experimentos. E1 e E2 foram executados. O vertical slice da Etapa 3 é evidência integrada adicional, mas não conclui automaticamente E3, E4 ou E5.
+
+## 5.1 Experimento 3 — composição, mídia e efeitos
+
+Provar camadas, z-order, árvore de cena, grafo de efeitos/sinais, máscaras, alpha, blend modes, cor, imagem/vídeo reais autorizados, transformação/crop, efeitos isolados e combinados, ROI, downscale, cache, pré-render, texto sobre/atrás de sujeito, tracking e oclusão em casos controlados.
+
+Criar cenas simples, combinadas e estressadas, cada uma com controle sem efeito, efeito isolado, combinação e caso negativo. Medir qualidade, bordas, alpha, artefatos, tempo por passe/frame, memória, cache hit/miss, determinismo e falha de asset.
+
+Não escolher arquitetura porque uma cena simples funcionou.
+
+## 5.2 Experimento 4 — sincronização musical real
+
+Usar áudio real autorizado em condições variadas: instrumental claro, MPB com voz, fraseado livre, melisma, mixagem densa, andamento variável, rubato, síncope e pausas.
+
+Testar separadamente BPM/beat/downbeat, onset, envelope, seções, frase, palavra e sílaba cantada. Medir erro temporal, confiança, precisão/recall quando aplicável, taxa de correção manual e tempo de edição. Usar anotação humana de referência e dupla conferência em casos ambíguos.
+
+Não aprovar sílaba cantada com base em onset instrumental. Não confundir alinhamento automático com resultado editorial final.
+
+## 5.3 Experimento 5 — cena representativa
+
+Criar uma cena com direção de arte e storyboard escritos antes da execução, combinando música real autorizada, voz, texto shaped, fonte variável, animação por palavra/sílaba com override, foto/vídeo real autorizado, máscara/recorte, um caso de oclusão, efeitos combinados, transições, cor e exportação 1080×1920/30 fps.
+
+A cena deve ter abertura, desenvolvimento, clímax, respiro e encerramento. Deve ser julgada como peça audiovisual, não como colagem de testes técnicos.
+
+## 5.4 Escala e duração
+
+Medir projetos com durações progressivas — por exemplo 10 s, 30 s, 60 s e duração maior definida pelo uso — sem extrapolar desempenho linear sem medição. Registrar tempo, ms/frame, memória, cache, disco temporário, falhas, retomada, exportação, sincronismo e reprodução integral.
+
+A VM sem GPU é o primeiro ambiente, não o limite permanente do produto. Se GPU for necessária, apresentar comparação de custo/benefício e capacidades preservadas na VM.
+
+## 5.5 Gates
+
+- G1 — tipografia e sincronização: shaping/rasterização granular confiáveis e método musical real/editável.
+- G2 — composição e mídia: multicamadas, máscaras, efeitos combinados e evidência em assets reais/autorizados.
+- G3 — integração e escala: cena representativa, exportação, determinismo, estabilidade e critérios de desempenho previamente aprovados.
+
+A matriz original condiciona a decisão arquitetural ao G3. Atualizar o mapa de evidências com E1/E2 e vertical slice, mas não declarar G3 aprovado por resultados parciais.
+
+---
+
+# 6. Arquitetura — decisão somente por evidência
+
+Hipótese a avaliar, não decisão fechada: documento de projeto versionável; timeline determinística; árvore de cena; grafo de efeitos; grafo de sinais; subsistema tipográfico; análise musical; mídia/assets; compositor; backend(s) de render; cache; exportador; validador e regressão.
+
+Contratos fundamentais:
+- render(t) não depende do relógio de parede;
+- assets são validados antes do frame;
+- aleatoriedade usa seed estável;
+- render fora de ordem é possível quando a cena permitir;
+- propriedades têm tipo, unidade, limites e interpolação;
+- tempo usa timebase estável;
+- áudio/vídeo compartilham referência temporal verificável;
+- cache depende de hash das entradas, versão e parâmetros;
+- erros carregam contexto e falham claramente;
+- formato de projeto tem migração versionada.
+
+Comparar tecnologia por função: shaping/rasterização, composição CPU/GPU, browser, FFmpeg, mídia, tracking/segmentação/depth, áudio, UI, serialização e cache. Avaliar licença, maturidade, determinismo, qualidade, extensibilidade, custo de integração, lock-in, debug e execução na VM/GPU. Não exigir uma biblioteca única para tudo.
+
+Planejar três regimes coerentes: prévia escalável, render final offline determinístico e pré-render/cache. Toda otimização deve ser comparada visualmente à referência; downscale não pode destruir detalhe, máscara, tipografia ou borda.
+
+A decisão arquitetural só será apresentada depois do G3, com alternativas, evidências, riscos residuais, custo operacional e recomendação. O usuário decide se autoriza a implementação.
+
+---
+
+# 7. Implementação definitiva — ordem sugerida após autorização
+
+A ordem final depende da arquitetura aprovada, mas deve avaliar:
+1. contratos de projeto, tempo, assets, erros e determinismo;
+2. núcleo tipográfico glyph-ID e testes;
+3. timeline, eventos e automação;
+4. modelo de cena e transformações;
+5. compositor, alpha e cor;
+6. grafo de efeitos e parâmetros animáveis;
+7. áudio e editor de alinhamento;
+8. mídia, máscaras e tracking;
+9. cache, pré-render e exportação;
+10. interface de criação/inspeção;
+11. regressão visual, escala e empacotamento.
+
+Não construir UI sofisticada sobre núcleo instável. Não criar dezenas de efeitos antes de validar o contrato de composição. Cada módulo deve ter escopo, não-escopo, API, dependências, testes unitários/integrados, golden images, métricas, documentação, licenças, exemplos reproduzíveis e critérios de pronto.
+
+A primeira versão pode entregar capacidades em camadas, mas o modelo central não pode impedir extensões futuras.
+
+---
+
+# 8. Qualidade visual, regressão e revisão humana
+
+Transformar as sete cenas-padrão da matriz em projetos reproduzíveis e adicionar cenas dos experimentos. Cada cena deve ter assets/licenças, projeto/versão, frames de referência, timestamps, hashes, métricas e defeitos conhecidos.
+
+Avaliar três níveis:
+
+**A — integridade técnica:** frames, resolução/fps, áudio/vídeo, clipping, assets, determinismo e exportação.
+
+**B — qualidade visual:** legibilidade, antialiasing, máscaras, bordas, continuidade, easing, cor, contraste, estabilidade temporal, flicker e artefatos.
+
+**C — direção de arte:** conceito, identidade, adequação musical, hierarquia, ritmo, composição, narrativa e impacto.
+
+Criar rubrica de 1 a 5 com descritores observáveis: 1 inaceitável; 2 fraco; 3 funcional mas não profissional; 4 forte e consistente; 5 acabamento profissional de referência. Falhas eliminatórias não podem ser compensadas por médias.
+
+A revisão humana deve assistir ao vídeo inteiro em velocidade normal e inspecionar trechos críticos quadro a quadro. Avaliar no celular e no formato de destino. A revisão não pode depender apenas de screenshots selecionados.
+
+---
+
+# 9. Pipeline futuro de produção
+
+1. Briefing: música, intenção, público, plataforma, duração e restrições.
+2. Direção de arte: conceito, paleta, tipografia, movimento e referências autorizadas.
+3. Análise musical: waveform, beats/onsets, seções, voz, palavras/sílabas e revisão.
+4. Roteiro visual: storyboard, timeline, destaques, pausas e clímax.
+5. Assets: ingestão, metadados, licenças, hashes, conformação e proxies.
+6. Composição: cenas, camadas, texto, máscaras, efeitos, câmera e transições.
+7. Prévia: mesmo comportamento do render final.
+8. Revisão: checklist técnico, tipográfico, musical e artístico.
+9. Render final: offline, determinístico, com logs, cache e retomada.
+10. Controle de qualidade: ffprobe, áudio, frames, reprodução integral e inspeção.
+11. Correção: ajustes rastreáveis e re-render das partes afetadas.
+12. Entrega: arquivo final, projeto, manifest de assets, licenças, versão e relatório.
+
+O motor deve ampliar a capacidade criativa e reduzir trabalho repetitivo, não retirar controle editorial do criador.
+
+---
+
+# 10. Integridade, rastreabilidade e gates
+
+Manter hashes SHA-256 de binários, tamanhos, URLs, workflow/artifact IDs e logs. Publicar binários por Release/Actions Artifact quando o canal textual não suportar upload. Baixar e conferir hash antes de declarar transferência concluída. Preservar originais, registrar correções como novas versões, fixar dependências e licenças, nunca expor credenciais.
+
+## Sequência oficial
+
+| Ordem | Fase | Resultado exigido | Estado conhecido |
+|---|---|---|---|
+| 1 | Concluir V026–V050 | lote publicado e documentado | autorizado; em andamento conforme decisão mais recente |
+| 2 | Auditar M001–M250 e V001–V050 | parecer independente e bibliotecas fechadas | pendências de auditoria/evidência |
+| 3 | Especificação integrada | matriz de capacidades e requisitos | ainda a produzir |
+| 4 | Fechar ressalvas tipográficas | contrato glyph-ID, fontes/features, legibilidade e repouso | evidência positiva; ressalvas a fechar |
+| 5 | Experimento 3 | composição, mídia, máscaras e efeitos | planejado |
+| 6 | Experimento 4 | áudio real, voz, palavra/sílaba e edição humana | planejado |
+| 7 | Experimento 5 | cena representativa e exportação | planejado |
+| 8 | G1/G2/G3 | pareceres e critérios aprovados | não declarar aprovados sem evidência |
+| 9 | Decisão arquitetural | alternativas, custo e riscos residuais | depende de G3 |
+| 10 | Plano de implementação | módulos, APIs, testes e marcos | após arquitetura |
+| 11 | Autorização do usuário | decisão explícita | pendente |
+| 12 | Construção incremental | motor e regressão contínua | futuro |
+| 13 | Validação de produção | vídeos completos aprovados | futuro |
+| 14 | Operação | pipeline repetível e melhoria contínua | futuro |
+
+---
+
+# 11. Critérios de sucesso final
+
+O projeto só será considerado bem-sucedido quando demonstrar com projetos e vídeos reproduzíveis:
+- composições originais sofisticadas sem dependência de templates;
+- tipografia PT-BR correta, incluindo fontes variáveis e features contextuais;
+- animação granular sem quebrar shaping e com repouso controlado;
+- sincronização convincente com batida, voz, palavra e sílaba, com correção manual eficiente;
+- integração de foto, vídeo, texto, máscaras, tracking, oclusão e efeitos;
+- parâmetros independentes e composição extensível;
+- render offline determinístico, retomável e verificável;
+- consistência em vídeos completos, não só cenas curtas;
+- exportação confiável em 1080×1920/30 fps e possibilidade de ampliar formatos;
+- avaliação técnica e artística documentada;
+- fluxo de produção que permita corrigir e evoluir sem recomeçar do zero.
+
+“Extremamente profissional” precisa ser demonstrado por peças finais avaliadas, não declarado pelo próprio sistema.
+
+---
+
+# 12. Próximo passo exato
+
+Enquanto V026–V050 estiver em andamento, não abrir outra frente: concluir a entrega autorizada, atualizar índice e síntese e parar. Não iniciar novas buscas, C001–C150, arquitetura ou implementação.
+
+Depois:
+1. auditoria independente de V001–V050 e fechamento das pendências do corpus;
+2. parecer consolidado das bibliotecas;
+3. matriz de capacidades e requisitos;
+4. plano atualizado dos Experimentos 3, 4 e 5, incorporando evidências existentes e evitando repetição;
+5. apresentação dos gates e decisões que realmente dependem do usuário.
+
+O primeiro grande entregável após a pesquisa é a Especificação Integrada de Capacidades e Requisitos do Motor — não implementação e não arquitetura escolhida antecipadamente.
+
+---
+
+# 13. Histórico
+
+| Versão | Data | Alteração |
+|---|---|---|
+| 1.0 | 2026-12-14 | Criação do plano-mestre; consolida estado conhecido, corrige conflito de V026–V050, cancela ampliação adicional de pesquisa e define rota até validação e produção profissional. |
+
+**Regra final:** qualidade profissional resulta de direção de arte, engenharia, validação e revisão. Nenhuma etapa será pulada porque uma demonstração parece boa; nenhuma limitação de hardware será usada como justificativa para amputar a liberdade criativa. Avançar com evidência, manter o contexto no GitHub e parar nos gates definidos.
