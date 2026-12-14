@@ -1,0 +1,2 @@
+# Princípio — A interface confessa (M121)
+Evidência: M121, 5–8,5 s; a letra é digitada numa conversa e buscada no Google/CAPTCHA — a tela do celular diz o que a pessoa não diz em voz alta. Por que funciona: UI familiar vira narrativa; cada interface é uma piada e um avanço da frase. Uso: pop, MPB jovem, lyric com humor. Aplicação original: letra brasileira sendo digitada/apagada numa conversa desenhada pelo motor, busca que só encontra o artista. Subversão: a interface responde 'não' e a música continua.

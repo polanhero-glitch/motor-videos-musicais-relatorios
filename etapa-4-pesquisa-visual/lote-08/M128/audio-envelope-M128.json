@@ -1,0 +1,12 @@
+{
+ "id": "M128",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.0331,
+  "rms_p95": 0.0727,
+  "rms_max": 0.1058,
+  "silencio_pct": 22.5,
+  "n_onsets": 0
+ },
+ "onsets_s": []
+}

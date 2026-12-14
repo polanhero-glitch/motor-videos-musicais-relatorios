@@ -1,0 +1,2 @@
+# Princípio — A paisagem é a letra (M122)
+Evidência: M122, 0,5–8,5 s; céu, nuvens, floresta e girassol são o fundo onde a frase se monta, e o artista recortado habita a frase. Por que funciona: a letra ganha clima — 'depois da tempestade' é literalmente um céu que abre. Uso: MPB solar, samba, bossa com céu/mar. Aplicação original: frase de letra brasileira montada sobre paisagem fotográfica própria, artista recortado ocluindo palavras. Subversão: a paisagem muda de clima no meio da frase (chuva→sol).

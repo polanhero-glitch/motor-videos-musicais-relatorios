@@ -1,0 +1,17 @@
+{
+ "id": "M120",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1478,
+  "rms_p95": 0.1881,
+  "rms_max": 0.196,
+  "silencio_pct": 6.0,
+  "n_onsets": 4
+ },
+ "onsets_s": [
+  0.7,
+  1.2,
+  1.4,
+  9.7
+ ]
+}

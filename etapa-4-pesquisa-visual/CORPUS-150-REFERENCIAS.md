@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M090 aprovadas com ressalvas; M091–M110 completas e aguardando auditoria.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M110 aprovadas com ressalvas; M111–M130 completas e aguardando auditoria.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -114,26 +114,26 @@ Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2
 | M108 | James Whitney — Lapis (1963–1966) | D generativo / interferência de texturas de pontos | ANALISADA_COMPLETA | [lote-07/M108/ANALISE-M108.md](lote-07/M108/ANALISE-M108.md) |
 | M109 | Marcel Duchamp — Anémic Cinéma (1926) | D motion tipográfico puro / frase em espiral | ANALISADA_COMPLETA | [lote-07/M109/ANALISE-M109.md](lote-07/M109/ANALISE-M109.md) |
 | M110 | Léger/Murphy — Ballet Mécanique (1924), versão Gestalt OrchestrA | D loop de objeto e número / palavra que dança | ANALISADA_COMPLETA | [lote-07/M110/ANALISE-M110.md](lote-07/M110/ANALISE-M110.md) |
-| M111 | — | — | PENDENTE | — |
-| M112 | — | — | PENDENTE | — |
-| M113 | — | — | PENDENTE | — |
-| M114 | — | — | PENDENTE | — |
-| M115 | — | — | PENDENTE | — |
-| M116 | — | — | PENDENTE | — |
-| M117 | — | — | PENDENTE | — |
-| M118 | — | — | PENDENTE | — |
-| M119 | — | — | PENDENTE | — |
-| M120 | — | — | PENDENTE | — |
-| M121 | — | — | PENDENTE | — |
-| M122 | — | — | PENDENTE | — |
-| M123 | — | — | PENDENTE | — |
-| M124 | — | — | PENDENTE | — |
-| M125 | — | — | PENDENTE | — |
-| M126 | — | — | PENDENTE | — |
-| M127 | — | — | PENDENTE | — |
-| M128 | — | — | PENDENTE | — |
-| M129 | — | — | PENDENTE | — |
-| M130 | — | — | PENDENTE | — |
+| M111 | Daft Punk — "Around the World" (1997, dir. Michel Gondry) | A coreografia-câmera / grupos-figurino como instrumentos | ANALISADA_COMPLETA | [lote-08/M111/ANALISE-M111.md](lote-08/M111/ANALISE-M111.md) |
+| M112 | Sepultura — "Ratamahatta" (1996, dir. Fred Stuhr) | A stop-motion brasileiro / bonecos de massinha em maquete | ANALISADA_COMPLETA | [lote-08/M112/ANALISE-M112.md](lote-08/M112/ANALISE-M112.md) |
+| M113 | Marshmello ft. Khalid — "Silence" (Official Lyric Video, 2017) | B lyric / letra projetada ocluída pelo quarto | ANALISADA_COMPLETA | [lote-08/M113/ANALISE-M113.md](lote-08/M113/ANALISE-M113.md) |
+| M114 | Chappell Roan — "Good Luck, Babe!" (Official Vietnamese Lyric Video, 2024) | B lyric / colagem Y2K, capítulos de cor, legenda vietnamita | ANALISADA_COMPLETA | [lote-08/M114/ANALISE-M114.md](lote-08/M114/ANALISE-M114.md) |
+| M115 | "Thani Vazhi", Darbar (Lyric Video tâmil, 2019) | B lyric tâmil / palavra atrás do ator, fita policial | ANALISADA_COMPLETA | [lote-08/M115/ANALISE-M115.md](lote-08/M115/ANALISE-M115.md) |
+| M116 | "Weird Al" Yankovic — "Word Crimes" (2014) | B tipografia-assunto / correção ortográfica animada | ANALISADA_COMPLETA | [lote-08/M116/ANALISE-M116.md](lote-08/M116/ANALISE-M116.md) |
+| M117 | Katy Perry — "Birthday" (Lyric Video) | B lyric / letra escrita na matéria da confeitaria | ANALISADA_COMPLETA | [lote-08/M117/ANALISE-M117.md](lote-08/M117/ANALISE-M117.md) |
+| M118 | Canto bizantino — "Σῶσον, Κύριε, τὸν λαόν" (lyric video) | B lyric grego politônico / transliteração sobre ícone | ANALISADA_COMPLETA | [lote-08/M118/ANALISE-M118.md](lote-08/M118/ANALISE-M118.md) |
+| M119 | "Jigsaw Falling Into Place" — Kinetic Typography (Woodside TV Live) | B adjacente / metade fixa, cada palavra uma fonte | ANALISADA_COMPLETA | [lote-08/M119/ANALISE-M119.md](lote-08/M119/ANALISE-M119.md) |
+| M120 | "Amante Amado - Jorge Ben" — @jh0naat4_ (fan edit MPB) | C fan edit MPB / telas-verbo com gatinho desenhado, quadrado | ANALISADA_COMPLETA | [lote-08/M120/ANALISE-M120.md](lote-08/M120/ANALISE-M120.md) |
+| M121 | "Juna" (Clairo) — @axrj2k | C mograph mixed-media / papel, UI e CAPTCHA, quadrado | ANALISADA_COMPLETA | [lote-08/M121/ANALISE-M121.md](lote-08/M121/ANALISE-M121.md) |
+| M122 | "after the storm" — @kiuzr | C colagem-paisagem / texto-textura e oclusão, quadrado | ANALISADA_COMPLETA | [lote-08/M122/ANALISE-M122.md](lote-08/M122/ANALISE-M122.md) |
+| M123 | Scrapbook Olivia Rodrigo — @beautaysw | C lyric scrapbook em loop / página rosa, quadrado | ANALISADA_COMPLETA | [lote-08/M123/ANALISE-M123.md](lote-08/M123/ANALISE-M123.md) |
+| M124 | Kevin Caldwell — "Engel" (AMV, 1999) | C AMV / lip-sync e casting, uma boca para a música | ANALISADA_COMPLETA | [lote-08/M124/ANALISE-M124.md](lote-08/M124/ANALISE-M124.md) |
+| M125 | Marissa Panaccio (SilverWolfie) — "Hold Me Now" (AMV, 2006) | C AMV / máscaras circulares de engrenagem, motivo no título | ANALISADA_COMPLETA | [lote-08/M125/ANALISE-M125.md](lote-08/M125/ANALISE-M125.md) |
+| M126 | Ramon & Pedro — "The Grey Video" / Danger Mouse "Encore" (2004) | C mashup / monitor-portal e substituição de corpos | ANALISADA_COMPLETA | [lote-08/M126/ANALISE-M126.md](lote-08/M126/ANALISE-M126.md) |
+| M127 | Oskar Fischinger — An Optical Poem (1937) | D generativo de papel / famílias geométricas por seção | ANALISADA_COMPLETA | [lote-08/M127/ANALISE-M127.md](lote-08/M127/ANALISE-M127.md) |
+| M128 | Jordan Belson — Allures (1961) | D luz/projeção / orbe, flash de cor, mandalas de pontos | ANALISADA_COMPLETA | [lote-08/M128/ANALISE-M128.md](lote-08/M128/ANALISE-M128.md) |
+| M129 | Autechre — "Gantz Graf" (2002, vídeo de Alex Rutterford) | D objeto único / cromo metamorfoseando no vazio | ANALISADA_COMPLETA | [lote-08/M129/ANALISE-M129.md](lote-08/M129/ANALISE-M129.md) |
+| M130 | Hy Hirsh — Gyromorphosis (1956) | D linhas giratórias / móbile de feixes sobrepostos | ANALISADA_COMPLETA | [lote-08/M130/ANALISE-M130.md](lote-08/M130/ANALISE-M130.md) |
 | M131 | — | — | PENDENTE | — |
 | M132 | — | — | PENDENTE | — |
 | M133 | — | — | PENDENTE | — |

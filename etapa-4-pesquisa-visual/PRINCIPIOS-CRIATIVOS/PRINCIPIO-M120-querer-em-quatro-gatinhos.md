@@ -1,0 +1,2 @@
+# Princípio — Querer em quatro gatinhos (M120)
+Evidência: M120, 1,8–11 s; cada desejo da letra (mandado/adorado/acariciado/machucado/amado) ganha um gatinho desenhado que encena o verbo. Por que funciona: a letra vira elenco afetivo, não legenda — o espectador lê o sentimento no rosto do desenho antes de ler a palavra. Uso: MPB romântica, bossa, samba-canção. Aplicação original: mascote próprio do motor encenando verbos de uma letra brasileira, um quadro por desejo. Subversão: no último desejo o mascote recusa encenar e olha para a câmera.

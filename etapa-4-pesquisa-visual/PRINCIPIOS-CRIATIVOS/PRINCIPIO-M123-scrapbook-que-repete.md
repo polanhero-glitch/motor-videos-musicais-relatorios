@@ -1,0 +1,2 @@
+# Princípio — O scrapbook que repete (M123)
+Evidência: M123, 0–21,8 s; o mesmo ciclo de páginas (coração de renda, 'SHE'S SO…', 'CRY', entrevista) volta duas vezes com variação mínima. Por que funciona: a repetição é o sentimento — obsessão encenada como álbum que não sai da mesma página. Uso: pop/MPB de amor obsessivo, lyric afetivo. Aplicação original: álbum desenhado pelo motor cujas páginas repetem a cada refrão, um detalhe mudando por volta. Subversão: na última volta a página rasga e sai do álbum.

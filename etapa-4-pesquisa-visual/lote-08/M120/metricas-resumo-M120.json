@@ -1,0 +1,72 @@
+{
+ "id": "M120",
+ "arquivo": "M120.mp4",
+ "sha256": "b61917fa54649186c588cc481df9dd5e159e04e3965cf5b0f4365396c51b832c",
+ "duracao_s": 13.233,
+ "fps": 30.0,
+ "resolucao": "1080x1080",
+ "codec_video": "vp9",
+ "tamanho_bytes": 872045,
+ "frames_decodificados": 397,
+ "diff_mediano": 1.6,
+ "diff_p90": 6.67,
+ "diff_max": 29.91,
+ "frames_quase_parados": 149,
+ "frames_diff_gt_2": 184,
+ "limiar_corte": 27.9,
+ "n_cortes": 1,
+ "cortes": [
+  {
+   "frame": 53,
+   "t": 1.767,
+   "diff": 29.91
+  }
+ ],
+ "grupos_diff_ge_10": 2,
+ "grupos_diff_ge_18": 1,
+ "tempos_grupos_ge_10": [
+  1.767,
+  4.867
+ ],
+ "luma_medio": 159.2,
+ "sat_media_pct": 3.5,
+ "rgb_medio": [
+  161.0,
+  158.7,
+  158.0
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 0.93,
+   "luma_medio": 154.0,
+   "sat_media_pct": 0.5,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 1.5,
+   "luma_medio": 226.8,
+   "sat_media_pct": 3.3,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 13.2,
+   "diff_mediano": 3.14,
+   "luma_medio": 62.8,
+   "sat_media_pct": 8.4,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.1478,
+  "rms_p95": 0.1881,
+  "rms_max": 0.196,
+  "silencio_pct": 6.0,
+  "n_onsets": 4
+ },
+ "metodo": "ffmpeg decode integral scale 90x90 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}
