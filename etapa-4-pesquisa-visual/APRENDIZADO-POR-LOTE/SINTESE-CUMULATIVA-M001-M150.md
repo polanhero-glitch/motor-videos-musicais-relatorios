@@ -1,14 +1,14 @@
 # Síntese cumulativa M001–M150 (marco M150)
 
-Síntese cumulativa prevista após M150. Anteriores: [M001–M050](SINTESE-CUMULATIVA-M001-M050.md) e [M001–M110](SINTESE-CUMULATIVA-M001-M110.md). Lotes 1–8 aprovados com ressalvas; Lote 9 (M131–M150) aguardando auditoria.
+Síntese cumulativa prevista após M150. Anteriores: [M001–M050](SINTESE-CUMULATIVA-M001-M050.md) e [M001–M110](SINTESE-CUMULATIVA-M001-M110.md). Lotes 1–8 aprovados com ressalvas; Lote 9 (M131–M150) aprovado com ressalva bloqueante no M132, corrigido para PARCIAL e substituído em 2026-12-14 pelo M132S (ver abaixo), aguardando auditoria da substituição.
 
 ## Estado do corpus
 
-150 referências ANALISADA_COMPLETA: **34A** videoclipes/performance/narrativa, **44B** lyric/tipografia, **43C** edits autorais, **29D** motion/visualizers. B+C+D = 116/150 = 77% (52% em M050, 73% em M110). Metas mínimas do redirecionamento (A50/B55/C55/D40 em M200): faltam A16/B11/C12/D11 nas 50 referências restantes. A composição 2/7/7/4 por lote entregaria A10/B35/C35/D20 até M200 — ou seja, B e C passariam da mínima com folga e A/D ficariam abaixo se nada mudar. Decisão para os próximos lotes (do revisor/usuário, não presumida aqui): ou aceitar mínimas como piso e não teto com A/D abaixo, ou rebalancear os lotes finais (ex. mais A e D em M171–M200). Registrado sem alterar a cadência por conta própria.
+150 referências ANALISADA_COMPLETA contabilizadas (M132 original PARCIAL, não contabilizado; M132S substituta ANALISADA_COMPLETA contabilizada no lugar dele — registro em [SUBSTITUICAO-M132.md](../lote-09/M132-substituta/SUBSTITUICAO-M132.md)): **34A** videoclipes/performance/narrativa, **44B** lyric/tipografia, **43C** edits autorais, **29D** motion/visualizers. B+C+D = 116/150 = 77% (52% em M050, 73% em M110). Metas mínimas do redirecionamento (A50/B55/C55/D40 em M200): faltam A16/B11/C12/D11 nas 50 referências restantes. A composição 2/7/7/4 por lote entregaria A10/B35/C35/D20 até M200 — ou seja, B e C passariam da mínima com folga e A/D ficariam abaixo se nada mudar. Decisão para os próximos lotes (do revisor/usuário, não presumida aqui): ou aceitar mínimas como piso e não teto com A/D abaixo, ou rebalancear os lotes finais (ex. mais A e D em M171–M200). Registrado sem alterar a cadência por conta própria.
 
 ## O que o corpus ensina até aqui
 
-1. **Regra visual-mestra sustentada vence efeito acumulado** (M001, M033, M037, M097, M111, M132, M146): uma regra simples com disciplina e repouso legível.
+1. **Regra visual-mestra sustentada vence efeito acumulado** (M001, M033, M037, M097, M111, M132S, M146): uma regra simples com disciplina e repouso legível.
 2. **Texto como objeto, matéria e arquitetura** (M050, M057, M097, M113, M117, M137, M139): suporte, oclusão, sombra e lugar são o que o motor manipula.
 3. **Oclusão e profundidade decidem a leitura** (M092, M096, M102, M115, M133, M136, M140, M144, M148): quem passa na frente de quem é a gramática do apuro, do lyric ao fan edit.
 4. **O circuito brasileiro mora na plataforma, não no arquivo.** Fan edit de MPB (M120 quadrado; M140–M142 verticais nativos) e lyric brasileiro autoral (M133–M135) existem em Instagram/YouTube indexados por canção, hashtag e canal — as lacunas anteriores eram de arquivamento/indexação. Busca honesta com consultas registradas virou método, não desculpa.

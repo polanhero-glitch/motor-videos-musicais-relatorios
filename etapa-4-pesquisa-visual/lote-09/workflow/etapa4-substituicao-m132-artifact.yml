@@ -1,0 +1,53 @@
+# Etapa 4, substituição do M132 (M132S): publica as imagens de evidência como
+# Actions Artifact, obtendo o ZIP da Release e falhando se tamanho/hash divergirem.
+# ZIP: etapa4_substituicao_m132_evidencias.zip, 2006106 bytes,
+# sha256 27f907b9bc8f4d2d5284a1d2d245dd024da8e15710665b47793e126896c97408
+# Destino ao publicar: .github/workflows/etapa4-substituicao-m132-artifact.yml
+
+name: Evidencias da substituicao do M132 da Etapa 4 como Artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  URL_ZIP: "https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa4-substituicao-m132/etapa4_substituicao_m132_evidencias.zip"
+  TAMANHO_ZIP_ESPERADO: "2006106"
+  SHA256_ZIP_ESPERADO: "27f907b9bc8f4d2d5284a1d2d245dd024da8e15710665b47793e126896c97408"
+
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o ZIP e conferir tamanho e SHA-256 exatos
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o etapa4_substituicao_m132_evidencias.zip "$URL_ZIP"
+          tamanho="$(stat -c %s etapa4_substituicao_m132_evidencias.zip)"
+          if [ "$tamanho" != "$TAMANHO_ZIP_ESPERADO" ]; then
+            echo "::error::Tamanho divergente: $tamanho"
+            exit 1
+          fi
+          echo "$SHA256_ZIP_ESPERADO  etapa4_substituicao_m132_evidencias.zip" | sha256sum -c -
+      - name: Extrair e conferir cada evidencia
+        run: |
+          set -euo pipefail
+          unzip -q etapa4_substituicao_m132_evidencias.zip
+          cd pacote-evidencias-substituicao-m132
+          test -f README.md && test -f SHA256SUMS.txt
+          test -d M132S || { echo "::error::Ausente: M132S"; exit 1; }
+          ls M132S/*.jpg > /dev/null
+          n="$(find . -name '*.jpg' | wc -l)"
+          echo "$n imagens de evidencia"
+          test "$n" = "4"
+          sha256sum -c SHA256SUMS.txt
+      - name: Publicar evidencias como Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa4-substituicao-m132-evidencias
+          path: pacote-evidencias-substituicao-m132/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error

@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-13: **M001–M130 aprovadas com ressalvas; M131–M150 completas e aguardando auditoria.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-14: **M001–M130 aprovadas com ressalvas; M131–M150 completas com o M132 original PARCIAL (não contabilizado) e substituído pelo M132S ANALISADA_COMPLETA contabilizado no lugar — corpus completo segue 150 (34A/44B/43C/29D) — aguardando auditoria da substituição.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -135,7 +135,8 @@ Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2
 | M129 | Autechre — "Gantz Graf" (2002, vídeo de Alex Rutterford) | D objeto único / cromo metamorfoseando no vazio | ANALISADA_COMPLETA | [lote-08/M129/ANALISE-M129.md](lote-08/M129/ANALISE-M129.md) |
 | M130 | Hy Hirsh — Gyromorphosis (1956) | D linhas giratórias / móbile de feixes sobrepostos | ANALISADA_COMPLETA | [lote-08/M130/ANALISE-M130.md](lote-08/M130/ANALISE-M130.md) |
 | M131 | Chico Science & Nação Zumbi — "Maracatu Atômico" (1996, dir. Raul Machado) | A capítulos de matéria / manguebeat saturado | ANALISADA_COMPLETA | [lote-09/M131/ANALISE-M131.md](lote-09/M131/ANALISE-M131.md) |
-| M132 | OK Go — "This Too Shall Pass" (máquina de Rube Goldberg, 2010) | A plano-sequência / transição como causa-efeito | ANALISADA_COMPLETA | [lote-09/M132/ANALISE-M132.md](lote-09/M132/ANALISE-M132.md) |
+| M132 | OK Go — "This Too Shall Pass" (máquina de Rube Goldberg, 2010) | A plano-sequência / transição como causa-efeito | PARCIAL (não contabilizado; fonte oficial não completada) | [lote-09/M132/ANALISE-M132.md](lote-09/M132/ANALISE-M132.md) |
+| M132S | A-Trak & Tommy Trash — "Tuna Melt" (dominós/causa-efeito doméstico, 2013, dir. Ryan Staake) — substituta do M132 | A plano-sequência / transição como causa-efeito | ANALISADA_COMPLETA (contabilizada no lugar do M132) | [lote-09/M132-substituta/ANALISE-M132-SUBSTITUTA.md](lote-09/M132-substituta/ANALISE-M132-SUBSTITUTA.md) · [registro](lote-09/M132-substituta/SUBSTITUICAO-M132.md) |
 | M133 | BaianaSystem — "PLAYSOM" (Lyric Video, 2015) | B lyric brasileiro autoral / palavra atrás do corpo mascarado | ANALISADA_COMPLETA | [lote-09/M133/ANALISE-M133.md](lote-09/M133/ANALISE-M133.md) |
 | M134 | Emicida part. Dona Onete, Jé Santiago e Papillon — "Eminência Parda" (Lyric Video, 2019) | B lyric rap brasileiro / deformação e capítulos por voz | ANALISADA_COMPLETA | [lote-09/M134/ANALISE-M134.md](lote-09/M134/ANALISE-M134.md) |
 | M135 | Luan Santana — "Você de Mim Não Sai" (Lyric Vídeo, Som Livre, 2012) | B lyric sertanejo / frase ocluída pela floresta | ANALISADA_COMPLETA | [lote-09/M135/ANALISE-M135.md](lote-09/M135/ANALISE-M135.md) |
