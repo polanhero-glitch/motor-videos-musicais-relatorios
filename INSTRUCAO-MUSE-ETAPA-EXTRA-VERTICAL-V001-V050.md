@@ -93,7 +93,7 @@ Parar. Não iniciar V051+, C001–C150, nova busca de referências, pesquisa tec
 
 ## Regra final
 
-A finalidade desta etapa não é provar que existem 50 vídeos verticais a qualquer custo. É construir uma biblioteca vertical confiável e realmente diversa para o NIMBO. **Se o arquivo não for 9:16 real ou a composição não for genuinamente vertical, ele não entra na contagem.**
+A finalidade desta etapa não é provar que existem 50 vídeos verticais a qualquer custo. É construir uma biblioteca vertical confiável e realmente diversa para o motor de vídeos musicais. **Se o arquivo não for 9:16 real ou a composição não for genuinamente vertical, ele não entra na contagem.**
 
 
 ## Encerramento da busca
