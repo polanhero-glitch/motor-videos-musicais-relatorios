@@ -56,7 +56,7 @@ A lista é campo de busca, não uma quota que justifique selecionar exemplos fra
 7. **Análise:** inventário temporal; eventos de movimento; antes/durante/depois; direção/easing; camadas; máscara/oclusão; tipografia e legibilidade; câmera; cor/material; ritmo; uso da tela vertical; pontos fortes/fracos; técnica provável e grau de confiança.
 8. **Tracking:** só declarar tracking se elemento permanecer espacialmente aderido a região/objeto de footage móvel em múltiplos quadros. Separar tracker, keyframes manuais, parenting em cena composta, planar tracking, screen-space, z-order, máscara, parallax e 3D construído. Se o método não puder ser provado, declarar indeterminado.
 9. **Áudio:** se a passagem for muted ou não houver escuta, não afirmar sincronismo fino com voz, sílaba ou batida. Envelopes/onsets são métricas computacionais, não validação auditiva.
-10. **Transferência:** extrair princípio visual e capacidade que o NIMBO deveria suportar sem copiar personagens, marcas, footage, tipografia proprietária ou composição protegida.
+10. **Transferência:** extrair princípio visual e capacidade que o motor de vídeos musicais deverá suportar sem copiar personagens, marcas, footage, tipografia proprietária ou composição protegida.
 
 ## Entregáveis por lote
 
