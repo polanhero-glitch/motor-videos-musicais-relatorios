@@ -1,6 +1,6 @@
 # Estado atual do projeto — referência de continuidade
 
-**Atualizado em:** 14/12/2026 (conclusão de V026–V050)  
+**Atualizado em:** 14/12/2026 (auditoria visual ampliada adicional V026–V050)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
@@ -19,7 +19,7 @@
 - Comprovado: arquivo 9:16 e área ativa medida nas 25; logs de passagem integral muted; hashes dos pacotes.
 - Aprovado: nada do lote 2 ainda; aguarda auditoria independente.
 - Reprovado/descartado: candidatos fora da régua registrados nas trocas.
-- Auditoria preliminar V001–V050: cinco artifacts de cada lote baixados; 658/658 JPGs passaram nos dez manifestos SHA-256. Contatos 1 fps de todas as 50 referências e folhas 4 fps de todas as 50 referências revisados em mosaicos. Análises V001–V050 lidas e confrontadas inicialmente. **Segunda passada visual ampliada executada** em pranchas individuais para 22 referências prioritárias: V001, V002, V007, V013, V019, V020, V022, V024, V028, V029, V030, V031, V035, V039, V040, V042, V043, V044, V045, V046, V047 e V050; folhas 4 fps e, quando disponíveis, janelas 12 fps/crops foram confrontadas com as descrições. Parecer atualizado com achados por referência. A auditoria completa ainda depende da inspeção restante, validação independente das fontes/binários originais, proveniência/licenças e revalidação de métricas.
+- Auditoria preliminar V001–V050: cinco artifacts de cada lote baixados; 658/658 JPGs passaram nos dez manifestos SHA-256. Contatos 1 fps de todas as 50 referências e folhas 4 fps de todas as 50 referências revisados em mosaicos. Análises V001–V050 lidas e confrontadas inicialmente. **Segunda passada visual ampliada executada** em pranchas individuais para 22 referências prioritárias: V001, V002, V007, V013, V019, V020, V022, V024, V028, V029, V030, V031, V035, V039, V040, V042, V043, V044, V045, V046, V047 e V050; folhas 4 fps e, quando disponíveis, janelas 12 fps/crops foram confrontadas com as descrições. Parecer atualizado com achados por referência. **Passada visual ampliada adicional executada nesta sessão** para V026, V027, V032, V033, V034, V036, V037, V038, V041, V048 e V049; os cinco artifacts do lote V026–V050 foram baixados e os 332/332 JPGs tiveram seus manifestos SHA-256 revalidados. Foi criado `SEGUNDA-PASSADA-VISUAL-AMPLIADA-V026-V050.md`. A auditoria completa ainda depende da inspeção restante, validação independente das fontes/binários originais, proveniência/licenças e revalidação de métricas.
 - Pendente: concluir auditoria individual V001–V050; depois fechar pendências do corpus M001–M250 e emitir parecer consolidado das bibliotecas.
 
 ## Próxima ação
