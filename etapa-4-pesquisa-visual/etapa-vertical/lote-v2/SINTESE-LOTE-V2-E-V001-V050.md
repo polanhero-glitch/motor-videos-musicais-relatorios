@@ -23,4 +23,4 @@ Biblioteca fechada com **50 referências: 32 fortes plenos, 13 fortes com ressal
 - Comprovado: arquivo 9:16 e área ativa medida nas 25; passagem integral muted registrada; hashes dos pacotes.
 - Aprovado: nada neste lote ainda — aguarda auditoria independente. Lote 1 segue com aprovação condicional documental e inspeção visual pendente.
 - Reprovado/descartado: candidatos fora da régua registrados nas trocas (letterbox, canvas, crop, quadrado, faixa, repost).
-- Pendente: publicação dos pacotes pela sessão web (Release/workflow/artifact), auditoria independente V001–V050, fechamento das pendências do corpus M. Bloqueado: novas buscas após V050, C001–C150, arquitetura e implementação sem nova decisão.
+- Pendente: auditoria independente completa V001–V050 e fechamento das pendências do corpus M001–M250. A publicação em Releases/workflows/artifacts foi concluída e verificada; os cinco workflows terminaram com sucesso e os 332 JPGs passaram na conferência SHA-256 dos manifestos. Isso comprova integridade dos arquivos empacotados, não aprovação semântica das referências. Bloqueado: novas buscas após V050, C001–C150, arquitetura e implementação sem nova decisão.
