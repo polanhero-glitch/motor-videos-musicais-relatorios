@@ -1,0 +1,2 @@
+# Princípio — A TV que desliga (M173)
+Origem: [M173](../lote-11/M173/ANALISE-M173.md). Evidência: M173, 190–206,5 s; a performance encolhe para dentro do televisor e termina em chiado. Por que funciona: quem programava o corpo é desligado junto com a imagem. Uso: letras sobre mídia, controle, artificialidade e cansaço de tela. Aplicação original: um aparelho/tela próprio do motor que contém a performance e apaga no fim, com o cantor fora dele. Subversão: a tela apaga e o cantor continua cantando no escuro.

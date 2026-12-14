@@ -1,0 +1,2 @@
+# Princípio — A frase que se enrola em si mesma (M179)
+Evidência: M179, 60–75 s, 120–135 s e 180–209 s; a mesma frase-refrão volta como fita e espiral a cada retorno. Por que funciona: a forma mostra o pensamento preso — repetir é o assunto, não só o som. Uso: refrão de obsessão, ciúme, vingança, mantra. Aplicação original: frase curta sobre fita/corda/rio que se enrola no refrão e se solta no verso. Subversão: na última volta a fita rasga e a frase cai. Análise: [ANALISE-M179](../lote-11/M179/ANALISE-M179.md).

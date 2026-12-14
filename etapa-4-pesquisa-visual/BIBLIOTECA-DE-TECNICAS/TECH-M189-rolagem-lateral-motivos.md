@@ -1,0 +1,4 @@
+# Technique Card — Rolagem lateral com motivos recorrentes (M189)
+Origem: M189. A câmera rola lateralmente sobre ilustrações em linha e entra/sai com zoom, sem depender de corte: densa 60–75 s vai da multidão em fila à zebra na mira, à placa “WHITE AREA” e ao ônibus; densa 195–210 s, explosão desenhada, rua em perspectiva, cães, interrogatório e faca. Medição: diff mediano 11,8 — movimento constante de rolagem; só 24 cortes pelo limiar alto. O texto diegético (placa, jornal, gráfico) carrega informação sem legenda sobreposta. Aplicação original: panorama desenhado contínuo para uma música inteira, com a letra entrando como placa/manchete nos pontos certos. Limite: exige desenho consistente em faixa longa; risco de rolagem virar fundo que passa.
+
+Análise: [ANALISE-M189](../lote-11/M189/ANALISE-M189.md)

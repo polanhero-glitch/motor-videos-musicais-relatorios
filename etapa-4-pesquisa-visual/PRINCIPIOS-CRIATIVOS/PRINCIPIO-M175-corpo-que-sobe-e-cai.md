@@ -1,0 +1,2 @@
+# Princípio — O corpo que sobe e cai (M175)
+Origem: [M175](../lote-11/M175/ANALISE-M175.md). Evidência: M175, 92–261 s; a subida pelo poste leva ao encontro no ar e a queda termina na lama, sem retorno ao palco. Por que funciona: o arco inteiro é lido na altura do corpo, sem diálogo. Uso: letras de ambição, êxtase, queda e recomeço. Aplicação original: um elemento vertical próprio do motor (escada, corda, poste, rampa) ligando dois ou três fundos, com fim no chão. Subversão: no topo, o corpo escolhe descer devagar em vez de cair.

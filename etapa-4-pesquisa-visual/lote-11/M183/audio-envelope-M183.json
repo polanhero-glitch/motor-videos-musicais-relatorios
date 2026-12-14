@@ -1,0 +1,19 @@
+{
+ "id": "M183",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.174,
+  "rms_p95": 0.2342,
+  "rms_max": 0.2615,
+  "silencio_pct": 3.5,
+  "n_onsets": 6
+ },
+ "onsets_s": [
+  7.2,
+  11.2,
+  15.1,
+  19.6,
+  23.1,
+  31.0
+ ]
+}

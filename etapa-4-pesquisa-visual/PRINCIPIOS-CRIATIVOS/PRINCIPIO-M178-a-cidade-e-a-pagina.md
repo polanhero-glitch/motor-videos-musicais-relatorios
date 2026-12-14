@@ -1,0 +1,2 @@
+# Princípio — A cidade é a página (M178)
+Evidência: M178, 35–70 s e 165–204 s; a letra se escreve sobre morro, tijolo e grade como se a cidade fosse o papel. Por que funciona: o lugar cantado carrega a palavra — ler é atravessar o território da canção. Uso: MPB/rap de lugar, fé e rua. Aplicação original: textura real do lugar da letra (parede, rio, feira) como suporte da tipografia em coluna. Subversão: no refrão a textura some e só a palavra fica. Análise: [ANALISE-M178](../lote-11/M178/ANALISE-M178.md).

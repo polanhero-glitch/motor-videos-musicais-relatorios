@@ -1,0 +1,4 @@
+# Technique Card — Coração que vira página, órgão e emblema (M185)
+Resultado: lyric edit de colagem com sistema de papelaria completo. Operações observáveis: frase-recorte se montando (0–3 s), caderno espiral com coração anatômico e zoom-out para objeto (3–6,5 s), fio vermelho escorrendo e cruzando papéis (7–13 s), oval de renda e moldura com laços (13–20 s), coração-espiral sobre raios (20–25 s), cartão amassado de fecho (25,5–28,9 s); 52 grupos diff ≥ 10. Confiança: alta no visual; sincronia fina é hipótese sem escuta; software não declarado. Parâmetros: canvas quadrado/página, paleta rosa-preto-vermelho. Riscos: imagens sem licença; fecho lento. Versão simples: caderno+cartão; avançada: objeto-motivo em quatro funções. Custo: médio-alto.
+
+Análise: [ANALISE-M185](../lote-11/M185/ANALISE-M185.md)

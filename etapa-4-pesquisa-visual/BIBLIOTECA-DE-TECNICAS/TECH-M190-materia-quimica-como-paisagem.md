@@ -1,0 +1,4 @@
+# Technique Card — Matéria química como paisagem (M190)
+Origem: M190. Dois materiais se alternam: desenho chapado (floresta, capuz, cristais) e matéria fluida filmada/simulada (densa 135–150 s: queda dentro de vórtice roxo que vira verde e azul, personagem pequeno no centro). A densa 52–67 s mostra a ponte entre os dois: casulo ciano no galho, inseto luminoso que sai e guia o menino. Medição: 22 cortes detectados, diff mediano 1,14 — movimento suave; saturação sobe nos trechos de matéria (~60%). Informação de terceiros: animação desenhada à mão combinada a experimentos químicos lo-tech filmados de perto, produção Blink Industries, selo Domino. Aplicação original: fundo de tinta/fluido como “céu” de uma letra desenhada, com um motivo luminoso costurando as seções. Limite: fluido bonito exige captura ou simulação cuidada; risco de virar papel de parede psicodélico.
+
+Análise: [ANALISE-M190](../lote-11/M190/ANALISE-M190.md)

@@ -1,0 +1,2 @@
+# Princípio — A natureza é o altar (M171)
+Origem: [M171](../lote-11/M171/ANALISE-M171.md). Evidência: M171, 0–127 s; água, erva, vela e mata recebem os closes que normalmente seriam do rosto, e o corpo entra como elemento do rito. Por que funciona: o sagrado é mostrado como matéria tocável, sem discurso. Uso: letras de fé, ciclo, passagem e pertencimento. Aplicação original: um elemento natural próprio do motor (rio, quintal, chuva) tratado em close como objeto central, com o cantor em gesto repetido ao redor. Subversão: no fim, o elemento apaga/seca e só o gesto continua.

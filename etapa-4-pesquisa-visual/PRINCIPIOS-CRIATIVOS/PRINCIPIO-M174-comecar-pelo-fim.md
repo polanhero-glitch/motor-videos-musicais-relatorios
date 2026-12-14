@@ -1,0 +1,2 @@
+# Princípio — Começar pelo fim (M174)
+Origem: [M174](../lote-11/M174/ANALISE-M174.md). Evidência: M174, 0–18 s; a imagem da consequência abre o clipe e obriga o espectador a procurar a causa. Por que funciona: a pergunta "como chegou aqui?" sustenta a atenção sem diálogo. Uso: letras de arrependimento, consequência e ciclo. Aplicação original: abrir com o objeto/estado final próprio do motor e desfazer os passos em blocos. Subversão: ao chegar ao começo, revelar que ele também é um fim.

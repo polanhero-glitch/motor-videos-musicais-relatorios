@@ -1,0 +1,2 @@
+# Princípio — Pedir desculpa é apagar (M180)
+Evidência: M180, 87–96 s (espelho limpo com pano) e 149–191 s (calçada lavada com água); a palavra-título é escrita e desfeita diante da câmera. Por que funciona: o gesto de apagar encena o que a letra diz — arrependimento vira ação, não legenda. Uso: MPB de desculpa, despedida, recomeço. Aplicação original: palavra-chave escrita numa superfície real e apagada/lavada no clímax. Subversão: uma última palavra não apaga e fica. Análise: [ANALISE-M180](../lote-11/M180/ANALISE-M180.md).

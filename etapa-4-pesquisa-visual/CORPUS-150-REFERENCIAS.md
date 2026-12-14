@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-14: **M001–M150 aprovadas com ressalvas (M132 original PARCIAL, substituído pelo M132S contabilizado no lugar); Lote 10 M151–M170 completo na composição rebalanceada 6A/4B/5C/5D, aguardando auditoria — corpus completo 170 (40A/48B/48C/34D).** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-14: **M001–M150 aprovadas com ressalvas (M132 original PARCIAL, substituído pelo M132S contabilizado no lugar); Lote 10 M151–M170 aprovado com ressalvas; Lote 11 M171–M190 completo na composição 6A/4B/5C/5D, aguardando auditoria — corpus completo 190 (46A/52B/53C/39D). Bloco complementar dos 19 links do usuário analisado em extras-usuario-19/, fora do corpus e das quotas.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -177,26 +177,26 @@ M001 é o piloto aprovado reaproveitado sem refazer (relatórios originais em `p
 | M168 | Max Cooper — "Order From Chaos" (vídeo de Maxime Causeret, 2016) | D simulação de emergência em capítulos de sistema | ANALISADA_COMPLETA | [lote-10/M168/ANALISE-M168.md](lote-10/M168/ANALISE-M168.md) |
 | M169 | Floating Points — "Last Bloom" (vídeo de Hamill Industries, 2019) | D maquete/macro/timelapse / escala ambígua | ANALISADA_COMPLETA | [lote-10/M169/ANALISE-M169.md](lote-10/M169/ANALISE-M169.md) |
 | M170 | Robert Löbel — *Wind* (2013) | D regra única / campo de vento inclina o mundo | ANALISADA_COMPLETA | [lote-10/M170/ANALISE-M170.md](lote-10/M170/ANALISE-M170.md) |
-| M171 | — | — | PENDENTE | — |
-| M172 | — | — | PENDENTE | — |
-| M173 | — | — | PENDENTE | — |
-| M174 | — | — | PENDENTE | — |
-| M175 | — | — | PENDENTE | — |
-| M176 | — | — | PENDENTE | — |
-| M177 | — | — | PENDENTE | — |
-| M178 | — | — | PENDENTE | — |
-| M179 | — | — | PENDENTE | — |
-| M180 | — | — | PENDENTE | — |
-| M181 | — | — | PENDENTE | — |
-| M182 | — | — | PENDENTE | — |
-| M183 | — | — | PENDENTE | — |
-| M184 | — | — | PENDENTE | — |
-| M185 | — | — | PENDENTE | — |
-| M186 | — | — | PENDENTE | — |
-| M187 | — | — | PENDENTE | — |
-| M188 | — | — | PENDENTE | — |
-| M189 | — | — | PENDENTE | — |
-| M190 | — | — | PENDENTE | — |
+| M171 | MC Tha — "Rito de Passá" (2019) | A natureza-altar / mata, água, vela | ANALISADA_COMPLETA | [lote-11/M171/ANALISE-M171.md](lote-11/M171/ANALISE-M171.md) |
+| M172 | Pabllo Vittar — "K.O." (2017) | A ringue-palco / figurino como round | ANALISADA_COMPLETA | [lote-11/M172/ANALISE-M172.md](lote-11/M172/ANALISE-M172.md) |
+| M173 | Pitty — "Admirável Chip Novo" (2003) | A três mundos / banda, TV, vitrine | ANALISADA_COMPLETA | [lote-11/M173/ANALISE-M173.md](lote-11/M173/ANALISE-M173.md) |
+| M174 | alt-J — "Breezeblocks" (2012) | A narrativa ao contrário / objetos-evidência | ANALISADA_COMPLETA | [lote-11/M174/ANALISE-M174.md](lote-11/M174/ANALISE-M174.md) |
+| M175 | FKA twigs — "cellophane" (2019) | A corpo que sobe e cai / palco dourado, lama | ANALISADA_COMPLETA | [lote-11/M175/ANALISE-M175.md](lote-11/M175/ANALISE-M175.md) |
+| M176 | M.I.A. — "Bad Girls" (2012) | A rua-arena / deserto dessaturado | ANALISADA_COMPLETA | [lote-11/M176/ANALISE-M176.md](lote-11/M176/ANALISE-M176.md) |
+| M177 | Skank — "Jackie Tequila" (lyric oficial, 2022) | B tipografia cinética / dois fundos chapados | ANALISADA_COMPLETA | [lote-11/M177/ANALISE-M177.md](lote-11/M177/ANALISE-M177.md) |
+| M178 | Criolo — "Convoque Seu Buda" (lyric video, 2014) | B palavra-arquitetura / coluna e monumento | ANALISADA_COMPLETA | [lote-11/M178/ANALISE-M178.md](lote-11/M178/ANALISE-M178.md) |
+| M179 | Taylor Swift — "Look What You Made Me Do" (lyric video, 2017) | B emblema por verso / palavra-fita espiral | ANALISADA_COMPLETA | [lote-11/M179/ANALISE-M179.md](lote-11/M179/ANALISE-M179.md) |
+| M180 | Justin Bieber — "Sorry" (lyric video, 2015) | B escrita diegética que se apaga | ANALISADA_COMPLETA | [lote-11/M180/ANALISE-M180.md](lote-11/M180/ANALISE-M180.md) |
+| M181 | "Tempos Modernos" (Lulu Santos) — @danrattess (fan edit MPB 9:16 nativo) | C verso manuscrito sobre slideshow noturno | ANALISADA_COMPLETA | [lote-11/M181/ANALISE-M181.md](lote-11/M181/ANALISE-M181.md) |
+| M182 | "Vagalumes" (Pollo) — @roadtogloria (fan edit ~4:3) | C letra como luz no cenário / câmera sai pela janela | ANALISADA_COMPLETA | [lote-11/M182/ANALISE-M182.md](lote-11/M182/ANALISE-M182.md) |
+| M183 | "Vadia" — @thedittor (fan edit 9:16 nativo) | C tipografia P&B dois registros / cubo wireframe | ANALISADA_COMPLETA | [lote-11/M183/ANALISE-M183.md](lote-11/M183/ANALISE-M183.md) |
+| M184 | "Anjo Caído" (Anny) — @losde_edit (fan edit quadrado) | C moldura sépia / mancha de tinta transição | ANALISADA_COMPLETA | [lote-11/M184/ANALISE-M184.md](lote-11/M184/ANALISE-M184.md) |
+| M185 | "The Cure" (Olivia Rodrigo) — @starrygrimes (fan edit quadrado) | C scrapbook anatômico / coração que muda de função | ANALISADA_COMPLETA | [lote-11/M185/ANALISE-M185.md](lote-11/M185/ANALISE-M185.md) |
+| M186 | Pedro Iuá — *Contra-Filé* (2019, BR) | D maquete stop-motion / dois tempos | ANALISADA_COMPLETA | [lote-11/M186/ANALISE-M186.md](lote-11/M186/ANALISE-M186.md) |
+| M187 | The Chemical Brothers feat. Beck — "Wide Open" (2016) | D corpo vira malha / plano contínuo | ANALISADA_COMPLETA | [lote-11/M187/ANALISE-M187.md](lote-11/M187/ANALISE-M187.md) |
+| M188 | Aphex Twin — "T69 Collapse" (2018, Weirdcore) | D regimes de matéria digital / colapso | ANALISADA_COMPLETA | [lote-11/M188/ANALISE-M188.md](lote-11/M188/ANALISE-M188.md) |
+| M189 | Moderat — "Bad Kingdom" (2013, Pfadfinderei) | D tinta azul editorial / rolagem lateral | ANALISADA_COMPLETA | [lote-11/M189/ANALISE-M189.md](lote-11/M189/ANALISE-M189.md) |
+| M190 | Jon Hopkins — "Emerald Rush" (2018) | D seguir a luz pequena / matéria química | ANALISADA_COMPLETA | [lote-11/M190/ANALISE-M190.md](lote-11/M190/ANALISE-M190.md) |
 | M191 | — | — | PENDENTE | — |
 | M192 | — | — | PENDENTE | — |
 | M193 | — | — | PENDENTE | — |

@@ -1,0 +1,4 @@
+# Technique Card — Transformação membro a membro (M187)
+Origem: M187. A metamorfose avança por partes — perna (~40 s), torso com órgãos à mostra (densa 85–100 s), braços, cabeça (densa 228–243 s: rosto ainda sólido em 228 s, cabeça-rede em 230 s) — enquanto a dança e o galpão continuam. Medição: 1 único corte detectado (271,92 s, fade para créditos), diff mediano 3,4 — plano contínuo de verdade, não montagem disfarçada. A roupa permanece sólida, o que ancora a leitura. Aplicação original: aplicar a progressão a tipografia (letra sólida → contorno vazado) ou a um objeto-motivo, um elemento por seção. Limite: VFX corporal fotorealista é caro; a versão tipográfica/gráfica é barata e legível. Risco: transformação rápida demais vira truque, lenta demais some.
+
+Análise: [ANALISE-M187](../lote-11/M187/ANALISE-M187.md)

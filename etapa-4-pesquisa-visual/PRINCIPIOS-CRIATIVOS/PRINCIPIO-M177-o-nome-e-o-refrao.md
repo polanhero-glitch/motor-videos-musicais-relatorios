@@ -1,0 +1,2 @@
+# Princípio — O nome é o refrão (M177)
+Evidência: M177, 0–14 s e retornos em 54–66 s, 101–118 s, 206–221 s; o título bicolor ocupa o quadro sozinho e volta como cartela entre versos. Por que funciona: quem é cantado vira marca visual — o nome se lê como logo e ancora a memória da canção. Uso: MPB com personagem nomeado, refrão-apelido. Aplicação original: nome do personagem em cartela própria que retorna entre seções, com cor/fonte do mundo da letra. Subversão: no fecho o nome se desmonta letra a letra e não volta. Análise: [ANALISE-M177](../lote-11/M177/ANALISE-M177.md).

@@ -1,0 +1,2 @@
+# Princípio — As cordas são grade e palco (M172)
+Origem: [M172](../lote-11/M172/ANALISE-M172.md). Evidência: M172, 49–143 s; as cordas do ringue cortam o quadro e prendem o corpo, mas é dentro delas que a dança acontece. Por que funciona: o limite vira moldura e o confronto vira jogo. Uso: letras de disputa, desejo e vitória. Aplicação original: um limite próprio do motor (grade, balcão, cerca, porta) filmado como moldura da performance, com saída dele no final. Subversão: a personagem nunca sai — e o abraço acontece dentro da grade.

@@ -1,0 +1,4 @@
+# Technique Card — Regimes de matéria digital (M188)
+Origem: M188. A obra troca de matéria sem trocar de “mundo”: densa 0–15 s mostra ASCII, blocos ciano e barras vermelhas sobre preto; ~26–115 s a cidade aparece como nuvem de pontos/fotogrametria com texto nas fachadas; ~115–195 s paisagem CGI derretida; pausa preta ~195–198 s; ~198–265 s vórtice e vista aérea; densa 265–280 s, logo neon morfando em estrela, pentágono e anéis. Medição: diff mediano 22,7 e p90 45,37 — variação extrema frame a frame, 566 frames acima do limiar alto. Aplicação original: mesma cena/letra renderizada em 3–4 matérias (texto, pontos, sólido, neon) com transição por degradação. Limite sério: strobe e contraste rápido têm risco fotossensível; no motor, travar frequência/amplitude e nunca reproduzir o regime de flashes como está.
+
+Análise: [ANALISE-M188](../lote-11/M188/ANALISE-M188.md)

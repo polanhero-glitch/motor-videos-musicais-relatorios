@@ -1,0 +1,4 @@
+# Technique Card — Letra que habita o cenário + capítulos de cor (M182)
+Resultado: lyric edit com profundidade sem filmagem, via cenários 3D e câmera virtual. Operações observáveis: travessia quarto→janela→mar (0–5,5 s), reflexo da palavra na água (6 s), letra na parede/mesa/tela do celular (27–32 s), capítulos noite/manhã/Marte/branco/preto, palavra que cresce e sangra pela borda (35,5 s, 40,5 s), globo de texto circular (58–60 s); diff mediano 6,22. Confiança: alta no visual; sincronia fina é hipótese sem escuta; software não declarado, presets declarados. Parâmetros: canvas ~4:3, um cenário por seção. Riscos: preset sem licença declarada; cauda promocional. Versão simples: um cenário e reflexo; avançada: travessia entre mundos. Custo: médio-alto.
+
+Análise: [ANALISE-M182](../lote-11/M182/ANALISE-M182.md)

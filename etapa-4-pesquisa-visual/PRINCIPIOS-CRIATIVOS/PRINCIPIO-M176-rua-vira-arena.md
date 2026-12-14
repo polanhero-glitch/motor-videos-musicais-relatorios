@@ -1,0 +1,2 @@
+# Princípio — A rua vira arena (M176)
+Origem: [M176](../lote-11/M176/ANALISE-M176.md). Evidência: M176, 24–101 s; muro com plateia em fileira, frota enfileirada e estrada vazia convertem exibição em espetáculo. Por que funciona: a plateia dentro do quadro legitima a performance e dá escala. Uso: letras de exibição, território e celebração. Aplicação original: um espaço aberto próprio do motor com plateia em fileira e um objeto-pedestal para o cantor. Subversão: no fim, a plateia desce do muro e ocupa a estrada junto.

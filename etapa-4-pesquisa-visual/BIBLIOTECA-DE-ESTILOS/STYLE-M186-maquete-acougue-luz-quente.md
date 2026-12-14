@@ -1,0 +1,4 @@
+# Style Card — Maquete de açougue em luz quente (M186)
+Origem: M186, 1280×546. Atmosfera: maquete física fotografada de perto, luz quente e escura, madeira, azulejo branco de açougue, vermelho de sangue/telefone/título. Vocabulário: bonecos de pele colorida (amarelo, verde, roxo), fachada pintada à mão (“BOI NOS ARES — CASA DE CARNES”, ~166 s), rua de paralelepípedos em miniatura, faca em macro. Gramática: dois espaços que se alternam — corpo pendurado no escuro × açougue claro e burocrático — até o clímax juntar os dois. Unidade: o plano de maquete com profundidade rasa. Evitar cópia: personagens, fachada, ordem das cenas. Combina com: comédia de horror, MPB com humor ácido. Ideia MPB: cenário-miniatura desenhado/fotografado como palco fixo, com a letra morando nas placas e no azulejo.
+
+Análise: [ANALISE-M186](../lote-11/M186/ANALISE-M186.md)
