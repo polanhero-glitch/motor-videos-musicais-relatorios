@@ -83,15 +83,10 @@ A síntese atual registra 34A / 44B / 43C / 29D em 150 referências. Para cumpri
 - C: 12
 - D: 11
 
-A distribuição antiga 2A/7B/7C/4D por lote não alcançaria A e D. Para preservar o total de 200 sem alterar as metas, fica definida esta distribuição mínima:
+A distribuição antiga 2A/7B/7C/4D não alcançaria A e D. Para preservar o total de 200 sem alterar as metas, fica definida esta distribuição mínima:
 - M151–M170: 6A / 4B / 5C / 5D.
-- M171–M190: 6A / 4B / 4C / 6D.
-- M191–M200: 4A / 3B / 3C / 1D.
-
-Total adicional: 16A / 11B / 12C / 12D? **Correção aritmética:** a distribuição acima soma 17D. A distribuição correta e aprovada é:
-- M151–M170: 6A / 4B / 5C / 5D.
-- M171–M190: 6A / 4B / 4C / 5D.
-- M191–M200: 4A / 3B / 3C / 1D.
+- M171–M190: 6A / 4B / 5C / 5D.
+- M191–M200: 4A / 3B / 2C / 1D.
 
 Total adicional: **16A / 11B / 12C / 11D**, exatamente as faltas. Não alterar a quantidade total de pesquisas nem antecipar M201–M250.
 
