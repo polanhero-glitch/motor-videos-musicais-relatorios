@@ -1,0 +1,139 @@
+{
+ "id": "V002",
+ "arquivo": "V002.mp4",
+ "sha256": "a12b5a41a9a0cade95276e60693bdd7fb6ba677e1a3856565a3a734f2196dd48",
+ "duracao_s": 25.467,
+ "fps": 30.0,
+ "resolucao": "720x1280",
+ "codec_video": "vp9",
+ "tamanho_bytes": 2425391,
+ "frames_decodificados": 764,
+ "diff_mediano": 0.47,
+ "diff_p90": 15.46,
+ "diff_max": 166.69,
+ "frames_quase_parados": 411,
+ "frames_diff_gt_2": 285,
+ "limiar_corte": 28.13,
+ "n_cortes": 3,
+ "cortes": [
+  {
+   "frame": 102,
+   "t": 3.4,
+   "diff": 41.2
+  },
+  {
+   "frame": 626,
+   "t": 20.867,
+   "diff": 36.18
+  },
+  {
+   "frame": 748,
+   "t": 24.933,
+   "diff": 166.69
+  }
+ ],
+ "grupos_diff_ge_10": 43,
+ "grupos_diff_ge_18": 25,
+ "tempos_grupos_ge_10": [
+  0.667,
+  1.333,
+  1.867,
+  2.533,
+  3.4,
+  4.533,
+  5.0,
+  5.433,
+  5.867,
+  6.433,
+  6.8,
+  7.233,
+  7.9,
+  8.533,
+  9.4,
+  10.3,
+  11.2,
+  11.867,
+  12.233,
+  12.767,
+  13.267,
+  13.633,
+  14.033,
+  14.8,
+  15.367,
+  15.7,
+  17.167,
+  17.9,
+  18.267,
+  19.033,
+  19.4,
+  19.767,
+  20.3,
+  20.867,
+  21.4,
+  21.967,
+  22.333,
+  22.9,
+  23.467,
+  23.967,
+  24.3,
+  24.633,
+  24.933
+ ],
+ "luma_medio": 162.8,
+ "sat_media_pct": 12.2,
+ "rgb_medio": [
+  163.4,
+  162.0,
+  163.1
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 0.4,
+   "luma_medio": 142.7,
+   "sat_media_pct": 28.9,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 0.36,
+   "luma_medio": 169.1,
+   "sat_media_pct": 12.3,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 0.55,
+   "luma_medio": 171.6,
+   "sat_media_pct": 6.3,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 0.56,
+   "luma_medio": 182.4,
+   "sat_media_pct": 7.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 25,
+   "diff_mediano": 0.85,
+   "luma_medio": 163.5,
+   "sat_media_pct": 7.7,
+   "cortes": 2
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.1557,
+  "rms_p95": 0.1988,
+  "rms_max": 0.2303,
+  "silencio_pct": 0.8,
+  "n_onsets": 4
+ },
+ "metodo": "ffmpeg decode integral scale 90x160 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

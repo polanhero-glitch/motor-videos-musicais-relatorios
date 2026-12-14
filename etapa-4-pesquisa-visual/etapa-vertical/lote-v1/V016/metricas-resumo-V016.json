@@ -1,0 +1,119 @@
+{
+ "id": "V016",
+ "arquivo": "V016.mp4",
+ "sha256": "d7d20be6efa777e26519dbc1255ae9bcfb94c02f59f805badcae4335ccedf2a6",
+ "duracao_s": 25.5,
+ "fps": 30.0,
+ "resolucao": "1080x1920",
+ "codec_video": "vp9",
+ "tamanho_bytes": 3358209,
+ "frames_decodificados": 765,
+ "diff_mediano": 6.83,
+ "diff_p90": 11.02,
+ "diff_max": 38.95,
+ "frames_quase_parados": 1,
+ "frames_diff_gt_2": 729,
+ "limiar_corte": 34.19,
+ "n_cortes": 4,
+ "cortes": [
+  {
+   "frame": 44,
+   "t": 1.467,
+   "diff": 34.26
+  },
+  {
+   "frame": 374,
+   "t": 12.467,
+   "diff": 38.95
+  },
+  {
+   "frame": 509,
+   "t": 16.967,
+   "diff": 38.37
+  },
+  {
+   "frame": 565,
+   "t": 18.833,
+   "diff": 36.1
+  }
+ ],
+ "grupos_diff_ge_10": 18,
+ "grupos_diff_ge_18": 6,
+ "tempos_grupos_ge_10": [
+  0.633,
+  1.033,
+  1.467,
+  1.967,
+  8.967,
+  9.233,
+  9.5,
+  12.467,
+  12.733,
+  14.5,
+  14.833,
+  15.1,
+  16.1,
+  16.5,
+  16.967,
+  17.333,
+  18.833,
+  19.1
+ ],
+ "luma_medio": 105.1,
+ "sat_media_pct": 75.5,
+ "rgb_medio": [
+  127.1,
+  57.2,
+  131.0
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 4.04,
+   "luma_medio": 127.9,
+   "sat_media_pct": 75.2,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 7.38,
+   "luma_medio": 84.5,
+   "sat_media_pct": 77.5,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 6.65,
+   "luma_medio": 118.1,
+   "sat_media_pct": 73.9,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 8.07,
+   "luma_medio": 111.0,
+   "sat_media_pct": 70.8,
+   "cortes": 2
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 25,
+   "diff_mediano": 6.82,
+   "luma_medio": 92.1,
+   "sat_media_pct": 81.1,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.1187,
+  "rms_p95": 0.1658,
+  "rms_max": 0.1979,
+  "silencio_pct": 0.0,
+  "n_onsets": 5
+ },
+ "metodo": "ffmpeg decode integral scale 90x160 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

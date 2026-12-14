@@ -1,0 +1,118 @@
+{
+ "id": "V015",
+ "arquivo": "V015.mp4",
+ "sha256": "e86c563b8eb755b5ac2c3fc9e88ad86b7a00e4f9403acd923c309ce51c9eb263",
+ "duracao_s": 24.667,
+ "fps": 30.0,
+ "resolucao": "720x1280",
+ "codec_video": "h264",
+ "tamanho_bytes": 7428570,
+ "frames_decodificados": 740,
+ "diff_mediano": 2.8,
+ "diff_p90": 12.93,
+ "diff_max": 118.48,
+ "frames_quase_parados": 117,
+ "frames_diff_gt_2": 458,
+ "limiar_corte": 41.73,
+ "n_cortes": 4,
+ "cortes": [
+  {
+   "frame": 295,
+   "t": 9.833,
+   "diff": 118.48
+  },
+  {
+   "frame": 369,
+   "t": 12.3,
+   "diff": 55.67
+  },
+  {
+   "frame": 426,
+   "t": 14.2,
+   "diff": 42.7
+  },
+  {
+   "frame": 551,
+   "t": 18.367,
+   "diff": 68.84
+  }
+ ],
+ "grupos_diff_ge_10": 17,
+ "grupos_diff_ge_18": 7,
+ "tempos_grupos_ge_10": [
+  0.367,
+  1.333,
+  2.367,
+  5.0,
+  6.5,
+  8.7,
+  9.833,
+  10.1,
+  12.3,
+  12.6,
+  14.2,
+  14.467,
+  16.7,
+  16.967,
+  17.267,
+  18.367,
+  21.067
+ ],
+ "luma_medio": 105.5,
+ "sat_media_pct": 66.4,
+ "rgb_medio": [
+  151.9,
+  96.5,
+  68.0
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 3.88,
+   "luma_medio": 97.0,
+   "sat_media_pct": 56.1,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 1.1,
+   "luma_medio": 100.5,
+   "sat_media_pct": 67.8,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 4.23,
+   "luma_medio": 138.5,
+   "sat_media_pct": 63.9,
+   "cortes": 2
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 7.37,
+   "luma_medio": 151.3,
+   "sat_media_pct": 58.1,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 24.7,
+   "diff_mediano": 0.23,
+   "luma_medio": 35.4,
+   "sat_media_pct": 87.4,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.1364,
+  "rms_p95": 0.2856,
+  "rms_max": 0.3907,
+  "silencio_pct": 0.4,
+  "n_onsets": 16
+ },
+ "metodo": "ffmpeg decode integral scale 90x160 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}
