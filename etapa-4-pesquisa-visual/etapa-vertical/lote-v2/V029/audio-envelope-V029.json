@@ -1,0 +1,25 @@
+{
+ "id": "V029",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1309,
+  "rms_p95": 0.2362,
+  "rms_max": 0.2571,
+  "silencio_pct": 0.0,
+  "n_onsets": 12
+ },
+ "onsets_s": [
+  0.1,
+  4.0,
+  6.3,
+  7.0,
+  7.8,
+  10.2,
+  12.0,
+  13.5,
+  15.8,
+  17.7,
+  19.8,
+  20.0
+ ]
+}

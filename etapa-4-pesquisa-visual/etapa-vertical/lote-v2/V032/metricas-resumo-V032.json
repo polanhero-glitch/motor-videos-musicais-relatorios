@@ -1,0 +1,116 @@
+{
+ "id": "V032",
+ "arquivo": "V032.mp4",
+ "sha256": "930e4d5ca90a884cf74b543828bfc0e374f803e2078a686b806a5aa8dc8d51e8",
+ "duracao_s": 34.933,
+ "fps": 30.0,
+ "resolucao": "720x1280",
+ "codec_video": "h264",
+ "tamanho_bytes": 8832871,
+ "frames_decodificados": 1048,
+ "diff_mediano": 5.38,
+ "diff_p90": 9.12,
+ "diff_max": 15.08,
+ "frames_quase_parados": 1,
+ "frames_diff_gt_2": 1036,
+ "limiar_corte": 18.0,
+ "n_cortes": 0,
+ "cortes": [],
+ "grupos_diff_ge_10": 20,
+ "grupos_diff_ge_18": 0,
+ "tempos_grupos_ge_10": [
+  5.367,
+  5.633,
+  6.0,
+  6.333,
+  6.867,
+  12.1,
+  12.433,
+  14.733,
+  15.0,
+  15.5,
+  15.933,
+  16.333,
+  19.4,
+  20.0,
+  21.433,
+  25.367,
+  25.867,
+  26.7,
+  28.5,
+  28.8
+ ],
+ "luma_medio": 100.3,
+ "sat_media_pct": 38.0,
+ "rgb_medio": [
+  121.7,
+  98.2,
+  81.1
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 4.05,
+   "luma_medio": 100.1,
+   "sat_media_pct": 35.9,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 5.67,
+   "luma_medio": 99.3,
+   "sat_media_pct": 37.8,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 5.48,
+   "luma_medio": 100.0,
+   "sat_media_pct": 37.4,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 5.83,
+   "luma_medio": 100.1,
+   "sat_media_pct": 38.8,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 25,
+   "diff_mediano": 5.18,
+   "luma_medio": 100.5,
+   "sat_media_pct": 39.1,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 25,
+   "fim_s": 30,
+   "diff_mediano": 6.15,
+   "luma_medio": 101.6,
+   "sat_media_pct": 39.1,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 30,
+   "fim_s": 34.9,
+   "diff_mediano": 5.72,
+   "luma_medio": 100.7,
+   "sat_media_pct": 38.1,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.1461,
+  "rms_p95": 0.2246,
+  "rms_max": 0.2394,
+  "silencio_pct": 0.0,
+  "n_onsets": 34
+ },
+ "metodo": "ffmpeg decode integral scale 90x160 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

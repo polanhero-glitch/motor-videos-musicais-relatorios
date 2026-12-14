@@ -1,0 +1,246 @@
+{
+ "id": "V026",
+ "arquivo": "V026.mp4",
+ "sha256": "6ea00b7d78a1c6f1aa6dbc8f9bd0549bd9225c5b50441bf5bef36ae25fa102d9",
+ "duracao_s": 79.733,
+ "fps": 30.0,
+ "resolucao": "1440x2560",
+ "codec_video": "vp9",
+ "tamanho_bytes": 31379648,
+ "frames_decodificados": 2392,
+ "diff_mediano": 4.71,
+ "diff_p90": 11.42,
+ "diff_max": 44.01,
+ "frames_quase_parados": 386,
+ "frames_diff_gt_2": 1780,
+ "limiar_corte": 32.31,
+ "n_cortes": 6,
+ "cortes": [
+  {
+   "frame": 298,
+   "t": 9.933,
+   "diff": 34.44
+  },
+  {
+   "frame": 558,
+   "t": 18.6,
+   "diff": 44.01
+  },
+  {
+   "frame": 598,
+   "t": 19.933,
+   "diff": 38.51
+  },
+  {
+   "frame": 897,
+   "t": 29.9,
+   "diff": 34.24
+  },
+  {
+   "frame": 1203,
+   "t": 40.1,
+   "diff": 33.28
+  },
+  {
+   "frame": 1645,
+   "t": 54.833,
+   "diff": 34.22
+  }
+ ],
+ "grupos_diff_ge_10": 47,
+ "grupos_diff_ge_18": 15,
+ "tempos_grupos_ge_10": [
+  7.333,
+  9.933,
+  10.2,
+  18.6,
+  19.2,
+  19.933,
+  20.333,
+  29.9,
+  30.4,
+  33.033,
+  33.9,
+  34.267,
+  34.733,
+  35.567,
+  36.133,
+  36.4,
+  36.733,
+  37.1,
+  37.767,
+  38.267,
+  38.6,
+  39.267,
+  40.1,
+  40.4,
+  49.3,
+  49.567,
+  50.1,
+  50.6,
+  54.833,
+  55.233,
+  59.533,
+  61.0,
+  61.7,
+  62.0,
+  62.3,
+  62.9,
+  63.333,
+  64.1,
+  64.533,
+  66.167,
+  66.633,
+  66.9,
+  67.333,
+  74.133,
+  74.6,
+  75.467,
+  75.733
+ ],
+ "luma_medio": 73.2,
+ "sat_media_pct": 71.5,
+ "rgb_medio": [
+  114.8,
+  66.3,
+  38.6
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 3.04,
+   "luma_medio": 71.9,
+   "sat_media_pct": 69.2,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 6.73,
+   "luma_medio": 75.6,
+   "sat_media_pct": 65.5,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 3.13,
+   "luma_medio": 73.9,
+   "sat_media_pct": 66.5,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 6.09,
+   "luma_medio": 74.1,
+   "sat_media_pct": 72.6,
+   "cortes": 2
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 25,
+   "diff_mediano": 2.08,
+   "luma_medio": 65.9,
+   "sat_media_pct": 73.2,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 25,
+   "fim_s": 30,
+   "diff_mediano": 3.27,
+   "luma_medio": 69.1,
+   "sat_media_pct": 77.5,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 30,
+   "fim_s": 35,
+   "diff_mediano": 9.33,
+   "luma_medio": 96.6,
+   "sat_media_pct": 70.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 35,
+   "fim_s": 40,
+   "diff_mediano": 10.05,
+   "luma_medio": 99.5,
+   "sat_media_pct": 69.1,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 40,
+   "fim_s": 45,
+   "diff_mediano": 1.42,
+   "luma_medio": 76.6,
+   "sat_media_pct": 71.8,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 45,
+   "fim_s": 50,
+   "diff_mediano": 4.54,
+   "luma_medio": 76.0,
+   "sat_media_pct": 74.1,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 50,
+   "fim_s": 55,
+   "diff_mediano": 7.94,
+   "luma_medio": 79.0,
+   "sat_media_pct": 74.8,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 55,
+   "fim_s": 60,
+   "diff_mediano": 2.79,
+   "luma_medio": 47.4,
+   "sat_media_pct": 77.3,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 60,
+   "fim_s": 65,
+   "diff_mediano": 10.53,
+   "luma_medio": 55.2,
+   "sat_media_pct": 75.4,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 65,
+   "fim_s": 70,
+   "diff_mediano": 7.46,
+   "luma_medio": 77.0,
+   "sat_media_pct": 67.9,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 70,
+   "fim_s": 75,
+   "diff_mediano": 6.8,
+   "luma_medio": 74.0,
+   "sat_media_pct": 63.4,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 75,
+   "fim_s": 79.7,
+   "diff_mediano": 6.0,
+   "luma_medio": 59.4,
+   "sat_media_pct": 76.7,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.1476,
+  "rms_p95": 0.1886,
+  "rms_max": 0.2183,
+  "silencio_pct": 0.0,
+  "n_onsets": 16
+ },
+ "metodo": "ffmpeg decode integral scale 90x160 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}
