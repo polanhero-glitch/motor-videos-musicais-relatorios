@@ -1,0 +1,4 @@
+# Technique Card — Painel deslizante + matéria que transiciona (M219)
+Resultado: velocity legível por âncoras, sem tipografia. Operações observáveis: painéis de cena/retrato deslizando sobre a cena principal (0,75–3,00 s; 9,18–9,55 s a 8 fps), zoom com squash (3,75–4,25 s), chama azul crescendo até cobrir o quadro e revelar o plano seguinte (7,67–8,17 s, 12 fps), tira de filme deslizando com cenas quase paradas dentro (15,05–16,43 s), três repousos de rosto/pose entre rajadas. Confiança: alta no visual; sincronia fina é hipótese sem escuta; software declarado After Effects 2021. Parâmetros: canvas 16:9, diff mediano 12,05, 39 grupos diff ≥ 10 em 18,8 s. Riscos: rajadas abstratas ilegíveis. Versão simples: um painel; avançada: grade de painéis + matéria. Custo: alto.
+
+Análise: [ANALISE-M219](../lote-14/M219/ANALISE-M219.md)

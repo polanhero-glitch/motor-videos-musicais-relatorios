@@ -1,0 +1,100 @@
+{
+ "inicio_wall": "2026-12-14T16:47:53.028Z",
+ "amostras": [
+  {
+   "t": 0.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 1.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 2.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 3.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 4.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 5.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 6.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 7.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 8.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 9.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 10.549,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  }
+ ],
+ "eventos": [
+  {
+   "e": "play",
+   "t": 0,
+   "wall": "2026-12-14T16:47:53.200Z"
+  },
+  {
+   "e": "playing",
+   "t": 0,
+   "wall": "2026-12-14T16:47:53.200Z"
+  },
+  {
+   "e": "pause",
+   "t": 11.454,
+   "wall": "2026-12-14T16:48:04.945Z"
+  },
+  {
+   "e": "ended",
+   "t": 11.454,
+   "wall": "2026-12-14T16:48:04.945Z"
+  }
+ ],
+ "duracao": 11.454,
+ "fim_wall": "2026-12-14T16:48:04.945Z",
+ "posicao_final": 11.454,
+ "ended": true,
+ "capturas_s": [
+  8
+ ]
+}

@@ -1,0 +1,4 @@
+# Technique Card — Palavra ocluída pelo cenário + transição por luz (M217)
+Resultado: romance sem depender de verso legível o tempo todo. Operações observáveis: "Welcome" gigante atrás do casal com base ocluída pela vegetação (2,20–4,08 s, 8 fps), flash em cruz no olho estourando para a estação (4,80–4,97 s, 12 fps), zoom-out com repouso longo sobre guarda-chuva editorial (7,92–9,55 s), relógio rosa com silhuetas e perfis ocluindo dos lados (21,38–22,62 s), guarda-chuva que abre como telhado de casinha (19,25–19,75 s). Confiança: alta no visual; sincronia fina é hipótese sem escuta; software não declarado. Parâmetros: conteúdo ≈1920×1026, 37 grupos diff ≥ 10 em 29,6 s. Riscos: preto de abertura/fecho desperdiçado, miudezas ilegíveis. Versão simples: uma oclusão; avançada: objeto que muda de função por capítulo. Custo: alto.
+
+Análise: [ANALISE-M217](../lote-14/M217/ANALISE-M217.md)

@@ -1,0 +1,4 @@
+# Style Card — Condensada alta, dourado sobre faixa larga escura (M212)
+Origem: M212, canvas 16:9 com faixa larga escura. Atmosfera: cinema de saudade, cartaz antigo. Vocabulário: condensada alta branca/dourada/amarela, script dourado como segunda voz, footage escuro de mar, filme, olho, metrô, jornal e janela, starburst magenta. Gramática: a frase acumula palavra a palavra e o refrão vira emblema. Unidade: a palavra-âncora. Evitar cópia: footage genérico, outro escuro longo e o emblema literal. Combina com: MPB romântica de perda. Ideia MPB: verso dividido em âncoras e refrão como selo geométrico desenhado pelo motor.
+
+Análise: [ANALISE-M212](../lote-14/M212/ANALISE-M212.md) · Técnica: [TECH-M212-palavra-ancora-split-starburst](../BIBLIOTECA-DE-TECNICAS/TECH-M212-palavra-ancora-split-starburst.md) · Princípio: [PRINCIPIO-M212-o-refrao-vira-emblema](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M212-o-refrao-vira-emblema.md)

@@ -2,7 +2,7 @@
 
 Bloco autorizado após aprovação do corpus M001–M200. Lotes de dez (5 brasileiros + 5 internacionais), parada para auditoria a cada lote. Os 19 extras do usuário seguem fora desta contagem. Adjacente não conta: só fan edit real com edição visual e autoria identificável ou graduada.
 
-**Contagem atual: 5/25 brasileiros + 5/25 internacionais (M201–M210, Lote 13, aguardando auditoria).**
+**Contagem atual: 10/25 brasileiros + 10/25 internacionais (M201–M220; Lote 13 aprovado com ressalvas, Lote 14 aguardando auditoria).**
 
 | ID | Referência | Origem | Formato real do conteúdo | Status | Análise |
 |---|---|---|---|---|---|
@@ -17,11 +17,21 @@ Bloco autorizado após aprovação do corpus M001–M200. Lotes de dez (5 brasil
 | M209 | "We Ready?" Spider-Man velocity — sanchezae | Internacional | 5:4 cheio | ANALISADA_COMPLETA | [lote-13/M209/ANALISE-M209.md](lote-13/M209/ANALISE-M209.md) |
 | M210 | "JUMP" (BLACKPINK) velocity — NotSilverr | Internacional | 5:4 cheio | ANALISADA_COMPLETA | [lote-13/M210/ANALISE-M210.md](lote-13/M210/ANALISE-M210.md) |
 
-## Mapa de lacunas (após M201–M210)
+| M211 | “Moça” (Jorge Ben Jor) — @san.editz76 | BR/MPB | canvas 9:16, conteúdo faixa ~4:5 com bandas | ANALISADA_COMPLETA | [lote-14/M211/ANALISE-M211.md](lote-14/M211/ANALISE-M211.md) |
+| M212 | “Gostava Tanto de Você” (Tim Maia) — @igmpbsom | BR/MPB | canvas 16:9, faixa larga ~2,3:1 | ANALISADA_COMPLETA | [lote-14/M212/ANALISE-M212.md](lote-14/M212/ANALISE-M212.md) |
+| M213 | “Sinônimo” (Zé Ramalho) — @anos90tas | BR/MPB | 4:3 preenchido | ANALISADA_COMPLETA | [lote-14/M213/ANALISE-M213.md](lote-14/M213/ANALISE-M213.md) |
+| M214 | “Sozinho” (Peninha/Caetano) — @hirlalyrics | BR/MPB | canvas 16:9, faixa larga ~2,3:1, P&B | ANALISADA_COMPLETA | [lote-14/M214/ANALISE-M214.md](lote-14/M214/ANALISE-M214.md) |
+| M215 | “Na Linha do Tempo” (Victor & Leo) — rorsch4chxz | BR | ~1,37:1 preenchido | ANALISADA_COMPLETA | [lote-14/M215/ANALISE-M215.md](lote-14/M215/ANALISE-M215.md) |
+| M216 | “Iris Out” (Kenshi Yonezu) — Leon | Internacional | 16:9 cheio | ANALISADA_COMPLETA | [lote-14/M216/ANALISE-M216.md](lote-14/M216/ANALISE-M216.md) |
+| M217 | “Meddle About” AMV — Infinity | Internacional | conteúdo ~1,87:1 letterboxed em 16:9 | ANALISADA_COMPLETA | [lote-14/M217/ANALISE-M217.md](lote-14/M217/ANALISE-M217.md) |
+| M218 | “magnetic” mograph — flwrypjy (remake declarado) | Internacional | 4:3 cheio | ANALISADA_COMPLETA | [lote-14/M218/ANALISE-M218.md](lote-14/M218/ANALISE-M218.md) |
+| M219 | One Piece × “Life Force” AMV — Molob | Internacional | 16:9 cheio | ANALISADA_COMPLETA | [lote-14/M219/ANALISE-M219.md](lote-14/M219/ANALISE-M219.md) |
+| M220 | “OWA OWA” (Lil Tecca) — R1xeツ | Internacional | 4:3 cheio | ANALISADA_COMPLETA | [lote-14/M220/ANALISE-M220.md](lote-14/M220/ANALISE-M220.md) |
 
-- **9:16 nativo de conteúdo: 0/10 neste lote** (BR e internacional). Verticais fortes seguem escassos nas fontes acessíveis sem login; próximos lotes devem insistir sem inflar letterbox nem baixar a régua de edição.
-- **MPB brasileira:** 4/5 do bloco BR são MPB, mas em formatos horizontais/faixa; falta MPB vertical nativo com autoria forte neste bloco (existe no corpus M001–M200 e nos extras).
-- **Tipografia avançada:** presente (M204 duas camadas, M207 letra-espaço 3D, M210 oclusão), mas legibilidade em repouso é o ponto fraco recorrente dos velocity/mograph.
-- **Máscara/oclusão/tracking:** fortes em M209/M210; no BR, oclusão aparece em M203 (silhueta atrás da palavra), tracking fino ainda não demonstrado.
-- **Autoria:** 9/10 alta ou média-alta; M208 é remake declarado (conceito de @reksyz) e não deve virar modelo de originalidade.
-- **Direitos:** imagens/interfaces/footage de terceiros sem crédito nas 10; estudo de princípios, não assets reutilizáveis. Áudio muted: sincronismo fino não validado.
+## Mapa de lacunas (após M211–M220)
+
+- **9:16 nativo de conteúdo: 0/20 no bloco** (Lotes 13+14). Insistir sem inflar letterbox nem baixar a régua.
+- **Amostragem ampliada funcionou:** 4 fps integral + 8/12 fps refinou a leitura de transição/máscara/parallax em 9 das 10 referências do Lote 14.
+- **MPB brasileira:** forte em faixa/4:3; falta MPB vertical nativo com autoria forte neste bloco.
+- **Tracking fino:** ainda não demonstrado; máscara animada, oclusão e camadas duplicadas demonstradas.
+- **Autoria:** graduada nas 10; M218 é remake declarado. Direitos de terceiros sem licença; áudio muted, sincronismo fino não validado.

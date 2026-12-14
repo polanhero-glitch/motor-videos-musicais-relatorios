@@ -1,0 +1,4 @@
+# Style Card — Roxo, serifada monumental e morcego-assinatura (M215)
+Origem: M215, ~1,37:1 preenchido. Atmosfera: romance gótico de fã, capa de livro roxa. Vocabulário: roxo/lilás/preto, serifada monumental, sans miúda, script sobreposto, estrela, água-viva, casal ao pôr do sol, morcego-assinatura. Gramática: palavra-pulso e vogal que estica. Unidade: a palavra que dura. Evitar cópia: trechos miúdos ilegíveis no preto. Combina com: sertanejo/pop romântico e MPB de declaração longa. Ideia MPB: vogal do refrão esticando em fileira de letras sobre a cena.
+
+Análise: [ANALISE-M215](../lote-14/M215/ANALISE-M215.md) · Técnica: [TECH-M215-stretch-vogal-palavra-pulso](../BIBLIOTECA-DE-TECNICAS/TECH-M215-stretch-vogal-palavra-pulso.md) · Princípio: [PRINCIPIO-M215-a-vogal-que-estica-o-tempo](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M215-a-vogal-que-estica-o-tempo.md)

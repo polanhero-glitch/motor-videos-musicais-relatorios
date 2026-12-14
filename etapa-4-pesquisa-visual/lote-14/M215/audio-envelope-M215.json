@@ -1,0 +1,16 @@
+{
+ "id": "M215",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.0723,
+  "rms_p95": 0.124,
+  "rms_max": 0.1653,
+  "silencio_pct": 2.0,
+  "n_onsets": 3
+ },
+ "onsets_s": [
+  19.4,
+  22.3,
+  28.0
+ ]
+}

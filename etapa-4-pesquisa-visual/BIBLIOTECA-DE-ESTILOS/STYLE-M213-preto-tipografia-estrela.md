@@ -1,0 +1,4 @@
+# Style Card — Preto absoluto, tipografia por verso e estrela-assinatura (M213)
+Origem: M213, 4:3 preenchido. Atmosfera: letreiro de show antigo no escuro. Vocabulário: preto absoluto, serifada com inicial caligráfica, serifada de tracking largo, sans pesada, condensada gigante, sans arredondada elástica, estrela-assinatura fixa na base. Gramática: cada verso troca de fonte e de gesto sobre o preto. Unidade: o verso-letreiro. Evitar cópia: respiros pretos longos e erros de grafia. Combina com: MPB existencial e de estrada. Ideia MPB: preto de palco com fonte por verso e assinatura desenhada.
+
+Análise: [ANALISE-M213](../lote-14/M213/ANALISE-M213.md) · Técnica: [TECH-M213-mascara-coracao-letras-foco](../BIBLIOTECA-DE-TECNICAS/TECH-M213-mascara-coracao-letras-foco.md) · Princípio: [PRINCIPIO-M213-cada-verso-uma-fonte](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M213-cada-verso-uma-fonte.md)

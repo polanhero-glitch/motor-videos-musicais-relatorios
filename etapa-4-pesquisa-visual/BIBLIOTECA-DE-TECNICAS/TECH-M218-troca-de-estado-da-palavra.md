@@ -1,0 +1,4 @@
+# Technique Card — Troca de estado da palavra (catálogo, não animação contínua) (M218)
+Resultado: energia por variação gráfica com meios mínimos (Alight Motion declarado). Operações observáveis: montagem por sílaba com deriva (4,17–5,42 s, 8 fps), três estados de "YOU" separados por corte seco com movimento interno mínimo (2,45–3,67 s, confirmado a 12 fps e pelos cortes medidos em 2,43/2,87 s), catálogo de fontes/fundos a cada ~0,25 s com posição fixa (5,67–7,05 s), enxame com profundidade por escala/blur (7,17–7,92 s). Confiança: alta no visual; conceito é remake declarado de alteryzk; sincronia fina é hipótese sem escuta. Parâmetros: canvas 4:3, diff mediano 1,27 (repousos). Riscos: fecho de assinatura longo. Versão simples: 3 estados; avançada: enxame + catálogo. Custo: baixo.
+
+Análise: [ANALISE-M218](../lote-14/M218/ANALISE-M218.md)

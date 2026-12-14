@@ -1,0 +1,4 @@
+# Princípio — A letra datilografada dentro da colagem (M211)
+Evidência: M211, 2,9–45,3 s; cada verso ganha um mundo de colagem e a letra é datilografada dentro dele, acumulando sem sair. Por que funciona: o desejo condicional vira álbum de cartões impossíveis, e a letra miúda obriga a olhar a imagem. Uso: MPB de desejo, saudade e promessa. Aplicação original: capítulos desenhados pelo motor, um por verso, com letra datilografada legível. Subversão: no verso final a colagem some e sobra só a palavra-título sobre a silhueta.
+
+Análise: [ANALISE-M211](../lote-14/M211/ANALISE-M211.md) · Style: [STYLE-M211-colagem-quente-recorte-branco](../BIBLIOTECA-DE-ESTILOS/STYLE-M211-colagem-quente-recorte-branco.md) · Técnica: [TECH-M211-capitulos-colagem-typewriter](../BIBLIOTECA-DE-TECNICAS/TECH-M211-capitulos-colagem-typewriter.md)

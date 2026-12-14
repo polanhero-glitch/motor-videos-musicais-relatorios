@@ -1,0 +1,4 @@
+# Style Card — P&B, script gigante e a pergunta em duas escalas (M214)
+Origem: M214, canvas 16:9 com faixa larga P&B. Atmosfera: pergunta sussurrada e gritada em caligrafia. Vocabulário: sans miúda, script gigante em dupla escala, fundo branco/preto alternando, carro em P&B, starburst translúcido sobre sol. Gramática: premissa miúda, pergunta enorme. Unidade: a pergunta. Evitar cópia: respiro branco longo e footage genérico. Combina com: MPB de perguntas e insegurança amorosa. Ideia MPB: hierarquia premissa×pergunta com parallax tipográfico.
+
+Análise: [ANALISE-M214](../lote-14/M214/ANALISE-M214.md) · Técnica: [TECH-M214-dupla-escala-blur-starburst-sol](../BIBLIOTECA-DE-TECNICAS/TECH-M214-dupla-escala-blur-starburst-sol.md) · Princípio: [PRINCIPIO-M214-a-pergunta-maior-que-a-frase](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M214-a-pergunta-maior-que-a-frase.md)

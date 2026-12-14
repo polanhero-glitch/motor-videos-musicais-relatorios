@@ -1,0 +1,4 @@
+# Technique Card — Cartão que gira e revela + deformação que significa (M216)
+Resultado: troca de verso sem corte, por objeto que gira. Operações observáveis: faixa monta sílaba a sílaba (7,00–7,50 s), encolhe para cartão e gira ~90° revelando texto novo pelas bordas (7,88–8,72 s, confirmado a 12 fps), glifos derretem sobre frase fantasma (12,75–13,25 s), O de BANG vira pupila em círculo crescente e abre como olho (14,12–15,62 s), persianas brancas revelam glifos (19,50–20,50 s). Confiança: alta no visual (amostragem 4/8/12 fps); sincronia fina é hipótese sem escuta; software declarado DaVinci Resolve. Parâmetros: canvas 16:9, 23 grupos diff ≥ 10 em 24 s. Riscos: abertura sem letra e desfoque final longo. Versão simples: um cartão que gira; avançada: sistema de operações do símbolo. Custo: médio-alto.
+
+Análise: [ANALISE-M216](../lote-14/M216/ANALISE-M216.md)
