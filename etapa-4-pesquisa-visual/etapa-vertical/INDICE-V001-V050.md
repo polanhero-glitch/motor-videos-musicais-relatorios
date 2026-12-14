@@ -69,3 +69,9 @@ Síntese lote 1: [SINTESE-LOTE-V1.md](lote-v1/SINTESE-LOTE-V1.md) · [EVIDENCIAS
 ## Registro de auditoria independente — passada ampliada adicional
 
 Em 14/12/2026 foi executada revisão visual ampliada das folhas 4 fps de V026, V027, V032, V033, V034, V036, V037, V038, V041, V048 e V049. Os cinco artifacts do lote V026–V050 foram baixados novamente e os manifestos SHA-256 revalidados: 332/332 JPGs OK. O escopo, observações e limitações estão registrados em [Segunda passada visual ampliada V026–V050](../../SEGUNDA-PASSADA-VISUAL-AMPLIADA-V026-V050.md). Esta revisão não é parecer final e não altera classificações.
+
+
+## Registros adicionais de auditoria e tarefa paralela
+
+- [Segunda passada visual ampliada V001–V025 — parte 2](../../SEGUNDA-PASSADA-VISUAL-AMPLIADA-V001-V025-PARTE2.md): inspeção ampliada de dez IDs, sem alteração de classificação.
+- [Instrução Muse — dossiê de proveniência V001–V050](../../INSTRUCAO-MUSE-DOSSIE-PROVENIENCIA-V001-V050.md): tarefa documental paralela, limitada às 50 referências existentes; não autoriza implementação nem mudança de classificação.
