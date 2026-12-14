@@ -131,3 +131,46 @@ Achados desta amostra:
 - **V050:** os crops mostram traço ilustrado e mudanças de desenho, mas a composição permanece esparsa em partes. A consistência quadro a quadro precisa de inspeção em sequência mais próxima, além do mosaico.
 
 Nenhuma classificação final foi alterada. A triagem visual confirma a pertinência das ressalvas já documentadas, mas não resolve fonte, licença, sincronismo, tracking ou verticalidade nativa.
+
+
+## 9. Segunda passada visual ampliada — referências prioritárias
+
+**Data:** 14/12/2026. Foram montadas e inspecionadas seis pranchas individuais de evidências, reunindo as folhas 4 fps disponíveis e, quando presentes, janelas 12 fps e crops de detalhe. A revisão cobriu explicitamente V001, V002, V007, V013, V019, V020, V022, V024, V028, V029, V030, V031, V035, V039, V040, V042, V043, V044, V045, V046, V047 e V050. Esta é uma inspeção visual ampliada por referência das imagens fornecidas nos pacotes, não uma inspeção quadro a quadro nem reprodução dos vídeos originais.
+
+### Achados desta passada
+
+| Referência | Evidência visual ampliada | Resultado da auditoria nesta passada |
+|---|---|---|
+| V001 | Blocos de código/lyrics permanecem concentrados na zona superior/central; a região inferior tem pouco conteúdo informativo em vários trechos. | A classificação FRACO continua coerente. Métrica de luma não deve ser usada como substituto de ocupação tipográfica. |
+| V002 | Papel manuscrito ocupa a coluna, mas o objeto e a escrita ficam predominantemente no eixo central; há expansão de rabiscos em trechos posteriores. | FRACO continua coerente; ausência de barras não significa composição forte. |
+| V007 | Performance em palco escuro, sujeito no centro e faixa de legenda amarela sobre zona escura inferior. | FRACO continua coerente; a zona de legenda é funcional, mas não equivale a exploração plena da altura. |
+| V013 | Sequência de painéis de manhwa, com deslocamento/zoom de página e trechos de close que viram faixas com áreas pretas. | FORTE COM RESSALVA permanece adequado; os trechos em faixa não devem ser omitidos da descrição. |
+| V019 | Tipografia repetida, ecos outline e blocos de palavras com alternância de escala; há fundos texturizados relativamente vazios em partes da composição. | FORTE COM RESSALVA permanece plausível; legibilidade em reprodução real e proveniência continuam dependentes de fonte original. |
+| V020 | Cartaz tipográfico vertical, letras grandes com overflow lateral e mudanças de blocos; o conceito usa a altura de modo deliberado. | A força compositiva é sustentada; proveniência vertical nativa permanece INDETERMINADA, pois a própria ficha aponta possível derivação de lyric video horizontal. |
+| V022 | Padrões generativos simétricos/espelhados e inversões fortes de luminosidade ao longo das janelas. | Visualmente forte como visualizer; risco de flashes/fotossensibilidade é material e deve virar requisito de segurança do motor. |
+| V024 | Montagem multicâmera de palco, alternando closes, corpo inteiro, plateia e planos gerais; alguns planos deixam grandes áreas escuras. | FORTE COM RESSALVA permanece coerente; origem vertical nativa não comprovada. |
+| V028 | Performance de pagode com alternância de cantores, planos abertos e closes; letreiro/legenda mantém contexto entre cortes. | FORTE COM RESSALVA permanece coerente; o arquivo vertical não resolve se a captação foi nativa ou recortada. |
+| V029 | Palavra-chave/círculo central domina a tela e há áreas superiores/inferiores pouco utilizadas em diversos momentos. | FRACO permanece justificado. |
+| V030 | Animação de linha/desenho com áreas claras amplas e passagem para silhuetas/footage; a métrica de luma pode superestimar área útil. | Ressalva permanece; separar área luminosa de conteúdo visual significativo. |
+| V031 | Montagem de performance/rap com blocos de texto e palco/camarim; há quadros repetidos e áreas escuras de moldura. | Ressalva de densidade/variação permanece; não inferir sincronismo musical pelas imagens. |
+| V035 | Palco escuro com cones de luz, silhuetas e planos de performance; a letra ocupa faixa relativamente pequena em alguns trechos. | Ressalva de densidade permanece. |
+| V039 | Painéis de manhwa/horror com onomatopeias e closes; resolução declarada baixa (360×640) limita detalhe fino. | Uso como referência narrativa é válido, mas não como prova de qualidade de render em alta resolução. |
+| V040 | Sequência editorial com cartões, cenas numeradas e mudanças de paleta; há um segmento escuro de marcações de formato que precisa de confronto com o original/captura integral. | Princípio editorial é útil; natureza do segmento “9:16” segue pendente de confirmação independente. |
+| V042 | Tipografia cinética em círculos concêntricos, com rotação, repetição e mudanças de escala. | Evidência visual forte para repertório tipográfico/motion; não prova capacidade equivalente no motor. |
+| V043 | Retrato/footage com lyric e flare; a composição é vertical no arquivo, mas a origem do enquadramento não fica provada pelas imagens. | Ressalva de proveniência vertical permanece. |
+| V044 | Animação ilustrada narrativa, personagens e cenários com progressão de cenas. | Boa referência de storytelling; autoria individual e proveniência do asset precisam de fonte verificável. |
+| V045 | Palavra/elemento central em fundo escuro/capa, com grandes áreas sem função visual. | FRACO permanece justificado. |
+| V046 | Colagem e rabiscos sobre footage de praia; a orientação aparece girada em relação à leitura vertical convencional. | Ressalva de orientação é substantiva: arquivo 9:16 não garante leitura correta/ergonômica. |
+| V047 | Interface/DAW estilizada com elementos distribuídos numa faixa horizontal baixa e grande campo claro vazio acima. | Ressalva de densidade permanece; não é prova suficiente de composição vertical plenamente aproveitada. |
+| V050 | Animação 2D frame a frame com alternância entre desenhos claros, fundos azuis, silhuetas e painéis de interface. | Ressalva de desenho esparso/ritmo permanece; continuidade temporal e sincronismo exigem vídeo e áudio originais. |
+
+### Limites e decisão
+
+1. Esta passada ampliou a leitura das evidências visuais das 22 referências listadas, mas não verificou individualmente cada JPG em resolução nativa nem reproduziu os 50 vídeos originais.
+2. As fichas individuais declaram URLs diretas e, em vários casos, cópias locais completas, metadados técnicos, hashes e datas de coleta. Nesta auditoria independente, esses dados ainda são **declarações documentadas pela Muse**, não validações independentes dos binários originais.
+3. As tentativas anteriores de abrir URLs diretas de Instagram/YouTube pelo navegador não foram bem-sucedidas. Isso caracteriza limitação de acesso da ferramenta, não prova de remoção ou indisponibilidade global.
+4. Licença de reutilização não demonstrada permanece pendência para todas as obras com material de terceiros; publicação em conta oficial ou download não equivale a licença.
+5. Não houve escuta de áudio nesta passada. Nenhuma conclusão de sincronismo fino, alinhamento de sílaba/beat ou tracking fotográfico foi acrescentada.
+6. Nenhuma classificação da Muse foi promovida ou rebaixada nesta passada. Os estados finais por referência continuam pendentes até fechar a conferência de fontes, a inspeção restante e as métricas originais.
+
+**Conclusão da segunda passada:** as ressalvas visuais centrais dos itens prioritários foram confrontadas com folhas ampliadas e permanecem, em geral, coerentes. A auditoria avança, mas ainda não está encerrada e não autoriza iniciar arquitetura ou implementação definitiva.
