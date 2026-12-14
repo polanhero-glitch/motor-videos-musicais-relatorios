@@ -91,3 +91,24 @@ Nenhuma classificação foi promovida ou rebaixada nesta fase. O material visual
 ## 7. Próxima unidade de trabalho
 
 Prosseguir com o mesmo confronto para V021–V050: leitura das análises individuais, checagem de URL/proveniência e métricas declaradas, e inspeção ampliada de folhas 4 fps para itens de ressalva ou que sustentem requisitos técnicos. Depois, revisar 8/12 fps e crops por prioridade, sem afirmar sincronismo de áudio ou tracking que as evidências não demonstrem.
+
+
+## 8. Confronto documental inicial — V021–V050
+
+Foram lidas as análises individuais V021–V050 e comparados os metadados e as ressalvas com os painéis 4 fps revisados. Este é um confronto de coerência documental/visual, não uma reexecução independente de ffprobe, da área ativa ou da captura original.
+
+- **V021–V025:** V021 é clipe de planos longos sem grafismo, com autoria da publicação não confirmada; V022 é visualizer generativo com inversões preto/branco rápidas e aviso de flash — qualquer princípio transferível deve incluir proteção contra fotossensibilidade; V023 é animação de dança com alternância de dois personagens e escalas; V024 é live edit multicâmera com planos gerais que deixam a ação concentrada na metade inferior e proveniência vertical indeterminada; V025 é motion design de interface em telefone, com marca Spotify de terceiro e sem licença demonstrada. As ressalvas documentadas são compatíveis com a revisão visual.
+- **V026–V030:** V026 e V027 são narrativas animadas longas (aprox. 80 s e 77 s), abaixo do teto declarado de 90 s, mas acima da preferência de 60 s; sua utilidade depende de storytelling e variedade de cenas, não de duração curta. V028 mantém dúvida de captação vertical nativa versus recorte multicâmera. V029 confirma o problema de tipografia central com áreas vazias; FRACO justificado permanece coerente. V030 combina animação desenhada e live-action, com áreas brancas que podem inflar a métrica de luma.
+- **V031–V035:** V031 e V035 são performances/live com molduras/áreas escuras e ressalvas de densidade; V032 é duo/coreografia em plano de ambiente; V033 usa composição com pergunta fixa e corpos em movimento; V034 é plano fixo longo de banda/estúdio, com duração de 84,54 s. As folhas mostram continuidade e variações, mas não demonstram sincronismo musical fino.
+- **V036–V040:** V036 é slideshow/manhwa com painéis; V037 é edit de game muito curto (11,33 s); V038 é sequência de painéis pós-corrida, sem ação esportiva no trecho; V039 é horror/manhwa em arquivo 360×640, com resolução limitada; V040 tem estrutura editorial de cenas numeradas, paletas e cartões de formato. A sequência escura de “9:16” no fim de V040 deve ser conferida com a captura de passagem e a fonte original antes de ser interpretada como conteúdo ou artefato.
+- **V041–V045:** V041 tipografia grunge; V042 kinetic typography experimental com círculos concêntricos, rotação e variação de escala; V043 lyric sobre retrato/footage com proveniência vertical indeterminada; V044 animação ilustrada narrativa; V045 permanece FRACO justificado por composição concentrada e espaço vazio. A revisão visual não justifica alterar as classificações.
+- **V046–V050:** V046 está girado 90° e exige inclinar a cabeça, ressalva de orientação relevante apesar do arquivo 9:16; V047 usa uma composição de interface/DAW com muito céu claro vazio e elementos concentrados, coerente com ressalva; V048 é performance contínua de forró; V049 visualizer split com hardware/ambiente em duas zonas; V050 é animação frame a frame, mas com desenho esparso em vários trechos e duração de 66,71 s. As ressalvas devem continuar visíveis na seleção de princípios.
+
+**Conclusão documental preliminar:** a revisão dos painéis 4 fps e a leitura das análises V001–V050 não revelaram, nesta triagem, incompatibilidade grosseira entre a linguagem descrita e as evidências amostradas. Isso não confirma a proveniência, a verticalidade nativa, a autenticidade das métricas ou a integridade de cada vídeo original. V001, V002, V029 e V045 continuam como fracos justificados; as ressalvas de proveniência, orientação, densidade, resolução, duração e uso de material de terceiros continuam em aberto. Nenhuma referência foi promovida a aprovada final.
+
+## 9. Próxima fase técnica da auditoria
+
+1. Inspecionar individualmente, em resolução ampliada, as folhas 4 fps dos itens fracos e com ressalvas (V001, V002, V007, V013, V019, V020, V024, V028–V031, V035, V039, V043–V047 e V050).
+2. Conferir folhas 8 fps, 12 fps e crops para transições, microeventos, texto e possíveis artefatos; priorizar V022 (flash), V029/V045 (legibilidade e composição), V040 (cartões 9:16 no fecho), V046 (orientação), V047 (área vazia) e V050 (continuidade do desenho).
+3. Confrontar cada referência com fonte original, URL, autoria e metadados; registrar bloqueios de acesso, indisponibilidade ou ausência de licença sem inferir autorização.
+4. Só depois emitir parecer individual final e consolidado.
