@@ -1,14 +1,14 @@
 # Instrução para Muse — etapa extra de pesquisa vertical V001–V050
 
-**Status: etapa extra aprovada para pesquisa visual. Somente V001–V025 está autorizado agora. V026–V050 permanece bloqueado até auditoria independente do primeiro lote.**
+**Status atualizado em 14/12/2026: V001–V025 foi entregue. Por decisão explícita mais recente do usuário, V026–V050 está AUTORIZADO e deve ser concluído pela Muse. Esta atualização substitui o gate antigo que bloqueava V026–V050 até auditoria do primeiro lote.**
 
 Esta etapa é complementar e separada do corpus principal M001–M250, que está encerrado. Use IDs próprios V001–V050. Não renumere, altere ou misture os registros M001–M250. Esta etapa continua sendo exclusivamente pesquisa documental/visual: sem protótipos, código de produto, experimentos executáveis, decisões de arquitetura ou implementação.
 
 ## Objetivo
 
 Analisar **50 vídeos cuja obra-fonte seja vertical 9:16 de verdade**, em dois lotes de 25 referências:
-- Lote extra 1: V001–V025 — autorizado agora.
-- Lote extra 2: V026–V050 — somente após parecer independente e autorização explícita.
+- Lote extra 1: V001–V025 — entregue; sujeito a auditoria independente.
+- Lote extra 2: V026–V050 — autorizado pela decisão mais recente do usuário; executar agora conforme o mesmo protocolo e critérios.
 
 O foco é ampliar radicalmente a biblioteca de referências verticais do NIMBO. A seleção deve cobrir diferentes temas, linguagens, gêneros e formas de produção: fan edits, lyrical videos, kinetic typography, videoclipes oficiais, visualizers, motion graphics, animação, AMV, manga animation, performance/live edit, colagem, narrativa visual, efeitos e experiências experimentais. Incluir referências brasileiras e internacionais, sem transformar uma divisão nacional rígida em motivo para aceitar material fraco.
 
@@ -82,14 +82,14 @@ A diversidade não substitui qualidade. Preferir referências com identidade vis
 
 ## Gate de autorização
 
-### Agora: V001–V025
-Executar somente o primeiro lote de 25. Antes de publicar, conferir duplicação dentro da própria etapa e contra M001–M250 e os 19 extras do usuário. Publicar conteúdo, evidências e relatório de conclusão no GitHub; registrar commit, Release, workflow, artifact, tamanho e digest. Em seguida, **parar e aguardar auditoria independente**. Não começar V026.
+### Lote V001–V025
+Entregue em 14/12/2026. Não repetir a pesquisa. Aguardar/realizar auditoria independente das evidências conforme o plano-mestre.
 
-### Depois da auditoria
-Somente se o Lote V001–V025 for aprovado, aguardar autorização explícita para iniciar V026–V050. O segundo lote repete integralmente o mesmo protocolo e os mesmos critérios eliminatórios.
+### Agora: V026–V050
+Executar o segundo lote de 25, já autorizado pela decisão mais recente do usuário. Repetir integralmente o protocolo e os critérios eliminatórios, conferir duplicação contra V001–V025, M001–M250 e extras do usuário, publicar análises/evidências/manifestos e registrar commit, Release, workflow, artifact, tamanho e digest. Não afrouxar a régua para completar a contagem.
 
 ### Depois de V050
-Parar. Não iniciar C001–C150, pesquisa tecnológica, arquitetura, protótipos, experimentos ou implementação sem nova decisão explícita do usuário e auditoria do conjunto.
+Parar. Não iniciar V051+, C001–C150, nova busca de referências, pesquisa tecnológica, arquitetura, protótipos, experimentos ou implementação sem nova decisão explícita do usuário e conclusão das auditorias/gates aplicáveis. A busca adicional de referências pelo ChatGPT foi cancelada.
 
 ## Regra final
 
