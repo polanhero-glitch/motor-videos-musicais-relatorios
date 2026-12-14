@@ -1,4 +1,4 @@
-# Plano-mestre do NIMBO — roadmap para qualidade audiovisual profissional
+# Plano-mestre do motor de vídeos musicais — roadmap para qualidade audiovisual profissional
 
 **Versão 1.0 · 14/12/2026 · Documento central de direção, validação e governança**
 
@@ -164,35 +164,31 @@ Referências: etapa-4-pesquisa-visual/README.md; etapa-4-pesquisa-visual/etapa-v
 
 ---
 
-# 3. Fase imediata — concluir V026–V050 e fechar a biblioteca
+# 3. Estado da biblioteca vertical e próxima fase — V001–V050 concluído, auditoria pendente
 
-## 3.1 Entrega da Muse
+## 3.1 Entrega V026–V050 — concluída
 
-Concluir somente V026–V050, seguindo o protocolo já definido: IDs próprios, 9:16 real e composição vertical genuína, diversidade sem baixar a régua, passagem integral, distinção entre reprodução e amostragem, proveniência, direitos, resolução, fps, duração, área ativa, hashes, análises individuais, evidências e manifesto.
+A Muse concluiu e publicou V026–V050 em 14/12/2026. São 25 análises e 75 fichas complementares, cinco pacotes de evidências (332 JPGs), síntese e índice atualizados. A classificação declarada pela Muse para o lote é 13 fortes plenos, 10 fortes com ressalva e 2 fracos justificados (V029, V045); o consolidado declarado V001–V050 é 32 fortes plenos, 13 com ressalva e 5 fracos. Esses números são triagem documental da Muse, não aprovação independente.
 
-Atualizar índice e síntese V001–V050. Não buscar V051–V100, não iniciar C001–C150 e não abrir outra pesquisa de referências. Depois de V050, parar.
+Os cinco workflows GitHub foram verificados como concluídos com sucesso; os artifacts foram baixados e os 332 JPGs passaram na verificação SHA-256 dos manifestos. Isso comprova integridade dos JPGs empacotados, não a correção semântica de cada evidência nem a inspeção de todos os quadros dos vídeos originais.
 
-## 3.2 Auditoria independente
+A busca adicional de referências foi encerrada após V050. Não buscar V051+, C001–C150 ou outros lotes sem autorização expressa.
 
-Depois da entrega:
+## 3.2 Auditoria independente — próxima atividade
+
 1. conferir commits, arquivos, índices, links, releases, workflows e artifacts;
-2. baixar os pacotes disponíveis e validar tamanho e SHA-256;
-3. inspecionar visualmente as evidências relevantes;
-4. revisar todas as fichas e classificações; aprofundar inspeção nos itens fracos, com ressalva, proveniência incerta ou que sustentem capacidade crítica;
-5. verificar duplicações entre M001–M250, V001–V050 e extras do usuário;
-6. extrair princípios transferíveis sem copiar obras protegidas;
-7. registrar padrões, lacunas, contraprovas e riscos;
-8. publicar parecer por item: aprovado, aprovado com ressalvas, pendente ou reprovado.
+2. verificar proveniência e disponibilidade das fontes originais e confrontar cada ficha com suas evidências;
+3. inspecionar evidências em múltiplas cadências (1/4/8/12 fps), crops e capturas de passagem integral, priorizando ressalvas, itens fracos, proveniência incerta e alegações técnicas relevantes;
+4. assistir aos vídeos originais quando o acesso e os direitos permitirem; separar claramente inspeção integral, amostragem e material indisponível;
+5. revisar classificações, duração, resolução, proporção, composição vertical, área ativa, autoria e duplicações;
+6. distinguir referência visual útil de prova de capacidade técnica do futuro motor;
+7. publicar parecer por item: aprovado, aprovado com ressalvas, pendente ou reprovado, com evidências e limitações.
 
-A auditoria deve declarar o que foi visto integralmente, amostrado e validado. Não alegar inspeção quadro a quadro quando houve amostragem.
+A inspeção preliminar já realizada em contatos de 1 fps não equivale à auditoria completa. Foram ampliados alguns contatos (V026, V027, V029, V042, V045 e V047), mas os 25 vídeos originais não foram todos reproduzidos nem todos os quadros 4/8/12 fps foram inspecionados individualmente. Não declarar V001–V050 auditado antes de concluir esse trabalho.
 
 ## 3.3 Gate de encerramento da pesquisa
 
-Fechar a pesquisa quando os índices M e V estiverem íntegros e separados, pendências tiverem parecer, referências fracas e incertezas estiverem explícitas, hashes dos pacotes tiverem sido conferidos e os princípios úteis estiverem convertidos em requisitos ou descartados com justificativa.
-
-Depois desse gate, não ampliar a biblioteca. O foco passa a ser engenharia, especificação e validação.
-
----
+Depois da auditoria V001–V050, fechar pendências do corpus M001–M250, emitir parecer consolidado e converter princípios úteis em requisitos verificáveis ou descartá-los com justificativa. Não ampliar a biblioteca. O foco passa a ser especificação integrada, engenharia e validação.
 
 # 4. Fase de síntese — especificação integrada de capacidades
 
