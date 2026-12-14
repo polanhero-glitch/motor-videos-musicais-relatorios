@@ -43,7 +43,7 @@ Sensação de estar na grade do show: o cantor chama, aponta, fecha os olhos, e 
 Princípio: [PRINCIPIO-V024-alternar-escala-sem-perder-coluna](../../principios/PRINCIPIO-V024-alternar-escala-sem-perder-coluna.md). Style: [STYLE-V024-palco-x-azul](../../estilos/STYLE-V024-palco-x-azul.md). Técnica: [TECH-V024-multicam-live-edit-vertical](../../tecnicas/TECH-V024-multicam-live-edit-vertical.md). Ideia original: no motor, montar live edits verticais alternando escalas com função narrativa (contexto/emoção/presença/prova/espetáculo) e cenografia geométrica legível na coluna — sem reutilizar artista, palco ou imagens desta obra.
 
 ## Veredito
-**ANALISADA_COMPLETA** (live edit vertical oficial brasileiro). **Vertical 9:16 de verdade: SIM, FORTE com ressalva** (planos gerais/aéreos concentram a ação em faixa média-inferior; closes e corpo inteiro usam a coluna inteira; medição acima). Limitações: sem escuta; captação nativa vs. recorte indeterminado; publicado no dia da coleta.
+**ANALISADA_COMPLETA** (live edit vertical oficial brasileiro). **Vertical 9:16 de verdade: SIM, FORTE com ressalva** (planos gerais/aéreos concentram a ação em faixa média-inferior; closes e corpo inteiro usam a coluna inteira; medição acima). Limitações: sem escuta; **proveniência vertical INDETERMINADA** (captação nativa vs. recorte de multicâmera horizontal não provados pelos metadados); publicado no dia da coleta.
 
 ## Registro da passagem integral
 Chrome sobre Xvfb, velocidade normal, muted, sem seek — `log-reproducao-integral-V024.json` (ended=true, posição final 40,0 s = duração). Inspeção: contato 40 + 4 fps 160 + 8 fps 60 + 12 fps 18 + 2 crops = 280 thumbs em `~/workspace/motor-validacao/etapa-vertical-v1/evidencias/V024/`.

@@ -1,4 +1,4 @@
-# V009 — "Última Saudade" (Henrique & Juliano / Gusttavo Lima, tags da legenda) — @musical.typography (sertanejo, plateia que canta)
+# V009 — "Última Saudade" (atribuição incerta: apenas tags da legenda citam Henrique & Juliano / Gusttavo Lima, sem confirmação) — @musical.typography (sertanejo, plateia que canta)
 
 **Status: ANALISADA_COMPLETA**. **Nível de esforço: MÉDIO** — sertanejo / lyric sobre plateia (22.64 s). Sem duplicar obra/editor do corpus M001–M250 nem dos 19 extras (grep nos títulos/identificações do staging em 2026-12-14, sem ocorrências de obra/editor desta referência).
 

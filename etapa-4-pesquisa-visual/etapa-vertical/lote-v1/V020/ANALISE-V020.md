@@ -8,7 +8,7 @@
 - Fonte direta: https://www.instagram.com/reel/DOybPTgDlYZ/ — cópia local de análise interna baixada sem login/conta (yt-dlp público) em 2026-12-14; publicado em 2025-09-19 (data dos metadados baixados, ano conferido). **Status: LOCAL_COMPLETO** (45,140 s). Vídeo protegido **não redistribuído**; evidências só em escala de análise.
 - Licença: nenhuma de reutilização demonstrada. Download não é licença.
 - Arquivo: 1080×1920, 30 fps, VP9, 1354 frames, SHA-256 `9288c8c445b46959f83a4de2bccebf6f9daf32edad15189521505f28d986f100`.
-- **Verificação vertical — FORTE:** área ativa a 1 fps: altura 100% em todas as amostras de 0,5–28,5 s (e fundo de cartaz integral até o fim), ativo 79–100%. A letra desce a coluna linha a linha em todas as cenas ("is there ANYTHING left for a SINNER like ME?", "SOMEDAY / ALL THAT WE'VE BEEN GIVEN ARE THE DOG DAYS", "ME and YOU / WE'RE THE LIVING PROOF") com overflow lateral das palavras grandes — composição de cartaz vertical. Não é letterbox; distinção de crop registrada na confiança de autoria.
+- **Verificação vertical — FORTE:** área ativa a 1 fps: altura 100% em todas as amostras de 0,5–28,5 s (e fundo de cartaz integral até o fim), ativo 79–100%. A letra desce a coluna linha a linha em todas as cenas ("is there ANYTHING left for a SINNER like ME?", "SOMEDAY / ALL THAT WE'VE BEEN GIVEN ARE THE DOG DAYS", "ME and YOU / WE'RE THE LIVING PROOF") com overflow lateral das palavras grandes — composição de cartaz vertical. Não é letterbox. **Proveniência vertical: INDETERMINADA (correção pós-auditoria)** — o formato final 9:16 e a composição em coluna não provam criação vertical nativa; a legenda aponta para o lyric video oficial no YouTube e o reel pode ser recorte/recomposição vertical dessa peça. Não tratar como prova de origem vertical nativa sem evidência adicional.
 - Popularidade observada em 2026-12-14: 10.206 curtidas, 229 comentários (metadados públicos baixados; visualizações não expostas). Popularidade separada de qualidade.
 
 ## Método — amostragem ampliada
@@ -50,3 +50,5 @@ cartaz vertical com textura de papel por cima da letra, frase descendo a coluna 
 
 ## Veredito
 **ANALISADA_COMPLETA**. **Vertical 9:16 de verdade: SIM, FORTE** (medição acima). Limitações: sem escuta; autoria individual conforme a confiança declarada.
+
+**Correção pós-auditoria (2026-12-14): PROVENIÊNCIA VERTICAL INDETERMINADA.** Mantido como referência de composição em coluna no formato final; não conta como prova de captação/criação vertical nativa.

@@ -1,0 +1,22 @@
+name: etapa-vertical-lote-v1-parte5-artifact
+on:
+  workflow_dispatch:
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar e conferir o pacote de evidências
+        run: |
+          curl -L -o etapa-vertical-lote-v1-parte5-V021-V025_evidencias.zip https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa-vertical-lote-v1-parte5/etapa-vertical-lote-v1-parte5-V021-V025_evidencias.zip
+          test "$(stat -c%s etapa-vertical-lote-v1-parte5-V021-V025_evidencias.zip)" = "9727063"
+          echo "6f64195cb11bb1052eed6fb09693ed96ede24d7728e8b44ebfdfc46f67cb2047  etapa-vertical-lote-v1-parte5-V021-V025_evidencias.zip" | sha256sum -c -
+          mkdir -p pacote && unzip -o etapa-vertical-lote-v1-parte5-V021-V025_evidencias.zip -d pacote
+          test "$(find pacote -name '*.jpg' | wc -l)" = "65"
+          cd pacote/pacote-v1-parte5 && sha256sum -c SHA256SUMS.txt
+      - name: Publicar artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa-vertical-lote-v1-parte5-evidencias
+          path: pacote/
+          compression-level: 0
+          retention-days: 30

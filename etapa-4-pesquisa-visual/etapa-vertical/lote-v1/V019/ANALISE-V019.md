@@ -8,7 +8,7 @@
 - Fonte direta: https://www.instagram.com/reel/DgQB1YBN7NP/ — cópia local de análise interna baixada sem login/conta (yt-dlp público) em 2026-12-14; publicado em 2026-11-27 (data dos metadados baixados, ano conferido). **Status: LOCAL_COMPLETO** (27,767 s). Vídeo protegido **não redistribuído**; evidências só em escala de análise.
 - Licença: nenhuma de reutilização demonstrada. Download não é licença.
 - Arquivo: 720×1280, 30 fps, H264, 833 frames, SHA-256 `d516b9c184b1b8a856df432f0e707ab4992dd8895aa1cd930ea9eaebaeb34662`.
-- **Verificação vertical — FORTE:** área ativa a 1 fps: altura 100% em todas as 28 amostras (0,5–27,5 s), x 0,00–1,00 na maioria. Ressalva honesta: em vários quadros a metade inferior é fundo texturizado quase vazio e a pilha de palavras concentra-se no terço superior/central; ainda assim microtexto no topo e no rodapé, ecos em outline acima/abaixo da palavra e repetições verticais ("THAT" ×5, "DON'T YOU STOP" ×7) ocupam a coluna na maior parte do tempo. Não é crop nem letterbox.
+- **Verificação vertical — FORTE COM RESSALVA (reclassificado pós-auditoria):** área ativa a 1 fps: altura 100% em todas as 28 amostras (0,5–27,5 s), x 0,00–1,00 na maioria. Ressalva honesta: em vários quadros a metade inferior é fundo texturizado quase vazio e a pilha de palavras concentra-se no terço superior/central; ainda assim microtexto no topo e no rodapé, ecos em outline acima/abaixo da palavra e repetições verticais ("THAT" ×5, "DON'T YOU STOP" ×7) ocupam a coluna na maior parte do tempo. Não é crop nem letterbox.
 - Popularidade observada em 2026-12-14: 7 curtidas, 0 comentários (metadados públicos baixados; visualizações não expostas). Popularidade separada de qualidade.
 
 ## Método — amostragem ampliada
@@ -46,4 +46,7 @@ pilha de palavras com eco em outline acima/abaixo, microtexto de borda como mold
 - Princípio: [PRINCIPIO-V019-eco-outline-afrohouse](../../principios/PRINCIPIO-V019-eco-outline-afrohouse.md)
 
 ## Veredito
-**ANALISADA_COMPLETA**. **Vertical 9:16 de verdade: SIM, FORTE** (medição acima). Limitações: sem escuta; autoria individual conforme a confiança declarada.
+**ANALISADA_COMPLETA**. **Vertical 9:16 de verdade: SIM, FORTE COM RESSALVA** (medição acima e re-medição pós-auditoria abaixo). Limitações: sem escuta; autoria individual conforme a confiança declarada.
+
+## Correção pós-auditoria — uso da metade inferior (2026-12-14)
+Re-medição a 1 fps (28 amostras, 180×320, pixels com distância de cor >60 do fundo mediano): a metade inferior tem conteúdo tipográfico em todas as amostras (mediana ≈10% dos pixels da metade, máximo 22,8% a 1 s, mínimo 0,6% a 12 s), mas o conteúdo relevante termina em torno de y≈0,80 da altura na quase totalidade das amostras — o quinto inferior é fundo/microtexto, não pilha de palavras. Classificação alinhada em análise, índice e síntese: **FORTE COM RESSALVA**, não forte pleno nem complementar fraco: a coluna é usada estruturalmente (ecos, repetições descendentes, microtexto de borda), com vazio inferior sistemático declarado. Contagem do lote passa a ser lida como 19 fortes plenos + 3 fortes com ressalva (V013/V019/V024) + 3 fracos justificados.

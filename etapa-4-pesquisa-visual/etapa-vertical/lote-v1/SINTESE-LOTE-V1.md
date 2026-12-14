@@ -6,7 +6,7 @@ Entrega para auditoria independente, 2026-12-14. Parada após este lote: V026–
 
 - Candidatos inspecionados: centenas nas cinco frentes (só a frente A baixou 95 com metadados); descartados com motivo em `trocas-V001-V005.md` … `trocas-V021-V025.md`.
 - Aceitas: **25/25**, todas com arquivo 9:16 confirmado (V001/V018 em 1076×1914, razão 0,5622 contra 0,5625 — poucos pixels, declarado nas análises) e composição vertical confirmada.
-- **Verticais fortes: 22/25. Fracos justificados: 3/25** (V001 tipografia-código, V002 lyric em papel, V007 performance com zona escura de legenda) — arquivo 9:16 sem letterbox, ação concentrada; incluídos pela raridade técnica no território, sem inflar.
+- **Verticais fortes: 22/25 (19 plenos + 3 fortes com ressalva: V013, V019, V024). Fracos justificados: 3/25** (V001 tipografia-código, V002 lyric em papel, V007 performance com zona escura de legenda) — arquivo 9:16 sem letterbox, ação concentrada; incluídos pela raridade técnica no território, sem inflar.
 - Quadros de amostragem gerados e inspecionados: **6.204 thumbs** (contato 1 fps + 4 fps integral + 3 janelas 8 fps + 12 fps + crops), além de capturas das 25 passagens integrais muted (`ended=true` nas 25) e inventário computacional integral separado. Amostragem não é inspeção de cada frame; muted não valida áudio/sincronismo fino.
 - Níveis: 17 profundos, 8 médios. Tracking real de footage móvel: **não demonstrado em nenhuma das 25** (screen-space, objeto físico filmado, câmera virtual e parallax distinguidos nas análises).
 
@@ -47,14 +47,14 @@ Origem: 12 brasileiras (V001–V010, V021, V024) e 13 internacionais. Lacunas re
 | V017 | “Let The Music Take Control” — S3RL ft. SONJA | Trouman | kinetic type eletrônico | 720x1280 | 30.0 | 43.967 | FORTE | PROFUNDO | `683da03bd86d` |
 | V018 | “Training Season” — Dua Lipa | Tri Andika | tipografia 3D/HUD | 1076x1914 | 60.0 | 30.0 | FORTE | PROFUNDO | `bdbaf0059d4c` |
 | V019 | “Move Like That” — IZKO x XOXO | conta oficial | kinetic type afro-house | 720x1280 | 30.0 | 27.767 | FORTE c/ ressalva | MÉDIO | `d516b9c184b1` |
-| V020 | “Living Proof” — Bon Jovi c/ Jelly Roll | conta oficial | lyric cartaz vertical | 1080x1920 | 30.0 | 45.133 | FORTE | PROFUNDO | `9288c8c445b4` |
+| V020 | “Living Proof” — Bon Jovi c/ Jelly Roll | conta oficial | lyric cartaz vertical | 1080x1920 | 30.0 | 45.133 | FORTE (proveniência vertical indeterminada) | PROFUNDO | `9288c8c445b4` |
 | V021 | “Ele Parecia Você” — Leo Lotho | AKA Tomato | clipe vertical independente* | 720x1280 | 23.976 | 60.102 | FORTE | PROFUNDO | `76e897ff383e` |
 | V022 | “Dance In The Light” | @v2olin | visualizer generativo | 1440x2560 | 60.0 | 24.667 | FORTE | PROFUNDO | `ffbc27d29649` |
 | V023 | “Midweek Mood” | @motionmami | animação 2D flat de dança | 1080x1920 | 15.0 | 34.733 | FORTE | PROFUNDO | `426bdc441099` |
-| V024 | Dalmi Junior ao vivo (teaser) | @dalmijunioroficial | performance/live edit multicâmera | 1080x1920 | 30.0 | 40.0 | FORTE c/ ressalva | MÉDIO | `e96cea2203c5` |
-| V025 | Animação de interface do Spotify (não-oficial) | @clouds_creationstudio | motion/interface | 1080x1920 | 24.0 | 17.542 | FORTE | PROFUNDO | `6ba21724e61f` |
+| V024 | Dalmi Junior ao vivo (teaser) | @dalmijunioroficial | performance/live edit multicâmera | 1080x1920 | 30.0 | 40.0 | FORTE c/ ressalva (proveniência vertical indeterminada) | MÉDIO | `e96cea2203c5` |
+| V025 | Animação de interface do Spotify (não-oficial) | @clouds_creationstudio | motion/interface | 1080x1920 | 24.0 | 17.578* | FORTE | PROFUNDO | `6ba21724e61f` |
 
-\* V021: oficialidade não demonstrada — declarado clipe independente, autoria MÉDIA. V006: artista/faixa não identificados com segurança. V009: atribuição pelas tags da legenda. V013/V019/V024: fortes com ressalva de trechos em faixa/vazio, declarada.
+\* V021: oficialidade não demonstrada — declarado clipe independente, autoria MÉDIA. V006: artista/faixa **não identificados** (atribuição incerta, não promover a fato). V009: atribuição **incerta**, só pelas tags da legenda, sem confirmação independente. V020 e V024: **proveniência vertical indeterminada** — formato final 9:16 não prova criação/captação vertical nativa (V020 pode ser recorte do lyric oficial; V024 pode ser recorte de multicâmera horizontal). V013/V019/V024: fortes com ressalva de trechos em faixa/vazio, declarada. *V025: 17,578 s é a duração do contêiner/áudio (ffprobe); o stream de vídeo tem 421 frames a 24 fps = 17,542 s nominais — divergência explicada na análise V025, sem erro de transcrição.
 
 ## Padrões e lacunas
 
