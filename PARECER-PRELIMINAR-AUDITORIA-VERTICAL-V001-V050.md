@@ -74,3 +74,20 @@ Não houve escuta de áudio nesta auditoria preliminar. Portanto, não há concl
 - Emitir parecer individual e síntese final. Só então fechar a biblioteca vertical e avançar para a auditoria das pendências M001–M250.
 
 **Conclusão desta fase:** a integridade dos 658 JPGs está verificada e a inspeção de contatos/folhas representativas começou. A auditoria semântica e visual completa de V001–V050 continua pendente.
+
+
+## 6. Confronto documental inicial — V001–V020
+
+Foi feita leitura das análises individuais V001–V020 e comparação de seus metadados declarados com a revisão visual das folhas 4 fps em mosaico. Nesta etapa, o confronto é de coerência geral e não uma reexecução independente de todas as métricas ou dos arquivos originais.
+
+- **V001 e V002:** a classificação FRACO justificado é coerente com as evidências visuais: a área tipográfica/objeto fica concentrada e há espaço pouco utilizado. A medição de área ativa baseada em luma pode superestimar a ocupação visual, como as próprias análises reconhecem.
+- **V003–V005:** as folhas confirmam linguagem narrativa ilustrada/cinematográfica e progressão por cenas. Isso sustenta utilidade como referência de storytelling, mas não prova autoria de todos os assets nem licença de reutilização.
+- **V006–V010:** a tipografia de V008 está dentro de uma tela física filmada; não é evidência de tracking pós-produção. V009 mantém a atribuição musical incerta e a letra parece screen-space sobre a plateia. V010 mostra layout funcional de corpo inteiro + coluna de instruções; sincronismo dos passos com a música não pode ser afirmado sem escuta.
+- **V011–V015:** a revisão visual é coerente com edits de retrato, anime, game e manhwa. V013 tem trechos em que o conteúdo vira faixa com áreas escuras, ressalva já registrada; não se deve tratar toda a duração como composição vertical plenamente preenchida.
+- **V016–V020:** as folhas confirmam variedade tipográfica (starburst/repetição, esteira, HUD/anéis, texto ecoado e cartaz). A inspeção visual não resolve a proveniência vertical de V020. V019 permanece com ressalva documental já registrada.
+
+Nenhuma classificação foi promovida ou rebaixada nesta fase. O material visual disponível é compatível, em linhas gerais, com as descrições das análises V001–V020; itens com ressalvas e fracos seguem exigindo validação de fonte e legibilidade em reprodução.
+
+## 7. Próxima unidade de trabalho
+
+Prosseguir com o mesmo confronto para V021–V050: leitura das análises individuais, checagem de URL/proveniência e métricas declaradas, e inspeção ampliada de folhas 4 fps para itens de ressalva ou que sustentem requisitos técnicos. Depois, revisar 8/12 fps e crops por prioridade, sem afirmar sincronismo de áudio ou tracking que as evidências não demonstrem.
