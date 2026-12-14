@@ -64,3 +64,8 @@ Síntese lote 1: [SINTESE-LOTE-V1.md](lote-v1/SINTESE-LOTE-V1.md) · [EVIDENCIAS
 
 
 **Estado consolidado:** V001–V050 concluído; sem novas buscas após V050. Dez workflows de evidências foram concluídos com sucesso e 658/658 JPGs passaram na verificação SHA-256. Contatos 1 fps e folhas 4 fps de todas as 50 referências foram revisados em mosaicos. Próxima etapa: ampliar individualmente folhas 4 fps e microeventos/crops dos itens fracos/com ressalvas; conferir fontes originais, autoria, publicação e proveniência; revalidar métricas e inconsistências; emitir parecer individual e consolidado. Não confundir integridade dos pacotes com aprovação semântica ou inspeção integral dos vídeos originais.
+
+
+## Registro de auditoria independente — passada ampliada adicional
+
+Em 14/12/2026 foi executada revisão visual ampliada das folhas 4 fps de V026, V027, V032, V033, V034, V036, V037, V038, V041, V048 e V049. Os cinco artifacts do lote V026–V050 foram baixados novamente e os manifestos SHA-256 revalidados: 332/332 JPGs OK. O escopo, observações e limitações estão registrados em [Segunda passada visual ampliada V026–V050](../../../../SEGUNDA-PASSADA-VISUAL-AMPLIADA-V026-V050.md). Esta revisão não é parecer final e não altera classificações.
