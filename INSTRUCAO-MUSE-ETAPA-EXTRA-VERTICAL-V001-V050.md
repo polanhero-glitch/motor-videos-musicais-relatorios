@@ -1,6 +1,6 @@
-# Instrução para Muse — etapa extra de pesquisa vertical V001–V050
+# Registro de execução e encerramento — pesquisa vertical V001–V050
 
-**Status atualizado em 14/12/2026: V001–V025 foi entregue. Por decisão explícita mais recente do usuário, V026–V050 está AUTORIZADO e deve ser concluído pela Muse. Esta atualização substitui o gate antigo que bloqueava V026–V050 até auditoria do primeiro lote.**
+**Status em 14/12/2026: V001–V050 concluído pela Muse. V026–V050 foi entregue e publicado. Não executar novos vídeos ou buscas; a próxima etapa é auditoria independente.**
 
 Esta etapa é complementar e separada do corpus principal M001–M250, que está encerrado. Use IDs próprios V001–V050. Não renumere, altere ou misture os registros M001–M250. Esta etapa continua sendo exclusivamente pesquisa documental/visual: sem protótipos, código de produto, experimentos executáveis, decisões de arquitetura ou implementação.
 
@@ -8,9 +8,9 @@ Esta etapa é complementar e separada do corpus principal M001–M250, que está
 
 Analisar **50 vídeos cuja obra-fonte seja vertical 9:16 de verdade**, em dois lotes de 25 referências:
 - Lote extra 1: V001–V025 — entregue; sujeito a auditoria independente.
-- Lote extra 2: V026–V050 — autorizado pela decisão mais recente do usuário; executar agora conforme o mesmo protocolo e critérios.
+- Lote extra 2: V026–V050 — concluído e publicado; aguarda auditoria independente.
 
-O foco é ampliar radicalmente a biblioteca de referências verticais do NIMBO. A seleção deve cobrir diferentes temas, linguagens, gêneros e formas de produção: fan edits, lyrical videos, kinetic typography, videoclipes oficiais, visualizers, motion graphics, animação, AMV, manga animation, performance/live edit, colagem, narrativa visual, efeitos e experiências experimentais. Incluir referências brasileiras e internacionais, sem transformar uma divisão nacional rígida em motivo para aceitar material fraco.
+O foco é ampliar radicalmente a biblioteca de referências verticais do motor de vídeos musicais. A seleção deve cobrir diferentes temas, linguagens, gêneros e formas de produção: fan edits, lyrical videos, kinetic typography, videoclipes oficiais, visualizers, motion graphics, animação, AMV, manga animation, performance/live edit, colagem, narrativa visual, efeitos e experiências experimentais. Incluir referências brasileiras e internacionais, sem transformar uma divisão nacional rígida em motivo para aceitar material fraco.
 
 ## Regra eliminatória: vertical real
 
@@ -94,3 +94,8 @@ Parar. Não iniciar V051+, C001–C150, nova busca de referências, pesquisa tec
 ## Regra final
 
 A finalidade desta etapa não é provar que existem 50 vídeos verticais a qualquer custo. É construir uma biblioteca vertical confiável e realmente diversa para o NIMBO. **Se o arquivo não for 9:16 real ou a composição não for genuinamente vertical, ele não entra na contagem.**
+
+
+## Encerramento da busca
+
+V001–V050 está concluído. A busca adicional de referências foi encerrada por decisão do usuário. Não iniciar V051+, C001–C150 ou qualquer lote adicional. A tarefa seguinte é a auditoria independente das 50 referências e de suas evidências; não tratar a entrega da Muse como aprovação final.
