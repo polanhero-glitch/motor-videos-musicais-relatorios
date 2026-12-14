@@ -7,3 +7,14 @@
 - Parte 3 (V036–V040): `etapa-vertical-lote-v2-parte3-V036-V040_evidencias.zip` — 8461070 bytes, SHA-256 `8c96f4a4c372115e73e7daa18026a952b81db695c097542619bfc988704d1051`, 54 JPGs. Release `etapa-vertical-lote-v2-parte3` → artifact `etapa-vertical-lote-v2-parte3-evidencias`.
 - Parte 4 (V041–V045): `etapa-vertical-lote-v2-parte4-V041-V045_evidencias.zip` — 9970667 bytes, SHA-256 `749113e06fc19a608eb4d24fdc7108ced275f4c72046f6cabe2c850aa5351208`, 63 JPGs. Release `etapa-vertical-lote-v2-parte4` → artifact `etapa-vertical-lote-v2-parte4-evidencias`.
 - Parte 5 (V046–V050): `etapa-vertical-lote-v2-parte5-V046-V050_evidencias.zip` — 10124435 bytes, SHA-256 `b288535872be7db4e007776d7cfcc48eba7a68218bad48665f715340ecce9994`, 61 JPGs. Release `etapa-vertical-lote-v2-parte5` → artifact `etapa-vertical-lote-v2-parte5-evidencias`.
+
+
+## Publicação e verificação independente dos pacotes
+
+A publicação dos cinco pacotes foi concluída. Os cinco workflows GitHub foram verificados com conclusão `success`; os artifacts correspondentes foram baixados e os manifestos SHA-256 foram conferidos em extração. Resultado: 332/332 JPGs íntegros. Isso valida a integridade dos JPGs empacotados, não certifica a correspondência semântica de cada quadro com o vídeo original nem substitui a auditoria visual independente.
+
+Workflows verificados: `49409917344`, `49410332940`, `49410740946`, `49411142964`, `49411550050`.
+
+Artifacts: `16817561465`, `16816254144`, `16818241304`, `16817473168`, `16818965833`.
+
+Issue de registro: [#1](https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/issues/1). Os artifacts de Actions têm expiração prevista para 13/01/2027; os pacotes publicados nas Releases são uma forma distinta de preservação.
