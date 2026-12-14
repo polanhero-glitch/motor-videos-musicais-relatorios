@@ -1,0 +1,4 @@
+# Technique Card — Câmera virtual contínua por tipografia 3D (M207)
+Resultado: AMV em que a transição é atravessar a letra. Operações observáveis: mergulho no "O" de "GO" (2,5 s), corredor de painéis com palavra no piso em perspectiva (3,5–6,5 s), voo orbital em arco com rastro luminoso (8–10 s), personagem miniatura sobre o arco da frase (19–19,5 s), giro com linhas de enquadramento (20,5–21,5 s), capítulo vermelho final (22–25 s). Confiança: alta no visual; sincronia fina é hipótese sem escuta; software declarado After Effects. Parâmetros: canvas 16:9, diff mediano 12,61, só 4 cortes candidatos em 30,6 s. Riscos: legibilidade no voo e glow excessivo. Versão simples: voo reto entre palavras; avançada: órbita com personagem-escala. Custo: alto.
+
+Análise: [ANALISE-M207](../lote-13/M207/ANALISE-M207.md)

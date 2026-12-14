@@ -1,0 +1,17 @@
+{
+ "id": "M210",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1636,
+  "rms_p95": 0.2282,
+  "rms_max": 0.2514,
+  "silencio_pct": 2.7,
+  "n_onsets": 4
+ },
+ "onsets_s": [
+  8.3,
+  18.9,
+  36.5,
+  40.0
+ ]
+}

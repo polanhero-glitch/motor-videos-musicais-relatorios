@@ -1,0 +1,22 @@
+name: etapa4-lote-13-artifact
+on:
+  workflow_dispatch:
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar e conferir o pacote de evidências
+        run: |
+          curl -L -o etapa4_lote13_evidencias.zip https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa4-lote-13/etapa4_lote13_evidencias.zip
+          test "$(stat -c%s etapa4_lote13_evidencias.zip)" = "4053576"
+          echo "4398644cb2cdc868b6a2a2aeb44fcf846999ec78c5456d85665599312dc05f66  etapa4_lote13_evidencias.zip" | sha256sum -c -
+          mkdir -p pacote && unzip -o etapa4_lote13_evidencias.zip -d pacote
+          test "$(find pacote -name '*.jpg' | wc -l)" = "40"
+          cd pacote/pacote-evidencias-lote-13 && sha256sum -c SHA256SUMS.txt
+      - name: Publicar artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa4-lote-13-evidencias
+          path: pacote/
+          compression-level: 0
+          retention-days: 30

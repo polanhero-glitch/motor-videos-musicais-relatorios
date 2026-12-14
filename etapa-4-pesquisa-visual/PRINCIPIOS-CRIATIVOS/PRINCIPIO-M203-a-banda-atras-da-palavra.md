@@ -1,0 +1,4 @@
+# Princípio — A banda atrás da palavra (M203)
+Evidência: M203, 8–10,5 s; a silhueta da banda toca atrás de "PASSAR" gigante, com o resto do verso em camadas menores. Por que funciona: quem canta/encena fica no fundo e a palavra vira palco — o sujeito da canção aparece sem roubar a leitura. Uso: MPB com personagem coletivo (banda, roda, procissão, multidão). Aplicação original: silhueta desenhada pelo motor ocluída pela palavra do refrão, sem copiar silhuetas desta obra. Subversão: no fecho a silhueta some e sobra só o refrão miúdo.
+
+Análise: [ANALISE-M203](../lote-13/M203/ANALISE-M203.md) · Style: [STYLE-M203-faixa-quente-silhueta](../BIBLIOTECA-DE-ESTILOS/STYLE-M203-faixa-quente-silhueta.md) · Técnica: [TECH-M203-silhueta-ocluida-pela-letra](../BIBLIOTECA-DE-TECNICAS/TECH-M203-silhueta-ocluida-pela-letra.md)

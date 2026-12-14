@@ -1,0 +1,4 @@
+# Style Card — Preto neon em duas camadas (M204)
+Origem: M204, canvas 720×1280 com conteúdo quadrado 720×720 letterbox. Atmosfera: pôster de rua à noite — footage dessaturado quase preto e palavra que acende. Vocabulário: silhuetas (guarda-chuva, grade, balanço, carro), serifada branca miúda, condensada gigante em magenta/amarelo/azul/ciano/vermelho, glow e raios. Gramática: verso completo miúdo + palavra-chave gigante colorida por cima; cor marca o capítulo. Unidade: a frase em duas camadas. Evitar cópia: footage, cores e ordem desta obra. Combina com: rap/trap e MPB de confronto. Ideia MPB: fundo desenhado escuro, verso miúdo e palavra-chave gigante em cor de capítulo.
+
+Análise: [ANALISE-M204](../lote-13/M204/ANALISE-M204.md) · Técnica: [TECH-M204-duas-camadas-de-letra](../BIBLIOTECA-DE-TECNICAS/TECH-M204-duas-camadas-de-letra.md) · Princípio: [PRINCIPIO-M204-a-palavra-que-atropela-o-verso](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M204-a-palavra-que-atropela-o-verso.md)

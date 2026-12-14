@@ -1,0 +1,4 @@
+# Style Card — Scrapbook de etiquetinha (M202)
+Origem: M202, canvas 720×1280 com conteúdo em faixa 720×404 letterbox. Atmosfera: caderno montado à mão — recorte com contorno branco, papel amarelado, mancha de tinta e estrela de pontas. Vocabulário: gato preto com flor, ursinhos abraçados, adesivo, foto de mar com mancha azul, etiquetinhas brancas. Gramática: uma colagem por verso, palavra colando em etiqueta, estrela colorida entre versos. Unidade: o verso-colagem. Evitar cópia: recortes, estrela e ordem desta obra. Combina com: MPB íntimo de cuidado e despedida. Ideia MPB: scrapbook vertical com etiquetas desenhadas e grafismo de respiro próprio.
+
+Análise: [ANALISE-M202](../lote-13/M202/ANALISE-M202.md) · Técnica: [TECH-M202-etiquetinha-palavra-a-palavra](../BIBLIOTECA-DE-TECNICAS/TECH-M202-etiquetinha-palavra-a-palavra.md) · Princípio: [PRINCIPIO-M202-a-estrela-que-assina](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M202-a-estrela-que-assina.md)

@@ -1,0 +1,4 @@
+# Style Card — Mapa, caixa e fogo (M201)
+Origem: M201, 960×720 (4:3 horizontal, conteúdo preenchendo o quadro). Atmosfera: telas de celular e objetos literais sobre fundos claros e pretos alternados. Vocabulário: pinos de mapa com contador de quilômetros, caixa de papelão, mapa escuro com barra de busca, chamas reais, olho desenhado, tela de mensagens, palavra derretida. Gramática: cada verso vira um dispositivo de tela ou objeto; a interface encena a procura. Unidade: o verso-dispositivo. Evitar cópia: interfaces, ícones e ordem desta obra. Combina com: MPB de distância/saudade e refrão de sinal. Ideia MPB: mapa desenhado vertical com contador animado por verso.
+
+Análise: [ANALISE-M201](../lote-13/M201/ANALISE-M201.md) · Técnica: [TECH-M201-interface-como-cenario](../BIBLIOTECA-DE-TECNICAS/TECH-M201-interface-como-cenario.md) · Princípio: [PRINCIPIO-M201-a-interface-procura](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M201-a-interface-procura.md)

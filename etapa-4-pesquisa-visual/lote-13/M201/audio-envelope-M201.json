@@ -1,0 +1,18 @@
+{
+ "id": "M201",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1494,
+  "rms_p95": 0.1977,
+  "rms_max": 0.2368,
+  "silencio_pct": 2.8,
+  "n_onsets": 5
+ },
+ "onsets_s": [
+  0.7,
+  14.0,
+  14.5,
+  15.4,
+  16.5
+ ]
+}

@@ -1,0 +1,4 @@
+# Style Card — Cinza de arquivo (M205)
+Origem: M205, 640×480 (4:3 horizontal, conteúdo preenchendo o quadro). Atmosfera: filme velho projetado — cinza riscado, faixa branca na base, quase monocromático. Vocabulário: letra branca miúda, pausas de cinza vazio, um cartaz gigante, foto P&B de guerra com letra vazada. Gramática: contenção o tempo todo e um único pico de escala/arquivo no clímax. Unidade: o verso sobre o cinza. Evitar cópia: textura, arquivo e ordem desta obra. Combina com: MPB de memória e brincadeira de infância. Ideia MPB: textura desenhada vertical, letra contida e pico único no verso de clímax.
+
+Análise: [ANALISE-M205](../lote-13/M205/ANALISE-M205.md) · Técnica: [TECH-M205-pico-de-escala-unico](../BIBLIOTECA-DE-TECNICAS/TECH-M205-pico-de-escala-unico.md) · Princípio: [PRINCIPIO-M205-um-pico-so](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M205-um-pico-so.md)

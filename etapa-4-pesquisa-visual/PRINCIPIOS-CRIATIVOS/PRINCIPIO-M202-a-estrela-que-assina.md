@@ -1,0 +1,4 @@
+# Princípio — A estrela que assina (M202)
+Evidência: M202, 13,5–16,5 s e 23,5–28,2 s; a estrela de pontas troca de cor sobre o preto com a marca do editor no centro, entre versos e no fecho. Por que funciona: um único grafismo faz respiro, vinheta e assinatura sem competir com a letra — a pausa vira identidade. Uso: edits de colagem/scrapbook com versos curtos. Aplicação original: grafismo de respiro desenhado pelo motor que assina entre versos, sem copiar a estrela desta obra. Subversão: no último verso o grafismo não volta e a colagem fecha sozinha.
+
+Análise: [ANALISE-M202](../lote-13/M202/ANALISE-M202.md) · Style: [STYLE-M202-scrapbook-etiquetinha](../BIBLIOTECA-DE-ESTILOS/STYLE-M202-scrapbook-etiquetinha.md) · Técnica: [TECH-M202-etiquetinha-palavra-a-palavra](../BIBLIOTECA-DE-TECNICAS/TECH-M202-etiquetinha-palavra-a-palavra.md)

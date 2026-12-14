@@ -1,0 +1,4 @@
+# Style Card — Faixa quente com silhueta (M203)
+Origem: M203, canvas 720×1280 com conteúdo em faixa 720×404 letterbox. Atmosfera: cartaz de festa de rua ao entardecer — terracota, pêssego e creme com estrelinhas. Vocabulário: faixa-revelação creme, serifada miúda no topo, palavra gigante, silhueta laranja de banda, condensada alta que atravessa. Gramática: paleta única, hierarquia de três tamanhos de letra, silhueta atrás da palavra. Unidade: o verso na faixa. Evitar cópia: mascote, silhuetas e paleta exata desta obra. Combina com: MPB de rua, banda e festa popular. Ideia MPB: faixa quente vertical com silhueta desenhada ocluída pelo refrão.
+
+Análise: [ANALISE-M203](../lote-13/M203/ANALISE-M203.md) · Técnica: [TECH-M203-silhueta-ocluida-pela-letra](../BIBLIOTECA-DE-TECNICAS/TECH-M203-silhueta-ocluida-pela-letra.md) · Princípio: [PRINCIPIO-M203-a-banda-atras-da-palavra](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M203-a-banda-atras-da-palavra.md)

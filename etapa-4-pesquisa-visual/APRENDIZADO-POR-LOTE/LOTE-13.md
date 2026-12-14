@@ -1,0 +1,19 @@
+# Lote 13 — M201–M210: síntese e três briefings (fan edits 1/5)
+
+Primeiro lote do bloco M201–M250: **10 fan edits reais, 5 brasileiros (4 MPB + 1 rap) + 5 internacionais**, todos ANALISADA_COMPLETA, nenhum oficial/lyric oficial/repost contando para a quota. Esforço proporcional: 4 profundos (M204, M207, M209, M210) e 6 intermediários. Passagens integrais muted em velocidade normal (logs com `ended=true`, posição final = duração nas 10), sem alegar escuta nem sincronismo fino; inventário computacional separado da inspeção humana; datas conferidas. Corpus M001–M200 aprovado e intocado; 19 extras fora da quota. Contagem do bloco: **5/25 brasileiros + 5/25 internacionais**. Parada para auditoria; M211+ não iniciado.
+
+## O que o lote ensina
+
+**Brasileiros — a interface e o cartaz.** M201 ("Sinais de Fogo", Preta Gil, @htzn_381) encena a letra em dispositivos: mapa que busca o verso, caixa, fogo, olho, tela de mensagens — a interface procura o outro. M202 ("Nada Por Mim", Paula Toller, @edumusicww) é scrapbook em faixa letterbox: etiquetinhas por verso e estrela colorida que assina entre versos. M203 ("A Banda", Chico Buarque, @nessukiy) põe palavra gigante atravessando faixa quente com a silhueta da banda atrás da letra. M204 ("Imprevisível", Tribo da Periferia, @lipe_top1, profundo) sustenta duas camadas de letra: verso miúdo em serifada e palavra-chave gigante colorida atropelando por cima, sobre footage escuro. M205 ("João e Maria", Chico Buarque, GU4RN EDITOR) é o regime oposto: cinza de arquivo, letra branca miúda e um único pico de escala ("BATALHÕES").
+
+**Internacionais — a letra como espaço.** M206 ("Cupid", FIFTY FIFTY, wanezv/AWAN) é mograph mínimo branco-azul: objeto no vão da frase, UI de chat, porta que vira espaço da frase. M207 ("Alone", AMV *Rent-a-Girlfriend*, Arpit Sharma, profundo) voa sem corte por espaço 3D de palavras luminosas — lê-se voando, com legibilidade sacrificada no voo. M208 ("End of Beginning", AMV *Frieren*, TFBAGAS, remake declarado de @reksyz) encadeia molduras: player → foto → notebook; execução analisada, conceito emprestado declarado. M209 ("We Ready?", Spider-Man, sanchezae, profundo) costura entrevista e filme por máscara na mesma poltrona, com texto ocluído. M210 ("JUMP", BLACKPINK, NotSilverr, profundo, 48 s) disputa o quadro: letra gigante ocluída pelo corpo, arco de texto, velocity — densidade que cansa registrada como defeito.
+
+**Formato, sem inflar:** nenhum dos 10 é 9:16 nativo de conteúdo. Brasileiros: 2 horizontais 4:3 (M201, M205), 2 faixas letterbox em canvas vertical (M202, M203), 1 quadrado letterbox (M204). Internacionais: 16:9 cheio (M206, M207), letterbox ~1,98:1 (M208), 5:4 cheio (M209, M210). A gramática forte deste lote mora fora do vertical nativo; para 1080×1920 pede recomposição, não crop. Mapa de lacunas em [CORPUS-M201-M250-FAN-EDITS.md](../CORPUS-M201-M250-FAN-EDITS.md).
+
+## Três briefings originais
+
+1. **"A busca desenha a rua"** (M201 + M208): edit MPB vertical em que cada verso é digitado numa interface desenhada pelo motor (mapa, mensagem, foto) e a moldura recua revelando a mesa onde tudo mora — sem copiar interfaces, ícones ou ordem das referências.
+2. **"A palavra atropela, o verso fica"** (M204 + M210): duas camadas de letra em 9:16 — verso miúdo legível em repouso e palavra-chave gigante ocluída pelo recorte do artista cruzando por cima; a oclusão é o acento, o repouso é a leitura.
+3. **"Um pico só"** (M205 + M206): mundo mínimo de uma cor e letra pequena por quase todo o edit, com um único momento de escala gigante no verso-clímax e objeto ocupando o vão da frase — economia como gancho, sem slideshow.
+
+Briefings são hipóteses visuais; sem escuta, sincronismo fino não afirmado. Download público não é licença; imagens, interfaces e footage de terceiros sem crédito nas 10, registrados por referência.

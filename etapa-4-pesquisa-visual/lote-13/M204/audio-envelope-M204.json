@@ -1,0 +1,26 @@
+{
+ "id": "M204",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1259,
+  "rms_p95": 0.3016,
+  "rms_max": 0.4489,
+  "silencio_pct": 0.7,
+  "n_onsets": 13
+ },
+ "onsets_s": [
+  14.7,
+  16.2,
+  18.1,
+  19.5,
+  20.8,
+  21.4,
+  23.3,
+  24.7,
+  26.4,
+  26.8,
+  27.2,
+  27.6,
+  28.1
+ ]
+}

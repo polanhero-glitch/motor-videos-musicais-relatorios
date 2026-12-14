@@ -1,0 +1,4 @@
+# Technique Card — Objeto no vão da frase, UI como cenário (M206)
+Resultado: lyric edit sem filmagem, só mograph mínimo. Operações observáveis: porta ocupando o espaço de "A SIGN" (1,5–2,5 s), guarda-chuva 3D com janelinhas flutuantes (7,5–9 s), retângulo que cresce até virar tela com frase em duas pontas de linha pontilhada (10–11,5 s), grade 3D de cartões de mensagem (12,5–13,5 s), bolha de chat digitando (14–16,5 s), verso miúdo em azul cheio (17–18,5 s). Confiança: alta no visual; sincronia fina é hipótese sem escuta; software não declarado. Parâmetros: canvas 16:9, diff mediano 0,1 (deslizamento, não corte). Riscos: parecer slideshow; fecho de assinatura longo. Versão simples: objeto + frase; avançada: UI que vira cenário. Custo: médio.
+
+Análise: [ANALISE-M206](../lote-13/M206/ANALISE-M206.md)

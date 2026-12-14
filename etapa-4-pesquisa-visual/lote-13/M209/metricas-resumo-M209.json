@@ -1,0 +1,145 @@
+{
+ "id": "M209",
+ "arquivo": "M209.mp4",
+ "sha256": "24fc67a1bb6ca90f9392a6717835728959e69d6bdb08b23ffa02859106d85860",
+ "duracao_s": 22.667,
+ "fps": 30.0,
+ "resolucao": "1350x1080",
+ "codec_video": "av1",
+ "tamanho_bytes": 6005455,
+ "frames_decodificados": 680,
+ "diff_mediano": 13.19,
+ "diff_p90": 31.99,
+ "diff_max": 117.87,
+ "frames_quase_parados": 41,
+ "frames_diff_gt_2": 635,
+ "limiar_corte": 87.59,
+ "n_cortes": 4,
+ "cortes": [
+  {
+   "frame": 360,
+   "t": 12.0,
+   "diff": 105.77
+  },
+  {
+   "frame": 400,
+   "t": 13.333,
+   "diff": 117.87
+  },
+  {
+   "frame": 520,
+   "t": 17.333,
+   "diff": 95.97
+  },
+  {
+   "frame": 559,
+   "t": 18.633,
+   "diff": 89.46
+  }
+ ],
+ "grupos_diff_ge_10": 44,
+ "grupos_diff_ge_18": 33,
+ "tempos_grupos_ge_10": [
+  0.167,
+  0.6,
+  1.367,
+  1.633,
+  2.033,
+  2.533,
+  3.167,
+  3.6,
+  3.867,
+  4.533,
+  5.6,
+  5.9,
+  6.167,
+  7.267,
+  7.533,
+  9.833,
+  10.133,
+  10.667,
+  11.0,
+  11.367,
+  12.0,
+  12.267,
+  12.633,
+  12.9,
+  13.333,
+  13.6,
+  14.0,
+  14.267,
+  14.567,
+  14.933,
+  15.367,
+  16.0,
+  16.5,
+  16.767,
+  17.333,
+  18.0,
+  18.267,
+  18.633,
+  19.333,
+  19.967,
+  20.267,
+  20.633,
+  20.9,
+  21.267
+ ],
+ "luma_medio": 61.8,
+ "sat_media_pct": 48.3,
+ "rgb_medio": [
+  67.3,
+  61.9,
+  56.0
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 9.93,
+   "luma_medio": 54.3,
+   "sat_media_pct": 56.2,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 8.38,
+   "luma_medio": 44.5,
+   "sat_media_pct": 55.9,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 22.54,
+   "luma_medio": 80.4,
+   "sat_media_pct": 47.0,
+   "cortes": 2
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 17.4,
+   "luma_medio": 81.1,
+   "sat_media_pct": 48.6,
+   "cortes": 2
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 22.7,
+   "diff_mediano": 4.18,
+   "luma_medio": 37.0,
+   "sat_media_pct": 20.9,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.4981,
+  "rms_p95": 0.7605,
+  "rms_max": 0.8467,
+  "silencio_pct": 0.0,
+  "n_onsets": 36
+ },
+ "metodo": "ffmpeg decode integral scale 160x128 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}
