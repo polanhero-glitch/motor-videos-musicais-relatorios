@@ -1,0 +1,4 @@
+# Technique Card — Faixa de varredura que revela a manuscrita (M223)
+Origem: M223, “Hipnotizou” — Melim, fan edit de @xcaualucas (Cauã Lucas). Retângulos de aquarela azul varrem horizontalmente revelando/ocultando a tipografia (máscara animada retangular); manuscrita entra por fade palavra a palavra; papel rasgado como moldura com texto-recorte fixo. Sem tracking. Transferência: wipe retangular com textura e reveal de manuscrita por palavra.
+
+Análise: [ANALISE-M223](../lote-15/M223/ANALISE-M223.md) · Estilo: [STYLE-M223-preto-estrelado-agua-azul-papel-rasgado](../BIBLIOTECA-DE-ESTILOS/STYLE-M223-preto-estrelado-agua-azul-papel-rasgado.md) · Técnica: [TECH-M223-faixa-varredura-revela-manuscrita](../BIBLIOTECA-DE-TECNICAS/TECH-M223-faixa-varredura-revela-manuscrita.md) · Princípio: [PRINCIPIO-M223-a-materia-muda-com-a-frase](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M223-a-materia-muda-com-a-frase.md)

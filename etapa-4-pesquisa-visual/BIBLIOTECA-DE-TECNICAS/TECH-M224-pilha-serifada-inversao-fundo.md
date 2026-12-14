@@ -1,0 +1,4 @@
+# Technique Card — Pilha serifada com inversão de fundo por frase (M224)
+Origem: M224, “É Tarde Demais” — Raça Negra, fan edit de @music.willian7. Palavras entram por fade curto e se empilham em coluna com entrelinha negativa (sobreposição vertical deliberada); fundo inverte preto↔branco a cada frase por corte seco; trecho final reduz a tipografia a miúda central por vários segundos. Sem tracking nem máscara complexa. Transferência: empilhamento com leading negativo controlado e inversão de paleta por frase.
+
+Análise: [ANALISE-M224](../lote-15/M224/ANALISE-M224.md) · Estilo: [STYLE-M224-serifada-preto-branco-empilhada](../BIBLIOTECA-DE-ESTILOS/STYLE-M224-serifada-preto-branco-empilhada.md) · Técnica: [TECH-M224-pilha-serifada-inversao-fundo](../BIBLIOTECA-DE-TECNICAS/TECH-M224-pilha-serifada-inversao-fundo.md) · Princípio: [PRINCIPIO-M224-a-pilha-acusa](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M224-a-pilha-acusa.md)

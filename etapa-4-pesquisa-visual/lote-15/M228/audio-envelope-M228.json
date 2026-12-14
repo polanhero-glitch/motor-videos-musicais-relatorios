@@ -1,0 +1,21 @@
+{
+ "id": "M228",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1405,
+  "rms_p95": 0.2946,
+  "rms_max": 0.3376,
+  "silencio_pct": 1.0,
+  "n_onsets": 8
+ },
+ "onsets_s": [
+  7.4,
+  9.5,
+  13.4,
+  16.9,
+  18.2,
+  20.1,
+  22.0,
+  24.8
+ ]
+}

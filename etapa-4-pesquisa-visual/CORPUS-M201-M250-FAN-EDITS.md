@@ -2,7 +2,7 @@
 
 Bloco autorizado após aprovação do corpus M001–M200. Lotes de dez (5 brasileiros + 5 internacionais), parada para auditoria a cada lote. Os 19 extras do usuário seguem fora desta contagem. Adjacente não conta: só fan edit real com edição visual e autoria identificável ou graduada.
 
-**Contagem atual: 10/25 brasileiros + 10/25 internacionais (M201–M220; Lote 13 aprovado com ressalvas, Lote 14 aguardando auditoria).**
+**Contagem atual: 15/25 brasileiros + 15/25 internacionais (M201–M230; Lotes 13 e 14 aprovados com ressalvas, Lote 15 aguardando auditoria).**
 
 | ID | Referência | Origem | Formato real do conteúdo | Status | Análise |
 |---|---|---|---|---|---|
@@ -28,10 +28,21 @@ Bloco autorizado após aprovação do corpus M001–M200. Lotes de dez (5 brasil
 | M219 | One Piece × “Life Force” AMV — Molob | Internacional | 16:9 cheio | ANALISADA_COMPLETA | [lote-14/M219/ANALISE-M219.md](lote-14/M219/ANALISE-M219.md) |
 | M220 | “OWA OWA” (Lil Tecca) — R1xeツ | Internacional | 4:3 cheio | ANALISADA_COMPLETA | [lote-14/M220/ANALISE-M220.md](lote-14/M220/ANALISE-M220.md) |
 
-## Mapa de lacunas (após M211–M220)
+| M221 | “Oceano” (Djavan) — @scott.wy | BR/MPB | 16:9 cheio | ANALISADA_COMPLETA | [lote-15/M221/ANALISE-M221.md](lote-15/M221/ANALISE-M221.md) |
+| M222 | “Minha mãe” (Gal Costa) — @idkbutmitski | BR/MPB | 4:3 cheio | ANALISADA_COMPLETA | [lote-15/M222/ANALISE-M222.md](lote-15/M222/ANALISE-M222.md) |
+| M223 | “Hipnotizou” (Melim) — @xcaualucas | BR | 16:9 cheio | ANALISADA_COMPLETA | [lote-15/M223/ANALISE-M223.md](lote-15/M223/ANALISE-M223.md) |
+| M224 | “É Tarde Demais” (Raça Negra) — @music.willian7 | BR | 16:9 cheio | ANALISADA_COMPLETA | [lote-15/M224/ANALISE-M224.md](lote-15/M224/ANALISE-M224.md) |
+| M225 | “Jesus Chorou” (Racionais MC's) — @thiago_bleckiin | BR/rap | canvas 1:1, faixa ~4:3 | ANALISADA_COMPLETA | [lote-15/M225/ANALISE-M225.md](lote-15/M225/ANALISE-M225.md) |
+| M226 | “PIXELATED KISSES” (Joji) — Grogery | Internacional | 16:9 cheio | ANALISADA_COMPLETA | [lote-15/M226/ANALISE-M226.md](lote-15/M226/ANALISE-M226.md) |
+| M227 | “CIRCLES” (Post Malone) × Silent Voice — montori | Internacional | faixa larga ~2,22:1 cheia | ANALISADA_COMPLETA | [lote-15/M227/ANALISE-M227.md](lote-15/M227/ANALISE-M227.md) |
+| M228 | “Fairy” × Chainsaw Man — REGAL | Internacional | conteúdo ~2,34:1 letterboxed em 16:9 | ANALISADA_COMPLETA | [lote-15/M228/ANALISE-M228.md](lote-15/M228/ANALISE-M228.md) |
+| M229 | “Greater Than One” (Ericdoa) × Bocchi — rudy kun | Internacional | ~1,48:1 cheio | ANALISADA_COMPLETA | [lote-15/M229/ANALISE-M229.md](lote-15/M229/ANALISE-M229.md) |
+| M230 | “In the End” (Linkin Park) × Jujutsu Kaisen — NoNoDen | Internacional | 16:9 cheio | ANALISADA_COMPLETA | [lote-15/M230/ANALISE-M230.md](lote-15/M230/ANALISE-M230.md) |
 
-- **9:16 nativo de conteúdo: 0/20 no bloco** (Lotes 13+14). Insistir sem inflar letterbox nem baixar a régua.
+## Mapa de lacunas (após M221–M230)
+
+- **9:16 nativo de conteúdo: 0/30 no bloco** (Lotes 13+14+15). Busca ativa documentada; insistir sem inflar letterbox nem baixar a régua.
 - **Amostragem ampliada funcionou:** 4 fps integral + 8/12 fps refinou a leitura de transição/máscara/parallax em 9 das 10 referências do Lote 14.
 - **MPB brasileira:** forte em faixa/4:3; falta MPB vertical nativo com autoria forte neste bloco.
-- **Tracking fino:** ainda não demonstrado; máscara animada, oclusão e camadas duplicadas demonstradas.
+- **Tracking fino de footage:** ainda não demonstrado; ancoragem 3D/planar (M225, M229, M230), máscara animada, oclusão e camadas demonstradas.
 - **Autoria:** graduada nas 10; M218 é remake declarado. Direitos de terceiros sem licença; áudio muted, sincronismo fino não validado.

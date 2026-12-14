@@ -1,0 +1,20 @@
+{
+ "id": "M223",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1389,
+  "rms_p95": 0.1925,
+  "rms_max": 0.2109,
+  "silencio_pct": 6.6,
+  "n_onsets": 7
+ },
+ "onsets_s": [
+  0.9,
+  1.6,
+  2.4,
+  4.9,
+  5.1,
+  6.6,
+  8.1
+ ]
+}

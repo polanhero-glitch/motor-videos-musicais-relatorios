@@ -1,0 +1,22 @@
+name: etapa4-lote-15-artifact
+on:
+  workflow_dispatch:
+jobs:
+  publicar-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar e conferir o pacote de evidências
+        run: |
+          curl -L -o etapa4_lote15_evidencias.zip https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/etapa4-lote-15/etapa4_lote15_evidencias.zip
+          test "$(stat -c%s etapa4_lote15_evidencias.zip)" = "15252904"
+          echo "44f749c1dbaf987eef72d5c946c3539fb348fdf726e778764532daad7c485021  etapa4_lote15_evidencias.zip" | sha256sum -c -
+          mkdir -p pacote && unzip -o etapa4_lote15_evidencias.zip -d pacote
+          test "$(find pacote -name '*.jpg' | wc -l)" = "120"
+          cd pacote && sha256sum -c pacote-evidencias-lote-15/SHA256SUMS.txt
+      - name: Publicar artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etapa4-lote-15-evidencias
+          path: pacote/
+          compression-level: 0
+          retention-days: 30

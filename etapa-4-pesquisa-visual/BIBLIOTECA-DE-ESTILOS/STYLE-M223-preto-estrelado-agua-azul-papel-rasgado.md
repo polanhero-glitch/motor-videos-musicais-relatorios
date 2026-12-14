@@ -1,0 +1,4 @@
+# Style Card — Preto estrelado, água azul e papel rasgado (M223)
+Origem: M223, “Hipnotizou” — Melim, fan edit de @xcaualucas (Cauã Lucas). Três matérias em 10 s: preto com partículas e serifada branca, aquarela azul com manuscrita, papel rasgado com recorte preto. Gramática: uma matéria por frase, transição por faixa que varre. Evitar cópia: ordem das matérias. Combina com: MPB pop romântica curta. Ideia MPB: faixa de aquarela varrendo a tela e revelando a manuscrita.
+
+Análise: [ANALISE-M223](../lote-15/M223/ANALISE-M223.md) · Estilo: [STYLE-M223-preto-estrelado-agua-azul-papel-rasgado](../BIBLIOTECA-DE-ESTILOS/STYLE-M223-preto-estrelado-agua-azul-papel-rasgado.md) · Técnica: [TECH-M223-faixa-varredura-revela-manuscrita](../BIBLIOTECA-DE-TECNICAS/TECH-M223-faixa-varredura-revela-manuscrita.md) · Princípio: [PRINCIPIO-M223-a-materia-muda-com-a-frase](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M223-a-materia-muda-com-a-frase.md)

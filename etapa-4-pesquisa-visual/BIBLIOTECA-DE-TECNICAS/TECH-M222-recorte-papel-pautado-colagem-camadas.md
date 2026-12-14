@@ -1,0 +1,4 @@
+# Technique Card — Recorte em papel pautado sobre colagem em camadas (M222)
+Origem: M222, “Minha mãe” — Gal Costa, fan edit de @idkbutmitski. Letras como recortes de papel pautado com sombra, acumulando palavra a palavra sobre footage; cenas de colagem com 3–5 camadas de foto (vinil, casal, mãos, torrada) e texto manuscrito que alterna caixa (lembre/LEMBRE) em flicker. Sem tracking: camadas fixas ou com parallax de câmera. Transferência: material de papel pautado como textura de glifo e compositor de colagem com camadas nomeadas.
+
+Análise: [ANALISE-M222](../lote-15/M222/ANALISE-M222.md) · Estilo: [STYLE-M222-colagem-afetiva-papel-pautado](../BIBLIOTECA-DE-ESTILOS/STYLE-M222-colagem-afetiva-papel-pautado.md) · Técnica: [TECH-M222-recorte-papel-pautado-colagem-camadas](../BIBLIOTECA-DE-TECNICAS/TECH-M222-recorte-papel-pautado-colagem-camadas.md) · Princípio: [PRINCIPIO-M222-o-objeto-que-lembra](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M222-o-objeto-que-lembra.md)
