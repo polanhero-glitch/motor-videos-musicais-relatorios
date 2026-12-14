@@ -1,0 +1,268 @@
+{
+ "inicio_wall": "2026-12-14T17:52:00.337Z",
+ "amostras": [
+  {
+   "t": 0.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 1.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 2.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 3.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 4.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 5.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 6.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 7.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 8.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 9.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 10.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 11.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 12.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 13.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 14.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 15.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 16.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 17.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 18.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 19.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 20.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 21.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 22.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 23.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 24.623,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 25.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 26.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 27.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 28.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 29.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 30.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 31.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 32.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 33.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 34.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 35.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 36.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 37.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  },
+  {
+   "t": 38.622,
+   "rate": 1,
+   "paused": false,
+   "ready": 4
+  }
+ ],
+ "eventos": [
+  {
+   "e": "play",
+   "t": 0,
+   "wall": "2026-12-14T17:52:00.521Z"
+  },
+  {
+   "e": "playing",
+   "t": 0,
+   "wall": "2026-12-14T17:52:00.521Z"
+  },
+  {
+   "e": "pause",
+   "t": 39.566667,
+   "wall": "2026-12-14T17:52:40.343Z"
+  },
+  {
+   "e": "ended",
+   "t": 39.566667,
+   "wall": "2026-12-14T17:52:40.343Z"
+  }
+ ],
+ "duracao": 39.566667,
+ "fim_wall": "2026-12-14T17:52:40.343Z",
+ "posicao_final": 39.566667,
+ "ended": true,
+ "capturas_s": [
+  8
+ ]
+}

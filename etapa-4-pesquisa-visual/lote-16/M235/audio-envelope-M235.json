@@ -1,0 +1,28 @@
+{
+ "id": "M235",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.2051,
+  "rms_p95": 0.2952,
+  "rms_max": 0.3322,
+  "silencio_pct": 2.5,
+  "n_onsets": 15
+ },
+ "onsets_s": [
+  1.4,
+  1.8,
+  2.0,
+  2.9,
+  3.0,
+  4.6,
+  4.8,
+  5.7,
+  6.6,
+  8.3,
+  10.3,
+  10.4,
+  12.2,
+  13.1,
+  14.0
+ ]
+}

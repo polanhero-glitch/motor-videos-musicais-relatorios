@@ -1,0 +1,4 @@
+# Style Card — Creme e verde-musgo, pilha sólido/outline (M232)
+Origem: M232, “Apesar de Você” — Chico Buarque, fan edit de @thedekuedits (Deku Edits デク). Dois fundos chapados alternados e tipografia protagonista: serifada miúda que acende, sans pesada empilhada com linhas outline e palavra serifada isolada. Vocabulário mínimo, sem imagem. Gramática: cada verso muda de registro. Evitar cópia: a dupla creme/verde e o “juro” condensado. Combina com: MPB de protesto com frase longa. Ideia MPB: a linha outline como voz contida entre linhas sólidas.
+
+Análise: [ANALISE-M232](../lote-16/M232/ANALISE-M232.md) · Estilo: [STYLE-M232-creme-verde-pilha-outline](../BIBLIOTECA-DE-ESTILOS/STYLE-M232-creme-verde-pilha-outline.md) · Técnica: [TECH-M232-acendimento-e-pilha-outline](../BIBLIOTECA-DE-TECNICAS/TECH-M232-acendimento-e-pilha-outline.md) · Princípio: [PRINCIPIO-M232-a-linha-outline-e-a-voz-contida](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M232-a-linha-outline-e-a-voz-contida.md)

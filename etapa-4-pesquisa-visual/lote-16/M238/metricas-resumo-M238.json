@@ -1,0 +1,121 @@
+{
+ "id": "M238",
+ "arquivo": "M238.mp4",
+ "sha256": "d92b7fa31f15a634125da6268afcc58c6f4b4a45a85965792a431cc774ae4d88",
+ "duracao_s": 17.85,
+ "fps": 60.0,
+ "resolucao": "1920x1080",
+ "codec_video": "vp9",
+ "tamanho_bytes": 7863570,
+ "frames_decodificados": 1071,
+ "diff_mediano": 6.23,
+ "diff_p90": 18.24,
+ "diff_max": 221.54,
+ "frames_quase_parados": 106,
+ "frames_diff_gt_2": 888,
+ "limiar_corte": 54.29,
+ "n_cortes": 3,
+ "cortes": [
+  {
+   "frame": 693,
+   "t": 11.55,
+   "diff": 124.03
+  },
+  {
+   "frame": 961,
+   "t": 16.017,
+   "diff": 55.23
+  },
+  {
+   "frame": 995,
+   "t": 16.583,
+   "diff": 221.54
+  }
+ ],
+ "grupos_diff_ge_10": 33,
+ "grupos_diff_ge_18": 23,
+ "tempos_grupos_ge_10": [
+  1.767,
+  2.067,
+  2.733,
+  3.15,
+  3.633,
+  4.233,
+  4.617,
+  4.95,
+  5.717,
+  6.4,
+  6.65,
+  6.9,
+  7.35,
+  7.7,
+  8.3,
+  8.667,
+  9.167,
+  9.5,
+  9.933,
+  10.283,
+  10.55,
+  10.867,
+  11.25,
+  11.55,
+  12.067,
+  13.5,
+  14.117,
+  14.55,
+  15.067,
+  15.667,
+  16.017,
+  16.267,
+  16.583
+ ],
+ "luma_medio": 70.9,
+ "sat_media_pct": 44.6,
+ "rgb_medio": [
+  67.5,
+  66.5,
+  78.7
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 4.87,
+   "luma_medio": 67.7,
+   "sat_media_pct": 61.3,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 9.04,
+   "luma_medio": 111.3,
+   "sat_media_pct": 38.4,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 6.27,
+   "luma_medio": 56.7,
+   "sat_media_pct": 41.7,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 17.9,
+   "diff_mediano": 1.36,
+   "luma_medio": 30.6,
+   "sat_media_pct": 31.3,
+   "cortes": 2
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.086,
+  "rms_p95": 0.1678,
+  "rms_max": 0.1947,
+  "silencio_pct": 6.7,
+  "n_onsets": 0
+ },
+ "metodo": "ffmpeg decode integral scale 160x90 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

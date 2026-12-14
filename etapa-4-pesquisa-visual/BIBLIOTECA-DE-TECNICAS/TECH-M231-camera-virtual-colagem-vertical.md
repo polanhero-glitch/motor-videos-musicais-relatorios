@@ -1,0 +1,4 @@
+# Technique Card — Câmera virtual sobre colagem vertical em camadas (M231)
+Origem: M231, “Não Sei Dançar” — Marina Lima, fan edit de @predossousa (Pedro Henrique). Camadas 2D recortadas em profundidades distintas com deslocamento lento de câmera virtual (parallax), reveal manuscrito palavra a palavra e recorte assentado num objeto da colagem. Não é tracking: nenhum elemento adere a footage móvel. Transferência: o motor precisa de cena 9:16 em camadas com parallax parametrizado e dois registros tipográficos simultâneos.
+
+Análise: [ANALISE-M231](../lote-16/M231/ANALISE-M231.md) · Estilo: [STYLE-M231-colagem-pb-vertical-solidao](../BIBLIOTECA-DE-ESTILOS/STYLE-M231-colagem-pb-vertical-solidao.md) · Técnica: [TECH-M231-camera-virtual-colagem-vertical](../BIBLIOTECA-DE-TECNICAS/TECH-M231-camera-virtual-colagem-vertical.md) · Princípio: [PRINCIPIO-M231-a-altura-como-prateleira](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M231-a-altura-como-prateleira.md)

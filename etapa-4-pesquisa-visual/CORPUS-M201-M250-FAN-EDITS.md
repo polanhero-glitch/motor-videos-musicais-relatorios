@@ -2,7 +2,7 @@
 
 Bloco autorizado após aprovação do corpus M001–M200. Lotes de dez (5 brasileiros + 5 internacionais), parada para auditoria a cada lote. Os 19 extras do usuário seguem fora desta contagem. Adjacente não conta: só fan edit real com edição visual e autoria identificável ou graduada.
 
-**Contagem atual: 15/25 brasileiros + 15/25 internacionais (M201–M230; Lotes 13 e 14 aprovados com ressalvas, Lote 15 aguardando auditoria).**
+**Contagem atual: 20/25 brasileiros + 20/25 internacionais (M201–M240; Lotes 13, 14 e 15 aprovados com ressalvas, Lote 16 aguardando auditoria).**
 
 | ID | Referência | Origem | Formato real do conteúdo | Status | Análise |
 |---|---|---|---|---|---|
@@ -39,10 +39,21 @@ Bloco autorizado após aprovação do corpus M001–M200. Lotes de dez (5 brasil
 | M229 | “Greater Than One” (Ericdoa) × Bocchi — rudy kun | Internacional | ~1,48:1 cheio | ANALISADA_COMPLETA | [lote-15/M229/ANALISE-M229.md](lote-15/M229/ANALISE-M229.md) |
 | M230 | “In the End” (Linkin Park) × Jujutsu Kaisen — NoNoDen | Internacional | 16:9 cheio | ANALISADA_COMPLETA | [lote-15/M230/ANALISE-M230.md](lote-15/M230/ANALISE-M230.md) |
 
-## Mapa de lacunas (após M221–M230)
+| M231 | “Não Sei Dançar” (Marina Lima) — @predossousa | BR/MPB | 9:16 nativo 1080×1920 | ANALISADA_COMPLETA | [lote-16/M231/ANALISE-M231.md](lote-16/M231/ANALISE-M231.md) |
+| M232 | “Apesar de Você” (Chico Buarque) — @thedekuedits | BR/MPB | 1:1 cheio | ANALISADA_COMPLETA | [lote-16/M232/ANALISE-M232.md](lote-16/M232/ANALISE-M232.md) |
+| M233 | “Recado a Minha Amada (Lua Vai)” (Katinguelê) — @venus00h | BR | 16:9 cheio | ANALISADA_COMPLETA | [lote-16/M233/ANALISE-M233.md](lote-16/M233/ANALISE-M233.md) |
+| M234 | “Imprevisto” (Yago Oproprio) — @mg.brs | BR/rap | 4:3 cheio | ANALISADA_COMPLETA | [lote-16/M234/ANALISE-M234.md](lote-16/M234/ANALISE-M234.md) |
+| M235 | “Palhaçada” (Slipmami) — @sasa.03h | BR/rap | canvas 9:16, faixa ~1080×606 | ANALISADA_COMPLETA | [lote-16/M235/ANALISE-M235.md](lote-16/M235/ANALISE-M235.md) |
+| M236 | “Dracula” (Tame Impala) — bakhorr | Internacional | 9:16 nativo 1080×1920 | ANALISADA_COMPLETA | [lote-16/M236/ANALISE-M236.md](lote-16/M236/ANALISE-M236.md) |
+| M237 | Vergil × “Bury the Light” — marshal.productions | Internacional | retrato 0,77:1 cheio | ANALISADA_COMPLETA | [lote-16/M237/ANALISE-M237.md](lote-16/M237/ANALISE-M237.md) |
+| M238 | Valorant × “NO” (Meghan Trainor) — ClownY | Internacional | 16:9 cheio | ANALISADA_COMPLETA | [lote-16/M238/ANALISE-M238.md](lote-16/M238/ANALISE-M238.md) |
+| M239 | “RUDE!” (Hearts2Hearts) — mosyenboy | Internacional | ~5:4 cheio | ANALISADA_COMPLETA | [lote-16/M239/ANALISE-M239.md](lote-16/M239/ANALISE-M239.md) |
+| M240 | “We Both Reached for the Gun” (Chicago) — venushoyo | Internacional | 1:1 quadrado | ANALISADA_COMPLETA | [lote-16/M240/ANALISE-M240.md](lote-16/M240/ANALISE-M240.md) |
 
-- **9:16 nativo de conteúdo: 0/30 no bloco** (Lotes 13+14+15). Busca ativa documentada; insistir sem inflar letterbox nem baixar a régua.
+## Mapa de lacunas (após M231–M240)
+
+- **9:16 nativo de conteúdo: 2/40 no bloco** (M231 MPB e M236 internacional, Lote 16; alvo de ≥2 fortes atingido). Vertical forte segue raro; insistir sem inflar letterbox nem baixar a régua.
 - **Amostragem ampliada funcionou:** 4 fps integral + 8/12 fps refinou a leitura de transição/máscara/parallax em 9 das 10 referências do Lote 14.
-- **MPB brasileira:** forte em faixa/4:3; falta MPB vertical nativo com autoria forte neste bloco.
-- **Tracking fino de footage:** ainda não demonstrado; ancoragem 3D/planar (M225, M229, M230), máscara animada, oclusão e camadas demonstradas.
+- **MPB brasileira:** M231 é MPB vertical nativo forte; busca por MPB autoral novo esbarra em agregadores, legenda simples e duplicações.
+- **Tracking fino de footage:** aderência demonstrada em M238 (footage de jogo, coordenadas antes/durante/depois), método tracker vs keyframe não demonstrado; tracking sobre footage fotográfico segue aberto.
 - **Autoria:** graduada nas 10; M218 é remake declarado. Direitos de terceiros sem licença; áudio muted, sincronismo fino não validado.

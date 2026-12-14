@@ -1,0 +1,4 @@
+# Technique Card — Escala extrema com vazamento pela faixa (M235)
+Origem: M235, “Palhaçada” — Slipmami (part. Larinhx), fan edit de @sasa.03h (Sarah). Salto discreto entre escala miúda e gigante cortada pelas bordas, inversão de tema por cartão, tudo em screen-space dentro de faixa letterbox em canvas 9:16. Sem tracking. Transferência: o motor precisa de escala por palavra sem limite de quadro, com crop declarado.
+
+Análise: [ANALISE-M235](../lote-16/M235/ANALISE-M235.md) · Estilo: [STYLE-M235-faixa-pb-escala-extrema](../BIBLIOTECA-DE-ESTILOS/STYLE-M235-faixa-pb-escala-extrema.md) · Técnica: [TECH-M235-escala-extrema-vazamento-faixa](../BIBLIOTECA-DE-TECNICAS/TECH-M235-escala-extrema-vazamento-faixa.md) · Princípio: [PRINCIPIO-M235-o-grito-e-a-palavra-que-nao-cabe](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M235-o-grito-e-a-palavra-que-nao-cabe.md)

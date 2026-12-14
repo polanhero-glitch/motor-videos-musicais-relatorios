@@ -1,0 +1,14 @@
+{
+ "id": "M237",
+ "metodo": "RMS 0.1s mono 8kHz; onset=salto>0.08 e RMS>0.12; medicao sem escuta",
+ "audio": {
+  "rms_mediano": 0.1049,
+  "rms_p95": 0.1518,
+  "rms_max": 0.1961,
+  "silencio_pct": 0.3,
+  "n_onsets": 1
+ },
+ "onsets_s": [
+  32.3
+ ]
+}

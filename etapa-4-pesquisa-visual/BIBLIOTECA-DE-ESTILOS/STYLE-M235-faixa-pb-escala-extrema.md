@@ -1,0 +1,4 @@
+# Style Card — Faixa P&B de escala extrema (M235)
+Origem: M235, “Palhaçada” — Slipmami (part. Larinhx), fan edit de @sasa.03h (Sarah). Preto e branco, condensada gigante que estoura a faixa e palavra miúda como contraponto, retrato breve de abertura. Vocabulário: só letra e um retrato. Gramática: miúdo → gigante → miúdo. Evitar cópia: a sequência de estouros. Combina com: rap/funk de frase de efeito. Ideia MPB: escala como volume da voz.
+
+Análise: [ANALISE-M235](../lote-16/M235/ANALISE-M235.md) · Estilo: [STYLE-M235-faixa-pb-escala-extrema](../BIBLIOTECA-DE-ESTILOS/STYLE-M235-faixa-pb-escala-extrema.md) · Técnica: [TECH-M235-escala-extrema-vazamento-faixa](../BIBLIOTECA-DE-TECNICAS/TECH-M235-escala-extrema-vazamento-faixa.md) · Princípio: [PRINCIPIO-M235-o-grito-e-a-palavra-que-nao-cabe](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M235-o-grito-e-a-palavra-que-nao-cabe.md)

@@ -1,0 +1,4 @@
+# Style Card — Preto/branco invertido, estrela azul (M233)
+Origem: M233, “Recado a Minha Amada (Lua Vai)” — Katinguelê, fan edit de @venus00h (Venus Songs). Serifada elegante sobre preto ou branco alternados, uma palavra em azul por frase e uma estrela pequena como assinatura. Vocabulário quase vazio. Gramática: inversão de fundo = troca de verso. Evitar cópia: a estrela azul. Combina com: pagode/samba romântico de refrão direto. Ideia MPB: um único ornamento fixo pode assinar a peça inteira.
+
+Análise: [ANALISE-M233](../lote-16/M233/ANALISE-M233.md) · Estilo: [STYLE-M233-preto-branco-estrela-azul](../BIBLIOTECA-DE-ESTILOS/STYLE-M233-preto-branco-estrela-azul.md) · Técnica: [TECH-M233-inversao-de-fundo-por-verso](../BIBLIOTECA-DE-TECNICAS/TECH-M233-inversao-de-fundo-por-verso.md) · Princípio: [PRINCIPIO-M233-uma-cor-para-a-amada](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M233-uma-cor-para-a-amada.md)

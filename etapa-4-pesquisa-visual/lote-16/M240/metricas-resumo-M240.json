@@ -1,0 +1,273 @@
+{
+ "id": "M240",
+ "arquivo": "M240.mp4",
+ "sha256": "a19d119fac6ce5b17db43fd2286f22eb2938c5a9593953658942ad3ac701ba90",
+ "duracao_s": 65.8,
+ "fps": 25.0,
+ "resolucao": "1080x1080",
+ "codec_video": "av1",
+ "tamanho_bytes": 3463775,
+ "frames_decodificados": 1645,
+ "diff_mediano": 6.97,
+ "diff_p90": 25.66,
+ "diff_max": 231.23,
+ "frames_quase_parados": 253,
+ "frames_diff_gt_2": 1228,
+ "limiar_corte": 80.29,
+ "n_cortes": 8,
+ "cortes": [
+  {
+   "frame": 396,
+   "t": 15.84,
+   "diff": 231.23
+  },
+  {
+   "frame": 545,
+   "t": 21.8,
+   "diff": 216.18
+  },
+  {
+   "frame": 809,
+   "t": 32.36,
+   "diff": 121.22
+  },
+  {
+   "frame": 1012,
+   "t": 40.48,
+   "diff": 102.64
+  },
+  {
+   "frame": 1023,
+   "t": 40.92,
+   "diff": 92.75
+  },
+  {
+   "frame": 1089,
+   "t": 43.56,
+   "diff": 85.66
+  },
+  {
+   "frame": 1100,
+   "t": 44.0,
+   "diff": 90.71
+  },
+  {
+   "frame": 1114,
+   "t": 44.56,
+   "diff": 87.63
+  }
+ ],
+ "grupos_diff_ge_10": 88,
+ "grupos_diff_ge_18": 56,
+ "tempos_grupos_ge_10": [
+  8.44,
+  9.2,
+  11.12,
+  11.84,
+  12.36,
+  12.84,
+  13.6,
+  15.12,
+  15.84,
+  16.6,
+  17.28,
+  17.96,
+  18.44,
+  19.24,
+  19.8,
+  20.48,
+  21.08,
+  21.8,
+  22.28,
+  22.72,
+  23.08,
+  24.08,
+  24.36,
+  25.56,
+  25.84,
+  27.0,
+  27.64,
+  27.92,
+  28.52,
+  28.96,
+  29.8,
+  30.24,
+  30.52,
+  31.08,
+  31.56,
+  32.08,
+  32.36,
+  32.8,
+  33.56,
+  34.44,
+  34.72,
+  35.0,
+  35.6,
+  36.04,
+  36.6,
+  37.2,
+  37.8,
+  38.32,
+  38.76,
+  39.4,
+  40.0,
+  40.48,
+  40.92,
+  41.44,
+  41.96,
+  42.56,
+  43.0,
+  43.56,
+  44.0,
+  44.56,
+  45.16,
+  45.64,
+  46.16,
+  50.96,
+  51.24,
+  51.56,
+  52.0,
+  53.08,
+  53.36,
+  54.08,
+  55.0,
+  55.28,
+  55.56,
+  57.16,
+  57.56,
+  58.0,
+  58.4,
+  58.8,
+  59.16,
+  59.56,
+  60.28,
+  60.64,
+  61.36,
+  61.88,
+  62.28,
+  62.64,
+  62.92,
+  63.52
+ ],
+ "luma_medio": 52.7,
+ "sat_media_pct": 8.0,
+ "rgb_medio": [
+  56.7,
+  48.8,
+  52.6
+ ],
+ "blocos_5s": [
+  {
+   "inicio_s": 0,
+   "fim_s": 5,
+   "diff_mediano": 0.11,
+   "luma_medio": 19.8,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 5,
+   "fim_s": 10,
+   "diff_mediano": 3.33,
+   "luma_medio": 37.8,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 10,
+   "fim_s": 15,
+   "diff_mediano": 5.09,
+   "luma_medio": 36.1,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 15,
+   "fim_s": 20,
+   "diff_mediano": 4.33,
+   "luma_medio": 156.1,
+   "sat_media_pct": 0.0,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 20,
+   "fim_s": 25,
+   "diff_mediano": 5.89,
+   "luma_medio": 87.8,
+   "sat_media_pct": 2.1,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 25,
+   "fim_s": 30,
+   "diff_mediano": 8.68,
+   "luma_medio": 26.7,
+   "sat_media_pct": 5.8,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 30,
+   "fim_s": 35,
+   "diff_mediano": 8.41,
+   "luma_medio": 46.7,
+   "sat_media_pct": 19.6,
+   "cortes": 1
+  },
+  {
+   "inicio_s": 35,
+   "fim_s": 40,
+   "diff_mediano": 12.62,
+   "luma_medio": 73.6,
+   "sat_media_pct": 15.4,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 40,
+   "fim_s": 45,
+   "diff_mediano": 21.25,
+   "luma_medio": 81.6,
+   "sat_media_pct": 40.1,
+   "cortes": 5
+  },
+  {
+   "inicio_s": 45,
+   "fim_s": 50,
+   "diff_mediano": 0.66,
+   "luma_medio": 32.0,
+   "sat_media_pct": 13.5,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 50,
+   "fim_s": 55,
+   "diff_mediano": 22.41,
+   "luma_medio": 38.1,
+   "sat_media_pct": 0.0,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 55,
+   "fim_s": 60,
+   "diff_mediano": 9.25,
+   "luma_medio": 28.5,
+   "sat_media_pct": 5.8,
+   "cortes": 0
+  },
+  {
+   "inicio_s": 60,
+   "fim_s": 65,
+   "diff_mediano": 5.44,
+   "luma_medio": 25.4,
+   "sat_media_pct": 2.5,
+   "cortes": 0
+  }
+ ],
+ "audio": {
+  "rms_mediano": 0.151,
+  "rms_p95": 0.2689,
+  "rms_max": 0.3304,
+  "silencio_pct": 4.1,
+  "n_onsets": 46
+ },
+ "metodo": "ffmpeg decode integral scale 90x90 rgb24 (aspecto preservado); diff/luma/sat/nitidez numpy; corte candidato diff>=max(18,p99.5) agrupado 0.4s; grupos sensibilidade diff>=10/18 agrupado 0.25s"
+}

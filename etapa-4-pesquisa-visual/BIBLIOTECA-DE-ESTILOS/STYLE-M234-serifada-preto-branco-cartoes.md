@@ -1,0 +1,4 @@
+# Style Card — Serifada clássica em cartões preto/branco (M234)
+Origem: M234, “Imprevisto” — Yago Oproprio (part. Rô Rosa), fan edit de @mg.brs. Cartões alternados preto e branco com serifada elegante, hierarquia por escala de palavra e nenhum ornamento. Vocabulário: só a letra. Gramática: uma frase, um cartão. Evitar cópia: a sequência exata de inversões. Combina com: rap romântico de letra densa. Ideia MPB: solenidade tipográfica como contraste para letra coloquial.
+
+Análise: [ANALISE-M234](../lote-16/M234/ANALISE-M234.md) · Estilo: [STYLE-M234-serifada-preto-branco-cartoes](../BIBLIOTECA-DE-ESTILOS/STYLE-M234-serifada-preto-branco-cartoes.md) · Técnica: [TECH-M234-cartao-por-frase-escala-palavra](../BIBLIOTECA-DE-TECNICAS/TECH-M234-cartao-por-frase-escala-palavra.md) · Princípio: [PRINCIPIO-M234-a-palavra-grande-e-o-gesto](../PRINCIPIOS-CRIATIVOS/PRINCIPIO-M234-a-palavra-grande-e-o-gesto.md)
