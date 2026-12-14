@@ -24,7 +24,7 @@
 
 ## Próxima ação
 
-Continuar auditoria independente das evidências e fichas V001–V050 a partir do parecer preliminar publicado: inspecionar individualmente folhas 4/8/12 fps e crops, confrontar fichas e fontes originais e distinguir vídeos reproduzidos integralmente de material apenas amostrado. Depois: fechamento das pendências M001–M250, parecer consolidado, Especificação Integrada de Capacidades e Requisitos, atualização dos Experimentos 3–5 e gates G1/G2/G3. Arquitetura somente após G3 e decisão explícita do usuário.
+Continuar auditoria independente V001–V050: (1) ampliar individualmente folhas 4 fps e microeventos/crops dos itens fracos/com ressalvas; (2) conferir fonte original, autoria, publicação, proporção nativa e proveniência, registrando fontes não acessíveis; (3) revalidar métricas e inconsistências com os manifestos e análises. Depois emitir parecer individual e consolidado. Só então fechar pendências M001–M250. Depois: fechamento das pendências M001–M250, parecer consolidado, Especificação Integrada de Capacidades e Requisitos, atualização dos Experimentos 3–5 e gates G1/G2/G3. Arquitetura somente após G3 e decisão explícita do usuário.
 
 ## Não iniciar agora
 
