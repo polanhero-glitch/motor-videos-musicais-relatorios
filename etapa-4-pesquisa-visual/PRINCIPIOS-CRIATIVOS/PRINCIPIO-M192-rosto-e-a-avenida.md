@@ -1,0 +1,2 @@
+# Princípio — O rosto é a avenida (M192)
+Origem: [M192](../lote-12/M192/ANALISE-M192.md). Evidência: M192, 0–265 s; sem mostrar avenida, carnaval ou multidão literais, macros de olho, boca e pele sob neon fazem o papel da paisagem da letra. Por que funciona: a metáfora vira matéria — o lugar cantado aparece no corpo de quem canta. Uso: letras de cidade, multidão, fé e resistência. Aplicação original: traduzir o lugar da letra em macros de rostos de gerações diferentes sob luz própria. Subversão: um único plano aberto no fim, depois de minutos de close, vale como revelação.

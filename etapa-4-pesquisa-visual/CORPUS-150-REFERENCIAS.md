@@ -1,6 +1,6 @@
 # Corpus de 200 referências — Muse (Etapa 4)
 
-Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-14: **M001–M150 aprovadas com ressalvas (M132 original PARCIAL, substituído pelo M132S contabilizado no lugar); Lote 10 M151–M170 aprovado com ressalvas; Lote 11 M171–M190 completo na composição 6A/4B/5C/5D, aguardando auditoria — corpus completo 190 (46A/52B/53C/39D). Bloco complementar dos 19 links do usuário analisado em extras-usuario-19/, fora do corpus e das quotas.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
+Meta: M001–M200, em lotes de 20 (último lote M191–M200 com 10). Estado em 2026-12-14: **M001–M190 aprovadas com ressalvas (M132 original PARCIAL, substituído pelo M132S contabilizado no lugar; Lote 11 + 19 extras aprovado com ressalvas, rastreabilidade dos extras consolidada em manifesto técnico); Lote 12 final M191–M200 completo na composição 4A/3B/2C/1D, aguardando auditoria — corpus fechado em 200 completas (50A/55B/55C/40D). Bloco complementar dos 19 links do usuário em extras-usuario-19/, fora do corpus e das quotas.** Arquivo legado de nome CORPUS-150, hoje corpus expandido M001–M200. Classificação primária e metas por território em [redirecionamento estratégico](../REDIRECIONAMENTO-ESTRATEGICO-ETAPA-4-PARA-LYRIC-VIDEOS-E-EDITS.md).
 
 | ID | Referência | Território | Status | Análise |
 |---|---|---|---|---|
@@ -197,13 +197,13 @@ M001 é o piloto aprovado reaproveitado sem refazer (relatórios originais em `p
 | M188 | Aphex Twin — "T69 Collapse" (2018, Weirdcore) | D regimes de matéria digital / colapso | ANALISADA_COMPLETA | [lote-11/M188/ANALISE-M188.md](lote-11/M188/ANALISE-M188.md) |
 | M189 | Moderat — "Bad Kingdom" (2013, Pfadfinderei) | D tinta azul editorial / rolagem lateral | ANALISADA_COMPLETA | [lote-11/M189/ANALISE-M189.md](lote-11/M189/ANALISE-M189.md) |
 | M190 | Jon Hopkins — "Emerald Rush" (2018) | D seguir a luz pequena / matéria química | ANALISADA_COMPLETA | [lote-11/M190/ANALISE-M190.md](lote-11/M190/ANALISE-M190.md) |
-| M191 | — | — | PENDENTE | — |
-| M192 | — | — | PENDENTE | — |
-| M193 | — | — | PENDENTE | — |
-| M194 | — | — | PENDENTE | — |
-| M195 | — | — | PENDENTE | — |
-| M196 | — | — | PENDENTE | — |
-| M197 | — | — | PENDENTE | — |
-| M198 | — | — | PENDENTE | — |
-| M199 | — | — | PENDENTE | — |
-| M200 | — | — | PENDENTE | — |
+| M191 | Duda Beat — "Bixinho" (2018) | A câmera-terceiro / close de celular × drone nas dunas | ANALISADA_COMPLETA | [lote-12/M191/ANALISE-M191.md](lote-12/M191/ANALISE-M191.md) |
+| M192 | Elza Soares — "Mulher do Fim do Mundo" (clipe 2017) | A rosto-avenida / macro sob neon, voz repartida | ANALISADA_COMPLETA | [lote-12/M192/ANALISE-M192.md](lote-12/M192/ANALISE-M192.md) |
+| M193 | Missy Elliott — "The Rain (Supa Dupa Fly)" (1997) | A figurino-cenário / túnel circular fisheye | ANALISADA_COMPLETA | [lote-12/M193/ANALISE-M193.md](lote-12/M193/ANALISE-M193.md) |
+| M194 | Jamiroquai — "Virtual Insanity" (1996) | A cenário que deriva / corpo que desvia | ANALISADA_COMPLETA | [lote-12/M194/ANALISE-M194.md](lote-12/M194/ANALISE-M194.md) |
+| M195 | Djavan — "Fato Consumado" (lyric oficial, 2024) | B frase ondulada em arco / poeira sobre vermelho | ANALISADA_COMPLETA | [lote-12/M195/ANALISE-M195.md](lote-12/M195/ANALISE-M195.md) |
+| M196 | Cee Lo Green — "FUCK YOU" (lyric oficial, 2010) | B condensada gigante / capítulos de cor | ANALISADA_COMPLETA | [lote-12/M196/ANALISE-M196.md](lote-12/M196/ANALISE-M196.md) |
+| M197 | Glass Animals — "Heat Waves" (lyric, 2020) | B pixel art em moldura de TV / truque por frase | ANALISADA_COMPLETA | [lote-12/M197/ANALISE-M197.md](lote-12/M197/ANALISE-M197.md) |
+| M198 | "A Loba" (Alcione) — @kah.editvm (fan edit MPB 4:5) | C cartaz preto / pictograma por verso | ANALISADA_COMPLETA | [lote-12/M198/ANALISE-M198.md](lote-12/M198/ANALISE-M198.md) |
+| M199 | "Singular" — @ravelly_oiedits (fan edit canvas 9:16, conteúdo 4:5 letterboxed) | C marcador neon que salta de palavra | ANALISADA_COMPLETA | [lote-12/M199/ANALISE-M199.md](lote-12/M199/ANALISE-M199.md) |
+| M200 | Boogarins — "Corredor Polonês" (2017, BR) | D cadeia de escala posterizada / um ser por capítulo | ANALISADA_COMPLETA | [lote-12/M200/ANALISE-M200.md](lote-12/M200/ANALISE-M200.md) |

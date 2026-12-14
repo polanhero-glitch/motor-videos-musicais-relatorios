@@ -1,0 +1,4 @@
+# Technique Card — Pictograma por verso, frase em escada (M198)
+Resultado: lyric edit curto sem filmagem, só tipo e ícone. Operações observáveis: desenho de linha que se traça na abertura (loba, 0–2,5 s), palavra-objeto com textura (pirulito em "DOCE", 3,5–5 s), frase em escada diagonal com a bola substituindo o "O" de "BOLA" e rolando pela frase (14–17,5 s), coluna vertical em perspectiva para o coração (10–13 s), destaque por caixa branca palavra a palavra (23,5–24,5 s). Confiança: alta no visual; sincronia fina é hipótese sem escuta; software não declarado. Parâmetros: canvas 4:5, sans pesada, um ícone por verso. Riscos: literalidade do pictograma e ícones de terceiros sem crédito. Versão simples: escada + ícone; avançada: ícone que age sobre a letra. Custo: baixo/médio.
+
+Análise: [ANALISE-M198](../lote-12/M198/ANALISE-M198.md)

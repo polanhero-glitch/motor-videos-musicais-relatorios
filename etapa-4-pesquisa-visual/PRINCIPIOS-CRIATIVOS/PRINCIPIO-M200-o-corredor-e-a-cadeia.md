@@ -1,0 +1,3 @@
+# Princípio — O corredor é a cadeia (M200)
+Origem: M200. Princípio: “corredor polonês” é passar apanhando entre duas fileiras — aqui quem passa é a vida, da célula ao míssil, e cada capítulo é o próximo agressor. O fim não consola: planeta, poeira roxa e um cartão “FIM” parado por ~13 s que apaga devagar (~224–237 s). Transferência: refrão como degrau — cada volta da música sobe uma escala (quarto → rua → cidade → país → céu) mantendo paleta e motivo, até o fecho seco de uma palavra. Risco: escalada só visual sem letra que suba junto vira desfile; a obra sustenta porque a ameaça cresce de verdade a cada capítulo.
+Análise: [ANALISE-M200](../lote-12/M200/ANALISE-M200.md)

@@ -1,0 +1,4 @@
+# Technique Card — Frase que se escreve ondulando e vira poeira (M195)
+Resultado: lyric direto sem personagem nem cenário, só deformação de baseline. Operações observáveis: revelação progressiva palavra a palavra sobre baseline em arco (densa 50–62 s: "Eu quero é viver em paz" 52–55,5 s, "por favor me beija a boca" 56–58 s), saída por dissolução granulada, fundo estático (diff mediano 0,02, p90 1,91; só 4 cortes candidatos, todos nas cartelas). Confiança: alta no visual; sincronia fina com a voz é hipótese sem escuta. Parâmetros: um fundo, uma fonte itálica, arco de baseline, máscara de revelação. Riscos: frase pequena e espera longa do título (4–13 s) enfraquecem o gancho; repetição sem variação cansa. Versão simples: arco + revelação; avançada: arco que responde à melodia e poeira com física. Custo: baixo.
+
+Análise: [ANALISE-M195](../lote-12/M195/ANALISE-M195.md)

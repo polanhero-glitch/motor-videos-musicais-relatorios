@@ -1,0 +1,2 @@
+# Princípio — O corpo vira cenário (M193)
+Origem: [M193](../lote-12/M193/ANALISE-M193.md). Evidência: M193, 0–253 s; cada roupa-objeto (inflável, neon, verde-limão, branco) cria o mundo ao redor e o fundo só confirma sua cor. Por que funciona: a personagem não entra em cenários — ela os carrega vestidos, e cada troca é um capítulo legível em 1 segundo. Uso: letras de afirmação, personagem e festa. Aplicação original: figurinos-objeto próprios derivados de objetos da letra, cada um com fundo de uma cor. Subversão: no fim, tirar o figurino e ficar só o rosto em fundo neutro.

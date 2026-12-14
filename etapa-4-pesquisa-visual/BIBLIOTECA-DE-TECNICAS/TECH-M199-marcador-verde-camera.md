@@ -1,0 +1,4 @@
+# Technique Card — Marcador de cor + câmera que atravessa a frase (M199)
+Resultado: energia de velocity sem footage, só tipografia em movimento. Operações observáveis: palavra repetida em cascata inclinada ("POPULAR", 1–1,5 s), marcador verde que salta de palavra em palavra (2–4 s), sílabas em blocos que se montam ("RE-GU-LA-RIDADE", 5–5,5 s), bloco 3D girando ("ENSINAR", 12–12,5 s), câmera que passa pela frase deixando a anterior borrada (17,5–22,5 s). Confiança: alta no visual; sincronia fina é hipótese sem escuta; software não declarado. Parâmetros: conteúdo 4:5 em canvas 9:16, uma cor-marcador, condensada. Riscos: letterbox desperdiça o vertical; velocidade cobra leitura. Versão simples: marcador + cascata; avançada: câmera 3D contínua entre versos. Custo: médio.
+
+Análise: [ANALISE-M199](../lote-12/M199/ANALISE-M199.md)

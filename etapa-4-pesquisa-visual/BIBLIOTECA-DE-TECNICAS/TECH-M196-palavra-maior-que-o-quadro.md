@@ -1,0 +1,4 @@
+# Technique Card — Palavra maior que o quadro, frase que empurra frase (M196)
+Resultado: tipografia cinética pura em escala monumental. Operações observáveis: corpo tão grande que a frase vaza pelas bordas (densa 35–47 s), entrada palavra a palavra com tracking que fecha ("TOWN" espaçado em 9 s), empurrão lateral da frase anterior com motion blur (42–43 s), troca de cor de fundo por seção (25 cortes candidatos medidos; 184 grupos diff ≥ 10). Confiança: alta no visual; sincronia fina é hipótese sem escuta. Parâmetros: uma condensada, fundos chapados, escala acima do quadro. Riscos: leitura parcial por desenho; abertura vazia de ~8 s antes da primeira palavra. Versão simples: escala + empurrão; avançada: câmera virtual sobre parede de texto. Custo: baixo/médio.
+
+Análise: [ANALISE-M196](../lote-12/M196/ANALISE-M196.md)

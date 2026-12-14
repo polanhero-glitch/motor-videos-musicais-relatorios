@@ -1,0 +1,4 @@
+# Technique Card — Pixel que espelha, inverte e sorri (M197)
+Resultado: um truque tipográfico por frase dentro da mesma moldura. Operações observáveis: palavra espelhada/invertida ("TAEH WAVES", 95,5 s; verso espelhado em 35 s e 210 s), frase em arco-sorriso com olhos-ponto ("HAPPIER NOW", 100–100,5 s), balão de fala com coração (105 s), deformação ondulada da frase (90–91,5 s), cartões de cor por seção (26 cortes candidatos; 130 grupos diff ≥ 10). Confiança: alta no visual; sincronia fina é hipótese sem escuta. Parâmetros: fonte pixelada, moldura fixa, 3–4 cores de cartão. Riscos: abertura longa de cartela (~28 s até a letra) e truque demais pode virar catálogo. Versão simples: espelho + arco; avançada: cada truque ligado ao sentido do verso. Custo: médio.
+
+Análise: [ANALISE-M197](../lote-12/M197/ANALISE-M197.md)
