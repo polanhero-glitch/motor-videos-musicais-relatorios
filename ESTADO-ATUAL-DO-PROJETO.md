@@ -493,3 +493,14 @@ Sem áudio/vídeo/preview/edit/medição nova, código, arquitetura, implementa�
 ## Snapshot vigente — correção documental 3G-R6-R3 entregue (15/12/2026)
 
 Angelo: “Ok, sigam”. Executada só a correção R6-R3 do ciclo de vida do evento A (parecer `5948193`, instrução `57ee7c8`): metadado corrigível em lista fechada com antes/depois/justificativa/evidência e campo crítico proibido em `correct`; reaprovação após `SYNC_CANCELLED` somente em novo ciclo reapresentado e aprovado por novo ato explícito ligado ao terminal revogado, sem reativar o ciclo antigo; autenticidade documental `VERIFIED`/`UNVERIFIABLE`/`CONFLICTING` por critérios observáveis, sem estado de gate novo nem autenticação técnica alegada; ordenação determinística pela cadeia, separando replay, colisão de ID, duplicidade semântica, entrega fora de ordem e bifurcação. Matriz com **101 cenários** (89 IDs anteriores preservados + A20–A31); matriz, oráculos e fechamento concordantes. Sem R7/arquitetura/implementação/código/testes executados/novas medições/áudio/vídeo/edit/instalação/contato/contratação/gasto; medição continua com a Muse. REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; E4 humano REV2 intacto; regra pré-edit ativa. **Parado para revisão independente.**
+
+
+## Snapshot vigente — 3G-R6-R3 aprovada documentalmente; próximo passo aguardando Angelo (15/12/2026)
+
+Revisão independente do commit Muse `811e4b76d1e438163f9d10444b128cbc23622e67`: **3G-R6-R3 aprovada documentalmente**. Matriz com 101 cenários e 101 IDs únicos; 89 IDs anteriores preservados. Correção de metadados, reaprovação após `SYNC_CANCELLED`, autenticidade documental e ordenação de eventos estão definidos de forma coerente entre matriz, oráculos e fechamento.
+
+Parecer: [PARECER-INDEPENDENTE-FECHAMENTO-3G-R6-R3.md](PARECER-INDEPENDENTE-FECHAMENTO-3G-R6-R3.md). A aprovação é documental: nenhum teste automatizado executado; nenhuma autenticação, trava, gate ou arquitetura implementados; nenhuma validação independente de precisão. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 intacto.
+
+Próximo passo proposto: [PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R6-R3.md](PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R6-R3.md), uma eventual etapa documental de decisão de arquitetura/prontidão para implementação. **Não está autorizada nem iniciada**; aguarda decisão explícita de Angelo. Sem 3G-R7, arquitetura escolhida, implementação, código, testes executados, nova medição, áudio/vídeo/edit, instalação, contratação, contato, compartilhamento ou gasto.
+
+A medição anterior continua sendo trabalho da Muse, não ground truth independente. N=4 conhecido/contaminado não é conjunto cego. Regra pré-edit ativa: antes de cada edit, teste de sincronismo com gravação/edição/trecho/letra exatos e aprovação explícita de Angelo para aquele manifesto.
