@@ -1,3 +1,12 @@
+# Snapshot vigente — 15/12/2026, Fase 3G-R2 documental concluída (precedência sobre registros históricos abaixo)
+
+- Fase 3G-R2 documental concluída nesta entrega: adendo corretivo que fecha a ressalva R7 separando `terminal_boundary` (teto imposto por guarda/fim do recorte), `phonetic_end` (fim vocal observado ou nulo censurado/desconhecido) e `display_end` (fim visual derivado por regra versionada ou curadoria explícita, com proveniência própria). Proibida a cópia automática do teto para o fim visual por censura, ausência de guarda ou fim do recorte; silêncio/cauda não prolongam a última palavra por inferência. Matriz, fechamento da Fase 3G, README e Plano-mestre atualizados, histórico preservado; o adendo R2 prevalece sobre a Fase 3G e o 3G-R1 onde divergirem.
+- Sem base defensável para `display_end`: valor nulo e preflight `PREFLIGHT_INCONCLUSIVE` (curadoria de apresentação sinalizada) ou `PREFLIGHT_BLOCKED` (canto posterior sem guarda, violação de invariante, censura como medição), com reentrada por novo manifesto. Prévia diagnóstica com censura só com sinalização visual inequívoca, privada/local, não final e não publicável.
+- Método aprovado perceptivamente em três vozes apenas para sincronização assistida de palavras; sílaba fonética e acurácia estatística geral não demonstradas. Trava automática não implementada; nenhum teste automatizado dos contratos executado; nenhuma garantia implementada.
+- REQ-SIN-06 e G1/G2/G3 pendentes; E4 humano REV2 inalterado. Regra permanente pré-edit ativa: teste audiovisual do recorte exato e aprovação explícita de Angelo vinculada ao manifesto; silêncio não aprova.
+- Não autorizado: arquitetura/framework, código, protótipo, execução, gate/render, áudio, stem, teste acústico, música, vídeo, edit, prévia, download/instalação, corpus, anotadores, contratação ou gastos.
+- Parada: aguardar revisão independente da 3G-R2. Nenhuma fase posterior autorizada automaticamente.
+
 # Snapshot vigente — 15/12/2026, revisão 3G-R1 e autorização limitada 3G-R2 (precedência sobre registros históricos abaixo)
 
 - Commit Muse 3G-R1: `5e41bb4b59699352b783adf87dd84b4cdbdc89d5`. Revisão independente: aprovada com ressalva técnica R7.

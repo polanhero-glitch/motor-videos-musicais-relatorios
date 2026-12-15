@@ -44,3 +44,15 @@ Adendo corretivo: [FASE3G-R1-CORRECOES-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md](FAS
 - **Garantia implementada**: nenhuma. Trava, gate, manifesto e render seguem manuais/documentais; nenhuma linha desta matriz afirma bloqueio automático em código.
 
 Correções pontuais: R6 e R12 rebaixados de “demonstrado” para contrato especificado sem garantia implementada; R7, R13 e R14 atualizados com as definições da 3G-R1. Histórico anterior preservado acima. REQ-SIN-06/G1/G2/G3 pendentes; parado para revisão independente.
+
+## Revisão 3G-R2 — fronteira terminal sem duração visual automática (15/12/2026)
+
+Adendo corretivo: [FASE3G-R2-FRONTEIRA-TERMINAL-SINCRONISMO-REQ-SIN-06.md](FASE3G-R2-FRONTEIRA-TERMINAL-SINCRONISMO-REQ-SIN-06.md), que prevalece sobre a Fase 3G e o adendo 3G-R1 onde divergirem, em especial sobre o item R3 do 3G-R1. Histórico anterior preservado acima.
+
+- **R12 atualizado**: a invariante passa a distinguir `terminal_boundary` (teto imposto por guarda ou fim do recorte), `phonetic_end` (fim vocal observado, ou `null` censurado/desconhecido) e `display_end` (fim visual derivado por regra versionada ou curadoria explícita, com proveniência própria). É proibida a atribuição automática `display_end = terminal_boundary` por censura, ausência de guarda ou fim do recorte; silêncio/cauda instrumental nunca prolongam a palavra por inferência; *hold* após o fim fonético só declarado. Sem base defensável, `display_end` é `null` e o preflight fica `PREFLIGHT_INCONCLUSIVE` (curadoria sinalizada) ou `PREFLIGHT_BLOCKED` (canto posterior sem guarda, violação, censura apresentada como medição), com critérios de reentrada e novo manifesto. Prévia diagnóstica com censura exige sinalização visual inequívoca de que o fim fonético não foi medido.
+- **Observação qualitativa**: correção do “único” e fechamento sem sobreposições no recorte Gal sustentam a necessidade da distinção; não provam comportamento geral.
+- **Contrato especificado**: Fase 3G + 3G-R1 + 3G-R2, incluindo regra por caso (guarda; fim observado; silêncio/cauda; palavra cortada; canto posterior sem guarda; ocorrência única; fim desconhecido com duração visual curada) e casos de teste futuros documentais.
+- **Teste automatizado executado**: nenhum, para estes contratos. Os casos da R7.5 são futuros e exigem autorização própria.
+- **Garantia implementada**: nenhuma. Trava, preflight e gate seguem manuais/documentais.
+
+REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; parado para revisão independente.

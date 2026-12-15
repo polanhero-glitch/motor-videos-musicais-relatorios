@@ -27,3 +27,7 @@ Data: 2026-12-15. Fase exclusivamente documental, conforme parecer `34a7377` e i
 - Esta fase não autoriza implementação, nova música/teste/vídeo/edit, corpus ou validação humana.
 
 Parado para revisão independente e decisão de Angelo.
+
+## Adendo de fechamento — Fase 3G-R2 (15/12/2026)
+
+A revisão independente da Fase 3G-R1 aprovou R1–R6 com a ressalva R7, fechada documentalmente pelo [adendo 3G-R2](FASE3G-R2-FRONTEIRA-TERMINAL-SINCRONISMO-REQ-SIN-06.md), sem reescrever os fatos históricos acima: `terminal_boundary`, `phonetic_end` e `display_end` são valores distintos, com origem/regra próprias; é proibido copiar automaticamente o limite do recorte/guarda para o fim visual só por censura ou fim do recorte, de modo que a última palavra sem guarda não permaneça na tela durante silêncio/cauda por inferência. Sem base defensável, `display_end` fica nulo e o preflight assume `PREFLIGHT_INCONCLUSIVE` ou `PREFLIGHT_BLOCKED` com reentrada por novo manifesto; prévia diagnóstica com censura exige sinalização visual inequívoca e permanece privada/local, não final e não publicável. Matriz atualizada preservando histórico. Nenhum teste foi executado e nenhuma garantia foi implementada; trava/gate seguem manuais. REQ-SIN-06/G1/G2/G3 pendentes; parado para revisão independente.
