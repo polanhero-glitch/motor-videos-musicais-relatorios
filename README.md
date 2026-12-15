@@ -118,3 +118,12 @@ Fase 3F aprovada com ressalvas leves no parecer [PARECER-INDEPENDENTE-FASE3F-E-I
 - [Fechamento da Fase 3G](FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md).
 
 Fase exclusivamente documental: sem arquitetura/framework, código, implementação, áudio, novo teste/vídeo/edit, instalação, gastos ou validação humana. Método aprovado perceptivamente por Angelo em três vozes para sincronização assistida de palavras; regra permanente pré-edit ativa; trava automática ainda não implementada (checklist manual); sílaba fonética não demonstrada; REQ-SIN-06/G1/G2/G3 pendentes. Parado para revisão independente e decisão de Angelo.
+
+
+## Revisão independente da Fase 3G — correções 3G-R1 (15/12/2026)
+
+A Fase 3G foi aprovada com ressalvas técnicas obrigatórias antes de qualquer implementação. Parecer: [PARECER-INDEPENDENTE-FASE3G-E-INSTRUCAO-CORRETIVA-3G-R1-REQ-SIN-06.md](PARECER-INDEPENDENTE-FASE3G-E-INSTRUCAO-CORRETIVA-3G-R1-REQ-SIN-06.md). Instrução: [INSTRUCAO-MUSE-FASE3G-R1-CORRECOES-ENGENHARIA-SINCRONISMO.md](INSTRUCAO-MUSE-FASE3G-R1-CORRECOES-ENGENHARIA-SINCRONISMO.md).
+
+Correções documentais exigidas: R1 separar manifesto imutável e evento de aprovação para evitar hash circular; R2 separar prévia diagnóstica pré-aprovação do render final bloqueado; R3 definir fronteira terminal; R4 completar proveniência de texto e valores derivados; R5 formalizar resultados de preflight sem aprovação automática; R6 distinguir observação de piloto de garantia ainda não implementada/testada.
+
+**Próximo passo autorizado: somente Fase 3G-R1 documental.** Preservar a Fase 3G histórica; corrigir adendo/matriz/fechamento/README/estado. Sem arquitetura/framework, código, implementação, áudio, teste, vídeo, edit, instalações, corpus, validação humana ou gastos. Regra pré-edit ativa. REQ-SIN-06/G1/G2/G3 pendentes. Parar para revisão independente após publicação.
