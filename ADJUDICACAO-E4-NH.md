@@ -22,3 +22,7 @@ Vídeo final local (não publicado neste repositório) com o áudio do trecho, a
 ## Próximo passo possível
 
 Conferência de Angelo no vídeo. Se ele aprovar o rumo, decidir entre referência humana de verdade (E4 REV2), outro método independente viável, ou seguir para as próximas validações sem alegar concordância A/B.
+
+## Adendo 2026-12-14 — conferência de Angelo e correção humana parcial
+
+Angelo assistiu ao vídeo, avaliou “Ficou bem ruim” e ditou tempos humanos das quatro primeiras palavras: Chove 2,2–3,3 · Chuva 3,5–5,6 · Chove 6,0–6,5 · Sem 6,5–6,9 (segundos do clipe). Comparação, correção aplicada só onde há dado humano, sílabas recalculadas por derivação proporcional e aprendizado em [CORRECAO-HUMANA-ANGELO-E4-NH.md](CORRECAO-HUMANA-ANGELO-E4-NH.md). As duas primeiras palavras do Método A estavam mais de um segundo atrasadas no início, fora da incerteza declarada; a terceira e a quarta já batiam. Angelo é referência humana parcial (4 de 23 palavras); o restante segue sem validação humana. Comparação A×B continua não realizada, Método B segue NÃO PRODUZIDO e G1/G2/G3 seguem pendentes.
