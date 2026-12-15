@@ -408,3 +408,10 @@ A Muse deve publicar inventário de referências e exposição, protocolo prospe
 ## Preparação da validação de precisão concluída (15/12/2026)
 
 Auditoria, relatório retrospectivo N=4 e protocolo prospectivo cego publicados: [auditoria](AUDITORIA-VIABILIDADE-REFERENCIAS-EXISTENTES-VALIDACAO-PRECISAO.md), [retrospectivo](RELATORIO-RETROSPECTIVO-ERROS-REFERENCIA-HUMANA-PARCIAL.md), [protocolo](PROTOCOLO-PROSPECTIVO-VALIDACAO-CEGA-PRECISAO-SINCRONISMO.md). Veredito: nenhum conjunto cego elegível hoje; precisão independente não demonstrada; método aprovado perceptivamente em três vozes. Sem contratação/gasto/novo áudio/vídeo/edit. Parado para Angelo avaliar e decidir qualquer execução posterior. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.
+
+
+## Snapshot vigente — revisão da preparação de validação de precisão (15/12/2026)
+
+A preparação publicada em `bc219a67bf55ec0e4880ab350e83c182baf7f0c2` foi revisada independentemente e aprovada documentalmente com correção quantitativa obrigatória: MAE de início CTC Fase 2 = 0,110 s versus Método A = 0,800 s (86,25%, 7,27× menor; não “uma ordem de grandeza”); MAE de fim = 0,420 s versus 0,430 s, sem melhora agregada relevante. Referência humana N=4 tem incerteza declarada ±0,15 s, foi usada no desenvolvimento e não é teste cego. Parecer: [PARECER-INDEPENDENTE-REVISAO-PREPARACAO-VALIDACAO-PRECISAO-BC219A6.md](PARECER-INDEPENDENTE-REVISAO-PREPARACAO-VALIDACAO-PRECISAO-BC219A6.md).
+
+**Próxima e única atividade autorizada: pacote documental de decisão do piloto de validação**, conforme [INSTRUCAO-MUSE-PACOTE-DECISAO-PILOTO-VALIDACAO-PRECISAO.md](INSTRUCAO-MUSE-PACOTE-DECISAO-PILOTO-VALIDACAO-PRECISAO.md). Muse deve corrigir o relatório N=4, preparar quadro decisório sem escolher gravação/pessoa pelo proprietário e atualizar documentação. Sem abrir/processar áudio, novo teste, prévia, vídeo/edit, execução de código/testes, arquitetura/implementação, anotadores/contatos, instalação/download, contratação ou gastos. Depois parar para decisão explícita de Angelo. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra permanente pré-edit ativa.
