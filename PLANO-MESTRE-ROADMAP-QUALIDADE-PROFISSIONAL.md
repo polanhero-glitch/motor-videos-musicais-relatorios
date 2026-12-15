@@ -520,3 +520,10 @@ Sem contratação/contato com anotadores, custos, novo processamento de áudio/s
 ## Adendo — preparação da validação de precisão concluída (15/12/2026)
 
 [Auditoria de viabilidade](AUDITORIA-VIABILIDADE-REFERENCIAS-EXISTENTES-VALIDACAO-PRECISAO.md), [relatório retrospectivo N=4](RELATORIO-RETROSPECTIVO-ERROS-REFERENCIA-HUMANA-PARCIAL.md) e [protocolo prospectivo cego](PROTOCOLO-PROSPECTIVO-VALIDACAO-CEGA-PRECISAO-SINCRONISMO.md) publicados. Não há conjunto cego elegível nas referências existentes; precisão independente segue não demonstrada e nenhuma métrica foi fabricada. Próximo gate é Angelo avaliar e decidir se autoriza execução futura. Sem contratação/gasto/novo áudio/edit nesta etapa; REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa.
+
+
+## Adendo — revisão da preparação de validação de precisão e próximo gate (15/12/2026)
+
+A preparação documental de referências existentes foi revisada: nenhum conjunto cego elegível; N=4 conhecido/contaminado; MAE CTC de início 0,110 s versus 0,800 s do Método A (86,25%, 7,27×, não 10×); MAE de fim 0,420 s versus 0,430 s; incerteza declarada da referência ±0,15 s. A aprovação é documental e não demonstra precisão independente. Parecer: [PARECER-INDEPENDENTE-REVISAO-PREPARACAO-VALIDACAO-PRECISAO-BC219A6.md](PARECER-INDEPENDENTE-REVISAO-PREPARACAO-VALIDACAO-PRECISAO-BC219A6.md).
+
+Próximo passo autorizado: preparar somente o pacote documental de decisão do piloto prospectivo, pela [instrução à Muse](INSTRUCAO-MUSE-PACOTE-DECISAO-PILOTO-VALIDACAO-PRECISAO.md). Nenhuma execução, áudio, anotação, edição, implementação, contratação ou gasto. O piloto depende de decisão explícita de Angelo sobre gravação/trecho exatos, papéis, unidade, tamanho e tolerâncias; nenhuma música ou pessoa será escolhida em seu nome. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.
