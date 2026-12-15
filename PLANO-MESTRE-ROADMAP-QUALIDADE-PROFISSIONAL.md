@@ -1,3 +1,9 @@
+## Atualização — R8-B1-R3-D1 Fase D2 autorizada (15/12/2026)
+
+Após Angelo avaliar as três provas como “Está caminhando pra melhorar”, a próxima etapa é uma iteração de refino visual das três provas (V2), não uma aprovação final. Exigir diagnóstico baseado nos vídeos V1 reais, recuperar o pacote de avaliação agrupado às 12:41 quando disponível e produzir melhorias substanciais de direção de arte, composição, integração espacial/material, movimento e acabamento. As V2 permanecem silenciosas, 2–4 s, 1080×1920/30 fps. [Instrução D2](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D2-REFINO-DE-ALTO-NIVEL.md). Após entrega e QA, parar para novo julgamento. Nenhum vídeo musical, sincronismo, edição de faixa, escala longa ou R9 está autorizado.
+
+---
+
 ## Atualização — R8-B1-R3-D1 Fase D autorizada (15/12/2026)
 
 Revisão independente das correções A–C concluída com **aprovação documental e limitação de verificação visual direta**. Os seis edits externos sem base de acesso demonstrada estão excluídos da Fase D. O índice contém 396/396 registros individuais `VIEWED`, sem exceções documentadas; o ChatGPT não assistiu às mídias locais. A etapa seguinte deixa de ser mais pesquisa: execução de três provas originais, silenciosas, 2–4 s, 1080×1920/30 fps, com tipografia espacial integrada, transformação contínua de matéria/forma e cena multicamada com câmera/profundidade. Somente assets próprios/sintéticos/licenciados e ferramentas já disponíveis. Ver [instrução Fase D](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D-TRES-PROVAS-ORIGINAIS.md). Parar para Angelo avaliar após entrega. Nenhum roteiro, vídeo musical, edição de `Chove Chuva`, `DIAGNOSTIC_PREVIEW`, `FINAL_EDIT_RENDER`, escala ou R9 liberados.
