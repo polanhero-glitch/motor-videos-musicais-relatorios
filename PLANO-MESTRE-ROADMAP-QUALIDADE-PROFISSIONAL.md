@@ -608,3 +608,14 @@ A revisão independente do commit Muse `811e4b76d1e438163f9d10444b128cbc23622e67
 **A Fase 3G-R6 está encerrada documentalmente.** Não houve teste automatizado, implementação, arquitetura escolhida, nova medição ou validação independente. REQ-SIN-06/G1/G2/G3 continuam pendentes; E4 humano REV2 intacto; regra pré-edit ativa.
 
 Próximo passo proposto: [decisão de Angelo após 3G-R6-R3](PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R6-R3.md), uma possível etapa documental de decisão de arquitetura e prontidão. Aguarda autorização explícita. **Não iniciar 3G-R7 ou qualquer trabalho subsequente automaticamente.** Sem código, implementação, testes executados, nova medição, áudio/vídeo/edit, instalação, contato, contratação, compartilhamento ou gasto.
+
+
+## Adendo de roadmap — 3G-R7 autorizada para decisão documental de arquitetura e prontidão (15/12/2026)
+
+Angelo respondeu: “Vocês decidem o melhor, confio em vocês.” A equipe decidiu avançar com a etapa preparatória recomendada após a aprovação documental da 3G-R6-R3. Instrução: [INSTRUCAO-MUSE-ETAPA-DECISAO-ARQUITETURA-E-PRONTIDAO-SEM-IMPLEMENTACAO.md](INSTRUCAO-MUSE-ETAPA-DECISAO-ARQUITETURA-E-PRONTIDAO-SEM-IMPLEMENTACAO.md), commit `03e9e046e74a213b85264d90186b1f4b2ae49b01`.
+
+A 3G-R7 deverá produzir três artefatos: (1) decisão documental de arquitetura e prontidão, com alternativas, análise de bloqueadores, recomendação e decisões abertas; (2) matriz comparativa de alternativas; (3) plano de experimentos e gates pré-implementação. A Muse deverá rastrear requisitos e evidências, comparar alternativas, classificar prontidão e especificar — sem executar — os experimentos necessários. A recomendação da equipe não equivale à escolha definitiva de Angelo.
+
+**Escopo estritamente documental.** Não escolher arquitetura definitiva; sem código, pseudocódigo executável, implementação, protótipos, testes/benchmarks, render, scripts, áudio/vídeo, novas medições, instalação/download, contato, contratação, compartilhamento ou gasto. Não alterar E4 humano REV2 nem declarar REQ-SIN-06/G1/G2/G3 aprovados. Precisão independente não demonstrada; N=4 conhecido/contaminado não é conjunto cego. D-01, os requisitos tipográficos e o gate pré-edit permanecem inalterados.
+
+Após a publicação e verificação dos entregáveis, Muse deve parar para revisão independente e decisão de Angelo. **3G-R8 ou implementação não estão autorizadas por esta decisão.**
