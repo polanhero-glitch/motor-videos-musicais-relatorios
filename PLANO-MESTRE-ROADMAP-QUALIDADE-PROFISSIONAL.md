@@ -748,3 +748,12 @@ Nenhum novo roteiro/storyboard, animatic, motion test, efeito implementado ou re
 A prancha R3-B1 foi rejeitada por não provar domínio de efeitos complexos em movimento. Próximo gate: três provas independentes de 2–4 s, 1080×1920, 30fps, sem áudio, fundamentadas em estudo quadro a quadro de trechos de três referências M001–M250 e Cigana II. Cada sequência deve registrar preparação, transformação, pico e saída, comparar visualmente referência e adaptação e entregar contact sheets, proveniência e avaliação técnica.
 
 Esta é uma etapa de laboratório, não uma edição musical. Até aprovação explícita de Angelo das três provas, nenhum roteiro/storyboard novo, prévia musical, render final, escala ou publicação. Ver INSTRUCAO-MUSE-R8-B1-R3-C1-PROVAS-DE-EFEITOS-EM-MOVIMENTO.md, commit fe0aa5a. Status WAITING_FOR_MOTION_PROOF_APPROVAL.
+
+
+## R8-B1-R3-D1 — estudo profundo de edits externos antes de novas provas originais (15/12/2026)
+
+Angelo rejeitou as três provas R3-C1 por simplicidade visual; preservar como histórico e não reutilizar. A etapa R3-C1 está encerrada como `REJECTED_BY_ANGELO`. Nova direção: [instrução D1](INSTRUCAO-MUSE-R8-B1-R3-D1-ESTUDO-DE-EDITS-EXTERNOS-NA-VM-E-PROVAS-ORIGINAIS.md), commit `cfa0e7f`.
+
+Primeiro, selecionar 4–6 edits tecnicamente diversos e verificar individualmente se o download é legitimamente disponibilizado/autorizado e compatível com os termos aplicáveis; se não, não baixar e substituir ou estudar por acesso permitido. Estudar na VM privada todos os frames de trechos curtos selecionados, com metadados, contact sheets, notas temporais, distinção entre observação e hipótese e extração de princípios abstratos. Não usar footage, frames, áudio, assets, composição, lettering, timing distintivo ou expressão dos edits no resultado.
+
+Gate: concluir Fases A–C e submeter o dossier à revisão independente. Só após revisão satisfatória criar três provas originais (2–4 s, 1080×1920, 30 fps, sem áudio), distintas e tecnicamente exigentes, com recursos próprios/sintéticos/licenciados. Depois entregar vídeos locais e QA a Angelo e parar para avaliação. Nenhum roteiro, vídeo musical, edição de `Chove Chuva`, `DIAGNOSTIC_PREVIEW`, `FINAL_EDIT_RENDER`, publicação ou escala está autorizado. Permanecem todas as restrições de direitos, privacidade, custos, instalação, E4 REV2 e gates de sincronismo.
