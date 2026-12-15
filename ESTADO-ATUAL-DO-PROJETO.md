@@ -531,3 +531,19 @@ REQ-SIN-06/G1/G2/G3 permanecem pendentes; precisão independente não demonstrad
 Etapa documental de decisão de arquitetura e prontidão concluída conforme instrução `03e9e04`: [relatório integrado](DECISAO-ARQUITETURA-E-PRONTIDAO-3G-R7.md) com mapa dos 46 requisitos por domínio, prontidão/bloqueadores e decisões reservadas; [matriz comparativa](MATRIZ-COMPARATIVA-ALTERNATIVAS-ARQUITETURA-3G-R7.md) (A modular local recomendada, B processos/fila reserva, C navegador não recomendada como núcleo); [plano de experimentos e gates](PLANO-EXPERIMENTOS-E-GATES-PRE-IMPLEMENTACAO-3G-R7.md) apenas especificado, nada executado.
 
 **Próxima ação:** revisão independente do ChatGPT e decisão de Angelo sobre direção e D-02 a D-06. Sem arquitetura definitiva escolhida, implementação, protótipo, teste, render, áudio/vídeo, instalação, contratação ou gasto. REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; N=4 contaminado não é conjunto cego; E4 humano REV2 intacto; regra pré-edit ativa. Não iniciar 3G-R8 automaticamente.
+
+
+## Snapshot vigente — revisão independente 3G-R7 e correção documental R7-R1 pendente (15/12/2026)
+
+Revisão do commit Muse `c635056f4c29e37d51a9b90c22f59f9c786b78c1): recomendação A (núcleo modular local, pipeline por etapas e artefatos versionados por hash) aprovada como **direção preferencial**, B reserva condicional, C não recomendada como núcleo. Nenhuma arquitetura definitiva foi escolhida.
+
+Parecer: [PARECER-INDEPENDENTE-REVISAO-3G-R7-ARQUITETURA-E-PRONTIDAO.md](PARECER-INDEPENDENTE-REVISAO-3G-R7-ARQUITETURA-E-PRONTIDAO.md), commit `d3d6190c03942170ebfa6a7e111dce512f936383`.
+Instrução vigente: [INSTRUCAO-MUSE-3G-R7-R1-CORRECAO-E4-E-FLUXO-PREVIEW.md](INSTRUCAO-MUSE-3G-R7-R1-CORRECAO-E4-E-FLUXO-PREVIEW.md), commit `2d6c58bd2a48e028d11c6b5c6b0bcb06c48a6f58`.
+
+Correções requeridas:
+- X1 deve obedecer ao E4 REV2 (A/B independentes, adjudicador, fases A–D, referência congelada e checklist de três bloqueios). Avaliação perceptiva de Angelo é separada e não é ground truth independente.
+- Prévia diagnóstica privada/local deve ser distinguida de `FINAL_EDIT_RENDER`; aprovação explícita de sincronismo do manifesto exato e gates de direitos/visuais são obrigatórios para render final.
+
+A Muse está autorizada somente a corrigir os documentos 3G-R7 e atualizar README/estado/plano. Não executar X1–X6, não iniciar E3/E4/E5, sem áudio/vídeo, anotação, nova medição, protótipo, teste, código, implementação, instalação, contato, contratação, compartilhamento ou gasto. E4 humano REV2 não pode ser alterado.
+
+REQ-SIN-06/G1/G2/G3 permanecem pendentes; precisão independente não demonstrada; N=4 conhecido/contaminado não é conjunto cego; regra pré-edit ativa. Após a correção documental, Muse deve parar para nova revisão independente. Não iniciar 3G-R8.
