@@ -700,3 +700,11 @@ Sequência obrigatória: gravação/edição exata e proveniência → manifesto
 ## R8-B1-R1 — teste de sincronia entregue; parada para aprovação
 
 Executada em 15/12/2026: piloto privado de “Chove Chuva” congelado em 28,0–42,2 s (14,2 s), preflight aprovado por checklist e teste com áudio entregue a Angelo. Próxima ação só após aprovação explícita dele no manifesto exato; então prévia diagnóstica privada e, depois, render final privado com QA. Sem publicação em nenhuma hipótese nesta etapa; direitos dos titulares seguem não licenciados/documentados como ressalva. Detalhes: [relatório](RELATORIO-EXECUCAO-R8-B1-R1.md).
+
+## R8-B1-R2 — aprovação do sincronismo e próxima prévia visual privada
+
+Em 15/12/2026, Angelo assistiu ao teste exato de “Chove Chuva” e declarou: “Está perfeito. Sincronia aprovada para o manifesto exato.” A aprovação reportada está vinculada a `R8-B1-R1-M1` (28,0–42,2 s; 14,2 s). Instrução vigente: [R8-B1-R2 — prévia visual diagnóstica de alto nível](INSTRUCAO-MUSE-R8-B1-R2-PREVIA-VISUAL-DIAGNOSTICA-ALTO-NIVEL.md).
+
+A Muse está autorizada a produzir somente uma `DIAGNOSTIC_PREVIEW` privada/local, 1080×1920/30 fps, mantendo imutáveis fonograma, áudio, recorte, letra, tempos e parâmetros do manifesto aprovado. Deve escolher livremente a direção de arte e buscar acabamento profissional, com treatment, inspeção integral e QA técnico/visual documentado. Registrar `SYNC_APPROVED` append-only no ambiente local, sem fabricar metadados nem expor hashes de mídia no repositório.
+
+**Gate seguinte:** após entregar a prévia e evidências, parar para revisão independente e avaliação visual de Angelo. `FINAL_EDIT_RENDER` ainda não autorizado; nenhuma escala para 30–60 s/faixa completa/R9; nenhuma publicação, distribuição, monetização ou compartilhamento. `RIGHTS_LICENSE_NOT_ESTABLISHED` permanece, assim como `NO_PUBLICATION`; a autorização interna de Angelo não equivale a licença dos titulares. E4 REV2 intacto; REQ-SIN-06/G1/G2/G3 pendentes.
