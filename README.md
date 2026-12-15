@@ -165,3 +165,11 @@ Sem arquitetura/framework, código, execução, áudio, stem, teste, música, pr
 - [Matriz de rastreabilidade atualizada](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md) com a própria linha normativa R12 corrigida (três grandezas, estados de censura, referências 3G-R2/3G-R3, casos futuros atualizados; linha antiga só como histórico) e [fechamento da Fase 3G com adendo R3](FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), histórico preservado; o adendo R3 prevalece sobre a Fase 3G, o 3G-R1 e o 3G-R2 onde divergirem.
 
 Fase exclusivamente documental: sem arquitetura/framework, código, implementação, áudio, novo teste/prévia/vídeo/edit, instalação, gastos ou validação humana. Regra permanente pré-edit ativa; trava automática ainda não implementada; nenhum teste automatizado dos contratos executado; REQ-SIN-06/G1/G2/G3 pendentes. Parado para revisão independente.
+
+
+## Revisão independente da Fase 3G-R3 e próximo passo 3G-R4
+
+- [Parecer independente da Fase 3G-R3](PARECER-INDEPENDENTE-FASE3G-R3-E-INSTRUCAO-FASE3G-R4-REQ-SIN-06.md): 3G-R3 aprovada documentalmente com ressalvas R10–R12. A próxima correção deve definir evidência verificável para `right_censored`, impedir que exceção editorial contraditória seja confundida com sincronização aprovada e padronizar os estados de preflight.
+- [Instrução à Muse — Fase 3G-R4](INSTRUCAO-MUSE-FASE3G-R4-EVIDENCIA-CENSURA-PREFLIGHT.md): única próxima atividade autorizada, exclusivamente documental, para fechar R10–R12, atualizar matriz/fechamento/README/estado/Plano-mestre e parar para revisão independente.
+
+Sem arquitetura/framework, código, execução, teste acústico ou automatizado, áudio, stem, música, prévia, vídeo, edit, instalação, corpus, anotadores, contratação ou gastos. Trava automática não implementada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. Regra pré-edit ativa.
