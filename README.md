@@ -404,3 +404,10 @@ Angelo rejeitou o storyboard R3-A por tipografia sem personalidade, colagens fra
 ## R8-B1-R3-C1 — provas curtas de efeitos em movimento antes de novo roteiro (15/12/2026)
 
 Angelo rejeitou a prancha R3-B1: não demonstrou sofisticação em movimento. Nova etapa: estudo quadro a quadro de trechos curtos de 3 referências M001–M250, mais Cigana II, e criação de 3 provas independentes de movimento (2–4 s, 1080×1920, 30fps, sem áudio), cada uma demonstrando efeito complexo, com comparação direta à referência. Nenhum novo roteiro/storyboard, vídeo musical ou render de Chove Chuva até aprovação expressa das provas. [Instrução R3-C1](INSTRUCAO-MUSE-R8-B1-R3-C1-PROVAS-DE-EFEITOS-EM-MOVIMENTO.md), commit fe0aa5a. Status WAITING_FOR_MOTION_PROOF_APPROVAL.
+
+
+## R8-B1-R3-D1 — nova direção: estudo de edits externos na VM e criação original (15/12/2026)
+
+Angelo rejeitou expressamente as três provas R3-C1 por simplicidade visual insuficiente. A etapa anterior fica encerrada como `REJECTED_BY_ANGELO`; preservar seus arquivos como histórico, sem retocar ou reutilizar. Nova instrução: [R8-B1-R3-D1](INSTRUCAO-MUSE-R8-B1-R3-D1-ESTUDO-DE-EDITS-EXTERNOS-NA-VM-E-PROVAS-ORIGINAIS.md), commit `cfa0e7f`.
+
+A Muse inicia por seleção e verificação de acesso de um pequeno conjunto de edits; downloads somente quando legitimamente disponibilizados/autorizados e compatíveis com os termos aplicáveis. Na VM privada, inspecionar sequencialmente todos os frames dos trechos selecionados e documentar observações, limitações e princípios abstratos. Após revisão independente do dossier, criar três provas originais sem copiar ou incorporar expressão, frames, áudio ou assets das referências. Sem roteiro, vídeo musical, edição de `Chove Chuva`, prévia ou render final nesta etapa. Mídia de estudo permanece local; GitHub recebe apenas documentação sanitizada.
