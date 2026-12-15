@@ -547,3 +547,7 @@ Correções requeridas:
 A Muse está autorizada somente a corrigir os documentos 3G-R7 e atualizar README/estado/plano. Não executar X1–X6, não iniciar E3/E4/E5, sem áudio/vídeo, anotação, nova medição, protótipo, teste, código, implementação, instalação, contato, contratação, compartilhamento ou gasto. E4 humano REV2 não pode ser alterado.
 
 REQ-SIN-06/G1/G2/G3 permanecem pendentes; precisão independente não demonstrada; N=4 conhecido/contaminado não é conjunto cego; regra pré-edit ativa. Após a correção documental, Muse deve parar para nova revisão independente. Não iniciar 3G-R8.
+
+## Snapshot vigente — correção documental 3G-R7-R1 entregue para revisão (15/12/2026)
+
+Correção executada somente nos documentos 3G-R7 e neste estado/README/Plano-mestre, conforme parecer `d3d6190` e instrução `2d6c58b`. X1 adequado ao E4 humano REV2, sem validação independente substituída pela avaliação perceptiva de Angelo e sem contratação/contato/gasto (Angelo cancelou anotadores; medição interna com a Muse). Prévia diagnóstica privada/local pode anteceder a aprovação; render final bloqueado até aprovação explícita de sincronismo no manifesto exato e gates independentes. Alternativa A é direção preferencial reversível, não arquitetura definitiva. X1–X6 não executados; E3/E4/E5 não autorizados; sem implementação/protótipo/áudio/vídeo/edit/gasto. REQ-SIN-06/G1/G2/G3 pendentes; E4 REV2 intacto; regra pré-edit ativa. Próxima parada: revisão independente do pacote corrigido. Não iniciar 3G-R8.

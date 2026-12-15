@@ -37,7 +37,7 @@ Dependências críticas herdadas: REQ-SIN-03 depende de REQ-TIP-02 + REQ-SIN-02;
 - **B — Processos separados com fila (reserva).** Serviços locais independentes (sincronismo, tracking, render) trocando artefatos por fila; isolamento e paralelismo fortes; complexidade operacional, ordenação/replay e depuração mais caras; justificável só com evidência de necessidade.
 - **C — Cena declarativa em navegador (não recomendada como núcleo).** HTML/CSS/JS + captura; rápida para prototipar visual, mas Exp.1 mostrou captura PNG como gargalo e WebGL em SwiftShader CPU; risco ao repouso tipográfico e ao determinismo frame a frame.
 
-Nas três, valem os mesmos contratos: M antes de A, eventos append-only, preflight ≠ SYNC_APPROVED, mix primária/stem auxiliar, shaping único/cluster mínimo, display_end ≤ next_start, D-01 sem teto de render, gate pré-edit de Angelo.
+Nas três, valem os mesmos contratos: M antes de A, eventos append-only, preflight ≠ SYNC_APPROVED, mix primária/stem auxiliar, shaping único/cluster mínimo, display_end ≤ next_start, D-01 sem teto de render, gate pré-edit de Angelo. Fluxo corrigido na 3G-R7-R1: manifesto M congelado/hash → preflight → prévia diagnóstica privada/local (permitida antes da aprovação, para Angelo inspecionar o teste exato; sem status final/publicável nem direitos de distribuição) → `SYNC_APPROVED` explícito vinculado ao manifesto exato → gates independentes de direitos e visuais → `FINAL_EDIT_RENDER`. `PREFLIGHT_PASS/INCONCLUSIVE/BLOCKED` nunca libera render final por si só; alteração do manifesto invalida a aprovação; decisão editorial/aceite de apresentação não é aprovação de sincronismo.
 
 ## 4. Prontidão por domínio e bloqueadores
 
@@ -63,3 +63,7 @@ D-02 limiar de legibilidade L3; D-03 limiares eliminatórios de sincronismo; D-0
 ## 6. Limites e parada
 
 Sem implementação, protótipo, teste, render, audiovisual, instalação, contratação ou gasto. Parado para revisão independente do ChatGPT e decisão de Angelo. Não iniciar 3G-R8 automaticamente.
+
+## Correção 3G-R7-R1 (15/12/2026)
+
+Conforme [parecer](PARECER-INDEPENDENTE-REVISAO-3G-R7-ARQUITETURA-E-PRONTIDAO.md) (`d3d6190`) e [instrução](INSTRUCAO-MUSE-3G-R7-R1-CORRECAO-E4-E-FLUXO-PREVIEW.md) (`2d6c58b`): o X1 do [plano de experimentos](PLANO-EXPERIMENTOS-E-GATES-PRE-IMPLEMENTACAO-3G-R7.md) foi adequado ao E4 humano REV2 (A/B independentes, adjudicação separada, Fases A–D, referência congelada com hash antes da automação, corpus autorizado/documentado e três bloqueios do checklist), sem substituir validação independente pela avaliação perceptiva de Angelo e sem contratar, contatar ou gastar — Angelo cancelou a contratação de anotadores e a medição interna continua com a Muse como já fazemos. X1 permanece bloqueado/não autorizado. O fluxo de prévia diagnóstica × render final foi explicitado na seção 3 e na matriz. Alternativa A segue direção preferencial reversível, sem congelar arquitetura definitiva. Sem implementação/protótipo/experimento executado/áudio/vídeo/edit/gasto. REQ-SIN-06/G1/G2/G3 pendentes; parado para revisão independente.

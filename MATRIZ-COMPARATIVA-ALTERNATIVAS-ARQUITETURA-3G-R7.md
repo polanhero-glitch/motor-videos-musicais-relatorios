@@ -11,15 +11,17 @@ flowchart LR
   Assets --> Manifesto[M congelado + hash]
   Manifesto --> Sincronismo[Tempos + proveniência + incerteza]
   Sincronismo --> Preflight
-  Preflight --> Aprovacao[Evento A de Angelo]
-  Aprovacao --> Cena[Tipografia + composição + efeitos]
-  Cena --> Render[Frames determinísticos + cache]
+  Preflight --> Preview[Prévia diagnóstica privada/local]
+  Preview --> Aprovacao[SYNC_APPROVED explícito de Angelo no manifesto exato]
+  Aprovacao --> Gates[Gates de direitos e visuais]
+  Gates --> Cena[Tipografia + composição + efeitos]
+  Cena --> Render[FINAL_EDIT_RENDER determinístico + cache]
   Render --> Exportacao[Exportação verificada]
   Manifesto -. auditoria .-> Auditoria[Hashes, logs, regressão]
   Render -. auditoria .-> Auditoria
 ```
 
-- **Fluxo/estados:** etapas sequenciais; cada uma lê artefato congelado da anterior e grava novo artefato versionado; falha para na etapa, retomada reaproveita artefatos válidos por hash.
+- **Fluxo/estados (corrigido na 3G-R7-R1):** etapas sequenciais; cada uma lê artefato congelado da anterior e grava novo artefato versionado; falha para na etapa, retomada reaproveita artefatos válidos por hash. A prévia diagnóstica privada/local pode ser gerada antes da aprovação, para Angelo inspecionar o teste exato de sincronismo, sem status de edição final/publicável nem direitos de distribuição; `FINAL_EDIT_RENDER` fica bloqueado até `SYNC_APPROVED` explícito vinculado ao manifesto M congelado e aos gates independentes de direitos e visuais. `PREFLIGHT_PASS` não libera render final, e `PREFLIGHT_INCONCLUSIVE/BLOCKED` também não; alteração do manifesto invalida a aprovação; decisão editorial/aceite de apresentação não equivale a aprovação de sincronismo.
 - **Interfaces:** contratos de dados entre módulos (manifesto, tempos por ocorrência, cena, plano de render); fronteiras internas substituíveis sem mudar o formato dos artefatos.
 - **Vantagens:** menor complexidade operacional; determinismo e auditoria diretos; retomada natural; depuração simples; custo qualitativo baixo; reversível para B.
 - **Desvantagens/riscos:** falha de processo derruba a execução corrente (mitigado por artefatos); paralelismo limitado; módulo pesado (tracking/GPU) pode exigir isolamento futuro.
@@ -77,3 +79,7 @@ flowchart LR
 | Evidência atual | favorável parcial | sem necessidade demonstrada | contrária parcial |
 
 Decisões caras/difíceis de reverter em qualquer alternativa: formato dos artefatos/manifesto, modelo de eventos, representação tipográfica por cluster e semântica de tempos/proveniência. Por isso elas ficam congeladas como contrato antes de qualquer implementação, e a escolha final é de Angelo após revisão e gates.
+
+## Correção 3G-R7-R1 (15/12/2026)
+
+Diagrama e fluxo da Alternativa A corrigidos conforme [parecer](PARECER-INDEPENDENTE-REVISAO-3G-R7-ARQUITETURA-E-PRONTIDAO.md) (`d3d6190`) e [instrução](INSTRUCAO-MUSE-3G-R7-R1-CORRECAO-E4-E-FLUXO-PREVIEW.md) (`2d6c58b`): prévia diagnóstica antes da aprovação, render final só após aprovação explícita e gates. O X1/E4 foi adequado ao REV2 no plano de experimentos, sem contratação/contato/gasto e sem transformar a avaliação perceptiva de Angelo em validação independente. Alternativa A segue direção preferencial reversível, B reserva, C fora do núcleo; arquitetura definitiva não congelada. Parado para revisão independente.
