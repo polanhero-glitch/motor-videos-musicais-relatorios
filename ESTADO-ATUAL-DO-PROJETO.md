@@ -1,6 +1,6 @@
 # Estado atual do projeto — referência de continuidade
 
-**Atualizado em:** 14/12/2026 (auditoria adversarial publicada; validação dos 3 sobreviventes e V2 solicitadas)  
+**Atualizado em:** 14/12/2026 (validação dos 3 sobreviventes e dossiê V2 publicados; aprovação do proprietário pendente)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
@@ -28,7 +28,7 @@
 
 ## Próxima ação
 
-**Nova instrução publicada:** `INSTRUCAO-MUSE-VALIDACAO-3-SOBREVIVENTES-E-DOSSIE-V2-V001-V050.md`. A Muse deverá testar V003, V008 e V017 sem presumir que sobrevivem; em seguida criar uma V2 consolidada com matriz dos 50 IDs, reconciliação V1→V2 e apêndice histórico claramente marcado em cada fragmento. Não editar dossiês anteriores ou análises originais. A V2 e a aprovação do proprietário continuam pendentes.
+**Validação dos 3 sobreviventes e dossiê V2: EXECUTADOS e publicados em 2026-12-14** (`etapa-4-pesquisa-visual/etapa-vertical/DOSSIE-PROVENIENCIA-V001-V050-REVISAO-PROPOSTA-V2.md`), sem sobrescrever dossiê original, V1 ou análises. Parte A: V003 cai para E indício forte (abertura sob medida prova publicação/reivindicação e provável direção/encomenda, não execução; animador não nomeado, créditos não transcritos); V008 cai para E indício forte (assinatura na mesa prova presença da marca, não autoria da encenação/filmagem/montagem; tipografia em indício); V017 mantém E comprovado com escopo estreitado (vídeo creditado a “Trouman” por heterodeclaração do publicador, fonte única sem confirmação do creditado). Com os 9 rebaixamentos da auditoria adversarial, contagem proposta **E comprovado 1 (V017), indício 46, indeterminado 3 (V006, V009, V021)**; P 50/50 delimitado como registrado, não revalidado nesta tarefa; L não localizada 50/50. Matriz única de 50 linhas, reconciliação original/V1/V2, changelog V1→V2 e apêndice histórico sinalizado (avisos repetidos, títulos rebaixados e marcados, coluna renomeada, notas após contagens antigas). Corpus não aprovado. **Pendente de aprovação do proprietário; parada para revisão.**
 
 A Muse executou e publicou a auditoria adversarial dos 12 casos E=comprovado (`etapa-4-pesquisa-visual/etapa-vertical/AUDITORIA-ADVERSARIAL-12-CASOS-E-CONSISTENCIA-DOSSIE-V001-V050.md`): sobrevivem 3 (V003 nível da série, V008 só encenação/filmagem externa, V017 crédito de terceiro); caem para indício proposto V011, V014, V015, V023, V025, V038, V040, V046 e V050, pois declaração em primeira pessoa sem corroborador independente prova reivindicação, não criação. Contagem resultante proposta E=3/44/3, P=50/50 delimitado como registrado (não revalidado nesta tarefa), L=50 não localizada. Aviso de superação do apêndice da revisão proposta julgado insuficiente, com conflitos listados e correções textuais mínimas recomendadas, não aplicadas. Dossiê original, revisão proposta e análises intactos; corpus não aprovado. **Aprovação do proprietário continua pendente; parada para revisão.**
 
