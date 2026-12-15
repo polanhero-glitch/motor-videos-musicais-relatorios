@@ -1,3 +1,5 @@
+> **Atualização 15/12/2026 — acordo de direção para estudo de edits externos:** estudar edits em profundidade quadro a quadro pode orientar a aprendizagem técnica, mas só baixar quando o acesso/download forem permitidos ou autorizados. É vedado contornar DRM/paywall/restrições ou reutilizar frames, trechos, assets, composição, timing ou sequência no resultado. A transferência é de princípios técnicos abstratos para soluções originais. O acordo não aprova as provas R3-C1 nem libera downloads ou novas provas; aguardar avaliação expressa de Angelo. Ver [acordo](ACORDO-DE-DIRECAO-ESTUDO-DE-EDITS-EXTERNOS-E-CRIACAO-ORIGINAL.md) e [estado atual](ESTADO-ATUAL-DO-PROJETO.md).
+
 # Plano-mestre do motor de vídeos musicais — roadmap para qualidade audiovisual profissional
 
 **Versão 1.0 · 14/12/2026 · Documento central de direção, validação e governança**
