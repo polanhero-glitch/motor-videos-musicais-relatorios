@@ -236,3 +236,14 @@ Angelo julgou o teste final em Gal Costa, “Eternamente”: **“Ficou ótimo, 
 **Regra permanente de Angelo:** antes de toda edit, a Muse envia o teste de sincronia com o áudio da música/trecho da edit para ele aprovar ou melhorar a sincronia; só depois da aprovação dele está liberado fazer a edit.
 
 Aprovação perceptiva em três vozes, avaliador não cego, sem referência independente: não é validação geral nem aprovação formal do REQ-SIN-06/G1; G2/G3 pendentes. **Parado para revisão independente e definição do próximo passo com o ChatGPT.**
+
+
+## Parecer independente do método aprovado e Fase 3F (15/12/2026)
+
+Revisado o fechamento de commit `5a59bb89f98bbfe81b376d38bd3db69dd890cdcd`, a Fase 3E e o relatório do piloto privado. Aprovação perceptiva de Angelo reconhecida em três vozes; método útil para sincronização assistida de palavras, mas sem referência temporal humana independente/cega, sem validação fonética de sílabas e sem prova estatística de generalização. REQ-SIN-06/G1/G2/G3 permanecem pendentes.
+
+Parecer publicado em `PARECER-INDEPENDENTE-FECHAMENTO-METODO-GAL-COSTA-E-INSTRUCAO-FASE3F.md`, commit `3f9e31b500b3a884e25f0e0ce90658ea0942e1a3`; instrução Muse em `INSTRUCAO-MUSE-FASE3F-PROTOCOLO-PRE-EDIT-APROVACAO-SINCRONIA.md`, commit `1eeda5d4561ddab54ed166296a0ae322fef061e7`.
+
+Ressalvas obrigatórias: (C1) Fase 3E foi publicada apesar do cabeçalho “RASCUNHO — NÃO PUBLICADO” e contradiz o piloto já executado; (C2) trava fail-closed é desenho documental, não código implementado/testado — no piloto houve checklist manual; (C3) score <−5 e divergência mix×stem só disparam revisão, não provam erro nem escolhem fonte correta.
+
+**Fase 3F autorizada exclusivamente documental:** adendo corretivo e protocolo de aprovação pré-edit. Regra permanente de Angelo: antes de toda edit, Muse envia o teste de sincronia com áudio da música/trecho exato; edit só após aprovação explícita de Angelo para aquela versão. Silêncio não aprova; mudanças de música/gravação/recorte/letra/tempos/parâmetros invalidam a aprovação. O teste aprovado não concede autorização de publicação/distribuição nem aprova o conteúdo visual. Nesta fase não gerar teste, vídeo ou edit; não implementar motor/trava; não iniciar validação humana ou gastar. Depois de publicar protocolo, README e estado, parar para revisão independente e Angelo.
