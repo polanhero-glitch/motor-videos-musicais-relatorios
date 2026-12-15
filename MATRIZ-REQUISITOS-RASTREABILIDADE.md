@@ -51,3 +51,10 @@ Companheira de [ESPECIFICACAO-INTEGRADA-V1.md](ESPECIFICACAO-INTEGRADA-V1.md). *
 | REQ-REN-05 | Regressão visual sem média escondendo falha | obrigatório | matriz de riscos | 7 cenas-padrão definidas | não testado | E3–E5 | falha eliminatória bloqueia mesmo com média alta; revisão humana registrada |
 
 **Dependências críticas:** REQ-SIN-03 depende de REQ-TIP-02 + REQ-SIN-02; REQ-COM-02 depende de REQ-COM-03; REQ-REN-04 depende de REQ-CORE-01; gates G1/G2/G3 dependem dos conjuntos mapeados na matriz de validação. Nenhum requisito obrigatório foi rebaixado por limitação da VM.
+
+
+## Adendo de requisito reforçado — REQ-SIN-06 (14/12/2026)
+
+| ID | Requisito (resumo) | Classe | Origem | Evidência e limite | Estado | Validação | Critério de aceite verificável |
+|---|---|---|---|---|---|---|---|
+| REQ-SIN-06 | Sincronismo multimodal: candidatos acústicos + identificação vocal/fonética + correção humana versionada | obrigatório | decisão Angelo; falhas E4-NH | E4-NH: inícios A +1,740 s/+1,340 s nas duas primeiras palavras contra tempos humanos; segundo trecho corrigido por padrão + onda, não ground truth. B não produzido; 4/23 palavras com tempos humanos. | hipótese / não demonstrado | experimento controlado de sincronismo, além de E4 humano REV2 | Em áudio autorizado com referência humana congelada: gerar timestamps separados de palavra/sílaba; waveform/descritores orientam candidatos sem tratar RMS/pico como prova de fonema; modelo vocal identifica conteúdo; incerteza e proveniência por evento; medir erro de início/fim, mediana, P90/P95, taxa fora da tolerância pré-aprovada e tempo de correção; preservar original e override humano; testar entradas após instrumental, frases repetidas, melisma, elisão e sobreposição. |
