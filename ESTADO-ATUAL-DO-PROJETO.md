@@ -1,3 +1,14 @@
+## Snapshot vigente — 15/12/2026 — R8-B1-R3-D1 Fase D autorizada
+
+- Commit Muse revisado: `3fae1f4174ffa1412b432b249ebfa7009120b728`. Correções A–C aprovadas documentalmente com limitação: ChatGPT verificou a estrutura e contagem do índice, mas não teve acesso perceptivo aos vídeos/contact sheets locais.
+- Proveniência: seis edits externos sem evidência de permissão marcados `ACCESS_BASIS_UNVERIFIED`; todos excluídos como base, assets, composição, coreografia ou guia da Fase D. Nenhum download novo.
+- Cobertura declarada: índice contém exatamente 396 linhas de frames, todas `VIEWED`, zero `UNREADABLE`/`DUPLICATE`/`MISSING`; hashes completos e células das contact sheets privadas listados. Isso é consistência documental, não validação visual independente do ChatGPT.
+- Dossiê aprofunda transições M236/M241/M243. As referências externas permanecem apenas registro histórico e não devem orientar diretamente a execução.
+- **Próximo passo autorizado:** executar três provas originais, privadas/locais, silenciosas, 2–4 s cada, 1080×1920/30 fps, com complexidade visual real (tipografia espacial integrada; transformação contínua de matéria/forma; cena multicamada com câmera/profundidade). Usar assets próprios/sintéticos ou licenciados e recursos já disponíveis. Cigana II pode servir somente como contexto de linguagem autoral de Angelo, sem reutilizar mídia/assets; se indisponível, seguir com material sintético original.
+- Instrução: [INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D-TRES-PROVAS-ORIGINAIS.md](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D-TRES-PROVAS-ORIGINAIS.md).
+- Sem novas rodadas de pesquisa antes das provas. Sem instalação, download de assets, gastos, contratação, serviços externos ou uso de áudio. Parar após entregar provas/evidências para avaliação de Angelo.
+- Não autorizado: roteiro/storyboard/animatic da peça, vídeo musical, edição de `Chove Chuva`, `DIAGNOSTIC_PREVIEW`, `FINAL_EDIT_RENDER`, escala 30–60 s/faixa completa ou R9. Manifesto `R8-B1-R1-M1` intacto. E4 REV2, REQ-SIN-06 e G1/G2/G3 inalterados.
+
 ## Correção A–C R8-B1-R3-D1 (15/12/2026)
 Parecer `1158f0c` atendido documentalmente: proveniência reconciliada (`ACCESS_BASIS_UNVERIFIED` nos seis edits, excluídos da Fase D), índice completo dos 396 frames e aprofundamento de M236/M241/M243. Fase D não produzida; aguardando nova revisão (`WAITING_FOR_REFERENCE_STUDY_REREVIEW`).
 
