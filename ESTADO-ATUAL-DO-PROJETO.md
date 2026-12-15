@@ -680,3 +680,12 @@ Angelo rejeitou a prancha R3-B1 por não demonstrar sofisticação visual em mov
 Cada prova deve mostrar efeito protagonista tecnicamente exigente, comparar diretamente fases com a referência e entregar contact sheets, dossier de frames, proveniência, avaliação e defeitos. Sem assets/dependências novos, downloads, instalações, gastos ou serviços externos. Vídeos/frames privados não vão ao GitHub; somente documentação sanitizada.
 
 Instrução: INSTRUCAO-MUSE-R8-B1-R3-C1-PROVAS-DE-EFEITOS-EM-MOVIMENTO.md, commit fe0aa5a. Até Angelo assistir e aprovar expressamente as três provas, não criar roteiro/storyboard, prancha estática, animatic, motion test adicional, DIAGNOSTIC_PREVIEW, FINAL_EDIT_RENDER ou vídeo musical. Não tocar no áudio nem no manifesto R8-B1-R1-M1. Status WAITING_FOR_MOTION_PROOF_APPROVAL.
+
+
+## Snapshot vigente — R8-B1-R3-D1: estudo quadro a quadro de edits externos e provas originais (15/12/2026)
+
+**R3-C1: REJEITADA por Angelo.** As três provas foram julgadas visualmente simples e insuficientes. Não retocar, reciclar ou reutilizar; manter apenas como histórico. O gate `WAITING_FOR_MOTION_PROOF_APPROVAL` foi encerrado como `REJECTED_BY_ANGELO`.
+
+**Direção ativa: D1.** Instrução: [INSTRUCAO-MUSE-R8-B1-R3-D1-ESTUDO-DE-EDITS-EXTERNOS-NA-VM-E-PROVAS-ORIGINAIS.md](INSTRUCAO-MUSE-R8-B1-R3-D1-ESTUDO-DE-EDITS-EXTERNOS-NA-VM-E-PROVAS-ORIGINAIS.md), commit `cfa0e7f`. Muse pode iniciar inventário, seleção, verificação de acesso e estudo local em pequena escala. Baixar somente quando permitido/autorizado e compatível com termos; se não estiver claro, não baixar. Não contornar DRM, paywall ou controles. Arquivos e frames ficam na VM privada.
+
+Ordem obrigatória: seleção e checagem de acesso → inspeção de todos os frames dos trechos escolhidos → dossier de observações e princípios abstratos → revisão independente do dossier → três provas originais distintas, sem copiar ou incorporar expressão/footage/áudio/assets externos. Após as provas, parar para Angelo avaliar. Sem roteiro, storyboard da peça, animatic, vídeo musical, `DIAGNOSTIC_PREVIEW`, `FINAL_EDIT_RENDER` ou alteração do manifesto `R8-B1-R1-M1`. Direitos, privacidade, proibição de gastos/instalações e E4 REV2/REQ-SIN-06/G1/G2/G3 permanecem inalterados.
