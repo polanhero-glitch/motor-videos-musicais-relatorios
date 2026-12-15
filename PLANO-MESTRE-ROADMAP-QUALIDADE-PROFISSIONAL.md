@@ -1,3 +1,7 @@
+## Fase D2 executada — três V2 para julgamento de Angelo (15/12/2026)
+
+V1 inspecionadas integralmente (90/90 quadros cada). V2 produzidas com palavra gigante legível, cascata com overshoot, morph central com squash, onça em tela cheia com SELVAGEM em cascata; rodadas fracas descartadas e refeitas antes da entrega. Relatório: `RELATORIO-EXECUCAO-FASE-D2.md`. Sem vídeo musical/sincronismo/render final. Aguardando julgamento de Angelo.
+
 ## Atualização — R8-B1-R3-D1 Fase D2 autorizada (15/12/2026)
 
 Após Angelo avaliar as três provas como “Está caminhando pra melhorar”, a próxima etapa é uma iteração de refino visual das três provas (V2), não uma aprovação final. Exigir diagnóstico baseado nos vídeos V1 reais, recuperar o pacote de avaliação agrupado às 12:41 quando disponível e produzir melhorias substanciais de direção de arte, composição, integração espacial/material, movimento e acabamento. As V2 permanecem silenciosas, 2–4 s, 1080×1920/30 fps. [Instrução D2](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D2-REFINO-DE-ALTO-NIVEL.md). Após entrega e QA, parar para novo julgamento. Nenhum vídeo musical, sincronismo, edição de faixa, escala longa ou R9 está autorizado.
