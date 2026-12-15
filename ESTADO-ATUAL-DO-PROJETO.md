@@ -551,3 +551,14 @@ REQ-SIN-06/G1/G2/G3 permanecem pendentes; precisão independente não demonstrad
 ## Snapshot vigente — correção documental 3G-R7-R1 entregue para revisão (15/12/2026)
 
 Correção executada somente nos documentos 3G-R7 e neste estado/README/Plano-mestre, conforme parecer `d3d6190` e instrução `2d6c58b`. X1 adequado ao E4 humano REV2, sem validação independente substituída pela avaliação perceptiva de Angelo e sem contratação/contato/gasto (Angelo cancelou anotadores; medição interna com a Muse). Prévia diagnóstica privada/local pode anteceder a aprovação; render final bloqueado até aprovação explícita de sincronismo no manifesto exato e gates independentes. Alternativa A é direção preferencial reversível, não arquitetura definitiva. X1–X6 não executados; E3/E4/E5 não autorizados; sem implementação/protótipo/áudio/vídeo/edit/gasto. REQ-SIN-06/G1/G2/G3 pendentes; E4 REV2 intacto; regra pré-edit ativa. Próxima parada: revisão independente do pacote corrigido. Não iniciar 3G-R8.
+
+
+## Snapshot vigente — 3G-R7-R1 aprovada documentalmente (15/12/2026)
+
+A revisão independente do commit Muse `cc095932bd71a42b184491cf0955de142e26538b` aprovou documentalmente a correção 3G-R7-R1. X1 está alinhado ao E4 humano REV2: A/B independentes, adjudicação separada, Fases A–D, referência congelada/hash antes da automação e três bloqueios do checklist. Avaliação perceptiva de Angelo não substitui anotação independente; Muse não é anotadora humana. X1 permanece bloqueado/não autorizado; medição interna da Muse não é validação independente.
+
+O fluxo distingue prévia diagnóstica privada/local, permitida antes da aprovação, de `FINAL_EDIT_RENDER`, que exige `SYNC_APPROVED` explícito para o manifesto exato e gates independentes de direitos e visuais. Preflight não equivale a aprovação; mudança de manifesto invalida a aprovação.
+
+Parecer: [PARECER-INDEPENDENTE-FECHAMENTO-3G-R7-R1.md](PARECER-INDEPENDENTE-FECHAMENTO-3G-R7-R1.md). Próximo passo: [decisão de Angelo após 3G-R7-R1](PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R7-R1.md).
+
+Alternativa A é direção preferencial reversível; arquitetura definitiva não escolhida. D-02 a D-06 permanecem abertas. X1–X6 não executados; E3/E4/E5 não autorizados; sem implementação, protótipo, teste, render, áudio/vídeo, nova medição, instalação, contato, contratação, compartilhamento ou gasto. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 intacto; regra pré-edit ativa. Muse deve parar e aguardar autorização explícita; não iniciar 3G-R8.
