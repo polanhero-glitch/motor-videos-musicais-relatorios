@@ -1,6 +1,6 @@
 # Estado atual do projeto — referência de continuidade
 
-**Atualizado em:** 14/12/2026 (revisão proposta do dossiê P/E/L publicada, pendente de aprovação do proprietário)  
+**Atualizado em:** 14/12/2026 (revisão proposta publicada; auditoria adversarial dos 12 casos solicitada)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
@@ -28,11 +28,13 @@
 
 ## Próxima ação
 
+A Muse publicou a revisão proposta do dossiê P/E/L (commit `547e564`), com E=12/35/3, P=50/50 delimitado e L=50 não localizada; o original foi preservado e a aprovação do proprietário continua pendente. A revisão ainda não foi aceita: os 12 casos E=comprovado precisam de teste adversarial, com atenção especial a V014/V015/V023 (limítrofes) e V003/V008, além da consistência do apêndice. **Próxima tarefa publicada:** `INSTRUCAO-MUSE-AUDITORIA-ADVERSARIAL-12-CASOS-E-CONSISTENCIA-V001-V050.md`. Não presumir que 12/35/3 será o resultado final.
+
 A Muse concluiu a validação independente da matriz P/E/L: a regra de três eixos foi mantida, mas assinatura coincidente com handle isolada não prova criação. Dos 20 E=comprovado, 12 sobreviveram e 8 foram propostos para indício (V001, V002, V007, V012, V013, V029, V030, V047); contagem proposta E=12/35/3, P=50/50 apenas nos campos explicitamente conferidos na URL, L não localizada 50/50. A matriz não passa como estava; nenhuma correção foi aplicada ao dossiê. A revisão proposta do dossiê foi publicada como cópia separada, com original preservado; **aguarda aprovação do proprietário** antes de qualquer aplicação sobre o dossiê original ou análises. Em paralelo, a auditoria visual independente V001–V050 ainda precisa completar inspeção individual das evidências restantes, validar fontes/binários/metadados quando acessíveis e revalidar métricas. Depois emitir parecer consolidado. Só então fechar pendências M001–M250. Depois: fechamento das pendências M001–M250, parecer consolidado, Especificação Integrada de Capacidades e Requisitos, atualização dos Experimentos 3–5 e gates G1/G2/G3. Arquitetura somente após G3 e decisão explícita do usuário.
 
 ## Não iniciar agora
 
-- aplicar mudanças no dossiê ou nas análises originais antes da revisão da proposta da Muse;
+- aplicar mudanças no dossiê ou nas análises originais antes da auditoria adversarial e da aprovação do proprietário;
 - declarar resolvidos os achados de alta gravidade apenas com base na nova regra proposta;
 
 - nova pesquisa de referências após V050;
