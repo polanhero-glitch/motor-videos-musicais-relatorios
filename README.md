@@ -202,3 +202,11 @@ Fase exclusivamente documental: sem arquitetura/framework, código, implementaç
 - Baseline documental de engenharia: Fase 3G + R1–R5. Não é implementação: nenhum cálculo de incerteza, preflight ou trava automática foi implementado; nenhum teste automatizado R5 foi executado; nenhuma margem numérica foi calibrada. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado.
 - [Próximo passo — decisão de Angelo](PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R5.md): gate do proprietário, sem nova fase automática. Recomendação é avaliar autorização apenas para planejamento documental de validação independente contra referência humana congelada. A Muse deve aguardar decisão explícita.
 - Regra pré-edit permanece obrigatória: teste audiovisual do material exato e aprovação explícita de Angelo vinculada ao manifesto exato; silêncio não aprova. Aprovação de sincronismo não concede direitos de distribuição nem aprovação visual.
+
+## Preparação da validação de precisão — referências existentes e desenho cego (15/12/2026)
+
+Angelo autorizou preparar, sem contratar anotadores agora, uma auditoria de viabilidade e um desenho cego com referências existentes, para avaliação posterior dele. [Instrução à Muse](INSTRUCAO-MUSE-VALIDACAO-PRECISAO-REFERENCIAS-EXISTENTES-CEGA-FASE-PREPARATORIA.md) (commit `fc924d9`).
+
+Escopo atual é preparatório/documental: inventário de proveniência e exposição, análise retrospectiva limitada às quatro palavras humanas já publicadas, desenho prospectivo cego e critérios de parada. Essas quatro palavras já foram usadas para corrigir o método e **não constituem teste cego**; correções por padrão/waveform não são ground truth; avaliações positivas de Chico Buarque/Gal Costa não são timestamps humanos independentes. Não alegar cegamento retroativo.
+
+Sem anotadores/contatos/gastos, novo processamento de áudio, stems, instalação/download, vídeo/edit, implementação ou alteração de E4 humano REV2. A Muse deve parar após entregar documentação para Angelo. REQ-SIN-06/G1/G2/G3 pendentes; regra permanente pré-edit ativa.
