@@ -202,3 +202,14 @@ Parecer e instrução publicados: `PARECER-INDEPENDENTE-FECHAMENTO-SEGUNDO-TESTE
 ## Fase 3D documental concluída — REQ-SIN-06 (15/12/2026)
 
 [Fase 3D](FASE3D-INTEGRIDADE-LETRA-SCORE-TRAVA-E-PILOTO-INTERGRAVACAO-REQ-SIN-06.md) fechada exclusivamente no papel, conforme parecer `eb6a7c7`/instrução `89d1ff2` e delegação de Angelo (“Vocês decidem o melhor, confio em vocês”). Integridade da letra por ocorrência (repetições distintas, diff ordenado, greedy como evidência fraca, bloqueio sem resolução), score formalizado a partir do código executado com normalizações e limiar −5 como alerta exploratório, pareamento mix×stem por chave estável, trava pré-render fail-closed, matriz de 12 casos documentais e protocolo de piloto inter-gravação com critérios antecipados. Inventário passivo de metadados: outras vozes existem localmente, mas nenhuma gravação tem autorização documentada para este uso exato — **nenhum candidato elegível**; próximo teste exige autorização explícita de Angelo para uma gravação/edição específica. Sem novo teste, vídeo, download, instalação, gasto, contato externo ou implementação. REQ-SIN-06 e G1/G2/G3 pendentes; E4 humano REV2 inalterado. Parado para revisão independente.
+
+
+## Revisão independente da Fase 3D e Fase 3E (15/12/2026)
+
+Revisado o commit `918fbd61f22083a166c66fa19aa3b7e70f555737`. Fase 3D aprovada como avanço documental com ressalvas. A conclusão de que não existe candidato inter-gravação elegível está correta: a autorização privada para “Chove Chuva” não se estende a outras faixas/edições.
+
+Parecer publicado: `PARECER-INDEPENDENTE-FASE3D-E-INSTRUCAO-FASE3E-REQ-SIN-06.md`, commit `2bd0bd62579de36af39a55c14c4ed695f3d74743`. Instrução: `INSTRUCAO-MUSE-FASE3E-CORRECAO-SCORE-E-VALIDACAO-HUMANA.md`, commit `2b24b15035b4ec4f9927de1dcf5fb15ab46b5f27`.
+
+Ressalvas: score Viterbi CTC é estatística de compatibilidade condicionada à sequência, não probabilidade calibrada, acurácia ou erro temporal; fórmula precisa de rastreabilidade ao commit/script e ao mapeamento de frames; normalizações são ambíguas e não tornam scores comparáveis; limiar −5 não deve ser gate; a trava precisa de precedência explícita e separar liberação de render diagnóstico de validação de qualidade. A revisão foi documental, sem execução ou audição.
+
+**Fase 3E autorizada exclusivamente no papel:** corrigir score, rastreabilidade, normalizações e estados da trava; preparar plano de validação humana independente/cega, sem contatos ou contratação. Inspeção de código versionado permitida sem execução. Nenhum novo áudio/stem pode ser aberto, ouvido, processado ou baixado; sem vídeo, instalação, contato externo, anotadores, implementação ou alteração E4 humano REV2. Inventário continua: nenhum candidato local com autorização documentada. Ao concluir, parar para revisão independente e Angelo. REQ-SIN-06 e G1/G2/G3 pendentes.
