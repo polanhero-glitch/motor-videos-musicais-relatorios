@@ -22,4 +22,4 @@ Relatórios de investigação e planejamento do motor de criação e renderizaç
 
 O motor definitivo ainda não foi implementado.
 
-**Próxima tarefa da Muse:** [Fechamento das pendências de auditoria do corpus M001–M250](INSTRUCAO-MUSE-FECHAMENTO-AUDITORIA-CORPUS-M001-M250.md). A auditoria visual independente V001–V050 permanece com o revisor; a Especificação Integrada só começa após ambos os fechamentos.
+**Próxima etapa:** auditoria visual independente V001–V050 pelo revisor. O corpus M001–M250 está fechado com ressalvas; a Muse aguarda o parecer conforme [instrução de espera](INSTRUCAO-MUSE-AGUARDAR-PARECER-INDEPENDENTE-V001-V050.md). A Especificação Integrada depende do parecer V e de decisão explícita do proprietário.
