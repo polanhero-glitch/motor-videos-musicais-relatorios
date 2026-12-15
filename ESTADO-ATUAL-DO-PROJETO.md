@@ -1,3 +1,7 @@
+## Complemento D4 — 19 vídeos adicionais enviados por Angelo incluídos no estudo
+
+Angelo determinou que os 19 vídeos adicionais que ele próprio enviou também sejam estudados para que o motor aprenda a criar vídeos em linguagens comparáveis, além de desenvolver outras. O conjunto deve permanecer separado de M001–M250 e dos seis edits `ACCESS_BASIS_UNVERIFIED` (estes continuam excluídos). Exige inventário dos 19 arquivos, inspeção individual integral com timestamps, análise de cenário/composição/tipografia/câmera/movimento e transferência de princípios para estudos originais, sem copiar cenas, assets, layouts ou coreografias distintivas. [Adendo D4 — estudo dos 19 vídeos](ADENDO-D4-ESTUDO-DOS-19-VIDEOS-ENVIADOS-POR-ANGELO.md). A instrução principal D4 foi atualizada; cobertura só pode ser declarada após acesso e inspeção comprovados.
+
 ## Snapshot vigente — 15/12/2026 — V3 reconhecidas como evolução; D4 autorizada
 
 - Angelo avaliou as três V3: “Está caminhando para melhorar, bem melhor que antes, gostou bastante do cenário. Isso será recurso, não padrão. Continue melhorando, estudando os estilos.”
