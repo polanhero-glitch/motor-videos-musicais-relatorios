@@ -5,7 +5,7 @@ Relatórios de investigação e planejamento do motor de criação e renderizaç
 ## Relatórios
 **Documento principal:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md) — direção central, estado comprovado, gates, validação, arquitetura e caminho até vídeos profissionais.
 **Estado atual:** [ESTADO-ATUAL-DO-PROJETO.md](ESTADO-ATUAL-DO-PROJETO.md) — próxima ação autorizada, pendências e atividades bloqueadas.
-**Último resultado da Muse:** [Dossiê de proveniência V001–V050 — revisão proposta V2](etapa-4-pesquisa-visual/etapa-vertical/DOSSIE-PROVENIENCIA-V001-V050-REVISAO-PROPOSTA-V2.md) — Parte A testou os 3 sobreviventes: V003 e V008 caem para E indício forte, V017 mantém E comprovado com escopo estreitado (vídeo creditado a “Trouman” por heterodeclaração do publicador); contagem proposta **E 1/46/3**, P 50/50 delimitado (não revalidado nesta tarefa), L 50 não localizada. Matriz única de 50 linhas, reconciliação V1→V2 e apêndice histórico sinalizado em cada fragmento. Documentos anteriores intactos. **Pendente de aprovação do proprietário.** Anterior: [auditoria adversarial dos 12 casos](etapa-4-pesquisa-visual/etapa-vertical/AUDITORIA-ADVERSARIAL-12-CASOS-E-CONSISTENCIA-DOSSIE-V001-V050.md) e [revisão proposta V1](etapa-4-pesquisa-visual/etapa-vertical/DOSSIE-PROVENIENCIA-V001-V050-REVISAO-PROPOSTA.md), também pendentes.
+**Último resultado da Muse:** [Dossiê de proveniência V001–V050 — revisão proposta V2](etapa-4-pesquisa-visual/etapa-vertical/DOSSIE-PROVENIENCIA-V001-V050-REVISAO-PROPOSTA-V2.md) — V003 e V008 em E indício forte; V017 mantido como E comprovado apenas no escopo “vídeo creditado a Trouman pelo publicador”; proposta E 1/46/3, P 50/50 delimitado (não revalidado nesta tarefa), L 50 não localizada. A revisão identificou uma questão ainda aberta: se o crédito unilateral do publicador basta para comprovar autoria efetiva, conforme a regra geral. **V2 pendente de aprovação do proprietário.**
 
 1. [Matriz consolidada de riscos e plano de validação](MATRIZ-CONSOLIDADA-DE-RISCOS-E-PLANO-DE-VALIDACAO.md) — 85 riscos estruturados, testes futuros especificados e cenas-padrão de regressão visual.
 2. [Plano da Etapa 2 — validação prática](PLANO-ETAPA-2-VALIDACAO-PRATICA.md) — planejamento dos cinco experimentos progressivos de validação.
@@ -21,3 +21,5 @@ Relatórios de investigação e planejamento do motor de criação e renderizaç
 - [Auditoria cruzada do dossiê V001–V050](etapa-4-pesquisa-visual/etapa-vertical/AUDITORIA-CRUZADA-DOSSIE-V001-V050.md) — 77 achados; não constitui aprovação do corpus.
 
 O motor definitivo ainda não foi implementado.
+
+**Próxima tarefa da Muse:** [Revalidar V017 e reproduzir QA da V2](INSTRUCAO-MUSE-REVALIDACAO-CRITERIO-E-V017-QA-V2.md) — resolver a tensão entre crédito de terceiro e autoria efetiva; preservar V2 e produzir V3 apenas se necessário; executar QA reproduzível sem aprovar o corpus.
