@@ -268,3 +268,12 @@ Sem áudio, vídeo, preview, edit, medição, download/instalação, código, ar
 Angelo: “Ok, sigam”. Corrigidos só os três achados do parecer (`b6f7fd4`) conforme a instrução (`b5b5d19`), preservando histórico e IDs: (1) evento A com todos os campos da 3G-R1 (decisão literal, autor, instante com fuso/timezone, escopo, `manifest_hash`, tipo/propósito) e imutabilidade append-only — SCN-A01 completado, novos SCN-A09–A11; (2) última ocorrência usando `terminal_boundary` válido por 3G-R1 R3, sem inventar `next_start` — novos SCN-D11–D14 (guarda, fim do recorte sem canto posterior, canto posterior sem guarda, operador por posição); (3) aceite de apresentação e decisão editorial tipados e distintos de `SYNC_APPROVED` — SCN-C06/F04 tipados, novos SCN-C09/F05. Matriz: 72 → **81 cenários**; oráculos e fechamento atualizados em concordância.
 
 Sem R7, arquitetura, implementação, código, testes executados, áudio, vídeo, edit, instalação, contratação ou gasto; medição continua com a Muse, sem contratação. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra permanente pré-edit ativa. Parado para revisão independente.
+
+
+## Revisão independente da correção 3G-R6-R1 — nova correção documental R6-R2 (15/12/2026)
+
+A revisão do commit Muse `2ef4bf6` confirmou que R6-R1 resolveu os três achados anteriores e ampliou a matriz para 81 cenários. O fechamento, porém, ainda depende de três ajustes: (1) SCN-A11 fala em tipo próprio para correção/revogação, mas os oráculos não definem operação do evento nem consequência inequívoca da revogação sobre `SYNC_APPROVED`; (2) o campo `autor` não comprova a origem/autenticidade da aprovação; (3) SCN-A10 diz que a tentativa de mutação é registrada sem indicar trilha externa separada.
+
+Parecer: [PARECER-INDEPENDENTE-REVISAO-3G-R6-R1-E-INSTRUCAO-R6-R2.md](PARECER-INDEPENDENTE-REVISAO-3G-R6-R1-E-INSTRUCAO-R6-R2.md). Próxima e única atividade: [instrução Muse 3G-R6-R2](INSTRUCAO-MUSE-FASE3G-R6-R2-CICLO-DE-VIDA-E-AUTENTICIDADE-EVENTO-A.md), exclusivamente documental. Corrigir matriz/oráculos/fechamento, preservar os 81 IDs e acrescentar novos cenários; depois parar para revisão. Não iniciar 3G-R7.
+
+Sem áudio, vídeo, preview, edit, medição nova, código, arquitetura, implementação, execução de testes, instalação/download, contato, contratação, compartilhamento ou gasto. E4 humano REV2 intacto; REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; regra pré-edit ativa.
