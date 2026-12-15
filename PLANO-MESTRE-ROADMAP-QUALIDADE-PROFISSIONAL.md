@@ -446,3 +446,11 @@ O E4-NH revelou erro de início de +1,740 s e +1,340 s nas duas primeiras palavr
 **Requisito reforçado:** waveform + modelo vocal + referência/correção humana devem operar como fontes complementares, com timestamps independentes de palavra e sílaba, incerteza por evento, conflitos explícitos, preservação de original/correção e editor com waveform, zoom, loop e ajuste fino. Não presumir offset constante, convergência após a primeira palavra ou distribuição proporcional de sílabas como medição acústica. Validar em experimento controlado contra anotação humana congelada, com erro de início/fim, mediana, P90/P95, eventos fora da tolerância e custo de correção. Ver [PRIORIDADE-REFORCADA-SINCRONISMO-ACUSTICO.md](PRIORIDADE-REFORCADA-SINCRONISMO-ACUSTICO.md).
 
 Este adendo reforça REQ-SIN-01..05; propõe REQ-SIN-06 na matriz de rastreabilidade. Não escolhe arquitetura, não autoriza implementação, não altera E4 REV2 e não aprova G1/G2/G3.
+
+## Adendo — método de sincronia aprovado e regra de produção (15/12/2026)
+
+Angelo aprovou perceptivamente o método de sincronia (REQ-SIN-06) após testes em três vozes: Jorge Ben Jor (“MUITO bom” e segundo trecho corrigido “muito bom”), Chico Buarque (“perfeito” após corrigir “único”) e Gal Costa (“Ficou ótimo, está aprovado o método”). Fechamento: [FECHAMENTO-APROVACAO-METODO-SINCRONIA-REQ-SIN-06.md](FECHAMENTO-APROVACAO-METODO-SINCRONIA-REQ-SIN-06.md).
+
+**Regra permanente:** antes de toda edit, a Muse envia a Angelo o teste de sincronia com o áudio da música/trecho da edit para ele aprovar ou melhorar; só depois da aprovação está liberado fazer a edit.
+
+Não é validação científica geral nem aprovação formal de G1; G2/G3 seguem pendentes.

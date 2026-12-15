@@ -228,3 +228,11 @@ O piloto é evidência qualitativa exploratória, não ground truth, avaliação
 - Fase 3E documental concluída: `FASE3E-CORRECAO-SCORE-TRAVA-E-VALIDACAO-HUMANA-REQ-SIN-06.md` (score corrigido, rastreabilidade honesta, trava fail-closed, protocolo humano no papel). Sem contatos, cotações, contratação ou implementação.
 - Piloto privado único em outra voz executado com autorização específica de Angelo (2026-12-15 06:34, uso pessoal, sem publicar áudio/vídeo): relatório sanitizado em `RELATORIO-PILOTO-PRIVADO-OUTRA-VOZ-REQ-SIN-06.md`; manifesto/hashes/vídeo somente locais. Trava-checklist sinalizou divergência nas 4 últimas ocorrências; resolução de curadoria registrada. Sem iteração.
 - REQ-SIN-06 e G1/G2/G3 continuam pendentes. Próximo passo: julgamento de Angelo + revisão independente; qualquer novo teste exige nova autorização.
+
+## Método de sincronia aprovado + regra permanente — REQ-SIN-06 (15/12/2026)
+
+Angelo julgou o teste final em Gal Costa, “Eternamente”: **“Ficou ótimo, está aprovado o método.”** Fechamento em [FECHAMENTO-APROVACAO-METODO-SINCRONIA-REQ-SIN-06.md](FECHAMENTO-APROVACAO-METODO-SINCRONIA-REQ-SIN-06.md), sem áudio/vídeo/letra integral publicados. Sequência: Jorge Ben v2 “MUITO bom”; segundo trecho quebrou em “a flor” por repetição omitida na letra de entrada, corrigido e julgado “muito bom”; Chico “Construção” perfeito após corrigir “único” (letra cobrindo tudo cantado no recorte + invariante `display_end <= next_start`); Gal zero flags da trava, zero sobreposições, sem correção manual.
+
+**Regra permanente de Angelo:** antes de toda edit, a Muse envia o teste de sincronia com o áudio da música/trecho da edit para ele aprovar ou melhorar a sincronia; só depois da aprovação dele está liberado fazer a edit.
+
+Aprovação perceptiva em três vozes, avaliador não cego, sem referência independente: não é validação geral nem aprovação formal do REQ-SIN-06/G1; G2/G3 pendentes. **Parado para revisão independente e definição do próximo passo com o ChatGPT.**
