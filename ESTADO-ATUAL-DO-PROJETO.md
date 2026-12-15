@@ -394,3 +394,14 @@ Publicado [FASE3G-R1-CORRECOES-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md](FASE3G-R1-C
 - REQ-SIN-06 e G1/G2/G3 pendentes. Regra pré-edit: teste de sincronismo do recorte exato e aprovação explícita de Angelo vinculada ao manifesto; silêncio não aprova.
 - Parada após R5: aguardar revisão independente; nenhuma fase posterior autorizada automaticamente.
 
+
+
+## Gate preparatório — validação de precisão com referências existentes e desenho cego (15/12/2026)
+
+Angelo respondeu: “Vocês fazem, depois eu avalio se está ok”, aceitando a preparação sem contratação de anotadores agora, usando referências existentes e desenho cego para posterior julgamento. Foi publicada a [instrução preparatória à Muse](INSTRUCAO-MUSE-VALIDACAO-PRECISAO-REFERENCIAS-EXISTENTES-CEGA-FASE-PREPARATORIA.md), commit `fc924d9`.
+
+Escopo autorizado nesta etapa: auditoria documental de viabilidade/proveniência/exposição das referências existentes; cálculo retrospectivo apenas dos quatro intervalos humanos já publicados, se possível sem áudio; desenho prospectivo cego; protocolo, métricas, separação de papéis e lista de decisões para Angelo. Sem contratação, contato com anotadores, gastos, novo processamento/extração de áudio, stems, download/instalação, novos vídeos/prévias/edits, implementação ou alteração do E4 humano REV2.
+
+Ressalva crítica: as quatro palavras ditadas por Angelo em “Chove Chuva” já foram vistas e usadas para corrigir o método; são referência humana parcial de desenvolvimento, não conjunto cego. Correções por padrão + waveform não são ground truth. Os pilotos de Chico Buarque e Gal Costa têm avaliação perceptiva, não tempos humanos independentes. Não alegar cegamento retroativo nem precisão de sílaba a partir de divisão proporcional.
+
+A Muse deve publicar inventário de referências e exposição, protocolo prospectivo e análise retrospectiva limitada; atualizar README/estado/Plano-mestre e parar para Angelo avaliar. Não iniciar experimento ou execução de áudio. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra permanente pré-edit ativa.
