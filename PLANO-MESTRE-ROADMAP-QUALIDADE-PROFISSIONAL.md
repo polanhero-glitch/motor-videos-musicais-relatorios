@@ -761,3 +761,10 @@ Gate: concluir Fases A–C e submeter o dossier à revisão independente. Só ap
 ## R8-B1-R3-D1 Fases A–C executadas — estudo quadro a quadro, Fase D parada (15/12/2026)
 
 Seis edits já presentes na VM estudados sem download novo e sem copiar/usar trecho no resultado: [inventário](INVENTARIO-EDITS-EXTERNOS-R8-B1-R3-D1.md), [dossiê quadro a quadro](DOSSIER-INSPECAO-QUADRO-A-QUADRO-R8-B1-R3-D1.md) (396 frames, trechos de 2,0 s, todos os frames), [matriz de princípios](MATRIZ-PRINCIPIOS-E-TRANSFERENCIA-R8-B1-R3-D1.md) e [relatório](RELATORIO-EXECUCAO-R8-B1-R3-D1-FASES-A-C.md). Contact sheets privadas/locais entregues a Angelo; nenhum frame no GitHub. **Fase D não iniciada** — status `WAITING_FOR_REFERENCE_STUDY_REVIEW`, aguardando revisão independente do estudo.
+
+
+## Gate de revisão — R8-B1-R3-D1 Fases A–C (15/12/2026)
+
+A revisão independente do commit Muse `386d2d95e0088a8225fc5a30f78443be88851686` foi parcialmente favorável, mas identificou dois bloqueios: (1) a proveniência/base de acesso permitida das seis cópias locais preexistentes não está demonstrada; (2) a descrição agrupada por intervalos não fornece índice individual auditável para os 396 frames declarados. A contagem total é aritmeticamente consistente, mas não foi verificada visualmente por ChatGPT. A análise de princípios é útil, com necessidade de aprofundar M236/M241/M243 e garantir transferência verdadeiramente original.
+
+Parecer: [PARECER-INDEPENDENTE-REVISAO-R8-B1-R3-D1-FASES-A-C.md](PARECER-INDEPENDENTE-REVISAO-R8-B1-R3-D1-FASES-A-C.md), commit `1158f0c`. Próximo passo: correção documental das Fases A–C; registrar `ACCESS_BASIS_UNVERIFIED` e excluir/substituir qualquer referência cuja aquisição não possa ser demonstrada como permitida; criar índice completo de frames/timestamps/status/hashes; aprofundar análise das três sequências prioritárias. **Fase D bloqueada até nova revisão satisfatória.** Sem provas originais, roteiro, vídeo musical, edição de `Chove Chuva`, prévia ou render final nesta rodada.
