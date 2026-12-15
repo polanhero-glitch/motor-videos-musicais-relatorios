@@ -216,3 +216,8 @@ Sem anotadores/contatos/gastos, novo processamento de áudio, stems, instalaçã
 - [Relatório retrospectivo N=4](RELATORIO-RETROSPECTIVO-ERROS-REFERENCIA-HUMANA-PARCIAL.md): erros já publicados recalculados sem áudio, sem extrapolação e sem precisão de sílaba proporcional.
 - [Protocolo prospectivo cego](PROTOCOLO-PROSPECTIVO-VALIDACAO-CEGA-PRECISAO-SINCRONISMO.md): pré-registro, papéis separados, métricas, inconclusão e menor caminho sem contratação.
 - Sem contratação/gasto/novo áudio/vídeo/edit. Parado para Angelo avaliar; REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa.
+
+
+## Revisão independente da preparação de validação de precisão (15/12/2026)
+
+A preparação do commit `bc219a6` foi aprovada documentalmente com correção quantitativa: o CTC Fase 2 reduziu o MAE nominal de início de 0,800 s para 0,110 s (86,25%, 7,27× menor), não uma ordem de grandeza; o MAE de fim permaneceu praticamente igual (0,430 → 0,420 s). Os quatro tempos humanos têm incerteza declarada de ±0,15 s e não são teste cego. Ver [parecer independente](PARECER-INDEPENDENTE-REVISAO-PREPARACAO-VALIDACAO-PRECISAO-BC219A6.md). Próxima atividade exclusivamente documental: [instrução à Muse para pacote de decisão](INSTRUCAO-MUSE-PACOTE-DECISAO-PILOTO-VALIDACAO-PRECISAO.md). Sem execução de áudio, anotação, vídeo/edit, implementação, contato, contratação ou gasto. Angelo decide gravação/trecho exatos e papéis; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.
