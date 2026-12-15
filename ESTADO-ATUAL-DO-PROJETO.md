@@ -1,6 +1,17 @@
 # Estado atual do projeto — referência de continuidade
 
-**Atualizado em:** 14/12/2026 (fechamento documental E4 REV2 aprovado com ressalvas; piloto não executado nem autorizado)  
+# Snapshot vigente — 15/12/2026 (precedência sobre registros históricos abaixo)
+
+- **Fase 3F concluída e revisada:** protocolo pré-edit publicado no commit `5c0b8b8`; parecer independente aprovou com ressalvas leves.
+- **Método de sincronização:** aprovação perceptiva de Angelo em três vozes para sincronização assistida de palavras. Isso não valida estatisticamente o método nem demonstra fronteiras fonéticas de sílabas.
+- **Regra permanente:** antes de toda edit, enviar a Angelo o teste com áudio da música/gravação/trecho exatos; só iniciar a edit após aprovação explícita vinculada à versão/manifesto. Silêncio não aprova; alterações relevantes invalidam a aprovação.
+- **Trava automática:** ainda não implementada nem testada como código; checklist manual. Score CTC e divergência mixagem×stem são sinais de revisão, não verdade.
+- **Estado dos gates:** REQ-SIN-06 e G1/G2/G3 continuam pendentes. E4 humano REV2 permanece inalterado.
+- **Próxima etapa autorizada:** Fase 3G exclusivamente documental, para especificação de engenharia independente de tecnologia. Sem arquitetura/framework, código, implementação, áudio, teste, vídeo, edit, instalação, contratação ou gastos.
+- **Limite:** nenhuma nova música, teste de sincronia, vídeo ou edit está autorizada por esta instrução. A aprovação pré-edit só se aplica ao artefato exato que Angelo aprovar.
+- **Precedência documental:** este snapshot e os adendos cronologicamente mais recentes prevalecem sobre blocos históricos abaixo que descrevam estados anteriores (inclusive pré-piloto). Os blocos antigos são preservados para rastreabilidade, não como status vigente.
+
+**Atualizado em:** 15/12/2026 (Fase 3F concluída; protocolo pré-edit em vigor; Fase 3G documental autorizada)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
