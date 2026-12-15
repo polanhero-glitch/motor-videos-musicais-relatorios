@@ -1,5 +1,16 @@
 # Estado atual do projeto — referência de continuidade
 
+# Snapshot vigente — 15/12/2026, Fase 3G-R1 (precedência sobre registros históricos abaixo)
+
+- Fase 3G-R1 documental concluída: adendo corretivo R1–R6 publicado nesta entrega (manifesto `M` sem circularidade + evento de aprovação externo `A`; `DIAGNOSTIC_PREVIEW` separado de `FINAL_EDIT_RENDER`; `terminal_boundary`; proveniência de texto/derivados; preflight `PASS`/`BLOCKED`/`INCONCLUSIVE` sem aprovação automática; matriz separando observação, contrato, teste executado e garantia). Matriz atualizada, histórico preservado; adendo prevalece sobre a especificação histórica da Fase 3G onde divergirem.
+- Método: aprovado perceptivamente por Angelo em três vozes para sincronização assistida de palavras; não valida sílabas fonéticas nem acurácia estatística geral.
+- Regra permanente pré-edit: teste com áudio do recorte exato enviado a Angelo; nenhuma edit antes de aprovação explícita vinculada ao manifesto exato. Silêncio não aprova; mudança relevante invalida e exige novo teste.
+- Trava automática: não implementada; checklist manual. Nenhum teste automatizado dos contratos de engenharia foi executado.
+- Gates: REQ-SIN-06 e G1/G2/G3 pendentes; E4 humano REV2 inalterado.
+- Não autorizado: arquitetura/framework, código, implementação de gate/render, áudio, stem, novo teste/música/vídeo/edit, corpus, validação humana, anotadores, instalações, contratação ou gastos.
+- Parada: aguardar revisão independente da 3G-R1. Nenhuma fase posterior autorizada automaticamente.
+- Precedência: este snapshot prevalece sobre registros históricos abaixo, preservados para rastreabilidade.
+
 # Snapshot vigente — 15/12/2026 (precedência sobre registros históricos abaixo)
 
 - Fase 3G revisada: aprovada com ressalvas técnicas obrigatórias; parecer independente publicado.
@@ -281,3 +292,8 @@ Publicado `FASE3F-PROTOCOLO-PRE-EDIT-APROVACAO-SINCRONIA-REQ-SIN-06.md`, sem nov
 ## Fase 3G documental concluída — especificação de engenharia do sincronismo (15/12/2026)
 
 Publicados [FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md](FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), [FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md) e [FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md](FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), exclusivamente documentais: contrato por ocorrência, manifesto imutável pré-edit, pipeline e paradas, máquina de estados, invariantes fail-closed, interfaces conceituais e plano de testes futuro sem tolerância nova. Sem arquitetura/framework, código, implementação, áudio, stem, teste, vídeo, edit, instalação, corpus, anotadores ou gastos. Método aprovado perceptivamente em três vozes para palavras; sílaba fonética não demonstrada; trava automática não implementada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. **Parado para revisão independente e decisão de Angelo; nenhuma próxima fase autorizada automaticamente.**
+
+
+## Fase 3G-R1 documental concluída — correções de engenharia do sincronismo (15/12/2026)
+
+Publicado [FASE3G-R1-CORRECOES-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md](FASE3G-R1-CORRECOES-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md) e matriz atualizada, exclusivamente documentais: R1 manifesto imutável `M` separado do evento de aprovação append-only `A` com `manifest_hash = hash(M)`; R2 `DIAGNOSTIC_PREVIEW` permitido antes da aprovação e marcado não final/não publicável, `FINAL_EDIT_RENDER` só após `SYNC_APPROVED` exato e gates independentes; R3 `terminal_boundary` (guarda válida, limite do recorte com censura, ou bloqueio inconclusivo sem inventar fim fonético); R4 origens para texto literal, normalização, transformação determinística, derivação de exibição e adjudicação separada de curadoria; R5 preflight independente `PREFLIGHT_PASS`/`PREFLIGHT_BLOCKED`/`PREFLIGHT_INCONCLUSIVE`, pacote bloqueado não enviável como aprovável e inconclusivo só com incertezas explícitas, sem aprovação automática; R6 matriz separando observação qualitativa, contrato especificado, teste automatizado executado (nenhum) e garantia implementada (nenhuma). Sem arquitetura/framework, código, implementação, áudio, stem, teste, vídeo, edit, instalação, corpus, anotadores ou gastos. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. **Parado para revisão independente; nenhuma próxima fase autorizada automaticamente.**

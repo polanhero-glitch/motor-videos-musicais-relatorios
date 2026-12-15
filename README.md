@@ -127,3 +127,11 @@ A Fase 3G foi aprovada com ressalvas técnicas obrigatórias antes de qualquer i
 Correções documentais exigidas: R1 separar manifesto imutável e evento de aprovação para evitar hash circular; R2 separar prévia diagnóstica pré-aprovação do render final bloqueado; R3 definir fronteira terminal; R4 completar proveniência de texto e valores derivados; R5 formalizar resultados de preflight sem aprovação automática; R6 distinguir observação de piloto de garantia ainda não implementada/testada.
 
 **Próximo passo autorizado: somente Fase 3G-R1 documental.** Preservar a Fase 3G histórica; corrigir adendo/matriz/fechamento/README/estado. Sem arquitetura/framework, código, implementação, áudio, teste, vídeo, edit, instalações, corpus, validação humana ou gastos. Regra pré-edit ativa. REQ-SIN-06/G1/G2/G3 pendentes. Parar para revisão independente após publicação.
+
+
+## Fase 3G-R1 — correções documentais de engenharia (15/12/2026)
+
+- [Adendo corretivo 3G-R1](FASE3G-R1-CORRECOES-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md): R1 manifesto imutável `M` separado do evento de aprovação externo `A` (sem hash circular); R2 `DIAGNOSTIC_PREVIEW` pré-aprovação separado de `FINAL_EDIT_RENDER` bloqueado até `SYNC_APPROVED`; R3 `terminal_boundary` da última ocorrência (guarda, censura na borda ou bloqueio inconclusivo, sem inventar fim fonético); R4 proveniência de texto literal, normalização, transformação determinística, derivação de exibição e adjudicação; R5 preflight `PREFLIGHT_PASS`/`PREFLIGHT_BLOCKED`/`PREFLIGHT_INCONCLUSIVE` independente do gate, sem aprovação automática; R6 matriz separando observação qualitativa, contrato especificado, teste automatizado executado (nenhum) e garantia implementada (nenhuma).
+- [Matriz de rastreabilidade atualizada](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md), histórico preservado; o adendo prevalece sobre a especificação histórica da Fase 3G onde divergirem.
+
+Fase exclusivamente documental: sem arquitetura/framework, código, implementação, áudio, novo teste/vídeo/edit, instalação, gastos ou validação humana. Regra permanente pré-edit ativa; trava automática ainda não implementada; REQ-SIN-06/G1/G2/G3 pendentes. Parado para revisão independente.
