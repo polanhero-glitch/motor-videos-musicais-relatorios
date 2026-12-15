@@ -210,3 +210,9 @@ Angelo autorizou preparar, sem contratar anotadores agora, uma auditoria de viab
 Escopo atual é preparatório/documental: inventário de proveniência e exposição, análise retrospectiva limitada às quatro palavras humanas já publicadas, desenho prospectivo cego e critérios de parada. Essas quatro palavras já foram usadas para corrigir o método e **não constituem teste cego**; correções por padrão/waveform não são ground truth; avaliações positivas de Chico Buarque/Gal Costa não são timestamps humanos independentes. Não alegar cegamento retroativo.
 
 Sem anotadores/contatos/gastos, novo processamento de áudio, stems, instalação/download, vídeo/edit, implementação ou alteração de E4 humano REV2. A Muse deve parar após entregar documentação para Angelo. REQ-SIN-06/G1/G2/G3 pendentes; regra permanente pré-edit ativa.
+## Preparação da validação de precisão concluída (15/12/2026)
+
+- [Auditoria de viabilidade](AUDITORIA-VIABILIDADE-REFERENCIAS-EXISTENTES-VALIDACAO-PRECISAO.md): **não existe conjunto cego elegível hoje**; os 4 tempos humanos de Angelo são desenvolvimento contaminado, inferências não são ground truth e aprovações perceptivas em Chico/Gal não são timestamps.
+- [Relatório retrospectivo N=4](RELATORIO-RETROSPECTIVO-ERROS-REFERENCIA-HUMANA-PARCIAL.md): erros já publicados recalculados sem áudio, sem extrapolação e sem precisão de sílaba proporcional.
+- [Protocolo prospectivo cego](PROTOCOLO-PROSPECTIVO-VALIDACAO-CEGA-PRECISAO-SINCRONISMO.md): pré-registro, papéis separados, métricas, inconclusão e menor caminho sem contratação.
+- Sem contratação/gasto/novo áudio/vídeo/edit. Parado para Angelo avaliar; REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa.
