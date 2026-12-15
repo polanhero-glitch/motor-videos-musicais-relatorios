@@ -727,3 +727,11 @@ Preservar sem alteração o áudio, recorte, letra, tempos e parâmetros do mani
 Antes de qualquer produção, Muse deve atuar como roteirista gráfico e entregar um roteiro completo para Angelo: conceito, sinopse, estrutura temporal de 14,2 s, plano a plano com timecodes, composição e camadas, textos, efeitos e sua execução, transições, movimentos, storyboard estático, tipografia, sincronismo, rastreabilidade das 250 referências, viabilidade e QA futuro. Adendo normativo na [instrução R8-B1-R3](INSTRUCAO-MUSE-R8-B1-R3-REFACAO-VISUAL-DO-ZERO-250-REFERENCIAS.md), commit `022fe59`.
 
 **Gate:** nenhuma prévia, render, animatic, motion test, implementação de efeitos ou edição de áudio antes da aprovação explícita de Angelo do roteiro gráfico exato. Após entregar roteiro e painéis estáticos, parar. Status: `WAITING_FOR_STORYBOARD_APPROVAL`. A aprovação de sincronismo continua restrita ao manifesto `R8-B1-R1-M1` e não autoriza produção visual por si só.
+
+## R8-B1-R3-B1 — prova visual das referências antes de novo roteiro
+
+A direção R3-A foi rejeitada por não demonstrar repertório visual nem acabamento de direção de arte. A matriz daquela etapa informa que houve leitura de fichas/sínteses, não inspeção visual nova quadro a quadro dos 250 vídeos. O projeto não deve confundir esses níveis de evidência.
+
+Nova etapa: prancha estática privada/local com quadros reais de Cigana II (versão exata a identificar) e 6–10 referências M, recortes ampliados, análise do que é observável e propostas originais na mesma escala. Pelo menos 8 comparações completas e 3 alternativas tipográficas reais, com fontes locais e licenças/proveniência verificadas. Ver [instrução R3-B1](INSTRUCAO-MUSE-R8-B1-R3-B1-PRANCHA-COMPARATIVA-REFERENCIAS-REAIS.md), commit `357c2d1`.
+
+Nenhum novo roteiro/storyboard, animatic, motion test, efeito implementado ou render antes da aprovação expressa de Angelo da prancha exata. Status `WAITING_FOR_REAL_REFERENCE_COMPARISON_APPROVAL`. O roteiro/storyboard R3-A permanece apenas como histórico rejeitado.
