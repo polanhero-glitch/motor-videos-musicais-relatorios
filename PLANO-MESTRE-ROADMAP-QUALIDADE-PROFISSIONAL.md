@@ -6,6 +6,9 @@
 
 > Este documento é a referência central para a sequência do projeto. Não apaga relatórios históricos nem transforma hipóteses em fatos. Em caso de conflito com instruções antigas, registrar o conflito e seguir a decisão mais recente e explícita do usuário. Não executar silenciosamente uma instrução obsoleta.
 
+
+> **Atualização 15/12/2026 — R8-B1-R3-A:** roteiro gráfico completo entregue e aguardando aprovação explícita de Angelo (`WAITING_FOR_STORYBOARD_APPROVAL`). Nenhum render autorizado; ver [roteiro](ROTEIRO-GRAFICO-R8-B1-R3.md) e [estado atual](ESTADO-ATUAL-DO-PROJETO.md).
+
 ---
 
 # 0. Regras de continuidade e execução

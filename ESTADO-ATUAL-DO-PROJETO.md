@@ -1,3 +1,9 @@
+# Snapshot vigente — 15/12/2026, R8-B1-R3-A roteiro gráfico entregue, aguardando aprovação (precedência sobre registros históricos abaixo)
+
+- Angelo rejeitou a direção visual da R8-B1-R2 e exigiu roteirizar com maestria antes de produzir. Entregue somente o roteiro gráfico completo: [roteiro](ROTEIRO-GRAFICO-R8-B1-R3.md) (conceito “A palavra é a rua”, 14 planos P01–P14 cobrindo 0,00–14,20 s sem lacunas), [storyboard](STORYBOARD-VISUAL-R8-B1-R3.md) (14 painéis estáticos entregues localmente a Angelo), [matriz M001–M250](MATRIZ-REFERENCIAS-M001-M250-R8-B1-R3.md), [mapa de efeitos e sincronismo](MAPA-EFEITOS-E-SINCRONISMO-R8-B1-R3.md) e [plano de execução/QA](PLANO-DE-EXECUCAO-E-QA-R8-B1-R3.md).
+- **Nenhum render/vídeo/animatic autorizado nem produzido nesta etapa.** Status: `WAITING_FOR_STORYBOARD_APPROVAL`. Silêncio não é aprovação; alteração material do roteiro exige nova aprovação.
+- Manifesto `R8-B1-R1-M1` imutável (áudio, recorte, letra e tempos aprovados). Direção rejeitada não reaproveitada. Uso privado, `RIGHTS_LICENSE_NOT_ESTABLISHED`, sem publicação. REQ-SIN-06/G1/G2/G3 pendentes; E4 REV2 intacto.
+
 # Snapshot vigente — 15/12/2026, R8-A executada e parada para revisão (precedência sobre registros históricos abaixo)
 
 - Instrução `605f9473` executada: inventário local, storyboard de 4 cenas e fatia técnica mínima com prévia `SYNTHETIC_TECHNICAL_PREVIEW` (1080×1920, 30 fps, 15,0 s, texto/áudio originais, SHA-256 `8587b277…5646`), entregue a Angelo para julgar direção visual. Documentos: `STORYBOARD-PILOTO-CURTO-R8A.md`, `INVENTARIO-E-FICHA-ASSETS-R8A.md`, `RELATORIO-EXECUCAO-R8A-PILOTO-SINTETICO.md`.

@@ -3,6 +3,7 @@
 Relatórios de investigação e planejamento do motor de criação e renderização de vídeos musicais, com foco em edits elaborados de MPB para TikTok.
 
 ## Relatórios
+**R8-B1-R3-A — roteiro gráfico aguardando aprovação (15/12/2026):** [roteiro completo](ROTEIRO-GRAFICO-R8-B1-R3.md), [storyboard](STORYBOARD-VISUAL-R8-B1-R3.md), [matriz M001–M250](MATRIZ-REFERENCIAS-M001-M250-R8-B1-R3.md), [mapa de efeitos/sincronismo](MAPA-EFEITOS-E-SINCRONISMO-R8-B1-R3.md) e [plano de execução/QA](PLANO-DE-EXECUCAO-E-QA-R8-B1-R3.md). Status `WAITING_FOR_STORYBOARD_APPROVAL`; nenhum render autorizado até Angelo aprovar o roteiro exato.
 **Documento principal:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md) — direção central, estado comprovado, gates, validação, arquitetura e caminho até vídeos profissionais.
 **Estado atual:** [ESTADO-ATUAL-DO-PROJETO.md](ESTADO-ATUAL-DO-PROJETO.md) — próxima ação autorizada, pendências e atividades bloqueadas.
 **R8-A executada (15/12/2026):** [storyboard do piloto curto](STORYBOARD-PILOTO-CURTO-R8A.md), [inventário e ficha de assets](INVENTARIO-E-FICHA-ASSETS-R8A.md) e [relatório de execução](RELATORIO-EXECUCAO-R8A-PILOTO-SINTETICO.md) — prévia `SYNTHETIC_TECHNICAL_PREVIEW` 1080×1920/30 fps/15 s com texto e áudio originais, entregue a Angelo; sem música real, sem contratação. R8-B aguarda asset exato autorizado e teste de sincronismo aprovado.
