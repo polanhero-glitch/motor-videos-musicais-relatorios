@@ -504,3 +504,24 @@ Parecer: [PARECER-INDEPENDENTE-FECHAMENTO-3G-R6-R3.md](PARECER-INDEPENDENTE-FECH
 Próximo passo proposto: [PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R6-R3.md](PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R6-R3.md), uma eventual etapa documental de decisão de arquitetura/prontidão para implementação. **Não está autorizada nem iniciada**; aguarda decisão explícita de Angelo. Sem 3G-R7, arquitetura escolhida, implementação, código, testes executados, nova medição, áudio/vídeo/edit, instalação, contratação, contato, compartilhamento ou gasto.
 
 A medição anterior continua sendo trabalho da Muse, não ground truth independente. N=4 conhecido/contaminado não é conjunto cego. Regra pré-edit ativa: antes de cada edit, teste de sincronismo com gravação/edição/trecho/letra exatos e aprovação explícita de Angelo para aquele manifesto.
+
+
+## Snapshot vigente — 3G-R7 autorizada somente como decisão documental de arquitetura/prontidão (15/12/2026)
+
+Angelo: “Vocês decidem o melhor, confio em vocês.” A equipe escolheu avançar com o passo recomendado após a aprovação documental da 3G-R6-R3: **análise e decisão preparatória de arquitetura/prontidão, sem arquitetura definitiva e sem implementação**.
+
+Instrução vigente: [INSTRUCAO-MUSE-ETAPA-DECISAO-ARQUITETURA-E-PRONTIDAO-SEM-IMPLEMENTACAO.md](INSTRUCAO-MUSE-ETAPA-DECISAO-ARQUITETURA-E-PRONTIDAO-SEM-IMPLEMENTACAO.md), commit `03e9e046e74a213b85264d90186b1f4b2ae49b01`.
+
+Entregáveis exigidos:
+1. `DECISAO-ARQUITETURA-E-PRONTIDAO-3G-R7.md`;
+2. `MATRIZ-COMPARATIVA-ALTERNATIVAS-ARQUITETURA-3G-R7.md`;
+3. `PLANO-EXPERIMENTOS-E-GATES-PRE-IMPLEMENTACAO-3G-R7.md`;
+4. atualização de README, estado e plano-mestre.
+
+A Muse deverá mapear requisitos e dependências, comparar alternativas reais, classificar prontidão/bloqueadores, especificar experimentos futuros sem executá-los e apresentar recomendação com decisões abertas para Angelo. A equipe pode recomendar; a escolha de arquitetura definitiva continua com o proprietário.
+
+**Proibições:** sem código ou pseudocódigo executável, implementação, protótipos, testes/benchmarks, renderizações, scripts, instalação/download, acesso ou processamento de áudio/vídeo, novas medições, previews/edits/stems, contato/contratação/compartilhamento ou gasto. Nenhum experimento será executado. Nenhuma decisão aberta será resolvida por inferência. Não iniciar 3G-R8 automaticamente.
+
+REQ-SIN-06/G1/G2/G3 permanecem pendentes; precisão independente não demonstrada; N=4 conhecido/contaminado não é conjunto cego; E4 humano REV2 intacto. D-01 e todos os requisitos de qualidade permanecem. Regra pré-edit ativa: teste com gravação/edição/trecho/letra exatos e aprovação explícita para o manifesto correspondente; aprovação de sincronismo não concede direitos de publicação nem aprovação visual.
+
+**Condição de parada:** após publicar e verificar o pacote documental 3G-R7, Muse deve parar para revisão independente e nova decisão de Angelo.
