@@ -261,3 +261,10 @@ Revisão do commit Muse `d5e9797`: a matriz de 72 cenários e os oráculos são 
 Parecer: [PARECER-INDEPENDENTE-REVISAO-FASE3G-R6-E-INSTRUCAO-R6-R1.md](PARECER-INDEPENDENTE-REVISAO-FASE3G-R6-E-INSTRUCAO-R6-R1.md). Única próxima atividade autorizada: [instrução Muse 3G-R6-R1](INSTRUCAO-MUSE-FASE3G-R6-R1-CORRECOES-APPROVACAO-E-FRONTEIRA-TERMINAL.md), exclusivamente documental. Muse deve corrigir matriz, oráculos e fechamento, atualizar documentação de estado e parar para revisão. Não iniciar 3G-R7.
 
 Sem áudio, vídeo, preview, edit, medição, download/instalação, código, arquitetura, implementação, testes executados, contato, contratação, compartilhamento ou gasto. E4 humano REV2 inalterado; REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; regra permanente pré-edit ativa.
+
+
+## Correção documental 3G-R6-R1 entregue para revisão (15/12/2026)
+
+Angelo: “Ok, sigam”. Corrigidos só os três achados do parecer (`b6f7fd4`) conforme a instrução (`b5b5d19`), preservando histórico e IDs: (1) evento A com todos os campos da 3G-R1 (decisão literal, autor, instante com fuso/timezone, escopo, `manifest_hash`, tipo/propósito) e imutabilidade append-only — SCN-A01 completado, novos SCN-A09–A11; (2) última ocorrência usando `terminal_boundary` válido por 3G-R1 R3, sem inventar `next_start` — novos SCN-D11–D14 (guarda, fim do recorte sem canto posterior, canto posterior sem guarda, operador por posição); (3) aceite de apresentação e decisão editorial tipados e distintos de `SYNC_APPROVED` — SCN-C06/F04 tipados, novos SCN-C09/F05. Matriz: 72 → **81 cenários**; oráculos e fechamento atualizados em concordância.
+
+Sem R7, arquitetura, implementação, código, testes executados, áudio, vídeo, edit, instalação, contratação ou gasto; medição continua com a Muse, sem contratação. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra permanente pré-edit ativa. Parado para revisão independente.

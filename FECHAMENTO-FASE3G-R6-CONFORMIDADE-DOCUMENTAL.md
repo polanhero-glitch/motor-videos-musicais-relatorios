@@ -10,7 +10,7 @@ Angelo informou que a Muse fará a medição como já vem fazendo e que os teste
 
 ## Entregáveis
 
-- [MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md](MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md) — 72 cenários sintéticos (grupos A–H), cada um com ID, origem, objetivo, pré-condições, manifesto/entradas mínimas, ação hipotética, resultado/estado esperados, imutabilidade/invalidações, justificativa, classe, risco de falso PASS e critério objetivo.
+- [MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md](MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md) — 81 cenários sintéticos (grupos A–H; 72 originais + 9 da correção R6-R1), cada um com ID, origem, objetivo, pré-condições, manifesto/entradas mínimas, ação hipotética, resultado/estado esperados, imutabilidade/invalidações, justificativa, classe, risco de falso PASS e critério objetivo.
 - [ORACULOS-E-CRITERIOS-ACEITACAO-3G-R6.md](ORACULOS-E-CRITERIOS-ACEITACAO-3G-R6.md) — vocabulário canônico, precedência decisória em 10 passos, invariantes I1–I13, mapeamento de preflight e critérios de aceitação/reprovação futura.
 - Este fechamento. README, estado atual e Plano-mestre atualizados sobre as versões remotas mais recentes, preservando o histórico.
 
@@ -24,13 +24,13 @@ Angelo informou que a Muse fará a medição como já vem fazendo e que os teste
 | Matriz R5 conversão rastreável | B08, E12, H07 |
 | Matriz R6 baseline/curadoria; R7 proveniência | A05, A06, B05, B09–B11 |
 | Matriz R8 score; R9 divergência | C07, C08, H06 |
-| Matriz R12 invariante + terminais + censura + exceção + preflight + incerteza | C01–C08, D01–D10, E01–E14, F01–F04, H05, H08 |
+| Matriz R12 invariante + terminais + censura + exceção + preflight + incerteza | C01–C09, D01–D14, E01–E14, F01–F05, H05, H08 |
 | 3G-R4 R10 evidência de censura | D01–D06, D09 |
-| 3G-R4 R11 exceção editorial | F01–F04, H08 |
-| 3G-R4 R12 estados canônicos × aprovação | C01–C08, G02, G05 |
+| 3G-R4 R11 exceção editorial | F01–F05, H08 |
+| 3G-R4 R12 estados canônicos × aprovação | C01–C09, G02, G05 |
 | Parecer R13.1–R13.7 incerteza (3G-R5) | E01–E14 |
-| Matriz R13 manifesto `M` + evento `A` | A01–A08, B01–B12 |
-| Matriz R14 gate/preflight/preview × final | C05, G01–G06, H09 |
+| Matriz R13 manifesto `M` + evento `A` | A01–A11, B01–B12 |
+| Matriz R14 gate/preflight/preview × final | C05, C06, C09, G01–G06, H09 |
 | Matriz R15 trava em código | G02, G06 — especificada, **não implementada** |
 | Matriz R16 interfaces | B11, H03 — só fronteira documental; arquitetura não escolhida |
 | Matriz R17 falha segura | C07, D05, E03, H06 |
@@ -57,6 +57,16 @@ Nenhum conflito exigiu inventar tolerância, estado novo ou margem padrão. Ques
 - Cenários só com tokens/coordenadas sintéticas; nenhum dado, timestamp ou áudio real; N=4 não reclassificado como cego.
 - Positivos, negativos, inconclusivos, mutações, falha segura e regressões sintéticas incluídos.
 - Linguagem sem alegar teste executado, trava implementada ou gate aprovado.
+
+## Correção documental 3G-R6-R1 (15/12/2026)
+
+Conforme [parecer independente](PARECER-INDEPENDENTE-REVISAO-FASE3G-R6-E-INSTRUCAO-R6-R1.md) (commit `b6f7fd4`) e [instrução](INSTRUCAO-MUSE-FASE3G-R6-R1-CORRECOES-APPROVACAO-E-FRONTEIRA-TERMINAL.md) (commit `b5b5d19`), Angelo: “Ok, sigam”. Só os três achados foram corrigidos; histórico e IDs antigos preservados, sem renumerar.
+
+1. **R6-C1 — Evento A completo e append-only.** SCN-A01 passa a exigir todos os campos: decisão/feedback literal, autor, instante inequívoco com fuso/timezone, escopo, `manifest_hash` e tipo/propósito. Novos SCN-A09 (campo obrigatório ausente, em todas as variantes), SCN-A10 (editar/apagar A proibido) e SCN-A11 (correção/revogação só por novo evento vinculado; reutilização para outro manifesto segue proibida em SCN-A03). Oráculos §2/§3 item 9 e I1/I2 declaram o esquema mínimo e a imutabilidade append-only.
+2. **R6-C2 — Última ocorrência sem `next_start` inventado.** Limite por posição: com sucessora, `next_start`; última, `terminal_boundary` válido conforme 3G-R1 R3. Novos SCN-D11 (guarda válida: `terminal_boundary = display_start` da guarda), SCN-D12 (fim do recorte sem canto posterior, censura honesta, sem copiar teto para `display_end`/`phonetic_end`), SCN-D13 (canto posterior sem guarda ou sem limite defensável: inconclusivo/bloqueado) e SCN-D14 (operador por posição). Oráculos §3 item 6 e I5 formalizam; violação/ausência de limite defensável nunca vira limite implícito.
+3. **R6-C3 — Decisão editorial/aceite de apresentação ≠ `SYNC_APPROVED`.** SCN-C06 tipado como `presentation_acceptance` e SCN-F04 como `editorial_decision`; novos SCN-C09 e SCN-F05 tentam promover cada tipo a `SYNC_APPROVED` e exigem rejeição. Só aprovação explícita de sincronismo (`sync_approval`), sobre manifesto exato elegível e com preflight compatível, pode gerar `SYNC_APPROVED`; os outros tipos não alteram preflight nem liberam `FINAL_EDIT_RENDER` (oráculos §2, §3 item 9, I1/I10).
+
+**Número final: 81 cenários** (72 + 9 novos: A09–A11, C09, D11–D14, F05). Matriz, oráculos e este fechamento concordam em IDs, estados e critérios. Nenhum teste foi executado; nada aqui implementa trava/gate nem aprova REQ-SIN-06/G1/G2/G3.
 
 ## Limites e parada
 

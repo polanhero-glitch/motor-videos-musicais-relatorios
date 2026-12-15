@@ -460,3 +460,10 @@ O pacote 3G-R6 do commit `d5e9797` foi revisado independentemente. **Aprovação
 Parecer: [PARECER-INDEPENDENTE-REVISAO-FASE3G-R6-E-INSTRUCAO-R6-R1.md](PARECER-INDEPENDENTE-REVISAO-FASE3G-R6-E-INSTRUCAO-R6-R1.md). Única atividade autorizada: [INSTRUCAO-MUSE-FASE3G-R6-R1-CORRECOES-APPROVACAO-E-FRONTEIRA-TERMINAL.md](INSTRUCAO-MUSE-FASE3G-R6-R1-CORRECOES-APPROVACAO-E-FRONTEIRA-TERMINAL.md). É uma correção documental interna à R6, não 3G-R7. Após publicar e verificar a correção, Muse deve parar para nova revisão independente.
 
 Sem áudio/vídeo/preview/edit/medição, código, arquitetura, implementação, execução de testes, instalação/download, contato, contratação, compartilhamento ou gasto. E4 humano REV2 inalterado; REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; regra pré-edit ativa. Nenhuma fase seguinte autorizada automaticamente.
+
+
+## Snapshot vigente — correção documental 3G-R6-R1 entregue (15/12/2026)
+
+Angelo: “Ok, sigam”. A correção R6-R1 foi executada sobre as versões remotas mais recentes, só nos três pontos do parecer (`b6f7fd4`)/instrução (`b5b5d19`): evento A completo e append-only (SCN-A01, A09–A11); última ocorrência com `terminal_boundary` por 3G-R1 R3, sem `next_start` inventado (SCN-D11–D14); aceite de apresentação/decisão editorial tipados, nunca gerando `SYNC_APPROVED` (SCN-C06, C09, F04, F05). Matriz com **81 cenários**; oráculos e fechamento concordantes; histórico preservado.
+
+Próxima ação: revisão independente desta correção e decisão de Angelo. Sem R7/arquitetura/implementação/áudio/vídeo/edit/instalação/gasto/testes executados; medição continua com a Muse, sem contratação. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.

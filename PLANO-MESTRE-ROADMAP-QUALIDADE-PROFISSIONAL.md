@@ -570,3 +570,10 @@ Exemplo ilustrativo e oráculo especificado apenas: nenhum teste automatizado ex
 A revisão independente do pacote 3G-R6 (`d5e9797`) considerou a estrutura e cobertura fortes, mas identificou três lacunas a fechar antes do aceite documental final: completude e imutabilidade append-only do evento A; aplicação explícita de `terminal_boundary` à última ocorrência; separação formal entre decisão editorial/aceite de apresentação e aprovação de sincronismo (`SYNC_APPROVED`). Parecer: [PARECER-INDEPENDENTE-REVISAO-FASE3G-R6-E-INSTRUCAO-R6-R1.md](PARECER-INDEPENDENTE-REVISAO-FASE3G-R6-E-INSTRUCAO-R6-R1.md).
 
 Única próxima atividade autorizada: correção documental 3G-R6-R1, conforme [instrução à Muse](INSTRUCAO-MUSE-FASE3G-R6-R1-CORRECOES-APPROVACAO-E-FRONTEIRA-TERMINAL.md). Depois, parar para revisão independente e decisão de Angelo. **3G-R7, arquitetura, implementação, código, testes executados, nova medição ou novos edits não estão autorizados.** E4 humano REV2 inalterado; REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa.
+
+
+## Adendo de roadmap — correção documental 3G-R6-R1 entregue (15/12/2026)
+
+Angelo: “Ok, sigam”. Fechados documentalmente os três achados R6-C1/R6-C2/R6-C3: A completo e append-only; última ocorrência com `terminal_boundary` (3G-R1 R3), sem `next_start` implícito; decisão editorial/aceite de apresentação distintos de `SYNC_APPROVED`. Matriz 72 → **81 cenários**, IDs antigos estáveis. Detalhe no [fechamento da R6](FECHAMENTO-FASE3G-R6-CONFORMIDADE-DOCUMENTAL.md).
+
+Parado para revisão independente e decisão de Angelo. **3G-R7, arquitetura, implementação, código, testes executados, nova medição, áudio/vídeo/edit, instalação, contratação ou gasto não estão autorizados.** REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.

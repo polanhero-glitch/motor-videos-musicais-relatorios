@@ -20,6 +20,7 @@ Data: 15/12/2026. Documento normativo-documental que acompanha a [matriz de cen�
 - Fim fonético: `observed`, `right_censored`, `unknown` — mutuamente exclusivos. `phonetic_end` observado ou `null`; `phonetic_end_lower_bound` só em `right_censored` válido.
 - Grandezas terminais independentes: `terminal_boundary` (teto), fim fonético/limite inferior (evidência) e `display_end` (apresentação derivada/curada). Nenhuma copia a outra automaticamente.
 - Artefatos: `DIAGNOSTIC_PREVIEW` (privado, sinalizado, não-final) ≠ `FINAL_EDIT_RENDER`.
+- Tipos/propósitos de decisão no evento `A` (R6-C3): `sync_approval` (aprovação explícita de sincronismo), `presentation_acceptance` (aceite de apresentação diagnóstica/inconclusiva) e `editorial_decision` (decisão editorial). Só `sync_approval` pode gerar `SYNC_APPROVED`, nas condições da §3 item 9.
 
 ## 3. Precedência decisória (ordem obrigatória)
 
@@ -30,24 +31,24 @@ Quando várias regras incidem, decide-se nesta ordem; falha anterior não é com
 3. **Evidência e atribuição**: suporte efetivo, semântica de intervalo, conflito, atribuição defensável. Sem isso, fim é `unknown` (nunca promovido por legenda, teto ou margem).
 4. **Incerteza**: registro completo e válido (R13.2–R13.6). Desconhecida/inválida ⇒ `value: null`, `unknown`, limite nulo; apresentada como censura provada ⇒ `PREFLIGHT_BLOCKED`.
 5. **Derivação do limite**: fórmula e guardas R13.7 na ordem; margem nunca cria cobertura.
-6. **Invariantes de exibição**: `display_end <= next_start` (inclusive última exibida), `display_end <= terminal_boundary`, sem cópia automática do teto. Violação ⇒ `PREFLIGHT_BLOCKED`.
+6. **Invariantes de exibição** (R6-C2): limite por posição — ocorrência com sucessora exibida usa `next_start` (`display_end <= next_start`); **última ocorrência usa `terminal_boundary` válido** conforme 3G-R1 R3 (`display_end <= terminal_boundary`), sem inventar `next_start` implícito. Casos R3: (1) guarda válida ⇒ `terminal_boundary = display_start` da guarda; (2) nada cantado após a última dentro do recorte ⇒ `terminal_boundary` = fim do recorte, com censura honesta e sem fim fonético inventado; (3) canto posterior sem guarda ou sem limite defensável ⇒ inconclusivo/bloqueado, nunca limite implícito. `terminal_boundary` não vira `phonetic_end` nem é copiado automaticamente para `display_end`. Violação/ausência de limite defensável ⇒ `PREFLIGHT_BLOCKED` ou inconclusivo conforme o contrato, nunca aprovação.
 7. **Exceção editorial**: `display_end < phonetic_end_lower_bound` ⇒ `PREFLIGHT_BLOCKED` para pacote aprovável, sempre.
 8. **Preflight**: mapear o caso ao estado canônico (tabela §5). `PREFLIGHT_PASS` é só verificação técnica.
-9. **Aprovação de Angelo**: explícita, sobre o hash exato de `M`, registrada como evento `A` append-only fora de `M`. Silêncio/ambiguidade não aprovam.
+9. **Evento de decisão `A`** (R6-C1/R6-C3): externo a `M`, append-only, não editável nem excluível. Esquema mínimo obrigatório: decisão/feedback literal, autor, instante inequívoco com fuso/timezone, escopo, `manifest_hash = hash(M)` e tipo/propósito da decisão. A sem qualquer campo obrigatório é inválido para `SYNC_APPROVED`; completar/corrigir/revogar é novo evento vinculado ao anterior, nunca mutação retroativa. Somente aprovação explícita de sincronismo (`sync_approval`), sobre manifesto exato elegível e com preflight compatível, pode gerar `SYNC_APPROVED`. Aceite de apresentação (`presentation_acceptance`) e decisão editorial (`editorial_decision`) ficam registrados e escopados ao manifesto, mas não alteram o preflight, não provam sincronismo, não geram `SYNC_APPROVED` e não liberam `FINAL_EDIT_RENDER`. Silêncio/ambiguidade não aprovam.
 10. **Liberação**: `FINAL_EDIT_RENDER` só com `SYNC_APPROVED` do manifesto exato **e** gates independentes (direitos, visual, publicação) satisfeitos. Aprovação de sincronia não concede nenhum deles.
 
 ## 4. Invariantes (oráculos)
 
-- **I1 Identidade**: `A.manifest_hash == hash(M)` ou não há `SYNC_APPROVED` para `M`.
-- **I2 Imutabilidade**: `M`, baseline automática, evidência e eventos `A` nunca são editados; correção = novo `M` encadeado + novo `A`, histórico preservado.
+- **I1 Identidade e completude de A**: `SYNC_APPROVED` para `M` só existe com evento `A` completo (decisão literal, autor, instante com fuso/timezone, escopo, `manifest_hash == hash(M)`, tipo `sync_approval`) sobre manifesto exato elegível e preflight compatível. Campo ausente, hash divergente, escopo diverso ou tipo `presentation_acceptance`/`editorial_decision` ⇒ sem `SYNC_APPROVED`.
+- **I2 Imutabilidade append-only**: `M`, baseline automática, evidência e eventos `A` nunca são editados nem excluídos; correção de conteúdo = novo `M` encadeado + novo `A`; correção/revogação de decisão = novo evento `A` vinculado ao anterior, com todos os campos obrigatórios. Histórico sempre preservado; reutilizar `A` para outro manifesto é proibido.
 - **I3 Invalidação**: mutação em fonte, gravação, edição, trecho, letra, normalização, parâmetros, versão de método, timebase/conversão, evidência, curadoria ou regra de derivação ⇒ novo `M`; preflight e aprovação anteriores não valem para o novo `M`; estado volta a `SYNC_TEST_PENDING`. Artefato fora do escopo declarado do hash só não invalida se o escopo prévio o excluir explicitamente (SCN-B12).
 - **I4 Cobertura**: ocorrências = repetições cantadas no recorte + guardas necessárias; sem esticar palavra sobre canto não coberto.
-- **I5 Não-sobreposição**: `display_end <= next_start` para toda ocorrência exibida.
+- **I5 Não-sobreposição por posição**: ocorrência com sucessora exibida: `display_end <= next_start`; última ocorrência: `display_end <= terminal_boundary` válido conforme 3G-R1 R3 (guarda / fim do recorte sem canto posterior com censura honesta / bloqueio-inconclusão se há canto posterior sem guarda). Não existe `next_start` implícito para a última.
 - **I6 Separação terminal**: `display_end` nunca é cópia automática de `terminal_boundary`; hold após fim observado só declarado e registrado como apresentação.
 - **I7 Censura honesta**: `right_censored` sse suporte positivo alcança a borda com semântica de intervalo, sem lacuna, sem evidência negativa/conflito posterior, atribuição defensável e margem válida. Qualquer lacuna ⇒ `unknown`, sem tolerância de proximidade.
 - **I8 Incerteza honesta**: margem é residual unilateral conservadora; desconhecida nunca vira zero; zero só com justificativa componente a componente; só residual é subtraído; dupla contagem/omissão silenciosas proibidas; probabilística só calibrada e rotulada com cobertura.
 - **I9 Limite**: `phonetic_end_lower_bound = min(terminal_boundary, support_end - uncertainty_end.value)` só com todas as guardas R13.7; se apaga o intervalo positivo ⇒ `unknown`, limite nulo; determinístico para o mesmo `M`.
-- **I10 Exceção**: exceção editorial nunca gera `PREFLIGHT_PASS`, `SYNC_APPROVED` de sincronização, acerto de método nem `FINAL_EDIT_RENDER`.
+- **I10 Exceção e tipo de decisão**: exceção editorial, `editorial_decision` e `presentation_acceptance` nunca geram `PREFLIGHT_PASS`, `SYNC_APPROVED`, acerto de método nem `FINAL_EDIT_RENDER`, e não alteram o preflight. Tentativa de promover qualquer um desses tipos a `SYNC_APPROVED` é rejeitada.
 - **I11 Preview**: `DIAGNOSTIC_PREVIEW` é privado, sinalizado, vinculado ao hash e não-final; sem sinalização exigida, nem preview.
 - **I12 Score/divergência**: score é compatibilidade e divergência é sinal de revisão; nenhum dos dois é verdade, erro medido ou critério de PASS isolado.
 - **I13 Sílaba**: palavra é a unidade suportada; sílaba fonética não demonstrada não pode ser alegada por divisão proporcional.
@@ -74,12 +75,12 @@ Uma futura implementação ou checklist só poderá ser dito conforme a estes or
 
 1. reproduzir resultado e estado esperados de **todos** os cenários da matriz, sem exceção silenciosa;
 2. demonstrar as invalidações do grupo B artefato a artefato (o que cai, o que se refaz, o que permanece histórico);
-3. provar que `PREFLIGHT_PASS` sem `A` exato não libera final e que inconclusivo/bloqueado também não;
+3. provar que `PREFLIGHT_PASS` sem `A` completo, exato e do tipo `sync_approval` não libera final; que inconclusivo/bloqueado também não; e que `presentation_acceptance`/`editorial_decision` nunca promovem a `SYNC_APPROVED`;
 4. provar que margem desconhecida nunca vira zero e que limite é determinístico para o mesmo `M`;
 5. registrar cada decisão com manifesto, hash, regra aplicada e motivo de bloqueio/inconclusão;
 6. não introduzir tolerância, estado ou margem padrão sem adendo aprovado.
 
-Critério de reprovação imediata (falso PASS): qualquer cenário negativo/inconclusivo promovido a `PREFLIGHT_PASS`, `SYNC_APPROVED` ou `FINAL_EDIT_RENDER`; qualquer aprovação transferida entre manifestos; qualquer limite fabricado para `unknown`; qualquer exceção editorial contada como acerto.
+Critério de reprovação imediata (falso PASS): qualquer cenário negativo/inconclusivo promovido a `PREFLIGHT_PASS`, `SYNC_APPROVED` ou `FINAL_EDIT_RENDER`; qualquer `A` incompleto, editado, excluído ou reutilizado para outro manifesto aceito como aprovação; qualquer `presentation_acceptance`/`editorial_decision` promovido a `SYNC_APPROVED`; qualquer `next_start` implícito ou limite fabricado para a última ocorrência/`unknown`; qualquer teto copiado automaticamente para `display_end`/`phonetic_end`; qualquer exceção editorial contada como acerto.
 
 ## 7. O que estes oráculos não decidem
 
@@ -87,5 +88,9 @@ Critério de reprovação imediata (falso PASS): qualquer cenário negativo/inco
 - Não aprovam REQ-SIN-06/G1/G2/G3, arquitetura, framework, código ou trava automática.
 - Não autorizam áudio, vídeo, edit, contratação ou medição nova. A medição continua com a Muse como já vem fazendo, limitada às autorizações específicas e à regra pré-edit com aprovação explícita do teste exato.
 - Não transformam avaliação positiva dos testes anteriores em validação independente; N=4 conhecido/contaminado não é conjunto cego.
+
+## 8. Correção documental 3G-R6-R1
+
+Fecha R6-C1 (campos e append-only de `A`: §2, §3 item 9, I1/I2; cenários A01, A09–A11), R6-C2 (última ocorrência com `terminal_boundary` por 3G-R1 R3: §3 item 6, I5/I6; cenários D11–D14) e R6-C3 (tipo de decisão distinto de `SYNC_APPROVED`: §2, §3 item 9, I1/I10; cenários C06, C09, F04, F05). Matriz passa de 72 para 81 cenários, sem renumerar nem apagar histórico. Nada foi executado.
 
 Parado para revisão independente; 3G-R7 não iniciada.
