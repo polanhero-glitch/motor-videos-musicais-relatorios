@@ -5,7 +5,7 @@ Relatórios de investigação e planejamento do motor de criação e renderizaç
 ## Relatórios
 **Documento principal:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md) — direção central, estado comprovado, gates, validação, arquitetura e caminho até vídeos profissionais.
 **Estado atual:** [ESTADO-ATUAL-DO-PROJETO.md](ESTADO-ATUAL-DO-PROJETO.md) — próxima ação autorizada, pendências e atividades bloqueadas.
-**Próxima tarefa da Muse:** [Resolução do critério de proveniência V001–V050](INSTRUCAO-MUSE-RESOLUCAO-CRITERIO-PROVENIENCIA-V001-V050.md) — resolver os cinco achados de alta gravidade e aplicar uma regra uniforme aos 50 IDs, sem aprovar o corpus.
+**Último resultado da Muse:** [Resolução do critério de proveniência V001–V050](etapa-4-pesquisa-visual/etapa-vertical/RESOLUCAO-CRITERIO-PROVENIENCIA-V001-V050.md) — regra P/E/L aplicada aos 50 IDs; ainda requer validação independente. **Próxima tarefa da Muse:** [Validar independentemente a matriz P/E/L](INSTRUCAO-MUSE-VALIDACAO-INDEPENDENTE-MATRIZ-PROVENIENCIA-V001-V050.md) — auditar evidência dos 20 casos E comprovado, conferir matriz/contagens e propor correções sem editar o dossiê.
 
 1. [Matriz consolidada de riscos e plano de validação](MATRIZ-CONSOLIDADA-DE-RISCOS-E-PLANO-DE-VALIDACAO.md) — 85 riscos estruturados, testes futuros especificados e cenas-padrão de regressão visual.
 2. [Plano da Etapa 2 — validação prática](PLANO-ETAPA-2-VALIDACAO-PRATICA.md) — planejamento dos cinco experimentos progressivos de validação.
