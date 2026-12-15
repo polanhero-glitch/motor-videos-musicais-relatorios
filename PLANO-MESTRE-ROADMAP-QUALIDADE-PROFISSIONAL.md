@@ -696,3 +696,7 @@ Caminhos lícitos para decisão de Angelo: licença dos titulares (contato/compr
 A autorização de Angelo para uso privado de música de Jorge Ben, sem voz dele e sem publicação/compartilhamento, está registrada. A instrução [R8-B1-R1](INSTRUCAO-MUSE-R8-B1-R1-AVANCAR-PILOTO-PRIVADO-CHOVE-CHUVA.md) permite preparar o piloto privado de “Chove Chuva” e enviar o teste de sincronismo exato. A autorização interna não equivale a licença dos titulares; manter a ressalva documental e não contornar DRM, paywall ou controles de acesso. Não pedir novamente a mesma autorização de Angelo.
 
 Sequência obrigatória: gravação/edição exata e proveniência → manifesto M → preflight → teste de sincronismo com áudio/trecho/letra exatos → aprovação explícita de Angelo → prévia diagnóstica privada → QA/gates → render final privado. Sem aprovação do teste, não há prévia nem render. Sem publicação, distribuição, monetização ou compartilhamento. Não iniciar 30–60 s, faixa completa ou R9 automaticamente.
+
+## R8-B1-R1 — teste de sincronia entregue; parada para aprovação
+
+Executada em 15/12/2026: piloto privado de “Chove Chuva” congelado em 28,0–42,2 s (14,2 s), preflight aprovado por checklist e teste com áudio entregue a Angelo. Próxima ação só após aprovação explícita dele no manifesto exato; então prévia diagnóstica privada e, depois, render final privado com QA. Sem publicação em nenhuma hipótese nesta etapa; direitos dos titulares seguem não licenciados/documentados como ressalva. Detalhes: [relatório](RELATORIO-EXECUCAO-R8-B1-R1.md).
