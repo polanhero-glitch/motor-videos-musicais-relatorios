@@ -1,3 +1,6 @@
+## Correção A–C R8-B1-R3-D1 (15/12/2026)
+[Adendo corretivo](ADENDO-CORRETIVO-FASES-A-C-R8-B1-R3-D1.md) e [índice completo dos 396 frames](INDICE-COMPLETO-FRAMES-R8-B1-R3-D1.md): seis edits sem evidência de permissão marcados `ACCESS_BASIS_UNVERIFIED` e excluídos como base da Fase D; M236/M241/M243 aprofundados. Fase D não produzida; status `WAITING_FOR_REFERENCE_STUDY_REREVIEW`.
+
 ## Acordo de direção — estudo de edits externos (15/12/2026)
 [Documento de acordo](ACORDO-DE-DIRECAO-ESTUDO-DE-EDITS-EXTERNOS-E-CRIACAO-ORIGINAL.md): edits externos podem ser estudados localmente quando acesso/download forem permitidos; não podem ser copiados nem incorporados ao resultado. Próximo passo documental aguarda avaliação das três provas R3-C1 por Angelo.
 

@@ -1,3 +1,6 @@
+## Correção A–C R8-B1-R3-D1 (15/12/2026)
+Parecer `1158f0c` atendido documentalmente: proveniência reconciliada (`ACCESS_BASIS_UNVERIFIED` nos seis edits, excluídos da Fase D), índice completo dos 396 frames e aprofundamento de M236/M241/M243. Fase D não produzida; aguardando nova revisão (`WAITING_FOR_REFERENCE_STUDY_REREVIEW`).
+
 # Snapshot vigente — 15/12/2026, acordo de direção para estudo de edits externos
 
 - Acordo publicado: [estudo de edits externos e criação original](ACORDO-DE-DIRECAO-ESTUDO-DE-EDITS-EXTERNOS-E-CRIACAO-ORIGINAL.md). Estudo quadro a quadro em VM é uma direção aceita, mas download só quando legitimamente permitido/autorizado; sem contornar DRM, paywall ou restrições; nenhum trecho, frame, asset, composição ou sequência externa pode ser incorporado ao resultado. Transferir princípios técnicos abstratos para soluções originais.

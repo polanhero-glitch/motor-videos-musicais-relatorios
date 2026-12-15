@@ -8,3 +8,10 @@
 - Fase D **não produzida**: parada para revisão independente do estudo.
 - GitHub: só documentação sanitizada, sem frames/contact sheets/áudio. Manifesto `R8-B1-R1-M1` intacto; sem roteiro/prévia/render; E4 REV2 e gates inalterados.
 - Status: `WAITING_FOR_REFERENCE_STUDY_REVIEW`.
+
+## Correção A–C após parecer `1158f0c` (15/12/2026)
+
+- Proveniência reconciliada: seis arquivos sem evidência de permissão → `ACCESS_BASIS_UNVERIFIED`, excluídos como base da Fase D; substituição permitida registrada (Cigana II + material original). Ver [adendo](ADENDO-CORRETIVO-FASES-A-C-R8-B1-R3-D1.md).
+- [Índice completo dos 396 frames](INDICE-COMPLETO-FRAMES-R8-B1-R3-D1.md) com número, timestamp, status e célula; hashes completos das fontes.
+- M236, M241 e M243 aprofundados com transições consecutivas no [dossiê](DOSSIER-INSPECAO-QUADRO-A-QUADRO-R8-B1-R3-D1.md).
+- Fase D **não produzida**; parada para nova revisão. Status: `WAITING_FOR_REFERENCE_STUDY_REREVIEW`.

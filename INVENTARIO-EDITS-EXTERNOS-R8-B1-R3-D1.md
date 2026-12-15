@@ -18,3 +18,7 @@ Angelo rejeitou as provas R3-C1 por efeitos mega simples e sugeriu usar edit bai
 
 ## Seleção
 Seis edits diversos: pôster/câmera (Tyler), colagem P&B (M231), tipografia 3D (M236), faixas/extrusão (M241), page-curl/suporte (M243) e câmera giratória/blur (M246). Priorizado movimento complexo e acabamento, não popularidade.
+
+## Correção A–C (15/12/2026) — base de acesso
+
+Sem evidência de permissão de download para nenhum dos seis arquivos: todos marcados `ACCESS_BASIS_UNVERIFIED` e **excluídos como base da Fase D**. Detalhe por arquivo e substituição permitida (Cigana II do Angelo + material original da equipe) em [ADENDO-CORRETIVO-FASES-A-C-R8-B1-R3-D1.md](ADENDO-CORRETIVO-FASES-A-C-R8-B1-R3-D1.md). Índice completo dos 396 frames em [INDICE-COMPLETO-FRAMES-R8-B1-R3-D1.md](INDICE-COMPLETO-FRAMES-R8-B1-R3-D1.md).
