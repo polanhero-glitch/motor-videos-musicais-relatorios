@@ -738,3 +738,9 @@ A direção R3-A foi rejeitada por não demonstrar repertório visual nem acabam
 Nova etapa: prancha estática privada/local com quadros reais de Cigana II (versão exata a identificar) e 6–10 referências M, recortes ampliados, análise do que é observável e propostas originais na mesma escala. Pelo menos 8 comparações completas e 3 alternativas tipográficas reais, com fontes locais e licenças/proveniência verificadas. Ver [instrução R3-B1](INSTRUCAO-MUSE-R8-B1-R3-B1-PRANCHA-COMPARATIVA-REFERENCIAS-REAIS.md), commit `357c2d1`.
 
 Nenhum novo roteiro/storyboard, animatic, motion test, efeito implementado ou render antes da aprovação expressa de Angelo da prancha exata. Status `WAITING_FOR_REAL_REFERENCE_COMPARISON_APPROVAL`. O roteiro/storyboard R3-A permanece apenas como histórico rejeitado.
+
+## R8-B1-R3-C1 — laboratório de efeitos em movimento antes de novo roteiro
+
+A prancha R3-B1 foi rejeitada por não provar domínio de efeitos complexos em movimento. Próximo gate: três provas independentes de 2–4 s, 1080×1920, 30fps, sem áudio, fundamentadas em estudo quadro a quadro de trechos de três referências M001–M250 e Cigana II. Cada sequência deve registrar preparação, transformação, pico e saída, comparar visualmente referência e adaptação e entregar contact sheets, proveniência e avaliação técnica.
+
+Esta é uma etapa de laboratório, não uma edição musical. Até aprovação explícita de Angelo das três provas, nenhum roteiro/storyboard novo, prévia musical, render final, escala ou publicação. Ver INSTRUCAO-MUSE-R8-B1-R3-C1-PROVAS-DE-EFEITOS-EM-MOVIMENTO.md, commit fe0aa5a. Status WAITING_FOR_MOTION_PROOF_APPROVAL.
