@@ -1,0 +1,183 @@
+# Instrução à Muse — R8-B1-R3: refazer a prévia visual do zero a partir das 250 referências
+
+Data: 15/12/2026  
+Base: rejeição expressa de Angelo à prévia R8-B1-R2.  
+Escopo: nova prévia visual diagnóstica privada/local de “Chove Chuva”, sem reaproveitar a direção visual anterior.
+
+## 1. Decisão e diagnóstico
+
+Angelo rejeitou a prévia R8-B1-R2 de forma inequívoca: considerou o resultado muito fraco, sem efeitos visuais interessantes e dominado por nuvens/formas geométricas. A cobrança é procedente. O resultado não demonstrou que o repertório de 250 referências foi efetivamente convertido em linguagem visual, técnicas e acabamento.
+
+A R8-B1-R2 fica formalmente **REJEITADA COMO DIREÇÃO VISUAL**. Preservar seus arquivos, renders, versões e relatórios como histórico; não apagar, sobrescrever ou apresentar novamente como base aprovada.
+
+A tarefa agora não é retocar a prévia rejeitada. É conceber e produzir uma nova peça, do zero, com outra direção, outra composição, outra gramática de movimento e efeitos visuais de nível realmente alto.
+
+## 2. Corpus obrigatório: 250 referências M001–M250
+
+A base de pesquisa já existe no repositório:
+- 250 Style Cards em `etapa-4-pesquisa-visual/BIBLIOTECA-DE-ESTILOS/`;
+- 250 Technique Cards em `etapa-4-pesquisa-visual/BIBLIOTECA-DE-TECNICAS/`;
+- 250 princípios em `etapa-4-pesquisa-visual/PRINCIPIOS-CRIATIVOS/`;
+- sínteses cumulativas M001–M200 e M201–M250;
+- análises individuais, evidências, inventários e o protocolo vinculante `ADITIVO-ETAPA-4-PROTOCOLO-FRAME-A-FRAME-E-APRENDIZADO.md`.
+
+**Não tratar “temos 250 documentos” como sinônimo de “usamos 250 referências”.** A Muse deve reabrir o corpus como fonte de decisões concretas para esta nova peça.
+
+### 2.1 Revisão integral e rastreável
+
+1. Percorrer os 250 IDs M001–M250 e a totalidade dos Style Cards, Technique Cards e princípios correspondentes.
+2. Consultar as análises individuais, timestamps, folhas de contato, inventários de frames, logs e demais evidências disponíveis. Não basear a seleção apenas nos títulos das fichas ou nas sínteses.
+3. Aplicar o protocolo frame a frame já existente: cobertura de decodificação/inventário quando houver arquivo legitimamente disponível; inspeção detalhada de cada evento visual relevante, incluindo preparação, entrada, transformação, pico, saída e repouso.
+4. Reexaminar em maior densidade os trechos das referências que possam oferecer efeitos transferíveis para esta peça: tipografia cinética, deformação, tracking/ancoragem, máscaras, oclusão, parallax, profundidade 2.5D, câmera virtual, partículas com função narrativa, morphing, transições, composição em camadas, luz, textura e integração de texto com o cenário.
+5. Para cada referência, registrar se a evidência é inspeção integral, inventário computacional, amostragem visual, trecho parcial ou apenas documentação. Não afirmar que cada frame foi visualmente examinado por uma pessoa se isso não ocorreu. Onde os dados forem insuficientes, registrar a lacuna; não inventar frames, timestamps, efeitos ou método.
+6. Não baixar novamente material protegido nem contornar DRM, login, paywall ou controles de acesso. Usar evidências e arquivos legitimamente disponíveis; respeitar os direitos e condições das fontes.
+
+A revisão deve cobrir **todos os 250 IDs**, mas a análise aprofundada e a extração de receitas devem priorizar os eventos que realmente possam elevar esta produção. Não é necessário fingir que todas as referências têm efeitos avançados ou são igualmente úteis.
+
+### 2.2 Matriz de transferência obrigatória
+
+Criar uma matriz pesquisável com uma linha por referência (M001–M250), contendo:
+- ID e link para a análise/fichas;
+- evidência visual e timestamps consultados;
+- técnica/efeito observado, separado de hipótese;
+- nível de confiança;
+- potencial de transferência para 9:16;
+- combinação possível com outras referências;
+- risco de legibilidade, estabilidade, direitos ou custo;
+- decisão: usar como princípio, adaptar, combinar, estudar melhor ou descartar;
+- justificativa concreta.
+
+Depois, criar uma shortlist de pelo menos 20 técnicas/efeitos realmente distintos, oriundos de pelo menos 15 referências diferentes. A shortlist não é uma obrigação de colocar 20 efeitos no vídeo: serve para ampliar o repertório e permitir seleção consciente. Escolher somente os efeitos que formem uma linguagem coerente.
+
+### 2.3 Síntese criativa antes de renderizar
+
+Produzir uma síntese que responda:
+- Quais são os 10 efeitos ou operações visuais mais fortes encontrados no corpus e em quais timestamps são observáveis?
+- Quais combinam entre si sem virar uma coleção de truques?
+- Quais são especialmente adequados para uma peça vertical curta?
+- Quais são os efeitos mais sofisticados que a Muse consegue realmente produzir com as ferramentas e assets já disponíveis?
+- Quais não devem ser usados porque o corpus só permite hipótese, porque dependem de tracking não demonstrado, porque prejudicam legibilidade ou por falta de proveniência?
+- Qual princípio visual unifica a nova peça e como ele evolui durante os 14,2 segundos?
+
+A matriz e a síntese devem ser evidência de que as referências foram usadas, não um relatório decorativo posterior ao render.
+
+## 3. Proibição de reaproveitar a direção rejeitada
+
+A nova direção deve ser criada do zero.
+
+Não reutilizar como linguagem, composição ou motivo:
+- cartaz retrô de samba;
+- papel creme, vinheta e grão de papel como base visual;
+- arco verde-azulado com borda mostarda;
+- sol mostarda;
+- nuvens geométricas/de cartaz;
+- chuva decorativa cobrindo a cena;
+- poça no rodapé com reflexo;
+- placa de rua com `@tchelo.mp4`;
+- Jorge recortado alternando de lado como âncora da composição;
+- palavra caindo como chuva, pousando com squash e respingo;
+- fio d'água sob as palavras;
+- câmera com deriva lenta como principal movimento.
+
+Não reaproveitar cenas, layouts, assets, presets, animações, composições, fundos, sequências ou elementos da R8-B1-R2. Não fazer uma “versão melhorada” do cartaz anterior. A única continuidade permitida é o áudio exato e os tempos aprovados no manifesto.
+
+## 4. Direção de qualidade: efeitos visuais de verdade
+
+A nova prévia precisa demonstrar domínio de motion design e composição, não apenas texto sobre fundo, formas que flutuam, chuva genérica, partículas decorativas ou zoom lento.
+
+A Muse deve explorar, conforme as evidências e capacidades reais:
+- tipografia tratada como objeto físico/espacial, com deformação controlada, profundidade, perspectiva, máscaras, oclusão e interação com o cenário;
+- transformações visuais contínuas e legíveis, em que um elemento se converte em outro com causalidade e timing;
+- câmera virtual e parallax multicamada com deslocamentos relativos e profundidade perceptível;
+- tracking/ancoragem de texto a superfícies ou objetos somente se a aderência for demonstrável; caso contrário, usar uma técnica alternativa e descrevê-la honestamente;
+- transições elaboradas por máscaras, match cuts, passagem de planos, mudança de escala, recorte e continuidade de movimento;
+- efeitos de luz, refração, distorção, partículas, fluido, fumaça, energia, tinta ou matéria apenas quando tiverem função expressiva e integração convincente;
+- composição com múltiplos planos, integração entre tipografia e imagem, oclusão realista e movimento de câmera intencional;
+- efeitos sincronizados com os eventos musicais já aprovados, sem alterar os tempos do manifesto.
+
+**Não é necessário usar todos esses recursos.** O objetivo é escolher uma gramática forte e executar poucos efeitos com excelente acabamento, em vez de empilhar presets.
+
+### Critério para chamar algo de efeito avançado
+
+Para cada efeito principal, documentar:
+1. o que o espectador vê;
+2. qual transformação ocorre ao longo do tempo;
+3. quais camadas/elementos interagem;
+4. como perspectiva, máscara, oclusão, profundidade ou movimento são construídos;
+5. qual evidência do corpus inspirou o princípio;
+6. como a execução foi adaptada para ser original;
+7. quais frames demonstram o efeito funcionando;
+8. quais defeitos foram detectados e corrigidos.
+
+Se o efeito puder ser descrito apenas como “uma forma aparece e se move”, ele não atende ao padrão desta etapa.
+
+## 5. Nova direção de arte e planejamento
+
+Antes de renderizar:
+1. Entregar a matriz M001–M250 e a síntese criativa.
+2. Escolher uma direção visual completamente diferente da R8-B1-R2.
+3. Criar um treatment novo, com conceito, paleta, materiais, tipografia, composição, profundidade, câmera, gramática de movimento e progressão narrativa.
+4. Fazer storyboard temporal dos 14,2 s, indicando o que acontece em cada trecho e quais efeitos são protagonistas.
+5. Identificar as referências e timestamps que fundamentam cada decisão importante.
+6. Verificar assets, fontes, imagens, plugins e dependências locais. Não instalar, baixar, comprar ou contratar nada nesta instrução.
+
+A direção deve ser ousada, contemporânea e memorável, mas não precisa imitar nenhuma referência. A referência fornece princípio; a execução deve ser original.
+
+## 6. Manifesto e sincronismo — preservar exatamente o aprovado
+
+O teste de sincronismo foi aprovado por Angelo para o manifesto exato `R8-B1-R1-M1`. Essa aprovação continua válida somente enquanto forem mantidos:
+- mesma gravação/fonograma;
+- mesmo recorte de 28,0–42,2 s;
+- mesma letra e ocorrências;
+- mesmos tempos e parâmetros de sincronismo.
+
+A nova produção pode alterar integralmente os visuais, mas **não pode modificar áudio, recorte, letra, tempos ou parâmetros aprovados**. Não deslocar palavras para acomodar efeitos. Não adicionar versos ou texto de letra fora do manifesto. Se qualquer componente de áudio/sincronismo mudar, parar, criar novo manifesto e solicitar novo teste/aprovação explícita de Angelo antes de editar.
+
+Formato: 1080×1920, 30 fps, duração 14,2 s, 426 quadros nominais conforme timebase do manifesto. Saída apenas `DIAGNOSTIC_PREVIEW`, privada/local.
+
+## 7. Produção e QA
+
+- Construir a nova composição do zero, sem importar ou adaptar o projeto visual anterior.
+- Manter versões e histórico; a R8-B1-R2 rejeitada não pode ser sobrescrita.
+- Inspecionar o vídeo inteiro em velocidade normal e os eventos críticos quadro a quadro.
+- Gerar contact sheets e evidências temporais para cada efeito protagonista.
+- Verificar legibilidade tipográfica, shaping, acentos, hierarquia, contraste, safe areas, composição, continuidade, profundidade, oclusão, estabilidade, flicker, clipping, artefatos, transições e ritmo.
+- Verificar 1080×1920, 30 fps/timebase, 14,2 s, 426 quadros nominais, decodificação integral, ausência de quadros perdidos/duplicados não intencionais, black frames, corrupção e integridade do áudio aprovado.
+- Revisar em tela de celular e em escala ampliada.
+- Corrigir os problemas e re-renderizar revisões identificadas. Inspecionar integralmente a versão final da prévia antes de entregá-la.
+- Não usar a aprovação técnica como substituto de qualidade artística. “426/426 quadros lidos” não significa que a peça é boa.
+
+## 8. Limites
+
+- Esta instrução autoriza somente pesquisa/revisão do corpus existente, planejamento criativo e uma nova `DIAGNOSTIC_PREVIEW` privada/local.
+- Não autoriza `FINAL_EDIT_RENDER`, versão de 30–60 s, faixa completa, R9, publicação, distribuição, monetização, portfólio ou compartilhamento.
+- Não usar voz de Angelo; não clonar, sintetizar ou imitar a voz de Jorge Ben.
+- Não publicar áudio, vídeo, stems, letra integral, arquivos privados ou hashes de mídia no GitHub.
+- Não contornar DRM, paywall ou controles de acesso.
+- Não contratar, comprar, gastar, instalar dependências/fontes/modelos, baixar assets novos ou usar serviços externos.
+- Manter `USER_AUTHORIZED_PRIVATE_USE`, `RIGHTS_LICENSE_NOT_ESTABLISHED` e `NO_PUBLICATION`. A autorização interna de Angelo não é licença dos titulares.
+- E4 humano REV2 permanece intacto; REQ-SIN-06/G1/G2/G3 continuam pendentes.
+
+## 9. Entregáveis e critério de aprovação
+
+Publicar no GitHub apenas documentação sanitizada:
+1. matriz de revisão M001–M250;
+2. síntese de técnicas/efeitos e shortlist;
+3. novo treatment e storyboard;
+4. mapa de rastreabilidade referência → princípio → efeito original → timestamp/frames da nova prévia;
+5. relatório de execução;
+6. QA técnico e visual;
+7. lista de defeitos, correções e limitações;
+8. atualização de README, Estado Atual e Plano Mestre.
+
+A prévia e os arquivos de mídia permanecem locais/privados.
+
+A nova entrega só pode ser considerada pronta para avaliação se:
+- demonstrar uso rastreável do corpus de 250 referências;
+- tiver linguagem visual substancialmente diferente da R8-B1-R2;
+- apresentar efeitos avançados observáveis e bem executados, não apenas descritos;
+- manter legibilidade e sincronismo aprovado;
+- passar por inspeção integral e QA;
+- não violar os limites de direitos e privacidade.
+
+**Parada obrigatória:** entregar a nova prévia e as evidências; não executar render final. Angelo avaliará a qualidade visual. A Muse não deve declarar a peça aprovada em nome dele.
