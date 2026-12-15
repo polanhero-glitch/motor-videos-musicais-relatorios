@@ -1,3 +1,14 @@
+# Snapshot vigente — 15/12/2026, revisão independente 3G-R2 e autorização limitada 3G-R3 (precedência sobre registros históricos abaixo)
+
+- Commit Muse 3G-R2: `f9b6fe810cc97dad9dd5679e28e57d937817c73e`. Veredito independente: aprovada com ressalvas R8–R9.
+- R8: representar separadamente fim vocal pontual observado, voz ativa até a borda (`right_censored`, fim exato nulo + limite inferior observado com origem/timebase/incerteza) e fim desconhecido sem evidência de atividade (`unknown`). A legenda não prova atividade vocal.
+- R9: corrigir a própria linha normativa R12 da matriz para refletir `terminal_boundary`, `phonetic_end`/censura e `display_end`, casos atualizados e status honesto de contrato especificado, sem testes automatizados ou garantia implementada.
+- Próxima e única atividade autorizada: Fase 3G-R3 exclusivamente documental, conforme `INSTRUCAO-MUSE-FASE3G-R3-CENSURA-DIREITA-E-MATRIZ-R12.md`. Preservar 3G/3G-R1/3G-R2 como histórico; atualizar adendo, matriz, fechamento, README, Plano-mestre e estado; depois parar para revisão independente.
+- Não autorizado: arquitetura/framework, código, protótipo, execução, gate/render, áudio, stem, teste acústico, música, prévia, vídeo, edit, download/instalação, corpus, anotadores, contratação ou gastos.
+- Método aprovado perceptivamente em três vozes apenas para sincronização assistida de palavras; sílaba fonética e acurácia estatística geral não demonstradas. Trava automática não implementada; nenhum teste automatizado dos contratos executado; nenhuma garantia implementada.
+- REQ-SIN-06 e G1/G2/G3 pendentes; E4 humano REV2 inalterado. Regra permanente pré-edit ativa: teste audiovisual do recorte exato e aprovação explícita de Angelo vinculada ao manifesto; silêncio não aprova.
+- Parecer: `PARECER-INDEPENDENTE-FASE3G-R2-E-INSTRUCAO-FASE3G-R3-REQ-SIN-06.md`.
+
 # Snapshot vigente — 15/12/2026, Fase 3G-R2 documental concluída (precedência sobre registros históricos abaixo)
 
 - Fase 3G-R2 documental concluída nesta entrega: adendo corretivo que fecha a ressalva R7 separando `terminal_boundary` (teto imposto por guarda/fim do recorte), `phonetic_end` (fim vocal observado ou nulo censurado/desconhecido) e `display_end` (fim visual derivado por regra versionada ou curadoria explícita, com proveniência própria). Proibida a cópia automática do teto para o fim visual por censura, ausência de guarda ou fim do recorte; silêncio/cauda não prolongam a última palavra por inferência. Matriz, fechamento da Fase 3G, README e Plano-mestre atualizados, histórico preservado; o adendo R2 prevalece sobre a Fase 3G e o 3G-R1 onde divergirem.
