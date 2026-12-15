@@ -1,6 +1,6 @@
 # Estado atual do projeto — referência de continuidade
 
-**Atualizado em:** 14/12/2026 (auditoria adversarial dos 12 casos publicada; aprovação do proprietário pendente)  
+**Atualizado em:** 14/12/2026 (auditoria adversarial publicada; validação dos 3 sobreviventes e V2 solicitadas)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
@@ -27,6 +27,8 @@
  **Revisão proposta do dossiê de proveniência V001–V050: EXECUTADA e publicada em 2026-12-14** (`etapa-4-pesquisa-visual/etapa-vertical/DOSSIE-PROVENIENCIA-V001-V050-REVISAO-PROPOSTA.md`), sem sobrescrever o dossiê original. Incorpora a regra P/E/L corrigida da validação independente (assinatura isolada = reivindicação/publicação, não criação), as 8 reclassificações para E indício (V001, V002, V007, V012, V013, V029, V030, V047) com histórico e justificativa, os 12 E comprovado mantidos com qualificadores obrigatórios, correções de redação V008/V030/V003/V002/V015, changelog por seção/ID, tabela de reconciliação e conferência mecânica 50/50: P 50/50 delimitado, E comprovado 12/indício 35/indeterminado 3, L não localizada 50/50. Análises originais e FORTE/FRACO inalterados, corpus não aprovado. **Pendente de aprovação do proprietário; parada para revisão.**
 
 ## Próxima ação
+
+**Nova instrução publicada:** `INSTRUCAO-MUSE-VALIDACAO-3-SOBREVIVENTES-E-DOSSIE-V2-V001-V050.md`. A Muse deverá testar V003, V008 e V017 sem presumir que sobrevivem; em seguida criar uma V2 consolidada com matriz dos 50 IDs, reconciliação V1→V2 e apêndice histórico claramente marcado em cada fragmento. Não editar dossiês anteriores ou análises originais. A V2 e a aprovação do proprietário continuam pendentes.
 
 A Muse executou e publicou a auditoria adversarial dos 12 casos E=comprovado (`etapa-4-pesquisa-visual/etapa-vertical/AUDITORIA-ADVERSARIAL-12-CASOS-E-CONSISTENCIA-DOSSIE-V001-V050.md`): sobrevivem 3 (V003 nível da série, V008 só encenação/filmagem externa, V017 crédito de terceiro); caem para indício proposto V011, V014, V015, V023, V025, V038, V040, V046 e V050, pois declaração em primeira pessoa sem corroborador independente prova reivindicação, não criação. Contagem resultante proposta E=3/44/3, P=50/50 delimitado como registrado (não revalidado nesta tarefa), L=50 não localizada. Aviso de superação do apêndice da revisão proposta julgado insuficiente, com conflitos listados e correções textuais mínimas recomendadas, não aplicadas. Dossiê original, revisão proposta e análises intactos; corpus não aprovado. **Aprovação do proprietário continua pendente; parada para revisão.**
 
