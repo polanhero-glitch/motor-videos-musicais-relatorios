@@ -1,9 +1,9 @@
 # Manifesto E4-NH — subpiloto exploratório não humano (separado do E4 REV2)
 
-Nenhum item autorizado inserido até 2026-12-14. Este manifesto não é o corpus humano do E4; o [MANIFESTO-CORPUS-E4-REV2.md](MANIFESTO-CORPUS-E4-REV2.md) permanece intacto e vazio.
+Item E4NH-001 executado em 2026-12-14 sob autorização de Angelo para projeto pessoal não comercial; áudio não publicado nem redistribuído. Este manifesto não é o corpus humano do E4; o [MANIFESTO-CORPUS-E4-REV2.md](MANIFESTO-CORPUS-E4-REV2.md) permanece intacto e vazio.
 
 | item_id | obra/intérprete | edição/fonte | autorização documentada | hash do arquivo | trecho/offset | estado |
 |---|---|---|---|---|---|---|
-| E4NH-001 | “Chove Chuva” — Jorge Ben | *Samba Esquema Novo* (1963), Philips P 632.161 L, faixa 5 | **Não comprovada** — fonograma comercial Philips/Universal, nenhuma licença aberta localizada | — (arquivo não obtido) | a definir após autorização | **BLOQUEADO por direitos** |
+| E4NH-001 | “Chove Chuva” — Jorge Ben | Áudio oficial já presente no projeto MPB, vídeo `Ubol9NyLWZc` | **Autorização de Angelo registrada**: projeto pessoal, não comercial; sem publicação/redistribuição do áudio | faixa WAV `fdeecf79…`; clipe WAV `e97f6b13…`; clipe MP3 `2fdc86fd…` | 26,2–51,2 s | **Método A executado; Método B pendente** |
 
-Alternativas aguardando decisão: arquivo autorizado fornecido por Angelo; frase cantada original da equipe com tempos conhecidos; corpus aberto verificado item a item. Ver [RELATORIO-SUBPILOTO-E4-NH-PRECONDICOES.md](RELATORIO-SUBPILOTO-E4-NH-PRECONDICOES.md).
+Frase original cancelada por Angelo. Ver [RELATORIO-METODO-A-E4-NH.md](RELATORIO-METODO-A-E4-NH.md) e [METODO-A-MARCACOES-E4-NH.md](METODO-A-MARCACOES-E4-NH.md).
