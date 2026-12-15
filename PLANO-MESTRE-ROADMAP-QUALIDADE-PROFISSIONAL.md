@@ -689,3 +689,10 @@ Nenhuma gravação/voz/arranjo/stem/áudio/vídeo foi autorizada ou executada. A
 Angelo substituiu o candidato “Ó Abre Alas” com a voz dele: não quer usar a própria voz e autorizou música de Jorge Ben só para avaliação privada/local, sem publicação/distribuição/monetização/compartilhamento e sem clonagem/síntese vocal. A R8-B1 (`9f7975a`) fez a triagem documental e concluiu `BLOCKED_RIGHTS`: autorização do proprietário do projeto não é licença dos titulares e nenhuma licença verificável foi localizada para “Chove Chuva” ou outra faixa de Jorge Ben. Nenhuma mídia foi acessada ou processada.
 
 Caminhos lícitos para decisão de Angelo: licença dos titulares (contato/compra só com autorização específica), composição/gravação original da equipe sem a voz dele, ou obra em domínio público em gravação nova sem a voz dele. Em qualquer caminho: manifesto congelado → preflight → teste de sincronismo exato enviado a Angelo → aprovação explícita → prévia diagnóstica privada → gates de direitos/QA → render final privado. Piloto curto não é teto; 30–60 s e faixa completa só após aprovação e gates próprios. E4 REV2 intacto; REQ-SIN-06/G1/G2/G3 pendentes.
+
+
+## R8-B1-R1 — próximo passo autorizado
+
+A autorização de Angelo para uso privado de música de Jorge Ben, sem voz dele e sem publicação/compartilhamento, está registrada. A instrução [R8-B1-R1](INSTRUCAO-MUSE-R8-B1-R1-AVANCAR-PILOTO-PRIVADO-CHOVE-CHUVA.md) permite preparar o piloto privado de “Chove Chuva” e enviar o teste de sincronismo exato. A autorização interna não equivale a licença dos titulares; manter a ressalva documental e não contornar DRM, paywall ou controles de acesso. Não pedir novamente a mesma autorização de Angelo.
+
+Sequência obrigatória: gravação/edição exata e proveniência → manifesto M → preflight → teste de sincronismo com áudio/trecho/letra exatos → aprovação explícita de Angelo → prévia diagnóstica privada → QA/gates → render final privado. Sem aprovação do teste, não há prévia nem render. Sem publicação, distribuição, monetização ou compartilhamento. Não iniciar 30–60 s, faixa completa ou R9 automaticamente.
