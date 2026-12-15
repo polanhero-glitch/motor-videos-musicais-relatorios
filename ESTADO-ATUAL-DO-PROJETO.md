@@ -1,6 +1,6 @@
 # Estado atual do projeto — referência de continuidade
 
-**Atualizado em:** 15/12/2026 (corpus M001–M250 fechado com ressalvas; auditoria visual independente V001–V050 em andamento)  
+**Atualizado em:** 15/12/2026 (corpus M001–M250 fechado com ressalvas; parecer visual independente V001–V050 emitido e respondido pela Muse)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
@@ -32,9 +32,9 @@
 
 **Auditoria visual independente V001–V050:** PARECER EMITIDO, concluída no escopo visual amostrado em 2026-12-15. Ver [parecer independente](PARECER-INDEPENDENTE-AUDITORIA-VISUAL-V001-V050.md), commit `08a3be8`. Veredito: aprovado com ressalvas como corpus de referências visuais amostradas; não validado integralmente como vídeos-fonte, áudio, sincronismo, autoria, licença, métricas ou mecanismos internos. 50 contatos 1 fps e uma folha 4 fps por ID revisados em mosaicos; passadas ampliadas individuais registradas nos relatórios anteriores. 658/658 JPGs conferidos frente aos manifestos no registro anterior, sem autenticar as fontes. Nenhuma classificação FORTE/FRACO foi alterada. Cinco casos de proveniência vertical indeterminada: V020, V024, V028, V043, V044. V022 exige ressalva de flashes/fotossensibilidade.
 
-**Muse:** liberada da espera passiva para responder aos achados objetivos do parecer, com correções rastreáveis e preservação dos originais. Pode preparar material auxiliar da fase seguinte somente como rascunho não aprovado; não pode declarar aprovação, alterar V3/classificações/evidências, nem iniciar Especificação Integrada, arquitetura, protótipo, E3/E4/E5 ou implementação sem decisão explícita de Angelo.
+**Muse:** respondeu aos achados do parecer em [RESPOSTA-MUSE-PARECER-VISUAL-V001-V050.md](etapa-4-pesquisa-visual/etapa-vertical/RESPOSTA-MUSE-PARECER-VISUAL-V001-V050.md) — 50/50 achados aceitos, 0 contestados, correções documentais propostas sem sobrescrever originais, V3/classificações intactas. Material auxiliar da fase seguinte somente como rascunho não aprovado; não declarar aprovação integral, nem iniciar Especificação Integrada, arquitetura, protótipo, E3/E4/E5 ou implementação sem decisão explícita de Angelo.
 
-**Gate seguinte:** resposta da Muse aos achados objetivos + decisão explícita de Angelo sobre a Especificação Integrada. O parecer visual não aprova automaticamente G1/G2/G3.
+**Gate seguinte:** decisão explícita de Angelo sobre a Especificação Integrada, após parecer visual e resposta da Muse. O parecer visual não aprova automaticamente G1/G2/G3.
 
 ## Não iniciar agora
 
