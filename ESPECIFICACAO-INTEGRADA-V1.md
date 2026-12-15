@@ -99,3 +99,18 @@ Dez dimensões do plano-mestre (direção de arte, tipografia, motion, sincroniz
 ## 10. O que esta v1 não decide
 
 Arquitetura/framework, biblioteca, backend de render, formato interno de projeto, limiar L3, orçamento de tempo, limiares numéricos de E3/E4/E5 além dos de correção (zero ocorrência), e qualquer aprovação de gate. Decisões reais de Angelo estão no registro próprio, com impacto e recomendação — nenhuma escondida como escolha técnica.
+
+
+---
+
+## Adendo de decisão — sincronismo acústico reforçado (14/12/2026)
+
+Por decisão explícita de Angelo, sincronização precisa de letra e música, no nível de palavra e sílaba cantada, é prioridade central do motor. Reforça REQ-SIN-01..05 e acrescenta o requisito rastreável REQ-SIN-06 na matriz.
+
+O sistema deverá combinar: (a) forma de onda e descritores acústicos para localizar ataques/transições candidatos; (b) modelo vocal/fonético para identificar fonemas, palavras e sílabas efetivamente cantadas; (c) correção humana versionada como referência para eventos conferidos. A forma de onda não prova isoladamente início de sílaba: RMS/picos podem refletir instrumentos, respiração ou outros eventos da mixagem. O modelo deve expor incerteza, e a correção humana deve preservar saída automática, override, autor e motivo.
+
+Motivação empírica: no E4-NH, duas entradas iniciais do Método A atrasaram +1,740 s e +1,340 s contra tempos humanos parciais de Angelo; uma correção posterior do trecho repetido foi inferida por padrão + onda, não deve ser chamada ground truth. Apenas 4/23 palavras têm tempos humanos; Método B não foi produzido. Portanto, o resultado mostra falha concreta do alinhador, mas não valida ainda a solução combinada.
+
+A validação futura deve congelar referência humana antes da comparação e medir separadamente erro de início/fim de palavra e sílaba, mediana, P90/P95, eventos fora de tolerância pré-aprovada e tempo de correção. Testar entradas após instrumental, repetições, melisma, elisão e sobreposição vocal. Preservar waveform, zoom, loop e ajuste fino no fluxo de edição.
+
+Detalhamento normativo: [PRIORIDADE-REFORCADA-SINCRONISMO-ACUSTICO.md](PRIORIDADE-REFORCADA-SINCRONISMO-ACUSTICO.md). Este adendo não altera E4 REV2, não aprova G1/G2/G3 e não autoriza arquitetura ou implementação.
