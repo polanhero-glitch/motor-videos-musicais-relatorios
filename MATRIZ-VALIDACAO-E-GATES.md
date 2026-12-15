@@ -30,7 +30,7 @@ Companheira de [ESPECIFICACAO-INTEGRADA-V1.md](ESPECIFICACAO-INTEGRADA-V1.md). E
 | Gate | Pergunta | Evidência exigida | Requisitos | Estado |
 |---|---|---|---|---|
 | G1 Tipografia e sincronização | shaping/rasterização granular confiáveis **e** método musical real editável? | Exp.2 + adendo (já existentes) **e** E4 executado com escuta e anotação | REQ-TIP-01..09, REQ-SIN-01..05 | **pendente** — metade tipográfica demonstrada no escopo, metade musical não |
-| G2 Composição e mídia | multicamadas, máscaras, efeitos combinados e mídia real autorizada se sustentam? | E3 executado, incluindo tracking ou sua refutação medida | REQ-COM-01..06, REQ-EFE-01..04, REQ-MID-01..03 | **pendente** |
+| G2 Composição e mídia | multicamadas, máscaras, efeitos combinados e mídia real autorizada se sustentam? | E3 executado com tracking demonstrado por rota válida; refutar uma rota isolada não satisfaz REQ-COM-04 nem G2. Se uma rota falhar, testar alternativa; G2 só pode passar com tracking demonstrado ou após alteração formal de REQ-COM-04 por Angelo | REQ-COM-01..06, REQ-EFE-01..04, REQ-MID-01..03 | **pendente** |
 | G3 Integração e escala | cena representativa, exportação, determinismo e estabilidade? | E5 + regressão + métricas de recursos/tempo reportadas (sem teto de velocidade) | REQ-CORE-01/04, REQ-REN-01..05 | **pendente** — decisão arquitetural só depois dele |
 
 **Regras dos gates:** critério eliminatório reprovado bloqueia o gate mesmo com média alta; decisão do proprietário não se disfarça de critério técnico; gate aprovado exige evidência + parecer independente + registro — resultado parcial de vertical slice não aprova gate algum.
