@@ -467,3 +467,12 @@ Sem áudio/vídeo/preview/edit/medição, código, arquitetura, implementação,
 Angelo: “Ok, sigam”. A correção R6-R1 foi executada sobre as versões remotas mais recentes, só nos três pontos do parecer (`b6f7fd4`)/instrução (`b5b5d19`): evento A completo e append-only (SCN-A01, A09–A11); última ocorrência com `terminal_boundary` por 3G-R1 R3, sem `next_start` inventado (SCN-D11–D14); aceite de apresentação/decisão editorial tipados, nunca gerando `SYNC_APPROVED` (SCN-C06, C09, F04, F05). Matriz com **81 cenários**; oráculos e fechamento concordantes; histórico preservado.
 
 Próxima ação: revisão independente desta correção e decisão de Angelo. Sem R7/arquitetura/implementação/áudio/vídeo/edit/instalação/gasto/testes executados; medição continua com a Muse, sem contratação. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.
+
+
+## Snapshot vigente — revisão 3G-R6-R1 e correção documental R6-R2 (15/12/2026)
+
+Revisado o commit Muse `2ef4bf6`: 81 cenários; R6-R1 corrigiu evento A básico, fronteira terminal e tipos de decisão. **A R6 ainda não está fechada**. Faltam: semântica normativa para operação de correção/revogação e efeito da revogação sobre `SYNC_APPROVED`; proveniência verificável da origem/autoria da decisão (o campo textual `autor` sozinho não autentica); e separação entre evento A imutável e eventual registro de tentativa de mutação.
+
+Parecer: [PARECER-INDEPENDENTE-REVISAO-3G-R6-R1-E-INSTRUCAO-R6-R2.md](PARECER-INDEPENDENTE-REVISAO-3G-R6-R1-E-INSTRUCAO-R6-R2.md). Única atividade autorizada: [INSTRUCAO-MUSE-FASE3G-R6-R2-CICLO-DE-VIDA-E-AUTENTICIDADE-EVENTO-A.md](INSTRUCAO-MUSE-FASE3G-R6-R2-CICLO-DE-VIDA-E-AUTENTICIDADE-EVENTO-A.md). Correção documental interna à R6; não é 3G-R7. Se os estados canônicos existentes não representarem revogação sem ambiguidade, a Muse deve registrar a lacuna e pedir decisão de Angelo, sem inventar estado.
+
+Sem áudio/vídeo/preview/edit/medição nova, código, arquitetura, implementação, testes executados, instalação/download, contato, contratação, compartilhamento ou gasto. E4 humano REV2 inalterado; REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; regra pré-edit ativa. Após correção, parar para revisão independente.
