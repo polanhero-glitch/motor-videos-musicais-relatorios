@@ -588,3 +588,10 @@ A revisão do commit `2ef4bf6` considerou R6-R1 correta nos três pontos anterio
 ## Adendo de roadmap — correção documental 3G-R6-R2 entregue (15/12/2026)
 
 Angelo: “Ok, sigam”. Fechados documentalmente R6-R2-C1/C2/C3 no ciclo de vida de A, sem estado novo: `purpose` × `operation`, revogação prospectiva para `SYNC_CANCELLED`, autenticidade verificável e auditoria externa separada. Matriz 81 → **89 cenários**, IDs estáveis. Detalhe no [fechamento da R6](FECHAMENTO-FASE3G-R6-CONFORMIDADE-DOCUMENTAL.md). Nada executado; **3G-R7, arquitetura, implementação, código, testes executados, nova medição ou edits não estão autorizados.** REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa. Parado para revisão independente.
+
+
+## Adendo de roadmap — revisão 3G-R6-R2 e correção documental R6-R3 (15/12/2026)
+
+A revisão independente do commit Muse `edbcf7027bcfb9b341e837c6af681b256d24f15f` confirmou a correção substancial de R6-R2 e a matriz com 89 cenários, mas não aprovou ainda o fechamento documental da R6. Quatro pontos exigem definição: correção de metadado com trilha antes/depois e limites dos campos corrigíveis; reaprovação após `SYNC_CANCELLED` com ciclo inequívoco e sem reativar aprovação revogada; critério documental observável de autenticidade; ordenação determinística, replay, colisões e duplicidade semântica. Parecer: [PARECER-INDEPENDENTE-REVISAO-3G-R6-R2-E-INSTRUCAO-R6-R3.md](PARECER-INDEPENDENTE-REVISAO-3G-R6-R2-E-INSTRUCAO-R6-R3.md).
+
+Única atividade autorizada agora: [instrução Muse 3G-R6-R3](INSTRUCAO-MUSE-FASE3G-R6-R3-SEMANTICA-CORRECAO-REAPROVACAO-AUTENTICIDADE-ORDEM.md), exclusivamente documental e sintética. Após correção, parar para revisão independente. **3G-R7, arquitetura, implementação, código, testes executados, nova medição, áudio/vídeo/edit, instalação, contratação ou gasto não estão autorizados.** REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; precisão independente não demonstrada; regra pré-edit ativa.
