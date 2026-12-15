@@ -1,3 +1,7 @@
+## Estudo prático dos 19 vídeos de Angelo — provas V3 para julgamento (15/12/2026)
+
+Os 19 vídeos foram localizados (links de Angelo fora das quotas do Lote 11: T01–T05 + Y01–Y14), inspecionados em folhas de 24 quadros cada e estudados na prática: três provas verticais de 6 s no mesmo estilo (colagem MPB, saturado kinetic, vermelho/rosa), iteradas V1→V2→V3 com crítica própria entre rodadas. Estudo em `ESTUDO-19-VIDEOS-ANGELO.md`, relatório em `RELATORIO-EXECUCAO-ESTUDO-19-VIDEOS.md`. Isso corrige a limitação da D4. Aguardando julgamento de Angelo; sem vídeo musical/sincronismo/render final.
+
 ## Fase D4 executada — seis estudos de estilo + prova pôster para julgamento (15/12/2026)
 
 Cenário elogiado da V3 preservado como módulo reutilizável (recurso, não padrão): `MODULO-CENARIO-CORREDOR-FASE-D4.md`. Matriz de estilos com fontes/proveniência: `MATRIZ-ESTILOS-FASE-D4.md`. Seis estudos originais silenciosos de 3,0 s (água, risografia, neon, floresta, espaço, deserto) + sétima prova no estilo pôster animado pedido por Angelo, três rodadas de crítica por estudo, relatório em `RELATORIO-EXECUCAO-FASE-D4.md`. Limitação honesta: os 19 vídeos do adendo não foram localizados como conjunto identificável nesta execução (`INVENTARIO-19-VIDEOS-ANGELO-D4.md`); não se afirma que foram estudados. Sem vídeo musical/sincronismo/render final. Aguardando julgamento de Angelo.
