@@ -360,3 +360,14 @@ Publicado [FASE3G-R1-CORRECOES-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md](FASE3G-R1-C
 - REQ-SIN-06 e G1/G2/G3 pendentes. Regra permanente pré-edit: teste audiovisual do recorte exato e aprovação explícita de Angelo vinculada ao manifesto; silêncio não aprova.
 - Parada após 3G-R4: aguardar nova revisão independente; nenhuma fase posterior autorizada automaticamente.
 
+# Snapshot vigente — 15/12/2026, revisão independente 3G-R4 e autorização limitada 3G-R5 (precedência sobre registros históricos abaixo)
+
+- Commit Muse 3G-R4: `71aa5dcddd2fa62ed70704ceb5efa2d13f6b5be1`. Veredito independente: aprovada documentalmente com ressalva técnica R13.
+- R10–R12 fechadas documentalmente: censura exige suporte válido até a borda; exceção editorial `display_end < phonetic_end_lower_bound` bloqueia pacote aprovável; estados canônicos `PREFLIGHT_PASS`, `PREFLIGHT_INCONCLUSIVE`, `PREFLIGHT_BLOCKED` separados de `SYNC_APPROVED`.
+- R13 pendente: `uncertainty_end` na fórmula de `phonetic_end_lower_bound` não tem definição operacional suficiente. Deve ser margem temporal unilateral conservadora, com domínio, unidade/timebase, origem, cálculo, componentes e regra de calibração; não pode ser desvio-padrão/erro médio/tolerância sem semântica. Ausente/não quantificável/incompatível não pode virar zero; falha segura.
+- Próxima e única atividade autorizada: Fase 3G-R5 exclusivamente documental, conforme `INSTRUCAO-MUSE-FASE3G-R5-INCERTEZA-TEMPORAL.md`; corrigir adendo/matriz/fechamento/README/Plano-mestre/estado e parar para revisão independente.
+- Não autorizado: arquitetura/framework, código, protótipo, execução, testes automatizados/acústicos, áudio, stem, música, prévia, vídeo, edit, download/instalação, corpus, anotadores, contratação ou gastos. Não modificar E4 humano REV2.
+- Método aprovado perceptivamente em três vozes apenas para sincronização assistida de palavras; sílaba fonética e acurácia estatística geral não demonstradas. Trava automática não implementada; nenhum teste automatizado dos contratos executado; nenhuma garantia implementada.
+- REQ-SIN-06 e G1/G2/G3 pendentes. Regra pré-edit: teste de sincronismo do recorte exato e aprovação explícita de Angelo vinculada ao manifesto; silêncio não aprova.
+- Parada após R5: aguardar revisão independente; nenhuma fase posterior autorizada automaticamente.
+
