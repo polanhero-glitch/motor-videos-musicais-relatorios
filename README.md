@@ -1,3 +1,7 @@
+## R8-B1-R3-D1 — Fase D3 autorizada: reinício criativo após rejeição das V2 (15/12/2026)
+
+Angelo avaliou as V2: “Está melhorando, porém ainda está muito ruim.” A D2 fica encerrada como tentativa rejeitada. A revisão do relatório mostrou continuidade de fórmulas (palavra gigante/cascata, morph com squash, cartas/lábios, animal em tela cheia, ornamentos e parallax de pôster). A D3 exige abandonar essas receitas e desenvolver três novas direções de arte por desafio, selecionar as mais fortes e produzir três V3 radicalmente distintas. [Instrução D3 — reinício criativo e salto de qualidade](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D3-REINICIO-CRIATIVO-E-SALTO-DE-QUALIDADE.md). V3 continuam silenciosas, 2–4 s, 1080×1920/30 fps. Sem vídeo musical, sincronismo, Chove Chuva ou render final.
+
 ## Fase D2 executada — três V2 para julgamento de Angelo (15/12/2026)
 
 V1 inspecionadas integralmente (90/90 quadros cada). V2 produzidas com palavra gigante legível, cascata com overshoot, morph central com squash, onça em tela cheia com SELVAGEM em cascata; rodadas fracas descartadas e refeitas antes da entrega. Relatório: `RELATORIO-EXECUCAO-FASE-D2.md`. Sem vídeo musical/sincronismo/render final. Aguardando julgamento de Angelo.
