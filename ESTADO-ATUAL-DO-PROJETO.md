@@ -2,6 +2,18 @@
 
 # Snapshot vigente — 15/12/2026 (precedência sobre registros históricos abaixo)
 
+- Fase 3G revisada: aprovada com ressalvas técnicas obrigatórias; parecer independente publicado.
+- Próxima etapa autorizada: Fase 3G-R1 exclusivamente documental, para resolver R1–R6 (manifesto/aprovação sem circularidade; prévia diagnóstica versus render final; fronteira terminal; proveniência de derivados; preflight; classificação honesta da evidência).
+- Não autorizado: arquitetura/framework, código, implementação de gate/render, áudio, stem, novo teste/música/vídeo/edit, corpus, validação humana, anotadores, instalações, contratação ou gastos.
+- Método: aprovado perceptivamente por Angelo em três vozes para sincronização assistida de palavras; não valida sílabas fonéticas nem acurácia estatística geral.
+- Regra permanente pré-edit: teste com áudio do recorte exato enviado a Angelo; nenhuma edit antes de aprovação explícita vinculada ao manifesto exato. Silêncio não aprova; mudança relevante invalida.
+- Trava automática: não implementada; checklist manual.
+- Gates: REQ-SIN-06 e G1/G2/G3 pendentes; E4 humano REV2 inalterado.
+- Parada: após a publicação da 3G-R1, aguardar nova revisão independente. Nenhuma fase posterior autorizada automaticamente.
+- Precedência: este snapshot prevalece sobre registros históricos abaixo, preservados para rastreabilidade.
+
+# Snapshot vigente — 15/12/2026 (precedência sobre registros históricos abaixo)
+
 - **Fase 3G documental concluída:** especificação de engenharia independente de tecnologia do sincronismo + matriz de rastreabilidade + fechamento publicados nesta entrega, sobre o parecer `34a7377` e a instrução `ebb2869`. Parado para revisão independente e decisão de Angelo.
 - **Método de sincronização:** aprovação perceptiva de Angelo em três vozes para sincronização assistida de palavras. Isso não valida estatisticamente o método nem demonstra fronteiras fonéticas de sílabas.
 - **Regra permanente:** antes de toda edit, enviar a Angelo o teste com áudio da música/gravação/trecho exatos; só iniciar a edit após aprovação explícita vinculada à versão/manifesto. Silêncio não aprova; alterações relevantes invalidam a aprovação e voltam a `SYNC_TEST_PENDING`.
