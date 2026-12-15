@@ -1,3 +1,14 @@
+# Snapshot vigente — 15/12/2026, revisão 3G-R1 e autorização limitada 3G-R2 (precedência sobre registros históricos abaixo)
+
+- Commit Muse 3G-R1: `5e41bb4b59699352b783adf87dd84b4cdbdc89d5`. Revisão independente: aprovada com ressalva técnica R7.
+- R1–R6 do parecer anterior foram incorporados: manifesto `M` e evento externo `A`; prévia diagnóstica separada de render final; proveniência ampliada; preflight independente; matriz honesta sobre evidência/testes/garantias.
+- Ressalva R7: `terminal_boundary` é limite superior, não fim visual automático. Não atribuir `display_end = terminal_boundary` só por censura/fim do recorte; distinguir `terminal_boundary`, `phonetic_end` e `display_end`, com origem/regra próprias.
+- Próxima e única atividade autorizada: Fase 3G-R2 exclusivamente documental, conforme `INSTRUCAO-MUSE-FASE3G-R2-FRONTEIRA-TERMINAL-REQ-SIN-06.md`. Atualizar adendo, matriz, fechamento, README e estado; preservar histórico; depois parar para revisão.
+- Não autorizado: arquitetura/framework, código, protótipo, execução, gate/render, áudio, stem, teste acústico, música, vídeo, edit, prévia, download/instalação, corpus, anotadores, contratação ou gastos.
+- Método aprovado perceptivamente em três vozes apenas para sincronização assistida de palavras; sílaba fonética e acurácia estatística geral não demonstradas. Trava automática não implementada; nenhum teste automatizado dos contratos executado.
+- REQ-SIN-06 e G1/G2/G3 pendentes; E4 humano REV2 inalterado. Regra permanente pré-edit ativa: teste audiovisual do recorte exato e aprovação explícita de Angelo vinculada ao manifesto; silêncio não aprova.
+- Parecer: `PARECER-INDEPENDENTE-FASE3G-R1-E-INSTRUCAO-FASE3G-R2-REQ-SIN-06.md`.
+
 # Estado atual do projeto — referência de continuidade
 
 # Snapshot vigente — 15/12/2026, Fase 3G-R1 (precedência sobre registros históricos abaixo)
