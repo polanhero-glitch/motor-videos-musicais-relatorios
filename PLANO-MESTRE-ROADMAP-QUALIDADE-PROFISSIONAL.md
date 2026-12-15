@@ -539,3 +539,12 @@ Próximo passo autorizado: preparar somente o pacote documental de decisão do p
 Angelo escolheu a Opção B no pacote f0036f3. Revisão independente exige separar dois anotadores, terceiro adjudicador, custodiante, executor e avaliador independente do desenvolvimento; ChatGPT não pode ser o avaliador independente porque participou do desenvolvimento/revisão. A gravação/trecho não está aprovada para compartilhamento com terceiros, e autorização de uso pessoal não é licença automática para isso. Parecer: [PARECER-INDEPENDENTE-PACOTE-DECISAO-OPCAO-B-F0036F3.md](PARECER-INDEPENDENTE-PACOTE-DECISAO-OPCAO-B-F0036F3.md).
 
 Próximo passo: somente estimativa documental por preços públicos, escopo anonimizado, cenários de volume e checklist de direitos/privacidade, conforme [instrução à Muse](INSTRUCAO-MUSE-ESTIMATIVA-COTACAO-OPCAO-B-SEM-CONTATO.md). Não contatar fornecedores nem enviar material; sem formulários, cadastro, negociação, compromisso, contratação ou gastos. Se tarifas não forem públicas/confiáveis, reportar “não cotável sem contato”. Após os entregáveis, parar para Angelo decidir se autoriza uma etapa separada de contato. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.
+
+
+## Adendo — cancelamento da cotação Opção B e próximo passo proposto (15/12/2026)
+
+Angelo cancelou a cotação de independência completa. A Muse informou que parou antes de qualquer contato, gasto ou publicação. O cancelamento está registrado em [REGISTRO-CANCELAMENTO-COTACAO-OPCAO-B-E-PROXIMO-PASSO-PROPOSTO.md](REGISTRO-CANCELAMENTO-COTACAO-OPCAO-B-E-PROXIMO-PASSO-PROPOSTO.md). A instrução de estimativa anterior é mantida para rastreabilidade histórica, mas revogada para trabalho futuro.
+
+Sem contratação, recomenda-se como próximo passo uma preparação documental 3G-R6: cenários sintéticos e oráculos/critério de aceitação para manifesto e aprovação append-only, invalidação, preflight, censura à direita, incerteza, exceções editoriais e bloqueio do render final. A proposta [PROPOSTA-3G-R6-CONFORMIDADE-DOCUMENTAL-SEM-CONTRATACAO.md](PROPOSTA-3G-R6-CONFORMIDADE-DOCUMENTAL-SEM-CONTRATACACAO.md) está sujeita à decisão explícita de Angelo; não é autorização para iniciar R6.
+
+Até autorização, nenhuma atividade nova. Sem arquitetura, código, implementação, execução, testes, áudio, stem, música, vídeo, prévia, edit, instalação/download, anotadores, contato, compartilhamento, contratação ou gasto. A precisão independente permanece não demonstrada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.
