@@ -1,0 +1,255 @@
+{
+ "fase": "3B reprodutibilidade e fronteira lexical REQ-SIN-06",
+ "data": "2026-12-14",
+ "audio_publicado": false,
+ "fontes_locais_nao_publicadas": [
+  {
+   "papel": "mixagem recorte autorizado 26,2-51,2s da faixa",
+   "arquivo": "clipe_chove_chuva_26p2_51p2.wav",
+   "sha256": "e97f6b13876c9d59e5d1c91bbee18dfaba426c4232ed658100310fe38af07c9e",
+   "bytes": 4410078,
+   "formato": "WAV pcm_s16le",
+   "sample_rate_hz": 44100,
+   "canais": 2,
+   "bits": 16,
+   "duracao_s": 25.0,
+   "origem_temporal": "tempo 0 do clipe = 26,2 s da faixa"
+  },
+  {
+   "papel": "stem vocal Demucs da Fase 1",
+   "arquivo": "stem_vocal.wav",
+   "sha256": "72aa2e0b26f485e55b10e38102869085271bd7f07df055db5fe664a02b3b9ac1",
+   "bytes": 4410044,
+   "formato": "WAV pcm_s16le",
+   "sample_rate_hz": 44100,
+   "canais": 2,
+   "bits": 16,
+   "duracao_s": 25.0,
+   "origem_temporal": "mesma origem da mixagem, sem offset aplicado"
+  }
+ ],
+ "ambiente": {
+  "python": "3.12.3",
+  "librosa": "1.0.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "soundfile": "0.14.0"
+ },
+ "comando_reproducao": "python continuidade.py (venv do projeto, script exato da Fase 3A, sem alterar parametros)",
+ "reproducao": {
+  "exit_code": 0,
+  "stderr_bytes": 0,
+  "resultados_sha256_antes": "30231c75be3ed4246db99f261e8975ff945a0f9a38ad450edf513a4bce90b978",
+  "resultados_sha256_depois": "30231c75be3ed4246db99f261e8975ff945a0f9a38ad450edf513a4bce90b978",
+  "identico": true
+ },
+ "ctc_B0": {
+  "modelo": "jonatasgrosman/wav2vec2-large-xlsr-53-portuguese",
+  "revisao": "634ac655299bcdc46c83bc01da9bab52d2987e4f",
+  "resultados_fase2_sha256": "aea4b3f882ccd32219524721e0140c4365b53f151ea48a030e49991755b8754c",
+  "script_fase2_sha256": "a3570f3cede5fa04669150af3c3240cf71aad56ed333b231451bbcca9298f8a9",
+  "palavras_mixagem_primeiras_10": [
+   {
+    "word": "chove",
+    "start": 2.42,
+    "end": 3.38,
+    "syllables": [
+     {
+      "syllable": "cho",
+      "start": 2.42,
+      "end": 2.54
+     },
+     {
+      "syllable": "ve",
+      "start": 3.3,
+      "end": 3.38
+     }
+    ]
+   },
+   {
+    "word": "chuva",
+    "start": 3.66,
+    "end": 4.34,
+    "syllables": [
+     {
+      "syllable": "chu",
+      "start": 3.66,
+      "end": 3.78
+     },
+     {
+      "syllable": "va",
+      "start": 4.26,
+      "end": 4.34
+     }
+    ]
+   },
+   {
+    "word": "chove",
+    "start": 5.96,
+    "end": 6.28,
+    "syllables": [
+     {
+      "syllable": "cho",
+      "start": 5.96,
+      "end": 6.06
+     },
+     {
+      "syllable": "ve",
+      "start": 6.22,
+      "end": 6.28
+     }
+    ]
+   },
+   {
+    "word": "sem",
+    "start": 6.52,
+    "end": 6.78,
+    "syllables": [
+     {
+      "syllable": "sem",
+      "start": 6.52,
+      "end": 6.78
+     }
+    ]
+   },
+   {
+    "word": "parar",
+    "start": 6.9,
+    "end": 7.28,
+    "syllables": [
+     {
+      "syllable": "pa",
+      "start": 6.9,
+      "end": 7.02
+     },
+     {
+      "syllable": "rar",
+      "start": 7.14,
+      "end": 7.28
+     }
+    ]
+   },
+   {
+    "word": "chove",
+    "start": 9.58,
+    "end": 10.54,
+    "syllables": [
+     {
+      "syllable": "cho",
+      "start": 9.58,
+      "end": 9.68
+     },
+     {
+      "syllable": "ve",
+      "start": 10.46,
+      "end": 10.54
+     }
+    ]
+   },
+   {
+    "word": "chuva",
+    "start": 10.86,
+    "end": 11.54,
+    "syllables": [
+     {
+      "syllable": "chu",
+      "start": 10.86,
+      "end": 10.98
+     },
+     {
+      "syllable": "va",
+      "start": 11.46,
+      "end": 11.54
+     }
+    ]
+   },
+   {
+    "word": "chove",
+    "start": 13.14,
+    "end": 13.54,
+    "syllables": [
+     {
+      "syllable": "cho",
+      "start": 13.14,
+      "end": 13.24
+     },
+     {
+      "syllable": "ve",
+      "start": 13.4,
+      "end": 13.54
+     }
+    ]
+   },
+   {
+    "word": "sem",
+    "start": 13.68,
+    "end": 13.92,
+    "syllables": [
+     {
+      "syllable": "sem",
+      "start": 13.68,
+      "end": 13.92
+     }
+    ]
+   },
+   {
+    "word": "parar",
+    "start": 14.06,
+    "end": 14.46,
+    "syllables": [
+     {
+      "syllable": "pa",
+      "start": 14.06,
+      "end": 14.16
+     },
+     {
+      "syllable": "rar",
+      "start": 14.28,
+      "end": 14.46
+     }
+    ]
+   }
+  ]
+ },
+ "arquivos_pacote": {
+  "CRITERIOS-CONGELADOS.json": {
+   "sha256": "fc971511918896d92b0e8dbda952d84601ee73929fdd53cd431075eaa71e9045",
+   "bytes": 1709
+  },
+  "continuidade_fase3a_script_exato.py": {
+   "sha256": "208ca6bdda08dad0b46e7d80cb3a185a738dc8561acf9c8e030840206c74def1",
+   "bytes": 3640
+  },
+  "resultados_fase3a.json": {
+   "sha256": "30231c75be3ed4246db99f261e8975ff945a0f9a38ad450edf513a4bce90b978",
+   "bytes": 8289
+  },
+  "log_quadros_fase3a.csv": {
+   "sha256": "fa9457453b364fc1af5559b0cd29da39d42e9a4d4f16a546ab66bdb7de53365d",
+   "bytes": 298088
+  },
+  "auditoria.json": {
+   "sha256": "9425a3bca4235f39613a9268a42040e364278e2dec7a61c01773441ba4631a74",
+   "bytes": 8300
+  },
+  "auditoria_fase3b.py": {
+   "sha256": "0844b76f4bf0c57ba22c268afc461a465ae263e7967b307cbc83b9905b4a8d17",
+   "bytes": 5386
+  }
+ },
+ "timebase": {
+  "sr_analise_hz": 22050,
+  "hop_amostras": 220,
+  "hop_s_exato": 0.009977324263038548,
+  "hop_nominal_declarado_s": 0.01,
+  "janela_pyin_amostras": 2048,
+  "janela_pyin_s": 0.09287981859410431,
+  "janela_rms_amostras": 1014,
+  "janela_rms_s": 0.04598639455782313,
+  "center_pyin": true,
+  "center_rms": true,
+  "tempo_quadro": "t = indice * 220 / 22050",
+  "quadro_5p617_indice": 563,
+  "quadro_5p617_tempo_exato_s": 5.617233560090703
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "hop_amostras": 220,
+ "hop_s_exato": 0.009977324263038548,
+ "janela_pyin_s": 0.09287981859410431,
+ "janela_rms_s": 0.04598639455782313,
+ "fontes": {
+  "mixagem": {
+   "n_quadros": 2506,
+   "piso_rms": 0.08361183106899261,
+   "limiar_rms": 0.3328646949167364,
+   "quadros_continuos_total": 2,
+   "quadros_vozeados_total": 2020,
+   "f0_nan_total": 486,
+   "sensibilidade": {
+    "prob>=0.4": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "prob>=0.55": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "prob>=0.7": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "rms>=6dB": {
+     "chove#1": null,
+     "chuva#1 prolongado": 5.078,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": 12.232,
+     "controle instrumental 0.5-2.0": null
+    },
+    "rms>=12dB": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "rms>=20dB": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "rms>=40dB": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "estab<=1.0st": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "estab<=1.5st": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "estab<=3.0st": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "lacuna_parada>0.12s": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "lacuna_parada>0.25s": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    },
+    "lacuna_parada>0.4s": {
+     "chove#1": null,
+     "chuva#1 prolongado": null,
+     "chove#2": null,
+     "sem": null,
+     "chuva#2 sem ref": null,
+     "controle instrumental 0.5-2.0": null
+    }
+   },
+   "teste_lexical": [
+    {
+     "evento": "chove#1",
+     "ctc_fim_B0": 3.38,
+     "proxima_ancora_ctc_inicio": 3.66,
+     "fim_nucleo_continuidade": null,
+     "candidato_fim_lexical_limitado": null,
+     "ref_fim_angelo": 3.3,
+     "conflito": false
+    },
+    {
+     "evento": "chuva#1 prolongado",
+     "ctc_fim_B0": 4.34,
+     "proxima_ancora_ctc_inicio": 5.96,
+     "fim_nucleo_continuidade": null,
+     "candidato_fim_lexical_limitado": null,
+     "ref_fim_angelo": 5.6,
+     "conflito": false
+    },
+    {
+     "evento": "chove#2",
+     "ctc_fim_B0": 6.28,
+     "proxima_ancora_ctc_inicio": 6.52,
+     "fim_nucleo_continuidade": null,
+     "candidato_fim_lexical_limitado": null,
+     "ref_fim_angelo": 6.5,
+     "conflito": false
+    },
+    {
+     "evento": "sem",
+     "ctc_fim_B0": 6.78,
+     "proxima_ancora_ctc_inicio": 6.9,
+     "fim_nucleo_continuidade": null,
+     "candidato_fim_lexical_limitado": null,
+     "ref_fim_angelo": 6.9,
+     "conflito": false
+    },
+    {
+     "evento": "chuva#2 sem ref",
+     "ctc_fim_B0": 11.54,
+     "proxima_ancora_ctc_inicio": 13.14,
+     "fim_nucleo_continuidade": null,
+     "candidato_fim_lexical_limitado": null,
+     "ref_fim_angelo": null,
+     "conflito": false
+    }
+   ]
+  },
+  "stem": {
+   "n_quadros": 2506,
+   "piso_rms": 0.00014178943820297718,
+   "limiar_rms": 0.0005644739205735719,
+   "quadros_continuos_total": 1038,
+   "quadros_vozeados_total": 1741,
+   "f0_nan_total": 765,
+   "sensibilidade": {
+    "prob>=0.4": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.637,
+     "chove#2": 6.705,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.881,
+     "controle instrumental 0.5-2.0": null
+    },
+    "prob>=0.55": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "prob>=0.7": {
+     "chove#1": 3.472,
+     "chuva#1 prolongado": 5.597,
+     "chove#2": 6.665,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.761,
+     "controle instrumental 0.5-2.0": null
+    },
+    "rms>=6dB": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "rms>=12dB": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "rms>=20dB": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "rms>=40dB": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "estab<=1.0st": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.771,
+     "controle instrumental 0.5-2.0": null
+    },
+    "estab<=1.5st": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "estab<=3.0st": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "lacuna_parada>0.12s": {
+     "chove#1": 3.472,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.326,
+     "sem": 6.834,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "lacuna_parada>0.25s": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 5.617,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 12.861,
+     "controle instrumental 0.5-2.0": null
+    },
+    "lacuna_parada>0.4s": {
+     "chove#1": 3.851,
+     "chuva#1 prolongado": 6.156,
+     "chove#2": 6.685,
+     "sem": 7.094,
+     "chuva#2 sem ref": 13.34,
+     "controle instrumental 0.5-2.0": null
+    }
+   },
+   "teste_lexical": [
+    {
+     "evento": "chove#1",
+     "ctc_fim_B0": 3.38,
+     "proxima_ancora_ctc_inicio": 3.66,
+     "fim_nucleo_continuidade": 3.851,
+     "candidato_fim_lexical_limitado": 3.66,
+     "ref_fim_angelo": 3.3,
+     "conflito": true
+    },
+    {
+     "evento": "chuva#1 prolongado",
+     "ctc_fim_B0": 4.34,
+     "proxima_ancora_ctc_inicio": 5.96,
+     "fim_nucleo_continuidade": 5.617,
+     "candidato_fim_lexical_limitado": 5.617,
+     "ref_fim_angelo": 5.6,
+     "conflito": false
+    },
+    {
+     "evento": "chove#2",
+     "ctc_fim_B0": 6.28,
+     "proxima_ancora_ctc_inicio": 6.52,
+     "fim_nucleo_continuidade": 6.685,
+     "candidato_fim_lexical_limitado": 6.52,
+     "ref_fim_angelo": 6.5,
+     "conflito": true
+    },
+    {
+     "evento": "sem",
+     "ctc_fim_B0": 6.78,
+     "proxima_ancora_ctc_inicio": 6.9,
+     "fim_nucleo_continuidade": 7.094,
+     "candidato_fim_lexical_limitado": 6.9,
+     "ref_fim_angelo": 6.9,
+     "conflito": true
+    },
+    {
+     "evento": "chuva#2 sem ref",
+     "ctc_fim_B0": 11.54,
+     "proxima_ancora_ctc_inicio": 13.14,
+     "fim_nucleo_continuidade": 12.861,
+     "candidato_fim_lexical_limitado": 12.861,
+     "ref_fim_angelo": null,
+     "conflito": false
+    }
+   ]
+  }
+ }
+}

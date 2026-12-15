@@ -1,0 +1,24 @@
+{
+  "congelado_antes_da_analise": true,
+  "hipoteses": [
+    "H1: apos o fim CTC de chuva (4.34s), ha continuidade vozeada da vogal sustentada ate perto do fim de Angelo (5.6s, margem +-0.15s), detectavel por vozeamento+F0+energia no stem, nao por energia isolada na mixagem",
+    "H2: fins CTC de palavras curtas (chove 3.38, chove 6.28, sem 6.78) nao mostram continuidade vozeada longa alem de 0.3s",
+    "H3: mixagem e stem divergem em energia por causa do instrumental; vozeamento/F0 no stem e mais especifico que RMS"
+  ],
+  "parametros": {
+    "sr": 22050, "hop_ms": 10, "janela_ms": 46,
+    "f0_min_hz": 65, "f0_max_hz": 600,
+    "vozeamento": "autocorrelacao normalizada no lag de F0 (yin) >= 0.55",
+    "f0_estavel": "mediana movel 150ms, desvio em semitons <= 1.5 dentro da janela de continuidade",
+    "energia": "RMS do stem >= piso + 12 dB, piso = percentil 10 do RMS do stem no clipe inteiro",
+    "continuidade": "quadro vozeado E F0 estavel E energia acima do limiar; lacunas <= 120ms toleradas; fim = ultimo quadro continuo antes de lacuna > 250ms",
+    "janela_busca": "do fim CTC ate min(inicio CTC da proxima palavra + 0.2s, fim CTC + 2.0s)",
+    "fontes": ["mixagem", "stem Demucs"],
+    "nenhum_descritor_isolado_decide": true
+  },
+  "referencia_angelo_margem_s": 0.15,
+  "eventos": ["chove 2.2-3.3", "chuva 3.5-5.6", "chove 6.0-6.5", "sem 6.5-6.9", "segundo chuva CTC 10.86-11.54 sem referencia humana"],
+  "falso_positivo": "continuidade longa onde Angelo marca fim curto, ou continuidade em trecho instrumental conhecido",
+  "falso_negativo": "sem continuidade detectada ate 5.45s no chuva prolongado",
+  "inconclusivo": "fontes divergem > 0.3s ou F0 instavel sem vozeamento claro"
+}

@@ -1,0 +1,629 @@
+{
+ "mixagem": {
+  "piso_rms": 0.08361183106899261,
+  "limiar_rms": 0.3328647017478943,
+  "eventos": [
+   {
+    "evento": "chove#1",
+    "ctc_inicio": 2.42,
+    "ctc_fim": 3.38,
+    "ref_fim_angelo": 3.3,
+    "busca": [
+     3.38,
+     3.86
+    ],
+    "ultimo_continuo": null,
+    "extensao_apos_ctc_s": null,
+    "quadros_continuos": 0,
+    "f0_mediana_hz": null,
+    "f0_p10_p90_hz": null,
+    "prob_vozeamento_media": null,
+    "rms_db_rel_piso_mediana": null
+   },
+   {
+    "evento": "chuva#1 prolongado",
+    "ctc_inicio": 3.66,
+    "ctc_fim": 4.34,
+    "ref_fim_angelo": 5.6,
+    "busca": [
+     4.34,
+     6.16
+    ],
+    "ultimo_continuo": null,
+    "extensao_apos_ctc_s": null,
+    "quadros_continuos": 0,
+    "f0_mediana_hz": null,
+    "f0_p10_p90_hz": null,
+    "prob_vozeamento_media": null,
+    "rms_db_rel_piso_mediana": null
+   },
+   {
+    "evento": "chove#2",
+    "ctc_inicio": 5.96,
+    "ctc_fim": 6.28,
+    "ref_fim_angelo": 6.5,
+    "busca": [
+     6.28,
+     6.72
+    ],
+    "ultimo_continuo": null,
+    "extensao_apos_ctc_s": null,
+    "quadros_continuos": 0,
+    "f0_mediana_hz": null,
+    "f0_p10_p90_hz": null,
+    "prob_vozeamento_media": null,
+    "rms_db_rel_piso_mediana": null
+   },
+   {
+    "evento": "sem",
+    "ctc_inicio": 6.52,
+    "ctc_fim": 6.78,
+    "ref_fim_angelo": 6.9,
+    "busca": [
+     6.78,
+     7.1
+    ],
+    "ultimo_continuo": null,
+    "extensao_apos_ctc_s": null,
+    "quadros_continuos": 0,
+    "f0_mediana_hz": null,
+    "f0_p10_p90_hz": null,
+    "prob_vozeamento_media": null,
+    "rms_db_rel_piso_mediana": null
+   },
+   {
+    "evento": "chuva#2 sem ref",
+    "ctc_inicio": 10.86,
+    "ctc_fim": 11.54,
+    "ref_fim_angelo": null,
+    "busca": [
+     11.54,
+     13.34
+    ],
+    "ultimo_continuo": null,
+    "extensao_apos_ctc_s": null,
+    "quadros_continuos": 0,
+    "f0_mediana_hz": null,
+    "f0_p10_p90_hz": null,
+    "prob_vozeamento_media": null,
+    "rms_db_rel_piso_mediana": null
+   },
+   {
+    "evento": "controle instrumental 0.5-2.0",
+    "ctc_inicio": 0.5,
+    "ctc_fim": 0.5,
+    "ref_fim_angelo": null,
+    "busca": [
+     0.5,
+     2.0
+    ],
+    "ultimo_continuo": null,
+    "extensao_apos_ctc_s": null,
+    "quadros_continuos": 0,
+    "f0_mediana_hz": null,
+    "f0_p10_p90_hz": null,
+    "prob_vozeamento_media": null,
+    "rms_db_rel_piso_mediana": null
+   }
+  ],
+  "serie_chuva_3p5_6p2_t_cont_f0_prob_db": [
+   [
+    3.5,
+    false,
+    null,
+    0.01,
+    1.2
+   ],
+   [
+    3.6,
+    false,
+    null,
+    0.01,
+    7.5
+   ],
+   [
+    3.7,
+    false,
+    76.0,
+    0.32,
+    9.3
+   ],
+   [
+    3.8,
+    false,
+    82.0,
+    0.11,
+    10.0
+   ],
+   [
+    3.9,
+    false,
+    83.0,
+    0.11,
+    10.0
+   ],
+   [
+    4.0,
+    false,
+    80.0,
+    0.13,
+    10.3
+   ],
+   [
+    4.1,
+    false,
+    77.0,
+    0.48,
+    9.8
+   ],
+   [
+    4.2,
+    false,
+    76.0,
+    0.02,
+    3.6
+   ],
+   [
+    4.3,
+    false,
+    101.0,
+    0.01,
+    7.6
+   ],
+   [
+    4.4,
+    false,
+    99.0,
+    0.04,
+    7.0
+   ],
+   [
+    4.5,
+    false,
+    75.0,
+    0.03,
+    8.0
+   ],
+   [
+    4.6,
+    false,
+    75.0,
+    0.48,
+    10.6
+   ],
+   [
+    4.7,
+    false,
+    75.0,
+    0.48,
+    10.1
+   ],
+   [
+    4.8,
+    false,
+    75.0,
+    0.43,
+    9.9
+   ],
+   [
+    4.9,
+    false,
+    76.0,
+    0.48,
+    9.4
+   ],
+   [
+    5.0,
+    false,
+    75.0,
+    0.62,
+    8.7
+   ],
+   [
+    5.1,
+    false,
+    75.0,
+    0.32,
+    7.5
+   ],
+   [
+    5.2,
+    false,
+    75.0,
+    0.07,
+    9.0
+   ],
+   [
+    5.3,
+    false,
+    76.0,
+    0.32,
+    8.8
+   ],
+   [
+    5.4,
+    false,
+    75.0,
+    0.08,
+    9.0
+   ],
+   [
+    5.5,
+    false,
+    75.0,
+    0.55,
+    10.7
+   ],
+   [
+    5.6,
+    false,
+    76.0,
+    0.18,
+    10.4
+   ],
+   [
+    5.7,
+    false,
+    73.0,
+    0.02,
+    8.1
+   ],
+   [
+    5.8,
+    false,
+    74.0,
+    0.05,
+    7.6
+   ],
+   [
+    5.9,
+    false,
+    75.0,
+    0.02,
+    2.1
+   ],
+   [
+    6.0,
+    false,
+    84.0,
+    0.01,
+    4.7
+   ],
+   [
+    6.1,
+    false,
+    null,
+    0.13,
+    12.9
+   ],
+   [
+    6.2,
+    false,
+    null,
+    0.06,
+    4.8
+   ]
+  ]
+ },
+ "stem": {
+  "piso_rms": 0.00014178943820297718,
+  "limiar_rms": 0.0005644739139825106,
+  "eventos": [
+   {
+    "evento": "chove#1",
+    "ctc_inicio": 2.42,
+    "ctc_fim": 3.38,
+    "ref_fim_angelo": 3.3,
+    "busca": [
+     3.38,
+     3.86
+    ],
+    "ultimo_continuo": 3.472,
+    "extensao_apos_ctc_s": 0.092,
+    "quadros_continuos": 10,
+    "f0_mediana_hz": 267.6,
+    "f0_p10_p90_hz": [
+     267.6,
+     269.2
+    ],
+    "prob_vozeamento_media": 0.847,
+    "rms_db_rel_piso_mediana": 60.8
+   },
+   {
+    "evento": "chuva#1 prolongado",
+    "ctc_inicio": 3.66,
+    "ctc_fim": 4.34,
+    "ref_fim_angelo": 5.6,
+    "busca": [
+     4.34,
+     6.16
+    ],
+    "ultimo_continuo": 5.617,
+    "extensao_apos_ctc_s": 1.277,
+    "quadros_continuos": 129,
+    "f0_mediana_hz": 300.4,
+    "f0_p10_p90_hz": [
+     298.7,
+     302.1
+    ],
+    "prob_vozeamento_media": 0.905,
+    "rms_db_rel_piso_mediana": 61.8
+   },
+   {
+    "evento": "chove#2",
+    "ctc_inicio": 5.96,
+    "ctc_fim": 6.28,
+    "ref_fim_angelo": 6.5,
+    "busca": [
+     6.28,
+     6.72
+    ],
+    "ultimo_continuo": 6.685,
+    "extensao_apos_ctc_s": 0.405,
+    "quadros_continuos": 18,
+    "f0_mediana_hz": 254.8,
+    "f0_p10_p90_hz": [
+     249.3,
+     298.7
+    ],
+    "prob_vozeamento_media": 0.812,
+    "rms_db_rel_piso_mediana": 58.7
+   },
+   {
+    "evento": "sem",
+    "ctc_inicio": 6.52,
+    "ctc_fim": 6.78,
+    "ref_fim_angelo": 6.9,
+    "busca": [
+     6.78,
+     7.1
+    ],
+    "ultimo_continuo": 7.094,
+    "extensao_apos_ctc_s": 0.314,
+    "quadros_continuos": 14,
+    "f0_mediana_hz": 202.2,
+    "f0_p10_p90_hz": [
+     199.7,
+     204.8
+    ],
+    "prob_vozeamento_media": 0.726,
+    "rms_db_rel_piso_mediana": 61.0
+   },
+   {
+    "evento": "chuva#2 sem ref",
+    "ctc_inicio": 10.86,
+    "ctc_fim": 11.54,
+    "ref_fim_angelo": null,
+    "busca": [
+     11.54,
+     13.34
+    ],
+    "ultimo_continuo": 12.861,
+    "extensao_apos_ctc_s": 1.321,
+    "quadros_continuos": 125,
+    "f0_mediana_hz": 302.1,
+    "f0_p10_p90_hz": [
+     302.1,
+     303.9
+    ],
+    "prob_vozeamento_media": 0.936,
+    "rms_db_rel_piso_mediana": 63.0
+   },
+   {
+    "evento": "controle instrumental 0.5-2.0",
+    "ctc_inicio": 0.5,
+    "ctc_fim": 0.5,
+    "ref_fim_angelo": null,
+    "busca": [
+     0.5,
+     2.0
+    ],
+    "ultimo_continuo": null,
+    "extensao_apos_ctc_s": null,
+    "quadros_continuos": 0,
+    "f0_mediana_hz": null,
+    "f0_p10_p90_hz": null,
+    "prob_vozeamento_media": null,
+    "rms_db_rel_piso_mediana": null
+   }
+  ],
+  "serie_chuva_3p5_6p2_t_cont_f0_prob_db": [
+   [
+    3.5,
+    false,
+    266.0,
+    0.18,
+    56.2
+   ],
+   [
+    3.6,
+    false,
+    null,
+    0.01,
+    54.8
+   ],
+   [
+    3.7,
+    false,
+    351.0,
+    0.01,
+    45.8
+   ],
+   [
+    3.8,
+    true,
+    331.0,
+    0.95,
+    61.4
+   ],
+   [
+    3.9,
+    true,
+    331.0,
+    0.95,
+    62.0
+   ],
+   [
+    4.0,
+    true,
+    320.0,
+    0.89,
+    63.2
+   ],
+   [
+    4.1,
+    true,
+    309.0,
+    0.95,
+    63.3
+   ],
+   [
+    4.2,
+    true,
+    302.0,
+    0.89,
+    57.9
+   ],
+   [
+    4.3,
+    true,
+    299.0,
+    0.69,
+    56.8
+   ],
+   [
+    4.4,
+    true,
+    297.0,
+    0.89,
+    60.9
+   ],
+   [
+    4.5,
+    true,
+    299.0,
+    0.95,
+    61.2
+   ],
+   [
+    4.6,
+    true,
+    300.0,
+    0.76,
+    59.9
+   ],
+   [
+    4.7,
+    true,
+    300.0,
+    0.89,
+    60.7
+   ],
+   [
+    4.8,
+    true,
+    300.0,
+    0.83,
+    61.2
+   ],
+   [
+    4.9,
+    true,
+    302.0,
+    0.89,
+    61.6
+   ],
+   [
+    5.0,
+    true,
+    300.0,
+    0.95,
+    62.3
+   ],
+   [
+    5.1,
+    true,
+    300.0,
+    0.89,
+    62.8
+   ],
+   [
+    5.2,
+    true,
+    299.0,
+    0.89,
+    63.2
+   ],
+   [
+    5.3,
+    true,
+    302.0,
+    0.95,
+    63.5
+   ],
+   [
+    5.4,
+    true,
+    300.0,
+    0.95,
+    62.9
+   ],
+   [
+    5.5,
+    true,
+    300.0,
+    0.95,
+    62.0
+   ],
+   [
+    5.6,
+    true,
+    302.0,
+    0.89,
+    61.5
+   ],
+   [
+    5.7,
+    false,
+    343.0,
+    0.06,
+    57.8
+   ],
+   [
+    5.8,
+    false,
+    361.0,
+    0.04,
+    53.8
+   ],
+   [
+    5.9,
+    false,
+    null,
+    0.01,
+    53.0
+   ],
+   [
+    6.0,
+    false,
+    250.0,
+    0.15,
+    55.2
+   ],
+   [
+    6.1,
+    true,
+    251.0,
+    0.69,
+    67.9
+   ],
+   [
+    6.2,
+    true,
+    256.0,
+    0.95,
+    59.2
+   ]
+  ]
+ }
+}
