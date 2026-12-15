@@ -105,3 +105,12 @@ O próximo passo autorizado por este acordo é **planejamento documental do prot
 A Muse deve aguardar o julgamento das três provas R3-C1 por Angelo antes de iniciar essa próxima etapa. Após eventual autorização, deve executar o protocolo em pequena escala e parar para revisão independente e avaliação visual de Angelo.
 
 **Conclusão:** estudar edits externos em profundidade, sim; usar ou imitar suas obras no resultado, não. O projeto deve aprender com os mecanismos e princípios observáveis e construir uma linguagem visual própria.
+
+
+## Adendo — julgamento das provas R3-C1 e ativação da nova direção (15/12/2026)
+
+Angelo julgou as três provas R8-B1-R3-C1 e rejeitou-as expressamente por considerar os efeitos muito simples e insuficientes. A condição anterior de aguardar esse julgamento foi satisfeita; o status `WAITING_FOR_MOTION_PROOF_APPROVAL` está encerrado como `REJECTED_BY_ANGELO`. Preservar as provas e seus relatórios como histórico, sem retocar, reciclar ou apresentá-los como válidos.
+
+A nova instrução operacional é [R8-B1-R3-D1 — estudo de edits externos na VM e provas originais](INSTRUCAO-MUSE-R8-B1-R3-D1-ESTUDO-DE-EDITS-EXTERNOS-NA-VM-E-PROVAS-ORIGINAIS.md), commit `cfa0e7f`. A Muse está autorizada a iniciar inventário, verificação de condições de acesso e estudo em pequena escala de edits externos. Downloads só quando legitimamente disponibilizados/autorizados e compatíveis com os termos aplicáveis; se houver dúvida, não baixar. Não contornar controles de acesso. Os arquivos e frames permanecem locais/privados.
+
+A ordem é: (A) selecionar e verificar acesso; (B) inspecionar sequencialmente todos os frames dos trechos escolhidos; (C) documentar observações e princípios técnicos abstratos; (D) após revisão independente do dossier, criar três provas originais, sem reutilizar nem imitar a expressão das referências. A nova etapa substitui R3-C1; não é uma autorização para vídeo musical, roteiro, edição de `Chove Chuva` ou render final. Os limites de direitos, privacidade, custos, instalação e gates técnicos permanecem.
