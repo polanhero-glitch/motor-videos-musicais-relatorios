@@ -22,8 +22,8 @@ Companheira de [ESPECIFICACAO-INTEGRADA-V1.md](ESPECIFICACAO-INTEGRADA-V1.md). E
 - **Prova:** cena com direção de arte e storyboard prévios, música real autorizada com voz, texto shaped, fonte variável, animação por palavra/sílaba com override, foto/vídeo real autorizado, máscara/recorte, oclusão, efeitos combinados, transições, gancho, @ na cena e exportação 1080×1920/30 fps; durações progressivas (10/30/60 s e maior definida pelo uso) sem extrapolação linear não medida.
 - **Não prova:** estabilidade de produção longa além do medido, retenção de plataforma, arquitetura definitiva.
 - **Requisitos:** REQ-PROD-03, REQ-CORE-01/03/04/06, REQ-TIP-02/05/09, REQ-COM-05..09, REQ-REN-01/03/04/05.
-- **Critérios:** peça julgada como audiovisual (três níveis de qualidade), determinismo e exportação verificados, desempenho contra orçamento aprovado por Angelo.
-- **Parada/alternativa:** cena que só funciona como colagem de testes reprova como cena; custo acima do orçamento gera decisão explícita (estratégia, GPU, escopo da cena), nunca corte silencioso de capacidade.
+- **Critérios:** peça julgada como audiovisual (três níveis de qualidade), determinismo, integridade, estabilidade e exportação verificados. Tempo de render é medido e reportado, mas não há teto nem reprovação por demora (decisão D-01 de Angelo); falha, corrupção, travamento ou incapacidade de concluir continuam reprovando.
+- **Parada/alternativa:** cena que só funciona como colagem de testes reprova como cena; problema de estabilidade, memória, disco ou conclusão gera investigação e alternativa técnica. Não cortar capacidade apenas para acelerar render.
 
 ## Gates — todos pendentes, nenhum aprovado
 
@@ -31,7 +31,7 @@ Companheira de [ESPECIFICACAO-INTEGRADA-V1.md](ESPECIFICACAO-INTEGRADA-V1.md). E
 |---|---|---|---|---|
 | G1 Tipografia e sincronização | shaping/rasterização granular confiáveis **e** método musical real editável? | Exp.2 + adendo (já existentes) **e** E4 executado com escuta e anotação | REQ-TIP-01..09, REQ-SIN-01..05 | **pendente** — metade tipográfica demonstrada no escopo, metade musical não |
 | G2 Composição e mídia | multicamadas, máscaras, efeitos combinados e mídia real autorizada se sustentam? | E3 executado, incluindo tracking ou sua refutação medida | REQ-COM-01..06, REQ-EFE-01..04, REQ-MID-01..03 | **pendente** |
-| G3 Integração e escala | cena representativa, exportação, determinismo e desempenho aprovado? | E5 + orçamento de Angelo + regressão | REQ-CORE-01/04, REQ-REN-01..05 | **pendente** — decisão arquitetural só depois dele |
+| G3 Integração e escala | cena representativa, exportação, determinismo e estabilidade? | E5 + regressão + métricas de recursos/tempo reportadas (sem teto de velocidade) | REQ-CORE-01/04, REQ-REN-01..05 | **pendente** — decisão arquitetural só depois dele |
 
 **Regras dos gates:** critério eliminatório reprovado bloqueia o gate mesmo com média alta; decisão do proprietário não se disfarça de critério técnico; gate aprovado exige evidência + parecer independente + registro — resultado parcial de vertical slice não aprova gate algum.
 
