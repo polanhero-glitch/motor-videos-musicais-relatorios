@@ -10,7 +10,7 @@ Angelo informou que a Muse fará a medição como já vem fazendo e que os teste
 
 ## Entregáveis
 
-- [MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md](MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md) — 81 cenários sintéticos (grupos A–H; 72 originais + 9 da correção R6-R1), cada um com ID, origem, objetivo, pré-condições, manifesto/entradas mínimas, ação hipotética, resultado/estado esperados, imutabilidade/invalidações, justificativa, classe, risco de falso PASS e critério objetivo.
+- [MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md](MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md) — 89 cenários sintéticos (grupos A–H; 72 originais + 9 da R6-R1 + 8 da R6-R2), cada um com ID, origem, objetivo, pré-condições, manifesto/entradas mínimas, ação hipotética, resultado/estado esperados, imutabilidade/invalidações, justificativa, classe, risco de falso PASS e critério objetivo.
 - [ORACULOS-E-CRITERIOS-ACEITACAO-3G-R6.md](ORACULOS-E-CRITERIOS-ACEITACAO-3G-R6.md) — vocabulário canônico, precedência decisória em 10 passos, invariantes I1–I13, mapeamento de preflight e critérios de aceitação/reprovação futura.
 - Este fechamento. README, estado atual e Plano-mestre atualizados sobre as versões remotas mais recentes, preservando o histórico.
 
@@ -29,7 +29,7 @@ Angelo informou que a Muse fará a medição como já vem fazendo e que os teste
 | 3G-R4 R11 exceção editorial | F01–F05, H08 |
 | 3G-R4 R12 estados canônicos × aprovação | C01–C09, G02, G05 |
 | Parecer R13.1–R13.7 incerteza (3G-R5) | E01–E14 |
-| Matriz R13 manifesto `M` + evento `A` | A01–A11, B01–B12 |
+| Matriz R13 manifesto `M` + evento `A` | A01–A19, B01–B12 |
 | Matriz R14 gate/preflight/preview × final | C05, C06, C09, G01–G06, H09 |
 | Matriz R15 trava em código | G02, G06 — especificada, **não implementada** |
 | Matriz R16 interfaces | B11, H03 — só fronteira documental; arquitetura não escolhida |
@@ -67,6 +67,16 @@ Conforme [parecer independente](PARECER-INDEPENDENTE-REVISAO-FASE3G-R6-E-INSTRUC
 3. **R6-C3 — Decisão editorial/aceite de apresentação ≠ `SYNC_APPROVED`.** SCN-C06 tipado como `presentation_acceptance` e SCN-F04 como `editorial_decision`; novos SCN-C09 e SCN-F05 tentam promover cada tipo a `SYNC_APPROVED` e exigem rejeição. Só aprovação explícita de sincronismo (`sync_approval`), sobre manifesto exato elegível e com preflight compatível, pode gerar `SYNC_APPROVED`; os outros tipos não alteram preflight nem liberam `FINAL_EDIT_RENDER` (oráculos §2, §3 item 9, I1/I10).
 
 **Número final: 81 cenários** (72 + 9 novos: A09–A11, C09, D11–D14, F05). Matriz, oráculos e este fechamento concordam em IDs, estados e critérios. Nenhum teste foi executado; nada aqui implementa trava/gate nem aprova REQ-SIN-06/G1/G2/G3.
+
+## Correção documental 3G-R6-R2 (15/12/2026)
+
+Conforme [parecer](PARECER-INDEPENDENTE-REVISAO-3G-R6-R1-E-INSTRUCAO-R6-R2.md) (commit `d6d8d47`) e [instrução](INSTRUCAO-MUSE-FASE3G-R6-R2-CICLO-DE-VIDA-E-AUTENTICIDADE-EVENTO-A.md) (commit `2410f5a`), Angelo: “Ok, sigam”. Só o ciclo de vida do evento A foi corrigido; histórico e IDs preservados.
+
+1. **R6-R2-C1:** `purpose` (`sync_approval`/`presentation_acceptance`/`editorial_decision`) separado de `operation` (`record`/`correct`/`revoke`); `event_id` único e `supersedes_event_id` válido/mesmo escopo; correção de metadado sem mudar M × mudança de conteúdo gerando M2/preflight/aprovação novos. Revogar aprovação de sincronismo leva o gate a `SYNC_CANCELLED` prospectivamente, bloqueia render futuro e não apaga aprovação/render passados. Novos A12–A18 cobrem revogação antes/depois do render, metadado, mudança de M, duplicado/fora de ordem, referência inexistente e revogação de evento que não é aprovação de sincronismo.
+2. **R6-R2-C2:** `autor=Angelo` sozinho não basta. Exigem-se origem/canal, referência verificável ao ato explícito, identidade do emissor segundo a evidência, instante com fuso, decisão literal e vínculo ao hash exato enviado. Sem verificação, sem `SYNC_APPROVED`; pede-se confirmação. Nenhum mecanismo de autenticação inventado/implementado. Novo A19.
+3. **R6-R2-C3:** A10 rejeita mutação e preserva A1 intacto; registro da tentativa, se houver, só em trilha separada de auditoria/incidente append-only, nunca dentro de A1.
+
+**Número final: 89 cenários** (81 + A12–A19). Nenhuma lacuna dependente de Angelo: `SYNC_CANCELLED` já era estado canônico e basta para o bloqueio prospectivo sem inventar estado. Nada foi executado; sem R7/arquitetura/implementação/áudio/vídeo/edit/instalação/gasto/testes executados. REQ-SIN-06/G1/G2/G3 pendentes.
 
 ## Limites e parada
 
