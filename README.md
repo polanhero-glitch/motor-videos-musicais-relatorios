@@ -1,3 +1,6 @@
+## R8-B1-R3-D1 — Fase D autorizada (15/12/2026)
+Revisão independente das correções A–C: **PASS documental com limitação de verificação visual direta**. Os seis edits externos permanecem `ACCESS_BASIS_UNVERIFIED` e excluídos da produção. Índice auditado: 396/396 frames listados (`VIEWED`), sem exceções registradas; isso não significa que o ChatGPT tenha assistido aos vídeos locais. **Fase D autorizada:** três provas originais em movimento, 2–4 s, 1080×1920/30 fps, silenciosas, com exigência de complexidade visual real. [Instrução de execução](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D-TRES-PROVAS-ORIGINAIS.md). Parar após entregar as provas a Angelo; nenhum roteiro ou vídeo musical autorizado.
+
 ## Correção A–C R8-B1-R3-D1 (15/12/2026)
 [Adendo corretivo](ADENDO-CORRETIVO-FASES-A-C-R8-B1-R3-D1.md) e [índice completo dos 396 frames](INDICE-COMPLETO-FRAMES-R8-B1-R3-D1.md): seis edits sem evidência de permissão marcados `ACCESS_BASIS_UNVERIFIED` e excluídos como base da Fase D; M236/M241/M243 aprofundados. Fase D não produzida; status `WAITING_FOR_REFERENCE_STUDY_REREVIEW`.
 
