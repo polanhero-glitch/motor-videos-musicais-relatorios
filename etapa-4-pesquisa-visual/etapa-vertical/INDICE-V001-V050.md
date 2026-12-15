@@ -78,3 +78,4 @@ Em 14/12/2026 foi executada revisão visual ampliada das folhas 4 fps de V026, V
 
 - [Segunda passada visual ampliada V001–V025 — parte 2](../../SEGUNDA-PASSADA-VISUAL-AMPLIADA-V001-V025-PARTE2.md): inspeção ampliada de dez IDs, sem alteração de classificação.
 - [Instrução Muse — dossiê de proveniência V001–V050](../../INSTRUCAO-MUSE-DOSSIE-PROVENIENCIA-V001-V050.md): tarefa documental paralela, limitada às 50 referências existentes; não autoriza implementação nem mudança de classificação.
+- [Resolução do critério de proveniência V001–V050](RESOLUCAO-CRITERIO-PROVENIENCIA-V001-V050.md) (2026-12-14): regra única P/E/L aplicada aos 50 IDs — P comprovado 50/50, E comprovado 20/indício 27/indeterminado 3, licença não localizada 50/50; cinco achados altos respondidos; proposta de correção rastreada sem alterar análises nem FORTE/FRACO; parada para revisão independente.
