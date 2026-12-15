@@ -639,3 +639,10 @@ Nenhum experimento X1–X6 está autorizado ou executado; E3/E4/E5 não foram au
 ## Adendo — correção documental 3G-R7-R1 entregue para revisão (15/12/2026)
 
 Os três artefatos 3G-R7 foram corrigidos documentalmente conforme parecer `d3d6190` e instrução `2d6c58b`: X1 alinhado ao E4 humano REV2 sem substituir validação independente pela avaliação perceptiva de Angelo e sem contratar/contatar/gastar; prévia diagnóstica privada/local separada do `FINAL_EDIT_RENDER`, bloqueado até `SYNC_APPROVED` explícito no manifesto exato e gates de direitos/visuais. Alternativa A permanece direção preferencial reversível, B reserva condicionada, C fora do núcleo; arquitetura definitiva não congelada e dependente de G1/G2/G3 e decisão de Angelo. X1/E4 não autorizado/executado; sem implementação/protótipo/experimento/áudio/vídeo/edit/gasto. REQ-SIN-06/G1/G2/G3 pendentes; E4 REV2 intacto; regra pré-edit ativa. Parado para revisão independente; não iniciar 3G-R8.
+
+
+## Fechamento da 3G-R7-R1 e próximo ponto de decisão (15/12/2026)
+
+A revisão independente da correção Muse `cc095932bd71a42b184491cf0955de142e26538b` aprovou documentalmente a 3G-R7-R1. X1 foi alinhado ao E4 humano REV2, sem confundir a avaliação perceptiva de Angelo com referência temporal independente; a prévia diagnóstica privada/local foi separada do `FINAL_EDIT_RENDER`, bloqueado até `SYNC_APPROVED` para o manifesto exato e gates independentes de direitos/visuais. Consulte [parecer](PARECER-INDEPENDENTE-FECHAMENTO-3G-R7-R1.md) e [próximo passo](PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R7-R1.md).
+
+A recomendação A permanece direção preferencial reversível, não arquitetura definitiva. D-02 a D-06 continuam abertas; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 intacto; regra pré-edit ativa. X1–X6 não executados; E3/E4/E5 não autorizados. Sem implementação, protótipo, testes, render, áudio/vídeo, nova medição, instalação, contato, contratação, compartilhamento ou gasto. Muse deve parar e aguardar nova autorização explícita; não iniciar 3G-R8.
