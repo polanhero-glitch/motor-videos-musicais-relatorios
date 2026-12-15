@@ -1,6 +1,6 @@
 # Estado atual do projeto — referência de continuidade
 
-**Atualizado em:** 14/12/2026 (validação dos 3 sobreviventes e dossiê V2 publicados; aprovação do proprietário pendente)  
+**Atualizado em:** 15/12/2026 (V3 publicada; foco transferido para fechamento das pendências M001–M250 e preparação da auditoria independente V001–V050)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
@@ -8,7 +8,7 @@
 - Projeto: motor próprio de criação e renderização de vídeos musicais, com foco inicial em edits de MPB para TikTok. NIMBO é outro projeto e não tem relação com este motor. Não usar NIMBO como nome, codinome ou rótulo deste repositório.
 - Direção: qualidade audiovisual profissional, liberdade criativa máxima, sem dependência estrutural de templates/presets. Saída inicial: 1080×1920, 30 fps.
 - Experimento 1 e Experimento 2: executados, com ressalvas rastreadas. Etapa 3: vertical slice de 10 s existente; não substitui E3/E4/E5.
-- Pesquisa M001–M250: corpus entregue e aprovado com ressalvas; pendências de auditoria/evidência conforme índices.
+- Pesquisa M001–M250: corpus produzido; lotes anteriores aprovados com ressalvas conforme registros, mas o fechamento global ainda não está concluído. As sínteses atuais apontam M191–M200 (Lote 12) e M241–M250 (Lote 17) aguardando auditoria final; demais pendências devem ser confirmadas por inventário, sem reabrir lotes aprovados sem achado concreto.
 - Pesquisa vertical V001–V025: entregue, aprovação condicional documental, inspeção visual independente pendente. 19 fortes plenos, 3 fortes com ressalva, 3 fracos justificados.
 - **Pesquisa vertical V026–V050: EXECUTADA, publicada e entregue para auditoria em 2026-12-14.** Classificação declarada pela Muse: 13 fortes plenos, 10 fortes com ressalva e 2 fracos justificados (V029, V045). Consolidado declarado V001–V050: 32 fortes plenos, 13 com ressalva e 5 fracos. Cinco workflows concluídos com sucesso; artifacts baixados; 332 JPGs conferidos por SHA-256. Essa verificação comprova integridade dos JPGs empacotados, não auditoria semântica completa. Tracking fotográfico e sincronismo fino não demonstrados.
 - Busca adicional de referências: CANCELADA/ENCERRADA. Não iniciar V051+ nem outra busca sem decisão expressa.
@@ -26,27 +26,24 @@
  **Validação independente da matriz P/E/L V001–V050: EXECUTADA e publicada em 2026-12-14** (`etapa-4-pesquisa-visual/etapa-vertical/VALIDACAO-INDEPENDENTE-MATRIZ-PROVENIENCIA-V001-V050.md`). Veredito: matriz não passa como está; assinatura coincidente com handle, isolada, prova reivindicação/publicação, não criação da edição. Dos 20 E=comprovado, 12 sobrevivem com qualificador de escopo e 8 caem para indício (V001, V002, V007, V012, V013, V029, V030, V047); contagem corrigida proposta E comprovado 12/indício 35/indeterminado 3; P 50/50 apenas delimitado aos campos conferidos na URL; L não localizada 50/50. Nenhuma correção aplicada ao dossiê, análises e FORTE/FRACO inalterados, corpus não aprovado. Parada para revisão do proprietário.
  **Revisão proposta do dossiê de proveniência V001–V050: EXECUTADA e publicada em 2026-12-14** (`etapa-4-pesquisa-visual/etapa-vertical/DOSSIE-PROVENIENCIA-V001-V050-REVISAO-PROPOSTA.md`), sem sobrescrever o dossiê original. Incorpora a regra P/E/L corrigida da validação independente (assinatura isolada = reivindicação/publicação, não criação), as 8 reclassificações para E indício (V001, V002, V007, V012, V013, V029, V030, V047) com histórico e justificativa, os 12 E comprovado mantidos com qualificadores obrigatórios, correções de redação V008/V030/V003/V002/V015, changelog por seção/ID, tabela de reconciliação e conferência mecânica 50/50: P 50/50 delimitado, E comprovado 12/indício 35/indeterminado 3, L não localizada 50/50. Análises originais e FORTE/FRACO inalterados, corpus não aprovado. **Pendente de aprovação do proprietário; parada para revisão.**
 
-## Próxima ação
+## Próxima ação autorizada
 
-**Validação dos 3 sobreviventes e dossiê V2: EXECUTADOS e publicados em 2026-12-14** (`etapa-4-pesquisa-visual/etapa-vertical/DOSSIE-PROVENIENCIA-V001-V050-REVISAO-PROPOSTA-V2.md`), sem sobrescrever documentos anteriores. V003 e V008 foram rebaixados para E indício forte; V017 foi mantido como “vídeo creditado a Trouman” por heterodeclaração do publicador, sem confirmação do creditado. Proposta E 1/46/3; P 50/50 delimitado, não revalidado nesta tarefa; L não localizada 50/50. A V2 contém matriz única de 50 linhas, reconciliação e apêndice histórico sinalizado. **Pendente de aprovação do proprietário; corpus não aprovado.**
+**Instrução publicada para Muse:** [Fechamento das pendências de auditoria do corpus M001–M250](INSTRUCAO-MUSE-FECHAMENTO-AUDITORIA-CORPUS-M001-M250.md) (commit `ccbd6eb`). A Muse deverá inventariar o estado real dos 250 IDs, fechar as pendências concretas — com prioridade para M191–M200 e M241–M250, atualmente registrados como aguardando auditoria final — e entregar parecer consolidado por referência/lote. Deve preservar os lotes aprovados com ressalvas e não reabrir tudo sem achado concreto.
 
-**Revalidação de V017 e QA da V2: EXECUTADOS e publicados em 2026-12-14** (`etapa-4-pesquisa-visual/etapa-vertical/REVALIDACAO-V017-E-QA-V2.md` e `DOSSIE-PROVENIENCIA-V001-V050-REVISAO-PROPOSTA-V3.md`), sem sobrescrever documentos anteriores. Quatro proposições de V017 separadas: legenda e atribuição declarada comprovadas; execução por Trouman e identidade/confirmação não demonstradas. Crédito unilateral do publicador é exceção ad hoc se sustentar E comprovado, pois o objeto de E é autoria efetiva; V017 cai para E indício qualificado forte, única mudança de estado. Proposta **E 0/47/3**; P 50/50 delimitado, não revalidado nesta tarefa; L não localizada 50/50. QA da V2 reproduzido: script `tools/conferir_dossie_v2.py` com comando, saída integral e SHA-256 no relatório; script embutido na V2 extraído, executado e hash conferido; revisão semântica sem contradição vigente. Corpus não aprovado. **Pendente de aprovação do proprietário; parada para revisão.**
+**Auditoria visual independente V001–V050:** permanece pendente e é conduzida pelo revisor, não pela autoavaliação da Muse. A Muse deve manter evidências e preparar índice de acesso por ID, sem antecipar veredito nem alterar V3/classificações.
 
-A Muse executou e publicou a auditoria adversarial dos 12 casos E=comprovado (`etapa-4-pesquisa-visual/etapa-vertical/AUDITORIA-ADVERSARIAL-12-CASOS-E-CONSISTENCIA-DOSSIE-V001-V050.md`): sobrevivem 3 (V003 nível da série, V008 só encenação/filmagem externa, V017 crédito de terceiro); caem para indício proposto V011, V014, V015, V023, V025, V038, V040, V046 e V050, pois declaração em primeira pessoa sem corroborador independente prova reivindicação, não criação. Contagem resultante proposta E=3/44/3, P=50/50 delimitado como registrado (não revalidado nesta tarefa), L=50 não localizada. Aviso de superação do apêndice da revisão proposta julgado insuficiente, com conflitos listados e correções textuais mínimas recomendadas, não aplicadas. Dossiê original, revisão proposta e análises intactos; corpus não aprovado. **Aprovação do proprietário continua pendente; parada para revisão.**
+**Proveniência E V001–V050:** frente caso a caso encerrada por ora. V3 permanece proposta pendente de aprovação do proprietário: E 0/47/3; P 50/50 delimitado, não revalidado na V3; L não localizada 50/50. Não retomar busca por autoria ou identidade de Trouman, salvo contradição factual concreta encontrada na auditoria visual e autorização específica.
 
-A Muse concluiu a validação independente da matriz P/E/L: a regra de três eixos foi mantida, mas assinatura coincidente com handle isolada não prova criação. Dos 20 E=comprovado, 12 sobreviveram e 8 foram propostos para indício (V001, V002, V007, V012, V013, V029, V030, V047); contagem proposta E=12/35/3, P=50/50 apenas nos campos explicitamente conferidos na URL, L não localizada 50/50. A matriz não passa como estava; nenhuma correção foi aplicada ao dossiê. A revisão proposta do dossiê foi publicada como cópia separada, com original preservado; **aguarda aprovação do proprietário** antes de qualquer aplicação sobre o dossiê original ou análises. Em paralelo, a auditoria visual independente V001–V050 ainda precisa completar inspeção individual das evidências restantes, validar fontes/binários/metadados quando acessíveis e revalidar métricas. Depois emitir parecer consolidado. Só então fechar pendências M001–M250. Depois: fechamento das pendências M001–M250, parecer consolidado, Especificação Integrada de Capacidades e Requisitos, atualização dos Experimentos 3–5 e gates G1/G2/G3. Arquitetura somente após G3 e decisão explícita do usuário.
+**Gate seguinte:** somente após parecer independente V001–V050 e fechamento documentado das pendências M001–M250, preparar a Especificação Integrada de Capacidades e Requisitos. Não iniciar essa especificação automaticamente.
 
 ## Não iniciar agora
 
-- aplicar mudanças no dossiê, na revisão proposta ou nas análises originais antes da aprovação do proprietário;
-- declarar resolvidos os achados de alta gravidade apenas com base na nova regra proposta;
-
-- nova pesquisa de referências após V050;
-- C001–C150;
-- arquitetura definitiva;
-- protótipo novo não autorizado;
-- implementação do motor definitivo;
-- declarar G1/G2/G3 aprovados sem evidência e parecer.
+- nova pesquisa de referências, V051+, M251+ ou C001–C150;
+- novas rodadas de proveniência E caso a caso, salvo exceção expressamente autorizada;
+- arquitetura definitiva, protótipo ou implementação;
+- Experimentos 3–5 ou declaração de G1/G2/G3 aprovados;
+- Especificação Integrada antes do parecer independente V001–V050 e do fechamento M001–M250;
+- aprovação global do corpus sem parecer e evidência correspondentes.
 
 ## Regras de continuidade
 
