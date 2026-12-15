@@ -171,3 +171,12 @@ Ressalvas antes de qualquer conjunto reservado: (R1) esclarecer estados e acumul
 Parecer publicado: [PARECER-INDEPENDENTE-FASE3C-E-GATE-DECISAO-REQ-SIN-06.md](PARECER-INDEPENDENTE-FASE3C-E-GATE-DECISAO-REQ-SIN-06.md), commit `71628d1d2b5e399a3ce9ddddeceb7097603b66ad`.
 
 **Próximo passo: gate de decisão explícita de Angelo.** A Muse não está autorizada a iniciar validação experimental, abrir conjunto reservado, coletar áudio, executar scripts, contatar/recrutar/contratar/pagar anotadores, solicitar cotações externas, instalar ferramentas, gerar vídeo ou implementar. Angelo deve decidir escopo da validação, se autoriza apenas prospecção (e sob quais limites), tolerâncias candidatas, material/fontes autorizadas e eventual teto de recursos. Sem decisão, somente trabalho documental opcional sem contato externo pode ser feito. REQ-SIN-06 e G1/G2/G3 seguem pendentes; E4 humano REV2 permanece inalterado.
+
+
+## Autorização de Angelo — teste local exploratório em segundo trecho (14/12/2026)
+
+Angelo delegou à equipe a escolha do próximo passo e aprovou validar primeiro em outro trecho já local, sem gasto com anotadores, produzir um vídeo diagnóstico e avaliá-lo por escuta. Instrução publicada: `INSTRUCAO-MUSE-VALIDACAO-LOCAL-SEGUNDO-TRECHO-VIDEO-DIAGNOSTICO.md`, commit `c6f242185c7e184db7d4635f4c40986c06b59ddb`.
+
+**Escopo estreito:** um único trecho não sobreposto da mesma gravação/edição de “Chove Chuva” já coberta pela autorização privada anterior; arquivos e ferramentas existentes; seleção determinística; parâmetros congelados antes da execução; um único vídeo diagnóstico privado. Se a gravação/edição não puder ser vinculada ao escopo autorizado, interromper e pedir confirmação. Sem downloads, instalações, novo stem, outra faixa/gravação, contratação, publicação de áudio/vídeo protegido ou nova rodada de vídeos. Registrar baseline, curadoria manual, conflitos e feedback literal de Angelo.
+
+O julgamento auditivo de Angelo será evidência qualitativa de utilidade no segundo trecho da mesma gravação, não ground truth temporal, validação cega ou prova de generalização. Depois do vídeo e relatório, parar e aguardar feedback. REQ-SIN-06 e G1/G2/G3 continuam pendentes; validação humana maior e implementação definitiva não autorizadas.
