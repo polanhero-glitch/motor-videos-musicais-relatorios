@@ -10,7 +10,7 @@ Angelo informou que a Muse fará a medição como já vem fazendo e que os teste
 
 ## Entregáveis
 
-- [MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md](MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md) — 89 cenários sintéticos (grupos A–H; 72 originais + 9 da R6-R1 + 8 da R6-R2), cada um com ID, origem, objetivo, pré-condições, manifesto/entradas mínimas, ação hipotética, resultado/estado esperados, imutabilidade/invalidações, justificativa, classe, risco de falso PASS e critério objetivo.
+- [MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md](MATRIZ-CENARIOS-CONFORMIDADE-3G-R6.md) — 101 cenários sintéticos (grupos A–H; 72 originais + 9 da R6-R1 + 8 da R6-R2 + 12 da R6-R3; 89 IDs anteriores preservados), cada um com ID, origem, objetivo, pré-condições, manifesto/entradas mínimas, ação hipotética, resultado/estado esperados, imutabilidade/invalidações, justificativa, classe, risco de falso PASS e critério objetivo.
 - [ORACULOS-E-CRITERIOS-ACEITACAO-3G-R6.md](ORACULOS-E-CRITERIOS-ACEITACAO-3G-R6.md) — vocabulário canônico, precedência decisória em 10 passos, invariantes I1–I13, mapeamento de preflight e critérios de aceitação/reprovação futura.
 - Este fechamento. README, estado atual e Plano-mestre atualizados sobre as versões remotas mais recentes, preservando o histórico.
 
@@ -29,7 +29,7 @@ Angelo informou que a Muse fará a medição como já vem fazendo e que os teste
 | 3G-R4 R11 exceção editorial | F01–F05, H08 |
 | 3G-R4 R12 estados canônicos × aprovação | C01–C09, G02, G05 |
 | Parecer R13.1–R13.7 incerteza (3G-R5) | E01–E14 |
-| Matriz R13 manifesto `M` + evento `A` | A01–A19, B01–B12 |
+| Matriz R13 manifesto `M` + evento `A` | A01–A31, B01–B12 |
 | Matriz R14 gate/preflight/preview × final | C05, C06, C09, G01–G06, H09 |
 | Matriz R15 trava em código | G02, G06 — especificada, **não implementada** |
 | Matriz R16 interfaces | B11, H03 — só fronteira documental; arquitetura não escolhida |
@@ -77,6 +77,17 @@ Conforme [parecer](PARECER-INDEPENDENTE-REVISAO-3G-R6-R1-E-INSTRUCAO-R6-R2.md) (
 3. **R6-R2-C3:** A10 rejeita mutação e preserva A1 intacto; registro da tentativa, se houver, só em trilha separada de auditoria/incidente append-only, nunca dentro de A1.
 
 **Número final: 89 cenários** (81 + A12–A19). Nenhuma lacuna dependente de Angelo: `SYNC_CANCELLED` já era estado canônico e basta para o bloqueio prospectivo sem inventar estado. Nada foi executado; sem R7/arquitetura/implementação/áudio/vídeo/edit/instalação/gasto/testes executados. REQ-SIN-06/G1/G2/G3 pendentes.
+
+## Correção documental 3G-R6-R3 (15/12/2026)
+
+Conforme [parecer](PARECER-INDEPENDENTE-REVISAO-3G-R6-R2-E-INSTRUCAO-R6-R3.md) (commit `5948193`) e [instrução](INSTRUCAO-MUSE-FASE3G-R6-R3-SEMANTICA-CORRECAO-REAPROVACAO-AUTENTICIDADE-ORDEM.md) (commit `57ee7c8`), Angelo: “Ok, sigam”. Só os quatro problemas residuais do evento A foram fechados documentalmente; os 89 cenários/IDs anteriores foram preservados, sem renumerar nem apagar histórico. A medição continua com a Muse, sem contratação.
+
+1. **R6-R3-A — Correção de metadado reconstruível.** Lista fechada de metadados corrigíveis (transcrição de instante/fuso, `display_label`, `locale_tag`, alias arquivístico sem mudar referência/conteúdo, nota não decisória e normalização só representacional), um campo por evento `correct`, sempre com campo, valor anterior exatamente igual ao vigente, valor corrigido, justificativa, evidência/proveniência recuperável, autor/origem/identidade `VERIFIED`, instante com fuso, escopo, ciclo e hash. A14 foi precisado; A20 rejeita correção de campo crítico (decisão/significado, identidade/autoria, origem, referência, escopo, `purpose`, hash, IDs/operação/ciclo/efeito) e A21 rejeita correção sem antes/depois/justificativa/evidência conferíveis. Caso crítico é fail-closed: antigo intacto, candidato sem efeito, nova decisão só por revogação quando aplicável e novo ato verificável.
+2. **R6-R3-B — Reaprovação sem reativar revogado.** Ciclo revogado é terminal em `SYNC_CANCELLED`. Mesmo `M` inalterado e com preflight compatível pode ser reapresentado em novo `approval_cycle_id`; o novo ciclo usa os estados existentes `SYNC_TEST_PENDING`/`SYNC_TEST_SENT` e só vira `SYNC_APPROVED` com novo ato explícito `VERIFIED` citando hash/escopo/ciclo, registrado como novo `record` com `previous_cycle_terminal_event_id` apontando à revogação (A22). Conteúdo/resultado mudado exige novo `M`, preflight, teste e ciclo (A23). Replay, cópia com novo ID, reordenação ou referência à aprovação antiga nunca reativa o ciclo revogado (A24). Nenhum estado de gate novo foi criado; `approval_cycle_id` é identificador documental de ciclo, sem alegação de implementação.
+3. **R6-R3-C — Autenticidade com critério observável.** Rótulos documentais `VERIFIED`/`UNVERIFIABLE`/`CONFLICTING`, explicitamente fora do vocabulário de gate. `VERIFIED` exige referência recuperável ao ato exato, conteúdo preservado com decisão e contexto/hash/escopo/ciclo apresentados, origem/canal e proveniência íntegros, evidência recuperável ligando o emissor a Angelo além de nome/`autor`/declaração, instante com fuso coerente e cópia conferindo sem divergência material (A25). Falta/insuficiência é `UNVERIFIABLE`, sem efeito e com pedido de confirmação por canal preservável (A19/A26); contradição material é `CONFLICTING`, sem efeito, sem desempate por conveniência e com final bloqueado até novo ato verificável (A27). Nenhuma autenticação técnica foi inventada ou alegada implementada.
+4. **R6-R3-D — Ordem determinística pela cadeia.** Precedência vem das referências válidas dentro do ciclo e entre ciclos, após autenticidade/escopo/manifesto/ciclo; chegada e timestamp isolado não decidem (A16/A31). Mesmo ID + mesmo conteúdo canônico é replay idempotente; mesmo ID + conteúdo divergente é colisão rejeitada, sem vencedor por chegada/relógio (A28). IDs diferentes para o mesmo ato são duplicidade semântica sem segundo efeito, ou `CONFLICTING` se divergirem (A29). Cadeia válida recebida fora de ordem fica retida sem efeito parcial e, reconstruída íntegra e única, é aplicada na ordem da cadeia; predecessor ausente é inconclusivo (A30). Bifurcação, referência obsoleta ou timestamp contraditório sem correção evidenciada congela o efeito no último ancestral inequívoco e bloqueia final até novo ato verificável (A31).
+
+**Número final: 101 cenários** (89 + A20–A31). Matriz, oráculos e este fechamento concordam em IDs, estados, rótulos documentais e critérios. Nada foi executado; sem R7/arquitetura/implementação/código/testes executados/novas medições/áudio/vídeo/edit/instalação/contato/contratação/gasto. REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada.
 
 ## Limites e parada
 
