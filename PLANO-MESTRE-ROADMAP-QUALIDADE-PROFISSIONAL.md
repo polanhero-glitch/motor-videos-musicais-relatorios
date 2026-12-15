@@ -623,3 +623,15 @@ Após a publicação e verificação dos entregáveis, Muse deve parar para revi
 ## Adendo de roadmap — 3G-R7 entregue: recomendação de arquitetura e prontidão (15/12/2026)
 
 Angelo delegou a decisão preparatória à equipe. Entregues [decisão de arquitetura e prontidão](DECISAO-ARQUITETURA-E-PRONTIDAO-3G-R7.md), [matriz comparativa](MATRIZ-COMPARATIVA-ALTERNATIVAS-ARQUITETURA-3G-R7.md) e [plano de experimentos e gates](PLANO-EXPERIMENTOS-E-GATES-PRE-IMPLEMENTACAO-3G-R7.md). Recomendação reversível: núcleo modular local com pipeline por etapas e artefatos congelados por hash (A); processos separados/fila (B) só se E3/E5 demonstrarem necessidade; navegador (C) fora do núcleo. Contratos de manifesto/eventos/preflight/tipografia/tempos valem em qualquer alternativa. Arquitetura definitiva continua após G1/G2/G3 e decisão de Angelo; D-02 a D-06 abertas. Nada executado; REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa. Parado para revisão independente; 3G-R8/implementação não autorizadas.
+
+
+## Adendo — revisão independente da 3G-R7 e correção R7-R1 (15/12/2026)
+
+A revisão do commit Muse `c635056f4c29e37d51a9b90c22f59f9c786b78c1` aprovou a Alternativa A (núcleo modular local, pipeline por etapas e artefatos intermediários versionados por hash) como **direção preferencial reversível**, não arquitetura definitiva. Alternativa B permanece reserva se E3/E5 demonstrarem necessidade; C não é recomendada como núcleo.
+
+Parecer independente: [PARECER-INDEPENDENTE-REVISAO-3G-R7-ARQUITETURA-E-PRONTIDAO.md](PARECER-INDEPENDENTE-REVISAO-3G-R7-ARQUITETURA-E-PRONTIDAO.md), commit `d3d6190c03942170ebfa6a7e111dce512f936383`.
+Próxima atividade estritamente documental: [INSTRUCAO-MUSE-3G-R7-R1-CORRECAO-E4-E-FLUXO-PREVIEW.md](INSTRUCAO-MUSE-3G-R7-R1-CORRECAO-E4-E-FLUXO-PREVIEW.md), commit `2d6c58bd2a48e028d11c6b5c6b0bcb06c48a6f58`.
+
+R7-R1 exige alinhar X1 ao E4 humano REV2 (A/B independentes, adjudicação, fases A–D, referência congelada e três bloqueios do checklist) e separar prévia diagnóstica privada/local de `FINAL_EDIT_RENDER`, que depende de `SYNC_APPROVED` para o manifesto exato e gates separados de direitos/visuais. A avaliação perceptiva de Angelo não substitui referência independente.
+
+Nenhum experimento X1–X6 está autorizado ou executado; E3/E4/E5 não foram autorizados nesta decisão. Sem áudio/vídeo, anotação, nova medição, protótipo, teste, código, implementação, instalação, contato, contratação, compartilhamento ou gasto. E4 REV2 intacto; REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa. Após correção documental, parar para nova revisão independente. Não iniciar 3G-R8.
