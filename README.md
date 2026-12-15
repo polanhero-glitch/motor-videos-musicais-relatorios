@@ -158,3 +158,10 @@ Fase exclusivamente documental: sem arquitetura/framework, código, implementaç
 - [Instrução à Muse — Fase 3G-R3](INSTRUCAO-MUSE-FASE3G-R3-CENSURA-DIREITA-E-MATRIZ-R12.md): única próxima atividade autorizada, exclusivamente documental, para resolver R8–R9 e reconciliar adendo, matriz, fechamento, README, Plano-mestre e estado; depois parar para revisão.
 
 Sem arquitetura/framework, código, execução, áudio, stem, teste, música, prévia, vídeo, edit, instalação, corpus, anotadores ou gastos. Trava automática não implementada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. Regra pré-edit ativa.
+
+## Fase 3G-R3 — censura à direita do fim fonético e linha R12 (15/12/2026)
+
+- [Adendo corretivo 3G-R3](FASE3G-R3-CENSURA-DIREITA-SINCRONISMO-REQ-SIN-06.md): fecha as ressalvas R8–R9 separando o fim fonético em `observed` (valor pontual), `right_censored` (voz observada ativa até a borda; fim exato nulo e `phonetic_end_lower_bound` obrigatório com origem/timebase/incerteza/evidência) e `unknown` (sem evidência de atividade na borda, nenhum limite fabricado). A legenda nunca comprova atividade vocal; `terminal_boundary`, fim fonético e `display_end` seguem independentes, e igualdade entre fim visual e teto só como curadoria explícita, justificada e sinalizada visualmente de forma persistente.
+- [Matriz de rastreabilidade atualizada](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md) com a própria linha normativa R12 corrigida (três grandezas, estados de censura, referências 3G-R2/3G-R3, casos futuros atualizados; linha antiga só como histórico) e [fechamento da Fase 3G com adendo R3](FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), histórico preservado; o adendo R3 prevalece sobre a Fase 3G, o 3G-R1 e o 3G-R2 onde divergirem.
+
+Fase exclusivamente documental: sem arquitetura/framework, código, implementação, áudio, novo teste/prévia/vídeo/edit, instalação, gastos ou validação humana. Regra permanente pré-edit ativa; trava automática ainda não implementada; nenhum teste automatizado dos contratos executado; REQ-SIN-06/G1/G2/G3 pendentes. Parado para revisão independente.

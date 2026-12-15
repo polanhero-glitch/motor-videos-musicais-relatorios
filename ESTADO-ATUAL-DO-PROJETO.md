@@ -1,3 +1,12 @@
+# Snapshot vigente — 15/12/2026, Fase 3G-R3 documental concluída (precedência sobre registros históricos abaixo)
+
+- Fase 3G-R3 documental concluída nesta entrega: adendo corretivo que fecha as ressalvas R8–R9 separando o fim fonético em `observed` (valor pontual com origem/timebase/incerteza), `right_censored` (voz observada ativa até a borda; `phonetic_end` nulo e `phonetic_end_lower_bound` obrigatório com origem/timebase/incerteza/evidência, provando apenas atividade até o limite observado) e `unknown` (sem evidência de atividade na borda; nenhum limite inferior fabricado). A legenda nunca comprova atividade vocal. `terminal_boundary`, fim fonético e `display_end` seguem independentes; `display_end = terminal_boundary` só como curadoria explícita, justificada e sinalizada visualmente de forma persistente.
+- Linha normativa R12 da matriz corrigida na tabela principal (três grandezas e estados de censura, referências 3G-R2/3G-R3, casos de teste futuros atualizados, contrato especificado sem garantia implementada e sem teste automatizado executado); linha antiga preservada só como histórico identificável. Matriz, fechamento da Fase 3G, README e Plano-mestre atualizados sobre as versões remotas mais recentes, histórico preservado; o adendo R3 prevalece sobre a Fase 3G, o 3G-R1 e o 3G-R2 onde divergirem.
+- Não autorizado nem executado: arquitetura/framework, código, protótipo, execução, gate/render, áudio, stem, teste acústico, música, prévia, vídeo, edit, download/instalação, corpus, anotadores, contratação ou gastos.
+- Método aprovado perceptivamente em três vozes apenas para sincronização assistida de palavras; sílaba fonética e acurácia estatística geral não demonstradas. Trava automática não implementada; nenhum teste automatizado dos contratos executado; nenhuma garantia implementada.
+- REQ-SIN-06 e G1/G2/G3 pendentes; E4 humano REV2 inalterado. Regra permanente pré-edit ativa: teste audiovisual do recorte exato e aprovação explícita de Angelo vinculada ao manifesto; silêncio não aprova.
+- Parada: aguardar revisão independente da 3G-R3. Nenhuma fase posterior autorizada automaticamente.
+
 # Snapshot vigente — 15/12/2026, revisão independente 3G-R2 e autorização limitada 3G-R3 (precedência sobre registros históricos abaixo)
 
 - Commit Muse 3G-R2: `f9b6fe810cc97dad9dd5679e28e57d937817c73e`. Veredito independente: aprovada com ressalvas R8–R9.
