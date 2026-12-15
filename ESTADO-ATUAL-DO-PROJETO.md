@@ -53,3 +53,12 @@
 ## Regras de continuidade
 
 Consultar o Plano-mestre antes de agir. Conferir GitHub, commits, arquivos e evidências; não presumir execução. Distinguir trabalho concluído de pendente e hipótese de medição. Atualizar este arquivo ao final de cada etapa ou mudança de decisão. Nunca apagar ressalvas para produzir um status artificialmente verde.
+
+
+## Atualização E4-NH — calibração original da equipe
+
+Após revisão independente da proposta da Muse, foi autorizada a preparação de uma frase cantada original da equipe como item separado E4NH-CAL-001, enquanto “Chove Chuva” permanece bloqueada por ausência de autorização de uso comprovada. Instrução publicada em [INSTRUCAO-MUSE-CALIBRACAO-E4-NH-ORIGINAL.md](INSTRUCAO-MUSE-CALIBRACAO-E4-NH-ORIGINAL.md), commit `923b5bd`.
+
+A calibração separa: R0 (agenda de produção/MIDI/DAW, tempos programados), R1 (evidência acústica computacional do arquivo renderizado) e A/B (análises independentes Muse/ChatGPT). R0 não é ground truth de fronteira acústica humana. A/B devem ser congeladas sem vazamento entre agentes e sem usar R0 para ajustar a primeira marcação. Para viabilizar B, Muse deve anexar o mesmo arquivo mestre nesta conversa sem expor A; ChatGPT só confirmará análise independente se tiver acesso direto ao áudio e puder produzir estimativas temporais defensáveis. Caso contrário, B não será simulada.
+
+O resultado poderá calibrar proveniência, timebase, estrutura, rastreabilidade e comparação em material original/sintético. Não demonstra acurácia em canto humano real, não satisfaz REQ-SIN, não aprova G1 e não altera E4 REV2. Nenhum arquivo de áudio foi recebido ou analisado nesta etapa; produção e execução ainda dependem da entrega do material e da verificação de sua proveniência.
