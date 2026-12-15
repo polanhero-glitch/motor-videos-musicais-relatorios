@@ -741,6 +741,8 @@ Nenhum novo roteiro/storyboard, animatic, motion test, efeito implementado ou re
 
 ## R8-B1-R3-C1 — laboratório de efeitos em movimento antes de novo roteiro
 
+**Executado em 15/12/2026:** três provas locais de 3 s (espacial M236, deformação M243, profundidade Cigana II + M231) entregues a Angelo; ver [relatório](RELATORIO-EXECUCAO-R8-B1-R3-C1.md). Aguardando julgamento (`WAITING_FOR_MOTION_PROOF_APPROVAL`); nenhum roteiro/prévia/render antes da aprovação.
+
 A prancha R3-B1 foi rejeitada por não provar domínio de efeitos complexos em movimento. Próximo gate: três provas independentes de 2–4 s, 1080×1920, 30fps, sem áudio, fundamentadas em estudo quadro a quadro de trechos de três referências M001–M250 e Cigana II. Cada sequência deve registrar preparação, transformação, pico e saída, comparar visualmente referência e adaptação e entregar contact sheets, proveniência e avaliação técnica.
 
 Esta é uma etapa de laboratório, não uma edição musical. Até aprovação explícita de Angelo das três provas, nenhum roteiro/storyboard novo, prévia musical, render final, escala ou publicação. Ver INSTRUCAO-MUSE-R8-B1-R3-C1-PROVAS-DE-EFEITOS-EM-MOVIMENTO.md, commit fe0aa5a. Status WAITING_FOR_MOTION_PROOF_APPROVAL.

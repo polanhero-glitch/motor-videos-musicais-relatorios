@@ -1,3 +1,7 @@
+# Snapshot vigente — 15/12/2026, R8-B1-R3-C1 três provas em movimento entregues, aguardando julgamento (precedência sobre registros históricos abaixo)
+
+- Angelo rejeitou prévia, storyboard e prancha por fontes/efeitos básicos. Entregues localmente três provas reais de 3,0 s, 1080×1920/30 fps, sem áudio: espacial (M236), deformação/page-curl (M243) e profundidade/oclusão (Cigana II + M231), com fotografia, recorte e tipografia reais. Documentos: [relatório](RELATORIO-EXECUCAO-R8-B1-R3-C1.md) e [comparação](COMPARACAO-REFERENCIAS-PROVAS-R8-B1-R3-C1.md). Sem roteiro/storyboard/prancha/prévia/render final. Status `WAITING_FOR_MOTION_PROOF_APPROVAL`; manifesto `R8-B1-R1-M1` intacto, uso privado.
+
 # Snapshot vigente — 15/12/2026, R8-B1-R3-B1 prancha comparativa entregue, aguardando avaliação (precedência sobre registros históricos abaixo)
 
 - Angelo rejeitou prévia R2 e storyboard R3-A (fonte normal, colagens fracas). Entregue prancha estática privada/local com quadros reais: Cigana II obrigatória (`final.mp4` local, 16,5 s/23,0 s) + M231, M241, M243, M017, M097, M236, M014 — 8 comparações referência → detalhe ampliado → proposta original com foto e tipografia reais, mais 3 alternativas tipográficas em escala de tela.
