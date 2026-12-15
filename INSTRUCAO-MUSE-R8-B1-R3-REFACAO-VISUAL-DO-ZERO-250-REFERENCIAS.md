@@ -315,3 +315,92 @@ Entregar o roteiro completo para Angelo e parar. A revisão independente do Chat
 **Somente após aprovação explícita de Angelo do roteiro gráfico exato** poderá ser publicada uma nova instrução autorizando a etapa seguinte. Silêncio não é aprovação. Alteração material posterior do roteiro exige nova aprovação.
 
 Até lá, status: `WAITING_FOR_STORYBOARD_APPROVAL`. Nenhum render está autorizado.
+
+
+---
+
+# ADENDO NORMATIVO R3-B1 — prancha comparativa com quadros reais antes de qualquer novo roteiro
+
+Data: 15/12/2026  
+Precedência: este adendo substitui a etapa de storyboard/roteiro R3-A, que Angelo rejeitou. O roteiro e os 14 painéis R3-A ficam preservados apenas como histórico rejeitado. **Não corrigir por cima, não reaproveitar e não iniciar outro roteiro ainda.**
+
+## B1.1. Diagnóstico obrigatório e reconhecimento da falha
+
+A entrega R3-A não demonstrou direção visual convincente. Tipografia descrita por nome de fonte e colagens genéricas não comprovam que a equipe estudou visualmente as referências nem que sabe transferir sua linguagem para a peça.
+
+A matriz R3-A declara que a revisão dos 250 IDs foi documental (fichas e sínteses) e que não houve nova inspeção visual quadro a quadro de todos os vídeos. Essa distinção deve ser mantida. Não escrever “vimos as 250 referências” se o que foi feito foi ler fichas. Não usar as fichas como substituto de quadros reais.
+
+A Muse deve primeiro demonstrar domínio visual concreto por meio de uma prancha comparativa. O objetivo não é convencer com adjetivos, mas deixar Angelo ver a referência original, a análise do que acontece nela e uma proposta visual original que dialogue com aquela referência.
+
+## B1.2. Única entrega autorizada agora: prancha comparativa de direção visual
+
+Produzir somente um estudo visual estático, privado/local, sem vídeo, animação, animatic, motion test, storyboard integral ou roteiro novo.
+
+A prancha deve colocar lado a lado, em tamanho suficientemente grande para inspeção:
+1. **Quadro real da referência** — frame efetivamente extraído de material já disponível e autorizado no corpus, com ID M, nome da fonte, timestamp real e identificação do arquivo/proveniência;
+2. **Recorte real ampliado** — detalhe da tipografia, máscara, textura, composição, oclusão, profundidade ou efeito que está sendo estudado;
+3. **Análise visual objetiva** — o que está realmente no quadro, como a técnica funciona, o que muda entre os frames quando houver evidência temporal, e qual princípio pode ser transferido;
+4. **Proposta original para Chove Chuva** — estudo estático de composição usando recortes fotográficos reais já disponíveis e fonte real instalada/licenciada no projeto, mostrando tipografia, hierarquia, escala, posicionamento, contraste, máscara, sobreposição e integração com imagem;
+5. **Diferença explícita** — o que é preservado como princípio, o que será reinventado e o que não será copiado.
+
+A proposta não pode ser um retângulo com texto básico, uma colagem de miniaturas, um wireframe geométrico ou uma descrição em Markdown fingindo ser direção de arte. Deve ter acabamento de prancha editorial/de direção de arte, com imagens legíveis em escala grande, tipografia realmente composta, hierarquia, recortes fotográficos bem tratados e comparação visual direta.
+
+## B1.3. Referências que precisam aparecer
+
+- Incluir **Cigana II** como referência obrigatória, mas primeiro identificar inequivocamente qual é a obra/versão/arquivo a que Angelo e a equipe se referem: título exato, autor/canal/criador quando conhecido, URL ou caminho local, duração/versão, data/arquivo e proveniência. Não presumir que seja uma das referências M nem inventar URL, frame ou timestamp.
+- Se o material exato de Cigana II não estiver disponível no ambiente ou não houver base de uso/inspeção, registrar a lacuna e pedir a Angelo somente o arquivo/localizador exato. Não substituir por uma obra de nome parecido.
+- Selecionar de **6 a 10 referências adicionais** do corpus M001–M250 que tenham evidência visual direta e sejam pertinentes às técnicas que poderiam elevar esta peça. Escolher por força visual demonstrável, não por conveniência das fichas.
+- Para cada referência, apresentar de 2 a 4 quadros reais quando a transformação temporal for essencial; se apenas um frame for necessário, justificar.
+- Incluir ao menos 8 comparações completas referência → análise → proposta original. Não é necessário usar todas no vídeo final.
+
+## B1.4. Requisitos para imagens e tipografia
+
+- Usar quadros e recortes reais dos arquivos-fonte existentes no corpus, não ícones, formas vetoriais genéricas ou imagens inventadas para representar as referências.
+- Usar recortes fotográficos reais de Jorge Ben já existentes no projeto, sem criar nova extração de mídia externa.
+- Demonstrar no mínimo três soluções tipográficas realmente diferentes, usando fontes reais disponíveis localmente e com licença/proveniência documentada. A escolha não pode se limitar a escrever o nome de uma fonte em um relatório.
+- Para cada solução tipográfica, mostrar a palavra em tamanho de tela, com composição, espaçamento, largura, peso, cortes/máscaras e interação com fotografia. Se a licença permitir, indicar o arquivo de fonte e sua licença.
+- Evitar assumir que Dela Gothic One ou Anton são automaticamente a melhor escolha: compará-las com outras fontes efetivamente disponíveis no ambiente e justificar a seleção. Não baixar fontes.
+- Não usar colagem automática de thumbnails como substituto de direção de arte. A prancha precisa ser desenhada/compositada com cuidado e revisada visualmente em escala real e ampliada.
+
+## B1.5. Protocolo de evidência e proveniência
+
+Para cada frame usado, registrar:
+- ID da referência;
+- arquivo-fonte exato e hash já existente, se houver;
+- timestamp do frame e método de obtenção;
+- se o frame veio de contact sheet pré-existente, inventário, vídeo local ou evidência já arquivada;
+- se o timestamp é original, aproximado ou derivado;
+- qual característica visual pode ser confirmada diretamente;
+- limites do que a imagem isolada não permite concluir.
+
+Não alegar inspeção quadro a quadro de uma obra inteira quando só se observou alguns frames. Não alegar movimento a partir de frame único. Não alegar tracking, 3D, simulação ou composição interna sem evidência suficiente.
+
+As comparações e imagens privadas ficam locais e são entregues a Angelo de forma privada. GitHub recebe somente documentação sanitizada, índices, proveniência não sensível e conclusões; não subir vídeos, áudios, frames protegidos, recortes de terceiros ou arquivos privados de Cigana II.
+
+Não baixar novas obras, contornar DRM/paywall, instalar ferramentas/fontes, contratar, gastar ou usar serviços externos. Usar apenas material que já esteja disponível e cujo acesso/uso de inspeção esteja documentado. A autorização interna de uso privado da música não transforma materiais visuais de terceiros em assets livres.
+
+## B1.6. Entregáveis desta etapa — sem roteiro novo
+
+1. `PRANCHA-COMPARATIVA-REFERENCIAS-CIGANA-II-R8-B1-R3-B1` (painéis estáticos em arquivo local privado, tamanho e resolução adequados à inspeção);
+2. `INDICE-E-PROVENIENCIA-DOS-FRAMES-R8-B1-R3-B1.md` (IDs, timestamps, fontes e limites de evidência);
+3. `ANALISE-VISUAL-COMPARATIVA-R8-B1-R3-B1.md` (o que foi observado, princípio transferível, adaptação proposta, riscos e rejeições);
+4. `ESTUDO-TIPOGRAFICO-R8-B1-R3-B1.md` (mínimo três alternativas reais e comparadas);
+5. `RELATORIO-DE-INSPECAO-VISUAL-R8-B1-R3-B1.md` (o que foi realmente visto, em que resolução, quantos quadros/trechos e o que não foi possível verificar);
+6. atualização de README, Estado Atual e Plano Mestre.
+
+A prancha deverá conter pelo menos 8 comparações completas em layout legível, com as referências e as propostas na mesma escala visual. Se não houver acesso aos arquivos reais, não fabricar substitutos: entregar a lista precisa do que está indisponível e parar.
+
+## B1.7. Proibições e gate
+
+Até Angelo avaliar e aprovar expressamente a prancha comparativa:
+- não criar novo roteiro gráfico;
+- não criar storyboard novo;
+- não renderizar vídeo, prévia, animatic, motion test ou sequência de frames;
+- não implementar efeitos;
+- não alterar áudio, letra, recorte, tempos ou parâmetros de `R8-B1-R1-M1`;
+- não iniciar `DIAGNOSTIC_PREVIEW` ou `FINAL_EDIT_RENDER`;
+- não avançar duração, R9, publicação ou distribuição.
+
+Após entregar a prancha e documentação, parar. O ChatGPT fará revisão independente da rastreabilidade e da qualidade da evidência; Angelo julgará a força visual. Só depois da aprovação de Angelo será solicitada uma nova etapa de roteiro.
+
+Status: `WAITING_FOR_REAL_REFERENCE_COMPARISON_APPROVAL`. Nenhum roteiro novo ou render autorizado.
