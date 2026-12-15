@@ -1,3 +1,7 @@
+## R8-B1-R3-D1 — Fase D2 autorizada: refino das três provas (15/12/2026)
+
+Angelo avaliou a evolução como “Está caminhando pra melhorar”. Isso autoriza uma rodada de refino, não aprovação final. A D2 determina diagnóstico real das três V1, recuperação do pacote de avaliação agrupado às 12:41, se acessível, e produção de três V2 substancialmente superiores, mantendo 2–4 s, 1080×1920/30 fps e silêncio. [Instrução D2](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D2-REFINO-DE-ALTO-NIVEL.md). A frase de Angelo não contém defeitos específicos; não atribuir críticas inexistentes. Ao entregar V2 + QA, parar para novo julgamento. Nenhum vídeo musical, sincronismo, Chove Chuva ou render final autorizado.
+
 ## R8-B1-R3-D1 — Fase D autorizada (15/12/2026)
 Revisão independente das correções A–C: **PASS documental com limitação de verificação visual direta**. Os seis edits externos permanecem `ACCESS_BASIS_UNVERIFIED` e excluídos da produção. Índice auditado: 396/396 frames listados (`VIEWED`), sem exceções registradas; isso não significa que o ChatGPT tenha assistido aos vídeos locais. **Fase D autorizada:** três provas originais em movimento, 2–4 s, 1080×1920/30 fps, silenciosas, com exigência de complexidade visual real. [Instrução de execução](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D-TRES-PROVAS-ORIGINAIS.md). Parar após entregar as provas a Angelo; nenhum roteiro ou vídeo musical autorizado.
 
