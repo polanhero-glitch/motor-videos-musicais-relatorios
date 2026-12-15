@@ -26,3 +26,7 @@ Conferência de Angelo no vídeo. Se ele aprovar o rumo, decidir entre referênc
 ## Adendo 2026-12-14 — conferência de Angelo e correção humana parcial
 
 Angelo assistiu ao vídeo, avaliou “Ficou bem ruim” e ditou tempos humanos das quatro primeiras palavras: Chove 2,2–3,3 · Chuva 3,5–5,6 · Chove 6,0–6,5 · Sem 6,5–6,9 (segundos do clipe). Comparação, correção aplicada só onde há dado humano, sílabas recalculadas por derivação proporcional e aprendizado em [CORRECAO-HUMANA-ANGELO-E4-NH.md](CORRECAO-HUMANA-ANGELO-E4-NH.md). As duas primeiras palavras do Método A estavam mais de um segundo atrasadas no início, fora da incerteza declarada; a terceira e a quarta já batiam. Angelo é referência humana parcial (4 de 23 palavras); o restante segue sem validação humana. Comparação A×B continua não realizada, Método B segue NÃO PRODUZIDO e G1/G2/G3 seguem pendentes.
+
+## Adendo 2026-12-14 — segundo “chove chuva” corrigido por padrão
+
+Angelo assistiu ao vídeo corrigido e avaliou que o segundo trecho de “chove chuva” estava muito atrasado. Correção por padrão humano do primeiro trecho + verificação de forma de onda (não é tempo ditado por Angelo, sem escuta alegada): Chove 9,5–10,6 · Chuva 10,8–12,9, mantendo W008/W009 que já batiam. Detalhes em [CORRECAO-SEGUNDO-CHOVE-CHUVA-E4-NH.md](CORRECAO-SEGUNDO-CHOVE-CHUVA-E4-NH.md). Angelo segue referência humana parcial (4/23); Método B NÃO PRODUZIDO; G1/G2/G3 pendentes.
