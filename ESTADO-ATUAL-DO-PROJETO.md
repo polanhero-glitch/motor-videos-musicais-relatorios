@@ -1,3 +1,13 @@
+## Snapshot vigente — 15/12/2026 — R8-B1-R3-D1 Fase D2 autorizada
+
+- Feedback de Angelo sobre as três provas: “Está caminhando pra melhorar”. Reconhece evolução; não é aprovação final nem validação de padrão profissional.
+- Próxima etapa autorizada: refinar as três provas em V2, cada uma 2–4 s, 1080×1920/30 fps, sem áudio. Diagnosticar V1 com inspeção integral e evidências antes de editar; recuperar o pacote agrupado das 12:41, se acessível. Não inventar comentários específicos de Angelo.
+- [Instrução D2 — refino de alto nível](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D2-REFINO-DE-ALTO-NIVEL.md).
+- Restrições preservadas: sem novos downloads/instalações/gastos/terceiros; sem edits externos de acesso não comprovado; sem áudio/Chove Chuva/sincronismo; sem roteiro, storyboard, vídeo musical, prévia, render final, escala longa ou R9. E4 REV2, REQ-SIN-06 e G1/G2/G3 inalterados.
+- Ao entregar as três V2 e QA, parar para julgamento de Angelo. A D2 não declara padrão profissional validado.
+
+---
+
 ## Snapshot vigente — 15/12/2026 — R8-B1-R3-D1 Fase D autorizada
 
 - Commit Muse revisado: `3fae1f4174ffa1412b432b249ebfa7009120b728`. Correções A–C aprovadas documentalmente com limitação: ChatGPT verificou a estrutura e contagem do índice, mas não teve acesso perceptivo aos vídeos/contact sheets locais.
