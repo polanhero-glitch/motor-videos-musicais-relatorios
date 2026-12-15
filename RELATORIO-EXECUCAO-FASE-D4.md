@@ -47,3 +47,21 @@ produzidos sem substituir itens.
 - Sem vídeo musical, sincronismo, Chove Chuva ou render final.
 - Fontes OFL da biblioteca local; nenhum material de terceiros novo.
 - Aguardando julgamento de Angelo sobre os sete estudos.
+
+## Correção do estudo SAMBA (julgamento de Angelo)
+Angelo julgou os estudos bons, exceto o SAMBA: “ficou horrível, parece
+sem filtro nem nada”. O estudo foi refeito do zero, abandonando a
+risografia chapada em papel creme: cena 3D de roda de samba à noite,
+parede verde-petróleo texturizada, sol de raios laranja atrás da palavra,
+letras extrudadas saturadas com sombra profunda entrando com bounce e
+balançando no ritmo, surdos em primeiro plano ocluindo os cantos,
+pandeiro, cordão de luzes quentes, confete caindo, poeira dourada,
+névoa quente e câmera em dolly com arco e profundidade de campo.
+Acabamento final: grade quente, saturação/contraste, aberração
+cromática leve, grão de filme e vinheta. Duas rodadas fracas foram
+descartadas antes de entregar (versão lavada/pastel e bandeirinhas com
+cara de festa junina). Arquivo local
+`fase_d4_estudo2_samba_corrigido.mp4` (3,0 s, 1080×1920, 30 fps, sem
+áudio; render interno 405×720 ampliado), SHA-256
+`95ba4a574fc30419017425f7b9739c1f26b3f86006481bdd8aebb645bfdf567c`.
+Aguardando novo julgamento de Angelo só sobre o SAMBA corrigido.
