@@ -658,3 +658,12 @@ Prazo indicativo: 2–4 dias úteis para R8-A; após liberação do asset e apro
 ## R8-A executada — piloto sintético entregue (15/12/2026)
 
 Inventário local, storyboard de 4 cenas e fatia técnica mínima executados sem contratação: prévia `SYNTHETIC_TECHNICAL_PREVIEW` 1080×1920/30 fps/15 s com texto e áudio originais, render+encode em ~50 s, inspeção visual com correção antes da entrega. Documentos: [storyboard](STORYBOARD-PILOTO-CURTO-R8A.md), [inventário/ficha](INVENTARIO-E-FICHA-ASSETS-R8A.md), [relatório](RELATORIO-EXECUCAO-R8A-PILOTO-SINTETICO.md). Sem música real nem direitos novos; R8-B aguarda asset exato autorizado por Angelo e teste de sincronismo aprovado. Prazo ajustado no relatório. REQ-SIN-06/G1/G2/G3 pendentes; E4 REV2 intacto; regra pré-edit ativa. Parado para revisão independente; não iniciar R8-B/R9 automaticamente.
+
+
+## Revisão R8-A e sequência de produção
+
+A revisão independente do commit Muse `49c9c8d2cbfe7663314bac3192bcb166b64abf78` aprovou a R8-A apenas como fatia técnica sintética executada. O binário não estava nos artefatos GitHub revisados; não foi possível avaliar perceptivamente o acabamento, e não há demonstração de sincronismo com voz cantada. Parecer: [PARECER-INDEPENDENTE-REVISAO-EXECUCAO-3G-R8-A-E-PROXIMO-PASSO.md](PARECER-INDEPENDENTE-REVISAO-EXECUCAO-3G-R8-A-E-PROXIMO-PASSO.md).
+
+Próxima etapa: [R8-B0 — prontidão do asset musical sem processamento](INSTRUCAO-MUSE-3G-R8-B0-PRONTIDAO-ASSET-MUSICAL-SEM-PROCESSAMENTO.md). A Muse deve fazer triagem documental de até três candidatos, recomendar um padrão e preparar manifesto/QA, sem abrir ou processar gravação não autorizada. A autorização da gravação/edição exata e do escopo privado continua sendo decisão necessária de Angelo. Sem contratação/gasto, download/instalação, serviços externos ou compartilhamento.
+
+Duração: 15 s é apenas o piloto inicial. A progressão de produto será piloto curto, depois 30–60 s e, após QA satisfatório, faixa completa. A capacidade de manter qualidade e estabilidade nessas durações ainda precisa ser medida; não prometer desempenho antes da evidência. Nenhum piloto estendido ou processamento musical está autorizado nesta etapa. E4 REV2, REQ-SIN-06/G1/G2/G3 e gate pré-edit permanecem inalterados.
