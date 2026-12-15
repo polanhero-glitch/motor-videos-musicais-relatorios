@@ -3,7 +3,7 @@
 Companheiro de [ESPECIFICACAO-INTEGRADA-V1.md](ESPECIFICACAO-INTEGRADA-V1.md). Só decisões reais do proprietário; nenhuma decisão técnica escondida aqui, nenhuma decisão de produto escondida como técnica nos outros documentos.
 
 ## D-01 · Orçamento de tempo de prévia e render final — DECIDIDA
-- **Decisão de Angelo (2026-12-15):** tempo de espera do render não é problema. Não estabelecer teto de tempo para prévia/render nem reprovar gate apenas porque o processamento demora.
+- **Decisão de Angelo (2026-12-14, registrada no repositório em 2026-12-15 UTC):** tempo de espera do render não é problema — “pode demorar o tempo que for de render, eu espero”; “não faça nada correndo, pode demorar, mas quero perfeito”. Não estabelecer teto de tempo para prévia/render nem reprovar gate apenas porque o processamento demora.
 - **Consequência:** qualidade, liberdade criativa e conclusão confiável têm prioridade sobre velocidade. Não amputar efeitos/capacidades para reduzir tempo.
 - **Ainda medir e reportar:** duração total, ms/frame, throughput, memória, disco temporário, cache, falhas, retomada, exportação e estabilidade. Esses dados dimensionam o ambiente e revelam falhas; não constituem um orçamento de velocidade.
 - **Limite da decisão:** demora é aceitável; travamento, falha, corrupção, perda de determinismo, consumo não recuperável ou incapacidade de concluir o render não são dispensados.
