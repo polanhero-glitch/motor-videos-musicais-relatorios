@@ -1,3 +1,9 @@
+## Atualização — Fase D4 autorizada: expansão de repertório visual e estudo de estilos (15/12/2026)
+
+Angelo reconheceu evolução nas V3, gostou do cenário, mas determinou expressamente que ele seja um recurso e não o padrão. A próxima etapa não deve repetir a mesma estética como template. A D4 documenta o cenário como módulo reutilizável e amplia o repertório por pesquisa de estilos e seis estudos visuais originais, contrastantes, silenciosos, 2–4 s, 1080×1920/30 fps. O objetivo é desenvolver capacidade de direção de arte e variedade de linguagens, não acumular efeitos. [Instrução D4](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D4-EXPANSAO-DE-REPERTORIO-E-ESTUDO-DE-ESTILOS.md). Ao concluir QA e entregar os estudos, parar para julgamento de Angelo. Nenhum vídeo musical, sincronismo, Chove Chuva, render final, escala longa ou R9 autorizado. E4 REV2, REQ-SIN-06 e G1/G2/G3 permanecem inalterados.
+
+---
+
 ## Atualização — Fase D3 autorizada: reinício criativo após rejeição das V2 (15/12/2026)
 
 Angelo julgou as V2: “Está melhorando, porém ainda está muito ruim.” A D2 não atingiu o nível necessário. A análise documental identificou continuidade da gramática visual anterior (palavras gigantes/cascatas, morph central, cartas/lábios, animal em tela cheia, ornamentos e parallax de pôster). A próxima etapa não é outra camada de efeitos: é reiniciar a direção de arte, explorar três conceitos genuinamente diferentes para cada desafio e produzir três V3 novas. [Instrução D3](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D3-REINICIO-CRIATIVO-E-SALTO-DE-QUALIDADE.md). V3 silenciosas, 2–4 s, 1080×1920/30 fps. Após QA e entrega, parar para Angelo julgar. Nenhum vídeo musical, sincronismo, Chove Chuva, render final, escala longa ou R9 autorizado.
