@@ -454,3 +454,7 @@ Angelo aprovou perceptivamente o método de sincronia (REQ-SIN-06) após testes 
 **Regra permanente:** antes de toda edit, a Muse envia a Angelo o teste de sincronia com o áudio da música/trecho da edit para ele aprovar ou melhorar; só depois da aprovação está liberado fazer a edit.
 
 Não é validação científica geral nem aprovação formal de G1; G2/G3 seguem pendentes.
+
+## Adendo — gate obrigatório pré-edit de sincronia (Fase 3F, 15/12/2026)
+
+Protocolo formalizado em [FASE3F-PROTOCOLO-PRE-EDIT-APROVACAO-SINCRONIA-REQ-SIN-06.md](FASE3F-PROTOCOLO-PRE-EDIT-APROVACAO-SINCRONIA-REQ-SIN-06.md). Antes de toda edit, sem exceção: teste de sincronia com áudio da música/trecho exato enviado a Angelo, estados `SYNC_TEST_PENDING`/`SYNC_TEST_SENT`/`SYNC_REVISION_REQUESTED`/`SYNC_APPROVED`/`SYNC_REJECTED`, edit proibida até aprovação explícita, específica e versionada. Silêncio não aprova; mudança em letra/tempos/recorte/áudio/parâmetros exige novo teste. Correções registradas: cabeçalho de rascunho da Fase 3E não reflete a publicação em `24200bc`; trava automática ainda não implementada (checklist manual); score −5 é só sinal de revisão. Não aprova REQ-SIN-06/G1/G2/G3.
