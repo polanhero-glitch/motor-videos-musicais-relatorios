@@ -135,3 +135,11 @@ Correções documentais exigidas: R1 separar manifesto imutável e evento de apr
 - [Matriz de rastreabilidade atualizada](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md), histórico preservado; o adendo prevalece sobre a especificação histórica da Fase 3G onde divergirem.
 
 Fase exclusivamente documental: sem arquitetura/framework, código, implementação, áudio, novo teste/vídeo/edit, instalação, gastos ou validação humana. Regra permanente pré-edit ativa; trava automática ainda não implementada; REQ-SIN-06/G1/G2/G3 pendentes. Parado para revisão independente.
+
+
+## Revisão independente da Fase 3G-R1 e próximo passo 3G-R2
+
+- [Parecer independente da Fase 3G-R1](PARECER-INDEPENDENTE-FASE3G-R1-E-INSTRUCAO-FASE3G-R2-REQ-SIN-06.md): 3G-R1 aprovada com ressalva R7. A fronteira terminal não pode ser copiada automaticamente para `display_end`, pois isso pode manter a palavra na tela durante silêncio/cauda instrumental.
+- [Instrução à Muse — Fase 3G-R2](INSTRUCAO-MUSE-FASE3G-R2-FRONTEIRA-TERMINAL-REQ-SIN-06.md): única próxima atividade autorizada, exclusivamente documental, para separar `terminal_boundary`, `phonetic_end` e `display_end`, atualizar adendo/matriz/fechamento/README/estado e parar para nova revisão.
+
+Sem código, arquitetura/framework, execução, áudio, stem, teste, música, vídeo, edit, prévia, instalação, corpus, anotadores ou gastos. REQ-SIN-06/G1/G2/G3 pendentes; trava automática não implementada; E4 humano REV2 inalterado. Regra pré-edit ativa.
