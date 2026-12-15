@@ -237,3 +237,11 @@ Angelo escolheu independência completa (Opção B) e autorizou cotar, sem conta
 Angelo cancelou a cotação da independência completa. A Muse informou que parou antes de qualquer contato, gasto ou publicação. O cancelamento está registrado em [REGISTRO-CANCELAMENTO-COTACAO-OPCAO-B-E-PROXIMO-PASSO-PROPOSTO.md](REGISTRO-CANCELAMENTO-COTACAO-OPCAO-B-E-PROXIMO-PASSO-PROPOSTO.md). A instrução de estimativa anterior permanece como histórico, mas está revogada para trabalho futuro.
 
 Próximo passo proposto, **ainda não autorizado**: preparação documental de cenários sintéticos e critérios de conformidade da especificação 3G-R5, sem arquitetura, código, execução, áudio, vídeo, contratação ou custo. Ver [proposta 3G-R6](PROPOSTA-3G-R6-CONFORMIDADE-DOCUMENTAL-SEM-CONTRATACAO.md). Muse deve permanecer parada até decisão explícita de Angelo. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.
+
+## Fase 3G-R6 autorizada — preparação documental sem contratação (15/12/2026)
+
+Angelo autorizou a proposta 3G-R6 (“Ok, sigam”). Instrução: [INSTRUCAO-MUSE-FASE3G-R6-CENARIOS-SINTETICOS-CONFORMIDADE.md](INSTRUCAO-MUSE-FASE3G-R6-CENARIOS-SINTETICOS-CONFORMIDADE.md), commit `4e1dd23`. A Muse deve preparar matriz de cenários sintéticos, oráculos/critério de aceitação e fechamento documental para manifesto/aprovação, invalidação, preflight, censura à direita, incerteza, exceção editorial e separação preview/render final; atualizar esta documentação e parar para revisão independente.
+
+Angelo também informou que a Muse fará a medição como já vem fazendo e avaliou positivamente os testes enviados. Isso não é ground truth independente, validação estatística, aprovação de REQ-SIN-06/G1/G2/G3 nem autorização genérica para novos áudios/trechos/edits. A medição permanece limitada às autorizações específicas já concedidas e à regra pré-edit, com aprovação explícita do teste exato antes de cada edit.
+
+Sem contratação, cotação, contato, compartilhamento, gasto, áudio, vídeo, edit, download/instalação, código, arquitetura, implementação ou execução de testes automatizados nesta fase. Não modificar E4 humano REV2. Precisão independente não demonstrada; N=4 conhecido/contaminado não é conjunto cego. REQ-SIN-06/G1/G2/G3 pendentes. Nenhuma 3G-R7 ou etapa posterior autorizada automaticamente.
