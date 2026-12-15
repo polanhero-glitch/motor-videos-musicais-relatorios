@@ -682,3 +682,10 @@ A triagem documental da Muse (commit `1f2a52ce1cc68262ece5b526b786a650f9672751`)
 Parecer: [PARECER-INDEPENDENTE-REVISAO-R8-B0-ASSET-Ó-ABRE-ALAS.md](PARECER-INDEPENDENTE-REVISAO-R8-B0-ASSET-Ó-ABRE-ALAS.md), commit `7942e38b699cf152472adb46128ac4643d46fe19`. Instrução: [R8-B0-R1 — correções documentais](INSTRUCAO-MUSE-R8-B0-R1-CORRECOES-PROVENIENCIA-E-CONSENTIMENTO.md), commit `47806dc023423c8d38737cf52dc74170c3cd2bc3`.
 
 Nenhuma gravação/voz/arranjo/stem/áudio/vídeo foi autorizada ou executada. Angelo deve consentir expressamente com gravação e uso limitado de sua voz e autorizar o piloto privado antes de qualquer captação. Sem contratação/gasto/download/serviço externo/compartilhamento/publicação. E4 REV2 intacto; REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa.
+
+
+## R8-B1 — Jorge Ben privado sem voz de Angelo; bloqueio de direitos
+
+Angelo substituiu o candidato “Ó Abre Alas” com a voz dele: não quer usar a própria voz e autorizou música de Jorge Ben só para avaliação privada/local, sem publicação/distribuição/monetização/compartilhamento e sem clonagem/síntese vocal. A R8-B1 (`9f7975a`) fez a triagem documental e concluiu `BLOCKED_RIGHTS`: autorização do proprietário do projeto não é licença dos titulares e nenhuma licença verificável foi localizada para “Chove Chuva” ou outra faixa de Jorge Ben. Nenhuma mídia foi acessada ou processada.
+
+Caminhos lícitos para decisão de Angelo: licença dos titulares (contato/compra só com autorização específica), composição/gravação original da equipe sem a voz dele, ou obra em domínio público em gravação nova sem a voz dele. Em qualquer caminho: manifesto congelado → preflight → teste de sincronismo exato enviado a Angelo → aprovação explícita → prévia diagnóstica privada → gates de direitos/QA → render final privado. Piloto curto não é teto; 30–60 s e faixa completa só após aprovação e gates próprios. E4 REV2 intacto; REQ-SIN-06/G1/G2/G3 pendentes.
