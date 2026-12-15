@@ -50,6 +50,14 @@ Para cada referência registrada, anotar: autor/estúdio, título ou projeto, UR
 
 Os seis edits externos previamente marcados `ACCESS_BASIS_UNVERIFIED` continuam excluídos. Não usar seus vídeos, frames ou arquivos como fonte visual. Não contornar DRM, paywall ou restrições. Recursos gratuitos só podem ser utilizados após verificar origem e licença; sem gastos, contratos ou contato com terceiros.
 
+## 4A. Inclusão obrigatória dos 19 vídeos adicionais enviados por Angelo
+
+Além da pesquisa de estilos externa, estudar os 19 vídeos adicionais enviados por Angelo. O protocolo, a separação de corpus, os critérios de proveniência, a análise individual, a transferência de princípios e os entregáveis específicos estão detalhados no [Adendo D4 — estudo dos 19 vídeos](ADENDO-D4-ESTUDO-DOS-19-VIDEOS-ENVIADOS-POR-ANGELO.md).
+
+Esse conjunto é distinto do corpus M001–M250 e dos seis edits externos `ACCESS_BASIS_UNVERIFIED`, que continuam excluídos. Localizar e inventariar exatamente os 19 arquivos antes de afirmar que foram estudados; não substituir itens ausentes. Inspecionar cada vídeo integralmente e registrar observações com timestamps, separando fatos de hipóteses técnicas. Aprender princípios e capacidades para criar resultados originais em linguagens comparáveis e além delas, sem copiar cenas, layouts, assets, timing ou coreografias distintivas. O envio para estudo não autoriza redistribuição ou publicação.
+
+O gate D4 inclui agora a análise individual rastreável dos 19 vídeos acessíveis, além dos seis estudos originais. Se algum item estiver ausente/ilegível, registrar a limitação sem alegar cobertura completa.
+
 ## 5. Matriz de linguagem visual
 
 Construir uma matriz que separe, no mínimo:
