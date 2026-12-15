@@ -150,3 +150,11 @@ Sem código, arquitetura/framework, execução, áudio, stem, teste, música, v�
 - [Matriz de rastreabilidade atualizada](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md) e [fechamento da Fase 3G com adendo R2](FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), histórico preservado; o adendo R2 prevalece sobre a Fase 3G e o 3G-R1 onde divergirem.
 
 Fase exclusivamente documental: sem arquitetura/framework, código, implementação, áudio, novo teste/prévia/vídeo/edit, instalação, gastos ou validação humana. Regra permanente pré-edit ativa; trava automática ainda não implementada; nenhum teste automatizado dos contratos executado; REQ-SIN-06/G1/G2/G3 pendentes. Parado para revisão independente.
+
+
+## Revisão independente da Fase 3G-R2 e próximo passo 3G-R3
+
+- [Parecer independente da Fase 3G-R2](PARECER-INDEPENDENTE-FASE3G-R2-E-INSTRUCAO-FASE3G-R3-REQ-SIN-06.md): R2 aprovada com ressalvas R8–R9. R8 exige representar explicitamente a voz observada ativa até a borda como censura à direita, com limite inferior observado; R9 exige atualizar a própria linha normativa R12 da matriz, não apenas o adendo narrativo.
+- [Instrução à Muse — Fase 3G-R3](INSTRUCAO-MUSE-FASE3G-R3-CENSURA-DIREITA-E-MATRIZ-R12.md): única próxima atividade autorizada, exclusivamente documental, para resolver R8–R9 e reconciliar adendo, matriz, fechamento, README, Plano-mestre e estado; depois parar para revisão.
+
+Sem arquitetura/framework, código, execução, áudio, stem, teste, música, prévia, vídeo, edit, instalação, corpus, anotadores ou gastos. Trava automática não implementada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. Regra pré-edit ativa.
