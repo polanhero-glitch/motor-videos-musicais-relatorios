@@ -480,3 +480,12 @@ Sem áudio/vídeo/preview/edit/medição nova, código, arquitetura, implementa�
 ## Snapshot vigente — correção documental 3G-R6-R2 entregue (15/12/2026)
 
 Angelo: “Ok, sigam”. Executada só a correção do evento A (parecer `d6d8d47`, instrução `2410f5a`): propósito × operação, referência append-only, revogação prospectiva para `SYNC_CANCELLED`, metadado × conteúdo de M, duplicado/fora de ordem/referência inválida, autenticidade verificável além de `autor` e auditoria separada. Matriz com **89 cenários**; histórico/IDs preservados. Sem R7/arquitetura/implementação/áudio/vídeo/edit/instalação/gasto/testes executados; medição continua com a Muse, sem contratação. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 intacto; regra pré-edit ativa. **Parado para revisão independente.**
+
+
+## Snapshot vigente — revisão independente 3G-R6-R2 e instrução R6-R3 (15/12/2026)
+
+Revisado o commit Muse `edbcf7027bcfb9b341e837c6af681b256d24f15f`: matriz com 89 cenários; os achados R6-R2 foram substancialmente corrigidos. **A R6 ainda não está fechada documentalmente.** Restam quatro ambiguidades: (A) correção de metadado sem registro explícito de antes/depois, justificativa e evidência, e sem lista de campos corrigíveis; (B) ciclo de reaprovação após `SYNC_CANCELLED` sem regra inequívoca de identidade/encadeamento; (C) critério objetivo para origem/autoria verificáveis; (D) precedência de eventos, replay, colisão de ID e duplicidade semântica.
+
+Parecer: [PARECER-INDEPENDENTE-REVISAO-3G-R6-R2-E-INSTRUCAO-R6-R3.md](PARECER-INDEPENDENTE-REVISAO-3G-R6-R2-E-INSTRUCAO-R6-R3.md). Única atividade autorizada: [INSTRUCAO-MUSE-FASE3G-R6-R3-SEMANTICA-CORRECAO-REAPROVACAO-AUTENTICIDADE-ORDEM.md](INSTRUCAO-MUSE-FASE3G-R6-R3-SEMANTICA-CORRECAO-REAPROVACAO-AUTENTICIDADE-ORDEM.md), somente documental/sintética. Preservar os 89 IDs, acrescentar cenários e parar para nova revisão independente. Não iniciar 3G-R7.
+
+Sem áudio/vídeo/preview/edit/medição nova, código, arquitetura, implementação, testes executados, instalação/download, contato, contratação, compartilhamento ou gasto. Cotação Opção B cancelada; E4 humano REV2 intacto; REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; N=4 conhecido/contaminado não é conjunto cego. Regra pré-edit ativa: teste exato antes de cada edit e aprovação explícita de Angelo daquele manifesto.
