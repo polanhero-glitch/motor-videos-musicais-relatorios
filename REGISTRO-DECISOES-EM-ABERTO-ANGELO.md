@@ -2,11 +2,11 @@
 
 Companheiro de [ESPECIFICACAO-INTEGRADA-V1.md](ESPECIFICACAO-INTEGRADA-V1.md). Só decisões reais do proprietário; nenhuma decisão técnica escondida aqui, nenhuma decisão de produto escondida como técnica nos outros documentos.
 
-## D-01 · Orçamento de tempo de prévia e render final
-- **Impacto:** sem orçamento não há veredito de velocidade em E3/E5 nem no G3; com orçamento apertado, estratégias mudam (pré-render, ROI, GPU), capacidades não.
-- **Alternativas:** (a) teto por vídeo final de ~40–60 s; (b) teto por minuto de vídeo; (c) sem teto, custo sempre reportado e aceito caso a caso.
-- **Recomendação:** (b) com revisão após E5, porque escala com a duração e não pune cena curta complexa.
-- **Custo de adiar:** E3/E5 reportam medidas sem aprovação de desempenho; G3 fica bloqueado nesse critério.
+## D-01 · Orçamento de tempo de prévia e render final — DECIDIDA
+- **Decisão de Angelo (2026-12-15):** tempo de espera do render não é problema. Não estabelecer teto de tempo para prévia/render nem reprovar gate apenas porque o processamento demora.
+- **Consequência:** qualidade, liberdade criativa e conclusão confiável têm prioridade sobre velocidade. Não amputar efeitos/capacidades para reduzir tempo.
+- **Ainda medir e reportar:** duração total, ms/frame, throughput, memória, disco temporário, cache, falhas, retomada, exportação e estabilidade. Esses dados dimensionam o ambiente e revelam falhas; não constituem um orçamento de velocidade.
+- **Limite da decisão:** demora é aceitável; travamento, falha, corrupção, perda de determinismo, consumo não recuperável ou incapacidade de concluir o render não são dispensados.
 
 ## D-02 · Limiar de legibilidade formal L3
 - **Impacto:** define quando texto protagonista reprova por ilegível em tamanho real no celular; afeta REQ-TIP-09 e cenas-padrão.
@@ -39,4 +39,4 @@ Companheiro de [ESPECIFICACAO-INTEGRADA-V1.md](ESPECIFICACAO-INTEGRADA-V1.md). S
 - **Custo de adiar:** projeto fica na planta; nenhum gate avança.
 
 ## Decisões já tomadas e não reabertas nesta v1
-Saída inicial 1080×1920/30 fps · liberdade criativa acima de velocidade · sem teto de template/preset · motor de materiais existentes, não gerador de imagens · @tchelo.mp4 dentro da cena nos edits MPB · sem pulso automático de câmera na batida · corpora M/V encerrados sem ampliação · arquitetura só após G3.
+Saída inicial 1080×1920/30 fps · tempo de espera de render sem teto eliminatório (D-01) · liberdade criativa acima de velocidade · sem teto de template/preset · motor de materiais existentes, não gerador de imagens · @tchelo.mp4 dentro da cena nos edits MPB · sem pulso automático de câmera na batida · corpora M/V encerrados sem ampliação · arquitetura só após G3.
