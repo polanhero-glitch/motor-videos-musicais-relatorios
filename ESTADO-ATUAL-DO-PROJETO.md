@@ -1,6 +1,6 @@
 # Estado atual do projeto — referência de continuidade
 
-**Atualizado em:** 14/12/2026 (resolução do critério de proveniência V001–V050 executada, aguardando revisão)  
+**Atualizado em:** 14/12/2026 (resolução P/E/L entregue; validação independente da matriz publicada)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
@@ -26,7 +26,7 @@
 
 ## Próxima ação
 
-Revisar independentemente a resolução do critério de proveniência (regra P/E/L, matriz 50/50, contagens e proposta de correção rastreada) antes de aplicar qualquer correção ao dossiê. Não considerar os cinco achados encerrados até essa conferência. Em paralelo, a auditoria visual independente V001–V050 ainda precisa completar inspeção individual das evidências restantes, validar fontes/binários/metadados quando acessíveis e revalidar métricas. Depois emitir parecer consolidado. Só então fechar pendências M001–M250. Depois: fechamento das pendências M001–M250, parecer consolidado, Especificação Integrada de Capacidades e Requisitos, atualização dos Experimentos 3–5 e gates G1/G2/G3. Arquitetura somente após G3 e decisão explícita do usuário.
+Aguardar e revisar a validação independente da matriz P/E/L (especialmente os 20 casos E comprovado, o alcance probatório de watermarks/handles e a conferência das contagens) antes de aplicar qualquer correção ao dossiê. Não considerar os cinco achados encerrados até essa conferência. Em paralelo, a auditoria visual independente V001–V050 ainda precisa completar inspeção individual das evidências restantes, validar fontes/binários/metadados quando acessíveis e revalidar métricas. Depois emitir parecer consolidado. Só então fechar pendências M001–M250. Depois: fechamento das pendências M001–M250, parecer consolidado, Especificação Integrada de Capacidades e Requisitos, atualização dos Experimentos 3–5 e gates G1/G2/G3. Arquitetura somente após G3 e decisão explícita do usuário.
 
 ## Não iniciar agora
 
