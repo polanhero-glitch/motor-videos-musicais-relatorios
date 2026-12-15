@@ -415,3 +415,8 @@ A Muse inicia por seleção e verificação de acesso de um pequeno conjunto de 
 ## R8-B1-R3-D1 Fases A–C executadas — estudo quadro a quadro, Fase D parada (15/12/2026)
 
 Seis edits já presentes na VM estudados sem download novo e sem copiar/usar trecho no resultado: [inventário](INVENTARIO-EDITS-EXTERNOS-R8-B1-R3-D1.md), [dossiê quadro a quadro](DOSSIER-INSPECAO-QUADRO-A-QUADRO-R8-B1-R3-D1.md) (396 frames, trechos de 2,0 s, todos os frames), [matriz de princípios](MATRIZ-PRINCIPIOS-E-TRANSFERENCIA-R8-B1-R3-D1.md) e [relatório](RELATORIO-EXECUCAO-R8-B1-R3-D1-FASES-A-C.md). Contact sheets privadas/locais entregues a Angelo; nenhum frame no GitHub. **Fase D não iniciada** — status `WAITING_FOR_REFERENCE_STUDY_REVIEW`, aguardando revisão independente do estudo.
+
+
+## Revisão independente R8-B1-R3-D1 — Fases A–C (15/12/2026)
+
+O commit Muse `386d2d95e0088a8225fc5a30f78443be88851686` documenta seis edits e 396 frames em trechos de 2 s; a soma dos frames é consistente com os FPS declarados. A análise identifica princípios transferíveis (câmera sobre arte, oclusão, tipografia em perspectiva, faixas/parallax, page-curl e blur direcional) e distingue observação de hipótese. **Revisão parcial, com bloqueios; Fase D ainda não autorizada.** A origem/base de acesso das cópias já existentes na VM não está demonstrada; ausência de login não prova permissão de download. O dossiê agrupa frames em intervalos e não fornece índice individual auditável que permita confirmar a cobertura de todos os 396. Parecer: [revisão independente](PARECER-INDEPENDENTE-REVISAO-R8-B1-R3-D1-FASES-A-C.md), commit `1158f0c`. Muse deve corrigir proveniência/acesso, índice frame a frame e aprofundar M236/M241/M243. Sem novas provas, roteiro ou produção musical até nova revisão.
