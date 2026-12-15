@@ -3,6 +3,7 @@
 Relatórios de investigação e planejamento do motor de criação e renderização de vídeos musicais, com foco em edits elaborados de MPB para TikTok.
 
 ## Relatórios
+**R8-B1-R3-B1 — prancha comparativa com referências reais (15/12/2026):** [índice/proveniência](INDICE-E-PROVENIENCIA-DOS-FRAMES-R8-B1-R3-B1.md), [análise comparativa](ANALISE-VISUAL-COMPARATIVA-R8-B1-R3-B1.md), [estudo tipográfico](ESTUDO-TIPOGRAFICO-R8-B1-R3-B1.md) e [relatório de inspeção](RELATORIO-DE-INSPECAO-VISUAL-R8-B1-R3-B1.md). Prancha privada/local entregue a Angelo; status `WAITING_FOR_REAL_REFERENCE_COMPARISON_APPROVAL`, sem roteiro/render novo.
 **R8-B1-R3-A — roteiro gráfico aguardando aprovação (15/12/2026):** [roteiro completo](ROTEIRO-GRAFICO-R8-B1-R3.md), [storyboard](STORYBOARD-VISUAL-R8-B1-R3.md), [matriz M001–M250](MATRIZ-REFERENCIAS-M001-M250-R8-B1-R3.md), [mapa de efeitos/sincronismo](MAPA-EFEITOS-E-SINCRONISMO-R8-B1-R3.md) e [plano de execução/QA](PLANO-DE-EXECUCAO-E-QA-R8-B1-R3.md). Status `WAITING_FOR_STORYBOARD_APPROVAL`; nenhum render autorizado até Angelo aprovar o roteiro exato.
 **Documento principal:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md) — direção central, estado comprovado, gates, validação, arquitetura e caminho até vídeos profissionais.
 **Estado atual:** [ESTADO-ATUAL-DO-PROJETO.md](ESTADO-ATUAL-DO-PROJETO.md) — próxima ação autorizada, pendências e atividades bloqueadas.

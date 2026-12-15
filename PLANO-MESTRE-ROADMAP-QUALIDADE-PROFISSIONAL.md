@@ -9,6 +9,9 @@
 
 > **Atualização 15/12/2026 — R8-B1-R3-A:** roteiro gráfico completo entregue e aguardando aprovação explícita de Angelo (`WAITING_FOR_STORYBOARD_APPROVAL`). Nenhum render autorizado; ver [roteiro](ROTEIRO-GRAFICO-R8-B1-R3.md) e [estado atual](ESTADO-ATUAL-DO-PROJETO.md).
 
+
+> **Atualização 15/12/2026 — R8-B1-R3-B1:** storyboard R3-A rejeitado por Angelo; prancha comparativa estática com quadros reais (Cigana II + 7 referências M) entregue localmente e aguardando avaliação (`WAITING_FOR_REAL_REFERENCE_COMPARISON_APPROVAL`). Nenhum roteiro/render novo antes da aprovação da prancha exata; ver [estado atual](ESTADO-ATUAL-DO-PROJETO.md).
+
 ---
 
 # 0. Regras de continuidade e execução
