@@ -1,3 +1,14 @@
+## Snapshot vigente — 15/12/2026 — V3 reconhecidas como evolução; D4 autorizada
+
+- Angelo avaliou as três V3: “Está caminhando para melhorar, bem melhor que antes, gostou bastante do cenário. Isso será recurso, não padrão. Continue melhorando, estudando os estilos.”
+- Interpretação: evolução positiva e elogio ao cenário, sem aprovação integral das V3 nem validação de padrão profissional. O cenário elogiado deve ser preservado como recurso modular reutilizável, não como template ou estética obrigatória.
+- D4 autorizada: ampliar repertório de linguagens visuais, pesquisar referências técnicas/artísticas com proveniência, construir matriz de estilos e produzir seis estudos originais, claramente distintos, silenciosos, 2–4 s, 1080×1920/30 fps.
+- [Instrução D4 — expansão de repertório e estudo de estilos](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D4-EXPANSAO-DE-REPERTORIO-E-ESTUDO-DE-ESTILOS.md).
+- Entregáveis: dossier de estilos, documentação do cenário reutilizável, matriz comparativa, relatório de execução, seis estudos privados e QA. Após a entrega, parar para Angelo julgar.
+- Restrições mantidas: sem música/voz/sincronismo, Chove Chuva, R8-B1-R1-M1, roteiro/animatic/vídeo musical, prévia/render final, escala longa ou R9. E4 REV2, REQ-SIN-06, G1/G2/G3 intactos. Sem gastos, contratos, terceiros ou publicação.
+
+---
+
 ## Snapshot vigente — 15/12/2026 — Fase D2 rejeitada; D3 autorizada
 
 - Julgamento de Angelo sobre as três V2: “Está melhorando, porém ainda está muito ruim.” Não é aprovação; D2 encerrada como tentativa rejeitada.
