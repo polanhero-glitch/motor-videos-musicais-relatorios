@@ -24,7 +24,7 @@ Descritivo N=4: erro absoluto médio de início 0,800 s e de fim 0,430 s, domina
 | Chove | −0,04 s | −0,22 s |
 | Sem | +0,02 s | −0,12 s |
 
-Leitura: início melhorou de ordem de grandeza; fim de vogal prolongada falhava no CTC sozinho e passou a ser tratado por continuidade vozeada na v2, julgada “MUITO bom” por Angelo — julgamento perceptivo, não novo erro medido contra referência independente.
+Leitura corrigida: o erro médio absoluto (MAE) nominal de início caiu de 0,800 s (Método A) para 0,110 s (CTC Fase 2), redução de 86,25% (7,27× menor) — não uma ordem de grandeza. O MAE nominal de fim praticamente não mudou: 0,430 s → 0,420 s, com o erro de −1,26 s no fim prolongado de “chuva” dominando o CTC; fim de vogal prolongada falhava no CTC sozinho e passou a ser tratado por continuidade vozeada na v2, julgada “MUITO bom” por Angelo — julgamento perceptivo, não novo erro medido contra referência independente.
 
 ## O que não foi calculado, de propósito
 
@@ -33,4 +33,16 @@ Leitura: início melhorou de ordem de grandeza; fim de vogal prolongada falhava 
 - Erro de sílaba: divisões proporcionais e agrupamentos ortográficos não são anotação acústica.
 - Precisão geral do método: N=4, um recorte, uma voz, referência contaminada por desenvolvimento.
 
-Conclusão: os números provam o tamanho do erro original e a melhora de ordem de grandeza no início, neste recorte. Não provam precisão geral. Ver [auditoria de viabilidade](AUDITORIA-VIABILIDADE-REFERENCIAS-EXISTENTES-VALIDACAO-PRECISAO.md).
+Conclusão corrigida: os números mostram, neste recorte e contra referência com incerteza declarada de ±0,15 s, melhora nominal grande no início e nenhuma melhora agregada relevante no fim antes do refino v2. Erros próximos de zero são diferenças nominais dentro da incerteza humana, não acertos certos. Não provam precisão geral nem validação cega. Ver [auditoria de viabilidade](AUDITORIA-VIABILIDADE-REFERENCIAS-EXISTENTES-VALIDACAO-PRECISAO.md).
+
+
+## Adendo de correção quantitativa (15/12/2026)
+
+Correção pedida na revisão independente do commit `bc219a6`, sem apagar os números originais acima:
+
+- Método A: MAE nominal de início 0,800 s; MAE nominal de fim 0,430 s.
+- CTC Fase 2: MAE nominal de início 0,110 s; MAE nominal de fim 0,420 s.
+- Melhora nominal de início: 86,25% (7,27× menor). Não é “uma ordem de grandeza” (10×).
+- Fim: sem melhora agregada relevante (0,430 → 0,420 s); o erro de −1,26 s no melisma de “chuva” é o fato central do CTC sem refino.
+- Os quatro tempos humanos têm incerteza declarada de ±0,15 s; todas as diferenças são nominais, não verdade temporal exata.
+- Sem intervalos de confiança, percentis inferenciais ou generalização: N=4, referência conhecida e usada no desenvolvimento. Isto não é validação cega nem prova de precisão geral.
