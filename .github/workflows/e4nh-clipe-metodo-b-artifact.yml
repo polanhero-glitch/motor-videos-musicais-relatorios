@@ -1,0 +1,20 @@
+name: e4nh-clipe-metodo-b-artifact
+on:
+  workflow_dispatch:
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar asset da Release e conferir
+        run: |
+          curl -L -o e4nh_clipe_metodo_b.zip https://github.com/polanhero-glitch/motor-videos-musicais-relatorios/releases/download/e4nh-clipe-metodo-b/e4nh_clipe_metodo_b.zip
+          test "$(stat -c%s e4nh_clipe_metodo_b.zip)" = "402267"
+          echo "b11d3fc18d9241c4f1a7963841c4676e418988940872e6d8561f54878b5b869a  e4nh_clipe_metodo_b.zip" | sha256sum -c -
+          unzip -l e4nh_clipe_metodo_b.zip
+      - name: Publicar artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: e4nh-clipe-metodo-b
+          path: e4nh_clipe_metodo_b.zip
+          compression-level: 0
+          retention-days: 30
