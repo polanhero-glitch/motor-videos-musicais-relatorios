@@ -1,3 +1,11 @@
+# Snapshot vigente — 15/12/2026, R8-A executada e parada para revisão (precedência sobre registros históricos abaixo)
+
+- Instrução `605f9473` executada: inventário local, storyboard de 4 cenas e fatia técnica mínima com prévia `SYNTHETIC_TECHNICAL_PREVIEW` (1080×1920, 30 fps, 15,0 s, texto/áudio originais, SHA-256 `8587b277…5646`), entregue a Angelo para julgar direção visual. Documentos: `STORYBOARD-PILOTO-CURTO-R8A.md`, `INVENTARIO-E-FICHA-ASSETS-R8A.md`, `RELATORIO-EXECUCAO-R8A-PILOTO-SINTETICO.md`.
+- Sem música/gravação real, letra protegida, contratação, gasto, download/instalação ou publicação de binários. Autorizações anteriores não cobrem a R8-B; ficha do asset exato aguardando autorização específica de Angelo.
+- R8-B bloqueada até asset autorizado + manifesto congelado + teste de sincronismo aprovado por Angelo; `FINAL_EDIT_RENDER` só após `SYNC_APPROVED` no manifesto exato e gates de direitos/visuais. Regra pré-edit ativa.
+- Prazo ajustado: R8-A em um dia; após liberação do asset, estimativa mantida de 1–2 semanas úteis até a final privada com QA, sem promessa de data.
+- REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 intacto; precisão independente não demonstrada. Parada: revisão independente e decisão de Angelo; não iniciar R8-B/R9 automaticamente.
+
 # Snapshot vigente — 15/12/2026, revisão independente da Fase 3G-R5 concluída (precedência sobre registros históricos abaixo)
 
 - Commit Muse revisado: `5c671163d0993f56e98673a39c13b67fe7af620e`. Parecer independente: **Fase 3G-R5 aprovada documentalmente**; ressalva R13 da revisão R4 fechada no nível de especificação. Não foi identificada necessidade de R6 corretiva.
