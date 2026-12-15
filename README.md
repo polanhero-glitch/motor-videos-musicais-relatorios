@@ -299,3 +299,14 @@ Angelo: “Ok, sigam”. Conforme parecer `5948193` e instrução `57ee7c8`, fec
 A revisão do commit Muse `811e4b76d1e438163f9d10444b128cbc23622e67` aprovou documentalmente a R6-R3: 101 cenários/IDs únicos (89 anteriores preservados + A20–A31), correção de metadados reconstruível, novo ciclo após revogação, critérios documentais de autenticidade e ordenação por cadeia. Matriz, oráculos e fechamento estão coerentes. Parecer: [PARECER-INDEPENDENTE-FECHAMENTO-3G-R6-R3.md](PARECER-INDEPENDENTE-FECHAMENTO-3G-R6-R3.md).
 
 A R6 está encerrada **somente no plano documental**. Não houve teste automatizado, implementação, autenticação técnica, trava ou validação independente. REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 intacto; regra pré-edit ativa. Próximo passo proposto — etapa documental de decisão de arquitetura/prontidão — aguarda autorização explícita de Angelo: [decisão após 3G-R6-R3](PROXIMO-PASSO-DO-MOTOR-DECISAO-ANGELO-APOS-3G-R6-R3.md). Não iniciar 3G-R7 automaticamente.
+
+
+## Etapa documental 3G-R7 autorizada — decisão de arquitetura e prontidão (15/12/2026)
+
+Angelo respondeu: “Vocês decidem o melhor, confio em vocês.” A equipe decidiu avançar com uma etapa **exclusivamente documental** de decisão de arquitetura e prontidão, conforme [instrução à Muse](INSTRUCAO-MUSE-ETAPA-DECISAO-ARQUITETURA-E-PRONTIDAO-SEM-IMPLEMENTACAO.md), commit `03e9e046e74a213b85264d90186b1f4b2ae49b01`.
+
+A Muse deverá mapear requisitos/dependências, comparar alternativas arquiteturais, analisar prontidão e bloqueadores, especificar experimentos/gates futuros e apresentar recomendação fundamentada + decisões reservadas a Angelo. Entregáveis: `DECISAO-ARQUITETURA-E-PRONTIDAO-3G-R7.md`, `MATRIZ-COMPARATIVA-ALTERNATIVAS-ARQUITETURA-3G-R7.md` e `PLANO-EXPERIMENTOS-E-GATES-PRE-IMPLEMENTACAO-3G-R7.md`.
+
+**Limite da autorização:** não escolher arquitetura definitiva nem implementar; nenhum código, pseudocódigo executável, protótipo, teste, benchmark, render, áudio/vídeo, nova medição, instalação/download, contratação, contato, compartilhamento ou gasto. Fontes públicas podem ser consultadas documentalmente, sem cadastro/contato/download, se necessário. A etapa termina na publicação e verificação dos documentos; depois, parar para revisão independente e decisão de Angelo. Não iniciar 3G-R8 automaticamente.
+
+REQ-SIN-06 e G1/G2/G3 continuam pendentes; precisão independente não demonstrada; N=4 conhecido/contaminado não é conjunto cego; E4 humano REV2 permanece intacto. A regra permanente pré-edit continua obrigatória e a aprovação de sincronismo não concede direitos de distribuição/publicação nem aprovação visual.
