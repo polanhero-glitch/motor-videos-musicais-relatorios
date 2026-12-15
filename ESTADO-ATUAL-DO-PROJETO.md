@@ -28,13 +28,13 @@
 
 ## Próxima ação autorizada
 
-**Instrução publicada para Muse:** [Fechamento das pendências de auditoria do corpus M001–M250](INSTRUCAO-MUSE-FECHAMENTO-AUDITORIA-CORPUS-M001-M250.md) (commit `ccbd6eb`). A Muse deverá inventariar o estado real dos 250 IDs, fechar as pendências concretas — com prioridade para M191–M200 e M241–M250, atualmente registrados como aguardando auditoria final — e entregar parecer consolidado por referência/lote. Deve preservar os lotes aprovados com ressalvas e não reabrir tudo sem achado concreto.
+**Fechamento M001–M250: EXECUTADO e publicado em 2026-12-14/15** (`etapa-4-pesquisa-visual/FECHAMENTO-AUDITORIA-CORPUS-M001-M250.md` + matriz de 250 IDs + índice de acesso V). Inventário linha a linha confirmou análises/fichas/evidências completas; lotes 12 e 17 já tinham parecer independente aprovado com ressalvas (corpus principal encerrado), corrigindo a premissa de “aguardando auditoria”. Corpus M fechado com ressalvas; pendências restantes são editoriais menores e limites declarados (muted, licença, tracking não demonstrado, vertical forte 3/50 no bloco fan edits). Parado para revisão do revisor e do proprietário.
 
-**Auditoria visual independente V001–V050:** permanece pendente e é conduzida pelo revisor, não pela autoavaliação da Muse. A Muse deve manter evidências e preparar índice de acesso por ID, sem antecipar veredito nem alterar V3/classificações.
+**Auditoria visual independente V001–V050:** pendente, conduzida pelo revisor; índice de acesso preparado sem antecipar veredito.
 
-**Proveniência E V001–V050:** frente caso a caso encerrada por ora. V3 permanece proposta pendente de aprovação do proprietário: E 0/47/3; P 50/50 delimitado, não revalidado na V3; L não localizada 50/50. Não retomar busca por autoria ou identidade de Trouman, salvo contradição factual concreta encontrada na auditoria visual e autorização específica.
+**Proveniência E V001–V050:** frente caso a caso encerrada; V3 proposta pendente de aprovação do proprietário (E 0/47/3).
 
-**Gate seguinte:** somente após parecer independente V001–V050 e fechamento documentado das pendências M001–M250, preparar a Especificação Integrada de Capacidades e Requisitos. Não iniciar essa especificação automaticamente.
+**Gate seguinte:** somente após parecer independente V001–V050, fechamento M confirmado e decisão do proprietário, preparar a Especificação Integrada. Não iniciar automaticamente.
 
 ## Não iniciar agora
 

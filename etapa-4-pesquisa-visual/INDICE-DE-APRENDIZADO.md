@@ -298,3 +298,7 @@ Evidências Lote 15 M221–M230: ver `lote-15/EVIDENCIAS-LOTE-15.md`. Fan edits 
 Evidências Lote 16 M231–M240: ver `lote-16/EVIDENCIAS-LOTE-16.md` (pacote com contato 1 fps, folhas 4 fps integrais, janelas 8 fps, microeventos 12 fps, crops de detalhe e capturas por referência). Fan edits 20/25 BR + 20/25 internacionais; 9:16 nativo 2/40 no bloco. Obras integrais não redistribuídas.
 
 Evidências Lote 17 final M241–M250: ver `lote-17/EVIDENCIAS-LOTE-17.md` (contato 1 fps, folhas 4 fps integrais, janelas 8 fps, microeventos 12 fps, crops de detalhe e capturas por referência). Fan edits fechados em 25/25 BR + 25/25 internacionais; 9:16 nativo forte 3/50 no bloco; tracking fotográfico não demonstrado (M238 melhor evidência, método indeterminado). Obras integrais não redistribuídas.
+
+## Fechamento do corpus
+
+- [Fechamento das pendências de auditoria M001–M250](FECHAMENTO-AUDITORIA-CORPUS-M001-M250.md) · [Matriz de status M001–M250](MATRIZ-STATUS-M001-M250-FECHAMENTO.md) · [Índice de acesso à auditoria visual V001–V050](etapa-vertical/INDICE-ACESSO-AUDITORIA-VISUAL-V001-V050.md)
