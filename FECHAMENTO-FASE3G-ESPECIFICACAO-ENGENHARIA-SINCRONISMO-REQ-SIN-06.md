@@ -1,0 +1,29 @@
+# Fechamento — Fase 3G: especificação de engenharia do sincronismo (REQ-SIN-06)
+
+Data: 2026-12-15. Fase exclusivamente documental, conforme parecer `34a7377` e instrução `ebb2869`. Angelo delegou as decisões à equipe, com a regra permanente: teste de sincronia aprovado por ele antes de toda edit.
+
+## Entregue
+
+1. [Especificação de engenharia independente de tecnologia](FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md) — contrato de dados/proveniência por ocorrência (palavra, repetições, guardas, fronteiras tipadas, origem, incerteza, censura, conflito), manifesto imutável do teste pré-edit, pipeline conceitual com paradas, máquina de estados do gate, invariantes e falhas fail-closed, interfaces conceituais sincronização/timeline/tipografia/render e plano de testes futuro.
+2. [Matriz de rastreabilidade](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md) — 20 requisitos ligados a contrato, evidência e limite, teste futuro, estado e decisão ainda necessária de Angelo.
+3. README, estado atual e Plano-mestre atualizados sobre as versões remotas mais recentes, com snapshot vigente corrigido e histórico preservado.
+
+## O que a especificação fixa
+
+- Método aprovado por Angelo em três vozes é evidência qualitativa de sincronização assistida de **palavras**; sílaba fonética continua não demonstrada e nunca nasce de divisão ortográfica/proporcional.
+- Letra tem de cobrir tudo o que é cantado no recorte, repetições e palavras-guarda incluídas (lições “a flor” e “único”).
+- Baseline automático imutável; curadoria humana em camadas versionadas; conflito e incerteza preservados.
+- Score CTC e divergência mixagem×stem são sinais de revisão, não verdade nem seleção automática.
+- Aprovação pré-edit aponta para o manifesto completo; mutação de insumo invalida e volta a `SYNC_TEST_PENDING`; silêncio e ambiguidade não aprovam.
+- `display_end <= next_start` para todas as ocorrências, incluindo a última exibida.
+- Falha de evidência bloqueia para revisão; nunca correção silenciosa.
+
+## Limites honestos
+
+- Nenhuma arquitetura/framework escolhido; nenhum código escrito, alterado ou executado; trava automática continua não implementada (checklist manual).
+- Nenhum áudio aberto/ouvido/copiado/hasheado/processado; nenhum stem, teste, vídeo ou edit gerado; nada baixado, instalado ou gasto; nenhum anotador contatado.
+- Tolerâncias ±100 ms/±80 ms seguem propostas históricas não aprovadas; nenhuma tolerância nova foi fixada.
+- REQ-SIN-06 e G1/G2/G3 continuam pendentes; E4 humano REV2 inalterado.
+- Esta fase não autoriza implementação, nova música/teste/vídeo/edit, corpus ou validação humana.
+
+Parado para revisão independente e decisão de Angelo.

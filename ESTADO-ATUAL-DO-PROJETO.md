@@ -2,16 +2,16 @@
 
 # Snapshot vigente — 15/12/2026 (precedência sobre registros históricos abaixo)
 
-- **Fase 3F concluída e revisada:** protocolo pré-edit publicado no commit `5c0b8b8`; parecer independente aprovou com ressalvas leves.
+- **Fase 3G documental concluída:** especificação de engenharia independente de tecnologia do sincronismo + matriz de rastreabilidade + fechamento publicados nesta entrega, sobre o parecer `34a7377` e a instrução `ebb2869`. Parado para revisão independente e decisão de Angelo.
 - **Método de sincronização:** aprovação perceptiva de Angelo em três vozes para sincronização assistida de palavras. Isso não valida estatisticamente o método nem demonstra fronteiras fonéticas de sílabas.
-- **Regra permanente:** antes de toda edit, enviar a Angelo o teste com áudio da música/gravação/trecho exatos; só iniciar a edit após aprovação explícita vinculada à versão/manifesto. Silêncio não aprova; alterações relevantes invalidam a aprovação.
+- **Regra permanente:** antes de toda edit, enviar a Angelo o teste com áudio da música/gravação/trecho exatos; só iniciar a edit após aprovação explícita vinculada à versão/manifesto. Silêncio não aprova; alterações relevantes invalidam a aprovação e voltam a `SYNC_TEST_PENDING`.
 - **Trava automática:** ainda não implementada nem testada como código; checklist manual. Score CTC e divergência mixagem×stem são sinais de revisão, não verdade.
 - **Estado dos gates:** REQ-SIN-06 e G1/G2/G3 continuam pendentes. E4 humano REV2 permanece inalterado.
-- **Próxima etapa autorizada:** Fase 3G exclusivamente documental, para especificação de engenharia independente de tecnologia. Sem arquitetura/framework, código, implementação, áudio, teste, vídeo, edit, instalação, contratação ou gastos.
-- **Limite:** nenhuma nova música, teste de sincronia, vídeo ou edit está autorizada por esta instrução. A aprovação pré-edit só se aplica ao artefato exato que Angelo aprovar.
-- **Precedência documental:** este snapshot e os adendos cronologicamente mais recentes prevalecem sobre blocos históricos abaixo que descrevam estados anteriores (inclusive pré-piloto). Os blocos antigos são preservados para rastreabilidade, não como status vigente.
+- **Próxima etapa:** nenhuma autorizada automaticamente. Revisão independente da Fase 3G e decisão de Angelo antes de implementação, arquitetura, novo teste/música/vídeo/edit, corpus, validação humana ou gastos.
+- **Limite:** nenhuma nova música, teste de sincronia, vídeo ou edit está autorizada por esta fase. A aprovação pré-edit só se aplica ao artefato/manifesto exato que Angelo aprovar.
+- **Precedência documental:** este snapshot e os adendos cronologicamente mais recentes prevalecem sobre blocos históricos abaixo que descrevam estados anteriores (inclusive pré-piloto e pré-Fase 3G). Os blocos antigos são preservados como histórico.
 
-**Atualizado em:** 15/12/2026 (Fase 3F concluída; protocolo pré-edit em vigor; Fase 3G documental autorizada)  
+**Atualizado em:** 15/12/2026 (Fase 3G documental concluída; protocolo pré-edit em vigor; parado para revisão independente)  
 **Documento normativo:** [Plano-mestre — roadmap para qualidade audiovisual profissional](PLANO-MESTRE-ROADMAP-QUALIDADE-PROFISSIONAL.md)
 
 ## Situação atual
@@ -264,3 +264,8 @@ Ressalvas obrigatórias: (C1) Fase 3E foi publicada apesar do cabeçalho “RASC
 Publicado `FASE3F-PROTOCOLO-PRE-EDIT-APROVACAO-SINCRONIA-REQ-SIN-06.md`, sem novo teste, vídeo ou edit. Adendo C1–C3: Fase 3E publicada em `24200bc` apesar do cabeçalho "RASCUNHO — NÃO PUBLICADO" (seções 6/7 descreviam o rascunho antes do piloto paralelo); trava fail-closed é desenho documental, ainda não implementada — piloto e testes usaram checklist manual; score <−5 e divergência mix×stem são apenas sinais de revisão, não veredito nem aprovação automática.
 
 **Regra permanente em vigor:** antes de toda edit, Muse envia a Angelo o teste de sincronia com áudio da música/trecho exato; ele aprova ou pede correções; só após aprovação explícita (`SYNC_APPROVED`, vinculada a música/gravação/trecho/letra/hash da versão) a edit correspondente pode começar. Silêncio não é aprovação; feedback ambíguo exige confirmação; qualquer alteração em letra/tempos/recorte/áudio/parâmetros invalida a aprovação e exige novo teste. Aprovação de sincronia não concede licença, publicação/distribuição nem aprovação visual. REQ-SIN-06/G1/G2/G3 pendentes. Parado para revisão independente.
+
+
+## Fase 3G documental concluída — especificação de engenharia do sincronismo (15/12/2026)
+
+Publicados [FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md](FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), [FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md) e [FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md](FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), exclusivamente documentais: contrato por ocorrência, manifesto imutável pré-edit, pipeline e paradas, máquina de estados, invariantes fail-closed, interfaces conceituais e plano de testes futuro sem tolerância nova. Sem arquitetura/framework, código, implementação, áudio, stem, teste, vídeo, edit, instalação, corpus, anotadores ou gastos. Método aprovado perceptivamente em três vozes para palavras; sílaba fonética não demonstrada; trava automática não implementada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. **Parado para revisão independente e decisão de Angelo; nenhuma próxima fase autorizada automaticamente.**
