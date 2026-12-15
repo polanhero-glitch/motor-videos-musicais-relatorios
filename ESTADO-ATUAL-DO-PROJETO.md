@@ -1,3 +1,15 @@
+## Snapshot vigente — 15/12/2026 — Fase D2 rejeitada; D3 autorizada
+
+- Julgamento de Angelo sobre as três V2: “Está melhorando, porém ainda está muito ruim.” Não é aprovação; D2 encerrada como tentativa rejeitada.
+- Revisão documental do commit `a4169558d78e60ee58646de5c8884fbe87030085`: a execução descrita ampliou palavras, cascatas/overshoot, morph, brilho, cartas/lábios, animal em tela cheia e ornamentos. O problema estratégico é repetir a mesma gramática visual em vez de reiniciar a direção de arte. Essa leitura é documental; não equivale a inspeção perceptiva direta dos vídeos pelo ChatGPT.
+- D3 autorizada: três conceitos novos por desafio, exploração interna de direções, seleção crítica e três V3 radicalmente diferentes das V1/V2. Abandonar composições, assets e coreografias específicas das V2; não compensar fraqueza com mais efeitos/camadas.
+- [Instrução D3 — reinício criativo e salto de qualidade](INSTRUCAO-MUSE-R8-B1-R3-D1-FASE-D3-REINICIO-CRIATIVO-E-SALTO-DE-QUALIDADE.md).
+- V3: 2–4 s, 1080×1920/30 fps, silenciosas. Recursos externos apenas com origem/licença verificadas; sem gastos, contratos, terceiros ou contorno de acesso. GitHub agrupado aproximadamente de hora em hora quando houver avanço material.
+- Permanecem proibidos: música, voz, sincronismo, Chove Chuva, roteiro/animatic/vídeo musical, prévia/render final, escala longa e R9. E4 REV2, REQ-SIN-06 e G1/G2/G3 inalterados.
+- Ao entregar V3 e evidências, parar para julgamento de Angelo. Não declarar aprovação profissional por autoavaliação.
+
+---
+
 ## Fase D2 executada — três V2 para julgamento de Angelo (15/12/2026)
 
 V1 inspecionadas integralmente (90/90 quadros cada). V2 produzidas com palavra gigante legível, cascata com overshoot, morph central com squash, onça em tela cheia com SELVAGEM em cascata; rodadas fracas descartadas e refeitas antes da entrega. Relatório: `RELATORIO-EXECUCAO-FASE-D2.md`. Sem vídeo musical/sincronismo/render final. Aguardando julgamento de Angelo.
