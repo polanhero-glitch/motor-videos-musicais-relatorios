@@ -22,4 +22,4 @@ Relatórios de investigação e planejamento do motor de criação e renderizaç
 
 O motor definitivo ainda não foi implementado.
 
-**Próxima etapa:** auditoria visual independente V001–V050 pelo revisor. O corpus M001–M250 está fechado com ressalvas; a Muse aguarda o parecer conforme [instrução de espera](INSTRUCAO-MUSE-AGUARDAR-PARECER-INDEPENDENTE-V001-V050.md). A Especificação Integrada depende do parecer V e de decisão explícita do proprietário.
+**Último parecer independente:** [Auditoria visual V001–V050](PARECER-INDEPENDENTE-AUDITORIA-VISUAL-V001-V050.md) — concluída no escopo amostrado, aprovada com ressalvas como corpus de referências visuais; não valida integralmente vídeos-fonte, áudio, sincronismo, autoria, licenças, métricas ou mecanismos internos. Nenhuma classificação FORTE/FRACO foi alterada. A Muse deve responder aos achados objetivos; pode preparar material auxiliar apenas como rascunho não aprovado. A Especificação Integrada depende da resposta e de decisão explícita do proprietário.
