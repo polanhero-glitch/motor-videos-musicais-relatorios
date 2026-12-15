@@ -181,3 +181,137 @@ A nova entrega só pode ser considerada pronta para avaliação se:
 - não violar os limites de direitos e privacidade.
 
 **Parada obrigatória:** entregar a nova prévia e as evidências; não executar render final. Angelo avaliará a qualidade visual. A Muse não deve declarar a peça aprovada em nome dele.
+
+
+---
+
+# ADENDO NORMATIVO R3-A — primeiro entregar somente o roteiro gráfico completo para aprovação
+
+Data: 15/12/2026  
+Este adendo **substitui e suspende** qualquer autorização de produção/render contida nas seções anteriores desta instrução até nova decisão explícita de Angelo.
+
+## A.1. Novo gate obrigatório: roteiro antes de produção
+
+Angelo determinou que a equipe deve atuar primeiro como roteirista gráfico: conceber a peça inteira com maestria, planejar o que aparece na tela, quais efeitos serão aplicados, em que momento e com que função narrativa/musical.
+
+Portanto, a próxima entrega da Muse será **exclusivamente o ROTEIRO GRÁFICO COMPLETO da nova versão**. Não renderizar a prévia, não produzir vídeo, não iniciar animação final, não montar composição executável e não começar implementação de efeitos antes de Angelo aprovar explicitamente o roteiro.
+
+O roteiro é um artefato de concepção e aprovação, não uma etapa de renderização disfarçada.
+
+## A.2. O que o roteiro gráfico deve conter
+
+### 1. Conceito e intenção autoral
+- Título provisório da peça.
+- Ideia central em uma frase e sinopse visual.
+- Tese estética: o que a peça quer fazer o espectador sentir/perceber.
+- Relação entre a identidade musical de “Chove Chuva” e a proposta visual, sem recorrer a ilustração literal e óbvia da letra.
+- Por que essa direção é distinta da R8-B1-R2 e por que é superior como solução de comunicação visual.
+- Referências do corpus que sustentam o conceito, com distinção entre observação e interpretação.
+
+### 2. Roteiro temporal integral — 14,2 segundos
+Dividir o trecho inteiro em planos/cenas e beats com timecodes exatos, cobrindo do primeiro ao último quadro, sem lacunas. Para cada plano, informar:
+- timecode de entrada/saída e duração;
+- função narrativa/emocional;
+- composição e enquadramento 9:16;
+- o que existe no fundo, plano médio e primeiro plano;
+- elemento protagonista e hierarquia visual;
+- textos na tela, grafia exata, posição, escala e duração;
+- movimento de câmera e movimento de cada camada;
+- transição de entrada e saída;
+- relação com o evento musical/ocorrência vocal do manifesto, sem alterar tempos;
+- referência(s) M001–M250 e timestamp(s) que inspiram o princípio;
+- efeito(s) propostos e sua função, não apenas o nome do preset.
+
+### 3. Ficha técnica de cada efeito
+Para cada efeito protagonista, descrever:
+- aparência final esperada;
+- estado inicial → transformação → estado final;
+- camadas/objetos envolvidos;
+- técnica de execução prevista (máscara, tracking, deformação, perspectiva, 2.5D, partículas, simulação, composição, luz, refração etc.);
+- comportamento temporal e curva de movimento;
+- interação com tipografia e cenário;
+- referência rastreável do corpus;
+- dificuldade/risco técnico e critério de qualidade;
+- alternativa visual se a técnica não puder ser executada com qualidade.
+
+Não aceitar descrições vagas como “efeito cinematográfico”, “visual impactante”, “partículas bonitas” ou “animação fluida”. Descrever exatamente o que o espectador verá e como o efeito evolui.
+
+### 4. Storyboard visual
+Entregar storyboard com painéis estáticos representativos para todos os planos principais e momentos de transformação. Cada painel deve mostrar:
+- composição vertical 9:16;
+- localização de texto e objetos;
+- profundidade e hierarquia dos planos;
+- paleta, materiais, iluminação e textura;
+- setas/anotações de movimento quando necessário;
+- número do plano e timecode;
+- IDs das referências que fundamentam a proposta.
+
+Os painéis são ilustrações estáticas de planejamento. Não devem ser quadros extraídos de uma prévia renderizada, frames de vídeo produzido, animatic ou composição executável. Se a Muse não conseguir produzir painéis ilustrados com os recursos disponíveis, entregar storyboard esquemático visual claro e completo, sem fingir que é uma imagem final.
+
+### 5. Plano de tipografia e texto
+- Texto exato e fonte/proveniência da fonte proposta.
+- Estratégia de shaping, clusters, máscaras e deformações.
+- Hierarquia de palavra/frase e regras de legibilidade.
+- Entrada, transformação, permanência e saída de cada texto.
+- Safe areas para interface móvel.
+- Confirmar que não há letra adicional nem alteração de grafia fora do manifesto aprovado.
+
+### 6. Plano de sincronismo visual
+- Mapear cada evento visual aos eventos já aprovados no manifesto `R8-B1-R1-M1`.
+- Explicar quais movimentos são motivados por cada ocorrência musical e quais são independentes.
+- Manter os timecodes do manifesto intactos; não deslocar, reestimar ou “melhorar” o sincronismo para acomodar o roteiro.
+- Distinguir sincronismo vocal aprovado de decisões de direção visual ainda não aprovadas.
+
+### 7. Matriz de uso das 250 referências
+- Cobrir M001–M250 na matriz de revisão, registrando o nível real de inspeção e evidência.
+- Selecionar e justificar pelo menos 20 técnicas/efeitos de pelo menos 15 referências distintas para a shortlist.
+- Indicar quais princípios entram efetivamente no roteiro, quais foram combinados e quais foram descartados.
+- Para cada decisão visual principal, rastrear referência → princípio observado → adaptação original → plano/timecode do roteiro.
+- Não inventar análise quadro a quadro, timestamps, frames ou efeitos que não tenham evidência.
+
+### 8. Viabilidade e controle de escopo
+- Inventário dos assets/fontes já disponíveis e sua proveniência.
+- Ferramentas e técnicas locais que seriam necessárias, sem instalar/baixar nada.
+- Riscos de execução, legibilidade, performance, flicker, tracking e estabilidade.
+- Critérios objetivos de aceite para a futura prévia.
+- Lista explícita do que não será feito.
+
+## A.3. Formato de entrega
+
+Publicar documentação sanitizada no GitHub:
+1. `ROTEIRO-GRAFICO-R8-B1-R3.md` — roteiro completo, plano a plano, com timecodes e direção de arte;
+2. `STORYBOARD-VISUAL-R8-B1-R3.md` e painéis estáticos anexos, ou storyboard esquemático equivalente;
+3. `MATRIZ-REFERENCIAS-M001-M250-R8-B1-R3.md` — matriz de revisão e transferência;
+4. `MAPA-EFEITOS-E-SINCRONISMO-R8-B1-R3.md`;
+5. `PLANO-DE-EXECUCAO-E-QA-R8-B1-R3.md`;
+6. atualização de README, Estado Atual e Plano Mestre.
+
+Não subir vídeo, áudio, stems, arquivos de mídia privados, letra integral ou hashes que exponham a mídia de origem.
+
+## A.4. O que está proibido nesta fase
+
+Até Angelo aprovar expressamente o roteiro gráfico:
+- não renderizar vídeo ou prévia;
+- não produzir animatic, motion test, prova de conceito animada ou sequência de frames;
+- não implementar animações/efeitos na timeline;
+- não editar, recortar, reprocessar, substituir ou alterar áudio;
+- não iniciar `DIAGNOSTIC_PREVIEW` nem `FINAL_EDIT_RENDER`;
+- não escalar duração, abrir R9 ou avançar outra fase.
+
+É permitido somente pesquisar e analisar o corpus já disponível, planejar, escrever e ilustrar estaticamente o roteiro/storyboard, além de verificar documentalmente a viabilidade dos efeitos. Nenhuma nova dependência, asset externo, contratação ou gasto.
+
+## A.5. Aprovação e próxima etapa
+
+Entregar o roteiro completo para Angelo e parar. A revisão independente do ChatGPT verificará:
+- cobertura e clareza do roteiro;
+- uso real e rastreável das 250 referências;
+- força e originalidade do conceito;
+- qualidade dos efeitos propostos e precisão das descrições;
+- coerência plano a plano, ritmo e relação com a música;
+- viabilidade técnica e riscos;
+- diferença substantiva em relação à R8-B1-R2;
+- respeito integral ao manifesto de sincronismo e às restrições de direitos/privacidade.
+
+**Somente após aprovação explícita de Angelo do roteiro gráfico exato** poderá ser publicada uma nova instrução autorizando a etapa seguinte. Silêncio não é aprovação. Alteração material posterior do roteiro exige nova aprovação.
+
+Até lá, status: `WAITING_FOR_STORYBOARD_APPROVAL`. Nenhum render está autorizado.
