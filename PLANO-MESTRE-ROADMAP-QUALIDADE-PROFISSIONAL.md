@@ -271,7 +271,7 @@ A cena deve ter abertura, desenvolvimento, clímax, respiro e encerramento. Deve
 
 ## 5.4 Escala e duração
 
-Medir projetos com durações progressivas — por exemplo 10 s, 30 s, 60 s e duração maior definida pelo uso — sem extrapolar desempenho linear sem medição. Registrar tempo, ms/frame, memória, cache, disco temporário, falhas, retomada, exportação, sincronismo e reprodução integral.
+Medir projetos com durações progressivas — por exemplo 10 s, 30 s, 60 s e duração maior definida pelo uso — sem extrapolar desempenho linear sem medição. Registrar tempo, ms/frame, memória, cache, disco temporário, falhas, retomada, exportação, sincronismo e reprodução integral. Por decisão de Angelo (D-01, 2026-12-15), não há teto de espera nem reprovação por lentidão isolada; as medições servem ao dimensionamento. Falha, travamento, corrupção, perda de determinismo ou incapacidade de concluir continuam inaceitáveis.
 
 A VM sem GPU é o primeiro ambiente, não o limite permanente do produto. Se GPU for necessária, apresentar comparação de custo/benefício e capacidades preservadas na VM.
 
@@ -279,7 +279,7 @@ A VM sem GPU é o primeiro ambiente, não o limite permanente do produto. Se GPU
 
 - G1 — tipografia e sincronização: shaping/rasterização granular confiáveis e método musical real/editável.
 - G2 — composição e mídia: multicamadas, máscaras, efeitos combinados e evidência em assets reais/autorizados.
-- G3 — integração e escala: cena representativa, exportação, determinismo, estabilidade e critérios de desempenho previamente aprovados.
+- G3 — integração e escala: cena representativa, exportação, determinismo, estabilidade e integridade; tempo/throughput são medidos e reportados, sem teto eliminatório (decisão D-01).
 
 A matriz original condiciona a decisão arquitetural ao G3. Atualizar o mapa de evidências com E1/E2 e vertical slice, mas não declarar G3 aprovado por resultados parciais.
 
