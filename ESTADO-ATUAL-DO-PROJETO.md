@@ -693,3 +693,12 @@ Ordem obrigatória: seleção e checagem de acesso → inspeção de todos os fr
 ## R8-B1-R3-D1 Fases A–C executadas — estudo quadro a quadro, Fase D parada (15/12/2026)
 
 Seis edits já presentes na VM estudados sem download novo e sem copiar/usar trecho no resultado: [inventário](INVENTARIO-EDITS-EXTERNOS-R8-B1-R3-D1.md), [dossiê quadro a quadro](DOSSIER-INSPECAO-QUADRO-A-QUADRO-R8-B1-R3-D1.md) (396 frames, trechos de 2,0 s, todos os frames), [matriz de princípios](MATRIZ-PRINCIPIOS-E-TRANSFERENCIA-R8-B1-R3-D1.md) e [relatório](RELATORIO-EXECUCAO-R8-B1-R3-D1-FASES-A-C.md). Contact sheets privadas/locais entregues a Angelo; nenhum frame no GitHub. **Fase D não iniciada** — status `WAITING_FOR_REFERENCE_STUDY_REVIEW`, aguardando revisão independente do estudo.
+
+
+## Revisão independente — R8-B1-R3-D1 Fases A–C (15/12/2026)
+
+Commit revisado: `386d2d95e0088a8225fc5a30f78443be88851686`. Seis edits e 396 frames declarados; contagem aritmética consistente com os FPS/durações. A matriz identifica princípios abstratos úteis. Veredito: `PARTIAL_PASS_WITH_DOCUMENTARY_BLOCKERS`; **Fase D não autorizada**.
+
+Bloqueio 1: os seis arquivos já estavam na VM e teriam sido baixados anteriormente sem login, mas a documentação não demonstra a base permitida/autorizada de aquisição para cada cópia. Ausência de login não comprova permissão. Bloqueio 2: o dossiê resume intervalos de frames, sem índice completo por frame que permita auditar independentemente a cobertura declarada de 396. A revisão não assistiu aos arquivos/contact sheets privados e não valida perceptivamente os frames. Exigir adendo com cadeia de proveniência/base de acesso por arquivo (ou `ACCESS_BASIS_UNVERIFIED` e exclusão/substituição por referência com acesso permitido), índice completo de frames/timestamps/status e hashes integrais; aprofundar M236, M241 e M243. Parecer: [PARECER-INDEPENDENTE-REVISAO-R8-B1-R3-D1-FASES-A-C.md](PARECER-INDEPENDENTE-REVISAO-R8-B1-R3-D1-FASES-A-C.md), commit `1158f0c`.
+
+Muse deve corrigir documentalmente e parar para nova revisão. Nenhuma prova Fase D, roteiro, edição de `Chove Chuva`, `DIAGNOSTIC_PREVIEW`, `FINAL_EDIT_RENDER`, alteração do manifesto `R8-B1-R1-M1`, download não autorizado, instalação, gasto ou publicação. E4 REV2 e REQ-SIN-06/G1/G2/G3 inalterados.
