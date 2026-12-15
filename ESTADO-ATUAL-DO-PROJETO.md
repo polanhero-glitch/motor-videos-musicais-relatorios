@@ -30,11 +30,11 @@
 
 **Corpus M001–M250:** FECHADO COM RESSALVAS (commit `dbb37caf`). Ver [relatório de fechamento](etapa-4-pesquisa-visual/FECHAMENTO-AUDITORIA-CORPUS-M001-M250.md) e [matriz dos 250 IDs](etapa-4-pesquisa-visual/MATRIZ-STATUS-M001-M250-FECHAMENTO.md). Não reabrir lotes por perfeccionismo editorial. Limites de áudio muted, licença, tracking e verticalidade permanecem explícitos e devem ser tratados como restrições/hipóteses futuras.
 
-**Auditoria visual independente V001–V050:** em andamento pelo revisor. Os dez artifacts foram baixados novamente nesta sessão e os manifestos foram verificados no registro preliminar anterior (658/658 JPGs). Nesta sessão foram revistos os 50 contatos 1 fps e uma folha 4 fps por referência em mosaico, além de 42 imagens 8/12 fps e crops de 21 IDs prioritários. Isso é progresso de triagem, não parecer final nem validação dos 50 vídeos originais. Ver [índice de acesso](etapa-4-pesquisa-visual/etapa-vertical/INDICE-ACESSO-AUDITORIA-VISUAL-V001-V050.md) e [registro preliminar](PARECER-PRELIMINAR-AUDITORIA-VERTICAL-V001-V050.md).
+**Auditoria visual independente V001–V050:** PARECER EMITIDO, concluída no escopo visual amostrado em 2026-12-15. Ver [parecer independente](PARECER-INDEPENDENTE-AUDITORIA-VISUAL-V001-V050.md), commit `08a3be8`. Veredito: aprovado com ressalvas como corpus de referências visuais amostradas; não validado integralmente como vídeos-fonte, áudio, sincronismo, autoria, licença, métricas ou mecanismos internos. 50 contatos 1 fps e uma folha 4 fps por ID revisados em mosaicos; passadas ampliadas individuais registradas nos relatórios anteriores. 658/658 JPGs conferidos frente aos manifestos no registro anterior, sem autenticar as fontes. Nenhuma classificação FORTE/FRACO foi alterada. Cinco casos de proveniência vertical indeterminada: V020, V024, V028, V043, V044. V022 exige ressalva de flashes/fotossensibilidade.
 
-**Muse:** em espera conforme [instrução](INSTRUCAO-MUSE-AGUARDAR-PARECER-INDEPENDENTE-V001-V050.md). Não alterar V3, classificações, análises ou evidências. Responder somente a achados objetivos após o parecer.
+**Muse:** liberada da espera passiva para responder aos achados objetivos do parecer, com correções rastreáveis e preservação dos originais. Pode preparar material auxiliar da fase seguinte somente como rascunho não aprovado; não pode declarar aprovação, alterar V3/classificações/evidências, nem iniciar Especificação Integrada, arquitetura, protótipo, E3/E4/E5 ou implementação sem decisão explícita de Angelo.
 
-**Gate seguinte:** parecer independente V001–V050 + decisão explícita de Angelo; só então preparar a Especificação Integrada. Não iniciar automaticamente.
+**Gate seguinte:** resposta da Muse aos achados objetivos + decisão explícita de Angelo sobre a Especificação Integrada. O parecer visual não aprova automaticamente G1/G2/G3.
 
 ## Não iniciar agora
 
