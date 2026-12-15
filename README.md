@@ -173,3 +173,10 @@ Fase exclusivamente documental: sem arquitetura/framework, código, implementaç
 - [Instrução à Muse — Fase 3G-R4](INSTRUCAO-MUSE-FASE3G-R4-EVIDENCIA-CENSURA-PREFLIGHT.md): única próxima atividade autorizada, exclusivamente documental, para fechar R10–R12, atualizar matriz/fechamento/README/estado/Plano-mestre e parar para revisão independente.
 
 Sem arquitetura/framework, código, execução, teste acústico ou automatizado, áudio, stem, música, prévia, vídeo, edit, instalação, corpus, anotadores, contratação ou gastos. Trava automática não implementada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. Regra pré-edit ativa.
+
+## Fase 3G-R4 — evidência de censura, exceção editorial e preflight canônico (15/12/2026)
+
+- [Adendo corretivo 3G-R4](FASE3G-R4-EVIDENCIA-CENSURA-PREFLIGHT-REQ-SIN-06.md): fecha as ressalvas R10–R12. `right_censored` exige evidência reproduzível com suporte temporal alcançando a borda e semântica de intervalo válida; lacuna qualquer, janela apenas agregada, conflito ou ambiguidade obrigam `unknown`, sem tolerância de proximidade inventada. Exceção editorial com `display_end` anterior ao limite inferior é proibida em pacote aprovável e nunca conta como sincronização aprovada. Estados canônicos únicos do preflight: `PREFLIGHT_PASS`, `PREFLIGHT_INCONCLUSIVE` e `PREFLIGHT_BLOCKED`, distintos de `SYNC_APPROVED`.
+- [Matriz de rastreabilidade atualizada](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md) (linha normativa R12 e R14) e [fechamento da Fase 3G com adendo R4](FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), histórico preservado; o adendo R4 prevalece sobre a Fase 3G e os adendos 3G-R1/3G-R2/3G-R3 somente nos pontos R10–R12.
+
+Fase exclusivamente documental: sem arquitetura/framework, código, implementação, áudio, teste, prévia, vídeo, edit, instalação, corpus, anotadores, contratação ou gastos. Regra permanente pré-edit ativa; trava automática ainda não implementada; nenhum teste automatizado dos contratos executado; nenhuma garantia implementada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. Parado para revisão independente.
