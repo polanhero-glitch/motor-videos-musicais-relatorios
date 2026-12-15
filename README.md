@@ -1,3 +1,6 @@
+## Acordo de direção — estudo de edits externos (15/12/2026)
+[Documento de acordo](ACORDO-DE-DIRECAO-ESTUDO-DE-EDITS-EXTERNOS-E-CRIACAO-ORIGINAL.md): edits externos podem ser estudados localmente quando acesso/download forem permitidos; não podem ser copiados nem incorporados ao resultado. Próximo passo documental aguarda avaliação das três provas R3-C1 por Angelo.
+
 # Motor de vídeos musicais — relatórios
 
 Relatórios de investigação e planejamento do motor de criação e renderização de vídeos musicais, com foco em edits elaborados de MPB para TikTok.
