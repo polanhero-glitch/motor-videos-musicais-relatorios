@@ -433,3 +433,16 @@ O primeiro grande entregável após a pesquisa é a Especificação Integrada de
 | 1.0 | 2026-12-14 | Criação do plano-mestre; consolida estado conhecido, corrige conflito de V026–V050, cancela ampliação adicional de pesquisa e define rota até validação e produção profissional. |
 
 **Regra final:** qualidade profissional resulta de direção de arte, engenharia, validação e revisão. Nenhuma etapa será pulada porque uma demonstração parece boa; nenhuma limitação de hardware será usada como justificativa para amputar a liberdade criativa. Avançar com evidência, manter o contexto no GitHub e parar nos gates definidos.
+
+
+---
+
+# Adendo prioritário — sincronismo acústico palavra/sílaba (14/12/2026)
+
+**Decisão explícita de Angelo:** sincronização precisa da letra com a música é prioridade central. O motor deve combinar (1) análise da forma de onda/descritores acústicos para localizar ataques candidatos, (2) modelo de voz/alinhamento fonético para identificar palavras e sílabas cantadas e (3) correção humana versionada como referência. A forma de onda orienta a localização, mas pico/RMS isolado não prova início de sílaba em mixagem musical.
+
+O E4-NH revelou erro de início de +1,740 s e +1,340 s nas duas primeiras palavras comparadas com tempos humanos de Angelo; no trecho repetido, a correção inferida por padrão + onda deslocou inícios em −1,580 s e −1,180 s. A correção humana foi parcial (4/23 palavras); a segunda foi inferência, não anotação humana. Método B não foi produzido. Estes achados justificam prioridade e novo teste, não validam solução.
+
+**Requisito reforçado:** waveform + modelo vocal + referência/correção humana devem operar como fontes complementares, com timestamps independentes de palavra e sílaba, incerteza por evento, conflitos explícitos, preservação de original/correção e editor com waveform, zoom, loop e ajuste fino. Não presumir offset constante, convergência após a primeira palavra ou distribuição proporcional de sílabas como medição acústica. Validar em experimento controlado contra anotação humana congelada, com erro de início/fim, mediana, P90/P95, eventos fora da tolerância e custo de correção. Ver [PRIORIDADE-REFORCADA-SINCRONISMO-ACUSTICO.md](PRIORIDADE-REFORCADA-SINCRONISMO-ACUSTICO.md).
+
+Este adendo reforça REQ-SIN-01..05; propõe REQ-SIN-06 na matriz de rastreabilidade. Não escolhe arquitetura, não autoriza implementação, não altera E4 REV2 e não aprova G1/G2/G3.
