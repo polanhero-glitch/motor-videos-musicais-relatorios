@@ -180,3 +180,11 @@ Sem arquitetura/framework, código, execução, teste acústico ou automatizado,
 - [Matriz de rastreabilidade atualizada](FASE3G-MATRIZ-RASTREABILIDADE-SINCRONISMO-REQ-SIN-06.md) (linha normativa R12 e R14) e [fechamento da Fase 3G com adendo R4](FECHAMENTO-FASE3G-ESPECIFICACAO-ENGENHARIA-SINCRONISMO-REQ-SIN-06.md), histórico preservado; o adendo R4 prevalece sobre a Fase 3G e os adendos 3G-R1/3G-R2/3G-R3 somente nos pontos R10–R12.
 
 Fase exclusivamente documental: sem arquitetura/framework, código, implementação, áudio, teste, prévia, vídeo, edit, instalação, corpus, anotadores, contratação ou gastos. Regra permanente pré-edit ativa; trava automática ainda não implementada; nenhum teste automatizado dos contratos executado; nenhuma garantia implementada; REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado. Parado para revisão independente.
+
+
+## Revisão independente da Fase 3G-R4 e próximo passo 3G-R5
+
+- [Parecer independente da Fase 3G-R4](PARECER-INDEPENDENTE-FASE3G-R4-E-INSTRUCAO-FASE3G-R5-REQ-SIN-06.md): R4 aprovada documentalmente com ressalva R13. A fórmula de `phonetic_end_lower_bound` usa `uncertainty_end`, mas o campo ainda não tem semântica operacional, domínio, unidade e regra de calibração suficientemente definidos.
+- [Instrução à Muse — Fase 3G-R5](INSTRUCAO-MUSE-FASE3G-R5-INCERTEZA-TEMPORAL.md): única próxima atividade autorizada, exclusivamente documental, para definir a margem temporal unilateral conservadora, proveniência, unidades, incertezas componentes e falha segura quando não quantificável.
+
+Sem arquitetura/framework, código, execução, testes, áudio, stem, música, prévia, vídeo, edit, instalação, corpus, anotadores, contratação ou gastos. REQ-SIN-06/G1/G2/G3 pendentes; trava automática não implementada; E4 humano REV2 inalterado. Regra pré-edit ativa. Após R5, parar para revisão independente.
