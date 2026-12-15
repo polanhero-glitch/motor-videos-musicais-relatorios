@@ -314,3 +314,14 @@ REQ-SIN-06 e G1/G2/G3 continuam pendentes; precisão independente não demonstra
 ## Etapa documental 3G-R7 entregue para revisão — decisão de arquitetura e prontidão (15/12/2026)
 
 Angelo delegou: “Vocês decidem o melhor, confio em vocês.” Conforme instrução `03e9e04`, entregues: [decisão de arquitetura e prontidão](DECISAO-ARQUITETURA-E-PRONTIDAO-3G-R7.md), [matriz comparativa de alternativas](MATRIZ-COMPARATIVA-ALTERNATIVAS-ARQUITETURA-3G-R7.md) e [plano de experimentos e gates pré-implementação](PLANO-EXPERIMENTOS-E-GATES-PRE-IMPLEMENTACAO-3G-R7.md). Recomendação da equipe: Alternativa A — núcleo modular local, pipeline por etapas com artefatos congelados por hash; Alternativa B (processos separados/fila) como reserva se E3/E5 demonstrarem necessidade; Alternativa C (navegador) não recomendada como núcleo. **Nenhuma arquitetura definitiva foi escolhida**; decisão final, D-02 a D-06, escopo, direitos, testes e implementação continuam de Angelo. Nada executado: sem código, protótipo, teste, render, áudio/vídeo, instalação, contratação ou gasto. REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; E4 humano REV2 intacto; regra pré-edit ativa. Parado para revisão independente; não iniciar 3G-R8.
+
+
+## Revisão independente da 3G-R7 — direção A aprovada, correção documental pendente (15/12/2026)
+
+Revisados os entregáveis do commit Muse `c635056f4c29e37d51a9b90c22f59f9c786b78c1`. A recomendação **Alternativa A — núcleo modular local com pipeline por etapas e artefatos versionados por hash — é aprovada como direção preferencial**, com B como reserva condicionada a evidência de necessidade. Isso não é arquitetura definitiva nem autorização para implementar.
+
+O parecer [PARECER-INDEPENDENTE-REVISAO-3G-R7-ARQUITETURA-E-PRONTIDAO.md](PARECER-INDEPENDENTE-REVISAO-3G-R7-ARQUITETURA-E-PRONTIDAO.md), commit `d3d6190c03942170ebfa6a7e111dce512f936383`, identificou duas correções documentais delimitadas:
+1. X1 deve respeitar integralmente o E4 humano REV2: anotadores A/B independentes, adjudicador, fases A–D, referência congelada antes da automação e três bloqueios do checklist. A avaliação perceptiva de Angelo não substitui anotação independente nem aprova G1 sozinha.
+2. O fluxo deve separar a prévia diagnóstica privada/local, que pode anteceder a aprovação, do `FINAL_EDIT_RENDER`, bloqueado até `SYNC_APPROVED` do manifesto exato e gates separados de direitos/visuais.
+
+Instrução à Muse: [INSTRUCAO-MUSE-3G-R7-R1-CORRECAO-E4-E-FLUXO-PREVIEW.md](INSTRUCAO-MUSE-3G-R7-R1-CORRECAO-E4-E-FLUXO-PREVIEW.md), commit `2d6c58bd2a48e028d11c6b5c6b0bcb06c48a6f58`. Somente correção documental; não executar X1–X6, não autorizar E3/E4/E5, sem áudio/vídeo, anotação, medição, protótipo, código, implementação ou gasto. Após corrigir, parar para nova revisão. REQ-SIN-06/G1/G2/G3 pendentes; E4 REV2 intacto; regra pré-edit ativa. Não iniciar 3G-R8.
