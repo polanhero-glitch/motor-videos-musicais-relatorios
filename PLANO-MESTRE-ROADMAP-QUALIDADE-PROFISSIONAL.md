@@ -577,3 +577,10 @@ A revisão independente do pacote 3G-R6 (`d5e9797`) considerou a estrutura e cob
 Angelo: “Ok, sigam”. Fechados documentalmente os três achados R6-C1/R6-C2/R6-C3: A completo e append-only; última ocorrência com `terminal_boundary` (3G-R1 R3), sem `next_start` implícito; decisão editorial/aceite de apresentação distintos de `SYNC_APPROVED`. Matriz 72 → **81 cenários**, IDs antigos estáveis. Detalhe no [fechamento da R6](FECHAMENTO-FASE3G-R6-CONFORMIDADE-DOCUMENTAL.md).
 
 Parado para revisão independente e decisão de Angelo. **3G-R7, arquitetura, implementação, código, testes executados, nova medição, áudio/vídeo/edit, instalação, contratação ou gasto não estão autorizados.** REQ-SIN-06/G1/G2/G3 pendentes; E4 humano REV2 inalterado; regra pré-edit ativa.
+
+
+## Adendo de roadmap — revisão 3G-R6-R1 e correção R6-R2 (15/12/2026)
+
+A revisão do commit `2ef4bf6` considerou R6-R1 correta nos três pontos anteriores e confirmou a matriz com 81 cenários. Permanecem três lacunas no ciclo de vida de A: correção/revogação sem semântica de operação e efeito claro no gate; autoria textual sem proveniência verificável; registro de tentativas de mutação sem trilha separada definida. Parecer: [PARECER-INDEPENDENTE-REVISAO-3G-R6-R1-E-INSTRUCAO-R6-R2.md](PARECER-INDEPENDENTE-REVISAO-3G-R6-R1-E-INSTRUCAO-R6-R2.md).
+
+Única próxima atividade autorizada: correção documental 3G-R6-R2, conforme [instrução à Muse](INSTRUCAO-MUSE-FASE3G-R6-R2-CICLO-DE-VIDA-E-AUTENTICIDADE-EVENTO-A.md). Preservar histórico/IDs, atualizar matriz, oráculos, fechamento e estado, e parar para revisão. Não iniciar 3G-R7, arquitetura, implementação, código, testes executados, nova medição ou audiovisual. E4 humano REV2 intacto; REQ-SIN-06/G1/G2/G3 pendentes; regra pré-edit ativa.
