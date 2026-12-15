@@ -525,3 +525,9 @@ A Muse deverá mapear requisitos e dependências, comparar alternativas reais, c
 REQ-SIN-06/G1/G2/G3 permanecem pendentes; precisão independente não demonstrada; N=4 conhecido/contaminado não é conjunto cego; E4 humano REV2 intacto. D-01 e todos os requisitos de qualidade permanecem. Regra pré-edit ativa: teste com gravação/edição/trecho/letra exatos e aprovação explícita para o manifesto correspondente; aprovação de sincronismo não concede direitos de publicação nem aprovação visual.
 
 **Condição de parada:** após publicar e verificar o pacote documental 3G-R7, Muse deve parar para revisão independente e nova decisão de Angelo.
+
+## Snapshot vigente — 3G-R7 entregue para revisão (15/12/2026)
+
+Etapa documental de decisão de arquitetura e prontidão concluída conforme instrução `03e9e04`: [relatório integrado](DECISAO-ARQUITETURA-E-PRONTIDAO-3G-R7.md) com mapa dos 46 requisitos por domínio, prontidão/bloqueadores e decisões reservadas; [matriz comparativa](MATRIZ-COMPARATIVA-ALTERNATIVAS-ARQUITETURA-3G-R7.md) (A modular local recomendada, B processos/fila reserva, C navegador não recomendada como núcleo); [plano de experimentos e gates](PLANO-EXPERIMENTOS-E-GATES-PRE-IMPLEMENTACAO-3G-R7.md) apenas especificado, nada executado.
+
+**Próxima ação:** revisão independente do ChatGPT e decisão de Angelo sobre direção e D-02 a D-06. Sem arquitetura definitiva escolhida, implementação, protótipo, teste, render, áudio/vídeo, instalação, contratação ou gasto. REQ-SIN-06/G1/G2/G3 pendentes; precisão independente não demonstrada; N=4 contaminado não é conjunto cego; E4 humano REV2 intacto; regra pré-edit ativa. Não iniciar 3G-R8 automaticamente.
