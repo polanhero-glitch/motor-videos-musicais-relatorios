@@ -1,3 +1,8 @@
+# Snapshot vigente — 15/12/2026, acordo de direção para estudo de edits externos
+
+- Acordo publicado: [estudo de edits externos e criação original](ACORDO-DE-DIRECAO-ESTUDO-DE-EDITS-EXTERNOS-E-CRIACAO-ORIGINAL.md). Estudo quadro a quadro em VM é uma direção aceita, mas download só quando legitimamente permitido/autorizado; sem contornar DRM, paywall ou restrições; nenhum trecho, frame, asset, composição ou sequência externa pode ser incorporado ao resultado. Transferir princípios técnicos abstratos para soluções originais.
+- Este acordo não aprova/rejeita as três provas R8-B1-R3-C1. Elas continuam aguardando julgamento expresso de Angelo. Próxima ação: aguardar esse julgamento; depois, se autorizado, preparar protocolo documental de seleção/estudo. Nenhum download, processamento de mídia, nova prova, roteiro, storyboard, prévia musical ou render liberado agora.
+
 # Snapshot vigente — 15/12/2026, R8-B1-R3-C1 três provas em movimento entregues, aguardando julgamento (precedência sobre registros históricos abaixo)
 
 - Angelo rejeitou prévia, storyboard e prancha por fontes/efeitos básicos. Entregues localmente três provas reais de 3,0 s, 1080×1920/30 fps, sem áudio: espacial (M236), deformação/page-curl (M243) e profundidade/oclusão (Cigana II + M231), com fotografia, recorte e tipografia reais. Documentos: [relatório](RELATORIO-EXECUCAO-R8-B1-R3-C1.md) e [comparação](COMPARACAO-REFERENCIAS-PROVAS-R8-B1-R3-C1.md). Sem roteiro/storyboard/prancha/prévia/render final. Status `WAITING_FOR_MOTION_PROOF_APPROVAL`; manifesto `R8-B1-R1-M1` intacto, uso privado.
