@@ -22,4 +22,4 @@ Relatórios de investigação e planejamento do motor de criação e renderizaç
 
 O motor definitivo ainda não foi implementado.
 
-**Próxima tarefa da Muse:** nenhuma autorizada — parada para revisão do proprietário sobre a V3.
+**Próxima tarefa da Muse:** [Fechamento das pendências de auditoria do corpus M001–M250](INSTRUCAO-MUSE-FECHAMENTO-AUDITORIA-CORPUS-M001-M250.md). A auditoria visual independente V001–V050 permanece com o revisor; a Especificação Integrada só começa após ambos os fechamentos.
