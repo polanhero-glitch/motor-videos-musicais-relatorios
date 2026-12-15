@@ -1,6 +1,8 @@
-## Complemento D4 — 19 vídeos adicionais enviados por Angelo incluídos no estudo
+## Atualização — Fase D4 executada: repertório ampliado, aguardando julgamento (15/12/2026)
 
-Angelo determinou que os 19 vídeos adicionais que ele próprio enviou também sejam estudados para que o motor aprenda a criar vídeos em linguagens comparáveis, além de desenvolver outras. O conjunto deve permanecer separado de M001–M250 e dos seis edits `ACCESS_BASIS_UNVERIFIED` (estes continuam excluídos). Exige inventário dos 19 arquivos, inspeção individual integral com timestamps, análise de cenário/composição/tipografia/câmera/movimento e transferência de princípios para estudos originais, sem copiar cenas, assets, layouts ou coreografias distintivas. [Adendo D4 — estudo dos 19 vídeos](ADENDO-D4-ESTUDO-DOS-19-VIDEOS-ENVIADOS-POR-ANGELO.md). A instrução principal D4 foi atualizada; cobertura só pode ser declarada após acesso e inspeção comprovados.
+Seis linguagens distintas demonstradas em movimento (água, risografia, neon, floresta, espaço, deserto) mais prova no estilo pôster animado, sem repetir o cenário elogiado, que virou módulo reutilizável documentado. Relatório: `RELATORIO-EXECUCAO-FASE-D4.md`. Gate dos 19 vídeos segue aberto por falta de localização identificável do conjunto. Próximo passo depende do julgamento de Angelo. Nenhum vídeo musical, sincronismo ou render final autorizado.
+
+---
 
 ## Atualização — Fase D4 autorizada: expansão de repertório visual e estudo de estilos (15/12/2026)
 
